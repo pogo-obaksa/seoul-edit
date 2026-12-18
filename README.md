@@ -1,0 +1,210 @@
+# SEOUL EDIT — K-뷰티·K-패션 룩북 MVP 시안
+
+`unsegol.com`에 얹을 영어권(북미·글로벌) 타겟 **K-뷰티 · K-패션 룩북 & 가성비 듀프** 사이트의 로컬 시안입니다.
+`fitcheckmag.com`의 "아이템 분해 + 원본 vs 듀프 가격 비교" 공식을 영어 매거진 톤으로 옮겼습니다.
+
+- 사이트 전체가 정적 파일입니다. 빌드 도구·서버 코드·외부 라이브러리 없음.
+- 외부로 배포하지 않았습니다(GitHub 푸시·도메인 연결 없음). 검토용 로컬 빌드입니다.
+- **2026-12-18 2차 고도화**: 피부타입·언더톤 필터, 듀프 비교표, 영문 가이드 4편, 실측 가격·공식 SNS 링크 반영.
+
+## 로컬에서 보기
+
+```bash
+cd web/kfit-magazine
+python3 -m http.server 8765
+# 브라우저에서 http://localhost:8765/
+```
+
+## 이번에 추가된 것
+
+### 1. 피부타입 & 퍼스널컬러 필터
+- 필터 바에 **Skin type**(All / Dry·Dehydrated / Oily·Combo / Sensitive)과 **Undertone**(All / Warm / Cool / Neutral)을 추가했습니다.
+- `LOOKS` 각 항목에 `skinTypes: ["dry","sensitive"]`, `undertones: ["warm","neutral"]` 메타가 붙어 있고, 기존 스타일·예산·검색 필터와 **AND 조합**으로 즉시 그리드가 다시 그려집니다.
+- 카드 하단에 `Dry/Sensitive · Warm/Neutral` 형태로 노출되고, 상세 모달 상단에는 칩으로 표시됩니다.
+- 필터 결과 수: Dry 6 · Oily 4 · Sensitive 5 · Warm 6 · Cool 5 · Neutral 7 (10개 중).
+
+### 2. High-End vs. K-Beauty Dupe Comparison 표
+- 메인 그리드 아래 `#compare` 섹션. 8행(립 2 · 스킨케어 3 · 선케어 1 · K-패션 2).
+- 열: 카테고리 / 하이엔드 제품·가격 / K-뷰티 듀프·가격 / **What changes(성분·질감 차이)** / 절감률 / 구매 링크 + "Styled in Look NN".
+- 데스크톱은 가로 스크롤 표(최소 980px), **760px 이하에서는 카드 스택**으로 전환됩니다(`data-label` 기반, CSS만으로 처리).
+- 표 내용은 `assets/app.js`의 `COMPARISONS` 배열 한 곳에서 렌더링되고, 같은 수치가 가이드 4편에 **정적 HTML 표**로도 들어가 JS 없이 크롤링됩니다.
+
+### 3. Editorial Guides (정적 페이지 4편 + 인덱스)
+| 파일 | 내용 |
+| --- | --- |
+| `guides/korean-glass-skin-routine-under-50.html` | 글래스 스킨 4단계를 $47.94(듀프 세트)/$81(정품 세트)로. 단계별 교체품·실패 요인 3가지 |
+| `guides/warm-vs-cool-undertone-korean-lip-tints.html` | 언더톤 판별 3가지 테스트, 21C/21N/23N 등 한국 셰이드 코드, 웜·쿨·뉴트럴별 틴트·쿠션·블러셔 |
+| `guides/where-to-buy-k-beauty.html` | Olive Young Global / Amazon / YesStyle / StyleKorean / Stylevana / iHerb 비교, 셀러 확인법, 유통기한(제조일자) 확인 |
+| `guides/high-end-vs-k-beauty-dupes.html` | 8쌍 전체 표 + 듀프가 실패하는 4가지 지점 + 정가로 사야 하는 경우 |
+| `guides/index.html` | 가이드 목록(CollectionPage + ItemList) |
+
+- 각 가이드에 `Article` JSON-LD(headline·datePublished·dateModified·author/publisher·mainEntityOfPage), `BreadcrumbList`, canonical·OG·twitter 메타, 관련 룩북·듀프표 내부링크, 제휴 고지 링크, 가격 확인일이 들어 있습니다.
+- 메인 하단 `#guides` 섹션에 4장 카드, 헤더·푸터에서 `guides/` 진입.
+- `sitemap.xml`에 가이드 5개 URL 추가(총 9개 URL), `robots.txt`는 그대로.
+
+## 폴더 구조
+
+```
+web/kfit-magazine/
+├── index.html                 # 메인(히어로 · 필터 4종 · 그리드 · 듀프 비교표 · 듀프 계산 설명 · 가이드 섹션)
+├── guides/                    # 영문 가이드 4편 + 인덱스
+│   ├── index.html
+│   ├── korean-glass-skin-routine-under-50.html
+│   ├── warm-vs-cool-undertone-korean-lip-tints.html
+│   ├── where-to-buy-k-beauty.html
+│   └── high-end-vs-k-beauty-dupes.html
+├── affiliate-disclosure.html · privacy.html · contact.html
+├── robots.txt · sitemap.xml
+├── preview/                   # 검수 스크린샷(아래 표)
+└── assets/
+    ├── app.js                 # 룩북 10개(41개 아이템) + 듀프 8쌍 + 필터/모달/비교표 렌더링
+    ├── style.css              # 에디토리얼 매거진 스타일(반응형 · 표→카드 스택)
+    ├── fonts.css · fonts/     # Playfair Display + Inter (셀프 호스팅 woff2)
+    ├── favicon.svg
+    └── look-*.jpg             # AI 생성 에디토리얼 화보 10장 (895×1120, 4:5)
+```
+
+## 데이터 구조 (`assets/app.js`)
+
+```js
+{
+  slug, title, eyebrow, cat, tags[], styles[],
+  skinTypes: ["dry"|"oily"|"sensitive"],
+  undertones: ["warm"|"cool"|"neutral"],
+  image, alt, credit, blurb,
+  referenceLook: { platform, handle, caption, embedUrl, postUrl },
+  items: [{
+    role,
+    original: { brand, name, price, src },              // src = 가격 출처 메모(화면 미노출)
+    dupe:     { brand, name, price, retailer, query, src }, // query = 제휴 검색어
+    note
+  }]
+}
+```
+
+- 총액·절감률은 JS가 자동 계산합니다. 가격만 고치면 카드·모달·히어로 통계에 모두 반영됩니다.
+- 히어로 `save-card`(현재 `$954 → $154 · 84%`)와 `<noscript>` 목록은 정적 HTML이라 **가격을 바꾸면 함께 손으로 고쳐야 합니다.**
+
+## 실측 가격 (2026-12-18 확인)
+
+가격은 모두 **USD 표시**, 확인 시점은 2026-12-18입니다. 원화 표기 상품은 표기 환율(≈₩1,400/$)로 환산했습니다.
+
+### 브랜드/리테일러 페이지에서 직접 확인한 가격
+| 제품 | 가격 | 출처 |
+| --- | --- | --- |
+| LOW CLASSIC Oversized Wool Tailored Coat | $306 | lowclassic.com, KRW 429,000 |
+| Acne Studios Fringe Wool Scarf (Skinny) | $243 | acnestudios.com, KRW 340,000 |
+| Stand Oil Chubby Bag | $85 | standoil.kr, KRW 119,000 |
+| Theory Wool-Blend Wide-Leg Trousers | $320 | theoutnet.com, KRW 449,920 |
+| Laneige Cream Skin Refiner 150 ml | $33.60 | stylekorean.com |
+| CLIO Kill Cover Mesh Glow Cushion Set (본품+리필) | $27.70 | yesstyle.com (정가) |
+| Laneige Glaze Craze Tinted Lip Serum | $24 | us.laneige.com |
+| Matin Kim Suede Bomber Jacket | $213 | 29cm.co.kr, KRW 298,000 |
+| COS Slim Ribbed Cotton Tank Top | $25 | cos.com |
+| AGOLDE Low Slung Baggy Jeans | $292 | wconcept.co.kr, KRW 409,500 |
+| Gentle Monster Lilit 01 | $269 | StockX 표기 정가 |
+| New Balance 530 | $109.95 | zappos.com |
+| Mardi Mercredi Cashmere Blend Cardigan (Argyle) | $118 | mardimercredi.com, KRW 165,000 |
+| Mikimoto Akoya Pearl Stud Earrings, 18K | $820 | mikimotoamerica.com |
+| Anua Heartleaf 77 Toner 250 ml | $23.00 (정가) | amazon.com, Anua 직판 |
+| Beauty of Joseon Glow Deep Serum 30 ml | $17.00 | beautyofjoseon.com |
+| Torriden Dive-In Cream 80 ml | $25.00 (정가) | yesstyle.com |
+| COSRX Aloe Soothing Sun Cream 50 ml | $16.00 (정가) | yesstyle.com |
+| CeraVe Moisturizing Cream 16 oz | $17.99 | amazon.com |
+| The Ordinary Niacinamide 10% + Zinc 1% 30 ml | $6.00 | theordinary.com / Ulta |
+| Maje Pleated Wool-Blend Mini Skirt | $265 | theoutnet.com, KRW 377,400 |
+| TIRTIR Mask Fit Red Cushion | $25.00 (정가) | amazon.com, TIRTIR 직판 |
+| Peripera Ink Mood Glowy Tint | $9.70 (정가) | yesstyle.com |
+| Fear of God ESSENTIALS Classic Crewneck | $185 | ssense.com |
+| MLB Unstructured Ball Cap | $36 | en.mlb-korea.com |
+| 3CE Blur Water Tint | $17.10 (정가) | yesstyle.com |
+| Dasique Blending Mood Cheek | $22.00 (정가) | yesstyle.com |
+| e.l.f. Halo Glow Liquid Filter | $15 | elfcosmetics.com |
+| e.l.f. Glow Reviver Lip Oil | $9 | elfcosmetics.com |
+| Maybelline Lifter Gloss | $12.99 (정가) | amazon.com |
+| COSRX Advanced Snail 96 Mucin Essence 100 ml | $25.00 (정가) | yesstyle.com |
+| Charlotte Tilbury Matte Revolution | $37.00 | charlottetilbury.com |
+| Estée Lauder Advanced Night Repair 30 ml | $90 | esteelauder.co.kr, KRW 132,000 |
+| Dior Addict Lip Glow Oil | $40 | dior.com 미주 정가 |
+
+### 마켓플레이스 검색 결과 기반(단일 상품 페이지 아님 — 사이트에도 "comparison estimate"로 표기)
+- 듀프로 쓰인 Amazon·YesStyle 무브랜드/중소 브랜드 의류·액세서리 21건은 해당 키워드 검색 결과의 통상 가격대를 사용했습니다. `app.js` 각 아이템의 `src`에 `"Amazon/YesStyle search, Dec 2026 range"`로 표시돼 있습니다.
+- 브랜드 정가를 개별 확인하지 못한 3건은 `"Korean brand retail, Dec 2026"`·`"brand retail US$..."`로 표기했습니다(LOW CLASSIC 트렌치, Matin Kim 트렌치 코트·크롭 시어링, Nothing Written 슬립).
+- 프레스티지 3건(Drunk Elephant Protini $72, Supergoop Unseen $38, Sulwhasoo FCAS $88)은 브랜드·리테일러 페이지에서 확인한 정가입니다.
+
+> **재확인 필요**: Amazon/YesStyle 가격은 프로모션에 따라 며칠 단위로 바뀝니다. 실제 제휴 링크를 걸기 전에 `app.js`의 `src` 메모를 기준으로 한 번 더 확인하고, `PRICE_CHECKED` 상수와 각 페이지의 "checked … 2026" 문구를 갱신하세요.
+
+## 제휴 링크 (지금은 플레이스홀더)
+
+`assets/app.js` 상단 한 곳에서 관리합니다.
+
+```js
+const AFFILIATE = {
+  live: false,               // true로 바꾸면 클릭이 실제 제휴 URL로 이동
+  amazonTag: "YOUR_TAG-20",  // Amazon Associates 태그
+  awinMid:   "YOUR_AWIN_MID",   // YesStyle(AWIN) 광고주 ID
+  awinAffid: "YOUR_AWIN_AFFID"  // AWIN 게시자 ID
+};
+```
+
+- **Amazon**: `https://www.amazon.com/s?k=<검색어>&tag=<amazonTag>` — 실제 검색 URL 구조 그대로이고 태그만 자리표시자입니다.
+- **YesStyle**: `https://www.awin1.com/cread.php?awinmid=…&awinaffid=…&ued=<YesStyle 검색 URL>` — YesStyle 프로그램은 AWIN 딥링크만 허용하므로 이 구조를 씁니다.
+- 검색어는 아이템별 `dupe.query`(없으면 `브랜드 + 제품명`)로 만들어지므로, 태그만 채우면 **모든 버튼이 그 자리에서 동작**합니다.
+- `live: false`인 동안 클릭하면 "Search preview — Amazon for “loreal true match nude tinted serum”. URL is live except for the placeholder: tag=YOUR_TAG-20" 토스트가 떠서 검색어와 남은 자리표시자를 바로 확인할 수 있습니다(`preview/affiliate-preview.png`).
+- 아마존 어소시에이트 필수 문구는 푸터·`affiliate-disclosure.html`·모달 하단에 들어 있습니다.
+
+## Reference look · Official SNS (상세 모달)
+
+| 룩 | 플랫폼 | 링크 | 상태 |
+| --- | --- | --- | --- |
+| 02 Glass Skin & Dewy Lip | YouTube | `https://www.youtube.com/watch?v=c9U3sySZcL4` (롬앤 공식 채널 @romand8164, Juicy Flash Lip Oil 필름) | **연결됨**(임베드 `…/embed/c9U3sySZcL4`) |
+| 07 Clean Girl Makeup | YouTube | `https://www.youtube.com/watch?v=qhmY5xGsbg0` (클리오 CLIO 공식, 킬커버 쿠션 필름) | **연결됨** |
+| 08 Dance Practice | YouTube | `https://www.youtube.com/watch?v=I8BzqbJYIdk` (IVE 공식 채널, '해야(HEYA)' DANCE PRACTICE) | **연결됨** |
+| 01·03·04·05·06·09·10 | Instagram | — | 슬롯 카드 유지(공식 게시물 URL 미확인) |
+
+- 링크가 있는 루크는 `Load official post` 버튼을 눌러야만 외부 요청이 나갑니다(클릭 전 0건). YouTube는 iframe, Instagram은 `blockquote`+공식 `embed.js` 후 실패 시 슬롯 카드로 복귀.
+- 나머지 7개는 **추측 URL을 넣지 않고** `Official SNS embed slot` 카드로 남겼습니다. 공식 게시물 코드(`instagram.com/p/<code>/`)를 확인하면 `embedUrl`·`postUrl`만 채우면 됩니다.
+
+## 검수 스크린샷 (Playwright Chromium, 2026-12-18)
+
+데스크톱 1440×1000 · 모바일 390×844(iPhone 2x). 콘솔 오류 0건, 페이지 오류 0건.
+
+| 파일 | 내용 |
+| --- | --- |
+| `desktop.png` · `desktop-full.png` | 데스크톱 첫 화면 / 전체 페이지 |
+| `desktop-grid.png` | 룩북 그리드 |
+| `compare.png` · `compare-mobile.png` | 듀프 비교표 데스크톱 / 모바일 카드 스택 |
+| `filter-skin.png` | Skin type = Dry 필터 적용(6개 룩) |
+| `filter-undertone.png` | Undertone = Cool 필터 적용(5개 룩) |
+| `guides.png` · `guides-mobile.png` | 메인 Editorial Guides 섹션 |
+| `guides-index.png` | `guides/index.html` |
+| `guide-glass-skin.png` · `guide-glass-skin-full.png` | 가이드 ① |
+| `guide-undertone.png` · `guide-where-to-buy.png` · `guide-dupes.png` | 가이드 ②③④ |
+| `detail-modal.png` · `detail-items.png` | 상세 모달 / 아이템 분해 |
+| `detail-reference.png` | 공식 SNS 슬롯(미연결 룩) |
+| `detail-reference-live.png` · `detail-reference-embed.png` | 연결된 룩의 로드 버튼 / 실제 YouTube 임베드 |
+| `affiliate-preview.png` | 제휴 링크 클릭 시 검색어 프리뷰 토스트 |
+| `mobile.png` · `mobile-full.png` · `mobile-filters.png` | 모바일 메인 / 전체 / 필터 바 |
+| `mobile-detail.png` · `mobile-detail-items.png` · `mobile-detail-reference.png` | 모바일 모달 |
+| `mobile-guide.png` | 모바일 가이드 페이지 |
+| `affiliate-disclosure.png` · `privacy.png` · `contact.png` | 정책 페이지(이전 캡처) |
+
+재생성: `LD_LIBRARY_PATH=/workspace/tmp/chromelibs/libs/usr/lib/x86_64-linux-gnu python3 tools/kfit_shots.py`
+(스크립트는 `tools/kfit_shots.py`, 결과는 `preview/`에 덮어씀)
+
+## 배포 전 체크리스트
+
+1. **제휴 태그 삽입**: `AFFILIATE`의 `amazonTag`·`awinMid`·`awinAffid` 채우고 `live: true`. (Amazon Associates(페이오니아 정산)·YesStyle(AWIN))
+2. **가격 재확인**: 위 표의 `src` 기준으로 한 번 더 확인 후 `PRICE_CHECKED`·각 페이지 날짜 갱신.
+3. **도메인 연결**: `unsegol.com`은 현재 Cloudflare 도메인 + Vercel에 직접 배포된 상태(운세골). 새 사이트를 GitHub Pages/Vercel에 올린 뒤 DNS만 교체하면 기존 사이트는 건드리지 않고 전환됩니다.
+4. **검색 등록**: `sitemap.xml`(9 URL)·`robots.txt` 그대로 사용. Google Search Console·Bing 제출, 가이드 4편 색인 요청.
+5. **이미지 고지**: 모든 화보는 AI 생성입니다. 광고 심사·저작권 이슈를 피하려고 실존 인물 사진을 쓰지 않았고, 페이지에도 그렇게 적혀 있습니다.
+
+## 알려진 한계 / 판단이 필요한 부분
+
+- **시장별 가격·배송 조건**은 미국 기준입니다. 영국·호주·캐나다 타겟이면 통화·배송 문구를 바꿔야 합니다.
+- 듀프 비교표의 프레스티지 4건(Protini, Unseen, FCAS, Dior Lip Glow)은 브랜드·리테일러 페이지의 정가를 썼고, 캡처는 남기지 않았습니다.
+- 상세는 여전히 모달 방식입니다. 룩별 개별 URL이 필요하면 `look/{slug}/index.html` 정적 빌드 단계가 추가로 필요합니다(현재 `#look-슬러그` 해시 + 가이드에서 딥링크).
+- Instagram 레퍼런스 7건은 공식 게시물 코드를 확인하지 못해 슬롯으로 남겼습니다.
+- 뉴스레터·댓글·계정 기능은 없습니다(제휴 심사에 필요한 최소 구성).
+- 표시 브랜드명은 **SEOUL EDIT**, 도메인·메일 주소는 `unsegol.com`·`hello@unsegol.com` 그대로입니다(브랜드와 도메인이 다르므로 나중에 도메인을 바꿀지 판단이 필요합니다). 이름을 또 바꾸려면 HTML 9개의 `<title>`·OG·JSON-LD·`.masthead`·푸터와 `favicon.svg`의 머리글자를 함께 고치세요.
