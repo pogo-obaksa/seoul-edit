@@ -71,7 +71,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261218p";
+const ASSET_V = "20261218q";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -233,113 +233,108 @@ const LOOKS = [
     ]
   },
   {
-    slug: "wonyoung-glass-skin",
+    slug: "wonyoung-innisfree-glow",
     vertical: "beauty",
-    title: "Glass Skin & Dewy Lip, Idol Edition",
-    celebrity: "Jin",
+    title: "Wonyoung's Innisfree Tone-Up Glow",
+    celebrity: "Wonyoung (IVE)",
     show: "Brand Campaign",
-    episode: "Laneige Cream Skin film",
-    shopQuery: { amazon: "korean skincare glass skin", yesstyle: "lip tint" },
-    eyebrow: "K-Idol Airport & Stage",
+    episode: "Innisfree Vita C film",
+    shopQuery: { amazon: "innisfree skincare", yesstyle: "korean skincare" },
+    eyebrow: "K-Beauty Idol Glow",
     cat: "idol",
-    tags: ["idol", "dupes"],
-    styles: ["glass-skin"],
+    tags: ["idol", "glass-skin"],
+    styles: ["glass-skin", "clean-girl"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["cool", "neutral"],
-    image: "assets/img/look-glass-skin.jpg",
-    alt: "Beauty still of Jin of BTS for Laneige, skin lit from the front, one bare shoulder, no powder",
-    credit: "Laneige US — Cream Skin with Jin",
+    image: "assets/img/look-wonyoung-innisfree.jpg",
+    alt: "Close-up still of Jang Won-young holding a green tea leaf to her lips for Innisfree's Vita C 7-Day Tone-Up Serum film",
+    credit: "Innisfree — Vita C 7-Day Tone-Up Serum film with Jang Won-young",
     referenceLook: {
       platform: "youtube",
-      handle: "@LANEIGE_US",
+      handle: "@innisfreeofficial",
       caption:
-        "Laneige's own Cream Skin film with Jin — wet highlight, no powder, the finish this look is rebuilt from.",
-      embedUrl: "https://www.youtube.com/embed/hItAOufK-Oo",
-      postUrl: "https://www.youtube.com/watch?v=hItAOufK-Oo",
-      instagram: {
-        handle: "@laneige_us",
-        name: "LANEIGE U.S.",
-        url: "https://www.instagram.com/laneige_us/"
-      }
+        "Innisfree's own Vita C 7-Day Tone-Up Serum film with Jang Won-young — green tea, a fresh leaf and the tone-up glow the range is sold on.",
+      embedUrl: "https://www.youtube.com/embed/B7Z7wOqfAwI",
+      postUrl: "https://www.youtube.com/watch?v=B7Z7wOqfAwI"
     },
     blurb:
-      "The stage-cam close-up skin everyone screenshots: wet-looking highlight, a lip that reads juicy rather than pigmented, and absolutely no powder. Laneige's Cream Skin does the first layer, a mesh cushion does the second, and the rest is drugstore.",
+      "Wonyoung's shelf is the Innisfree green-tea line, rebuilt around the Vita C 7-Day Tone-Up Serum: green tea hyaluronic serum to hydrate, the tone-up serum to brighten, the Retinol PDRN ampoule at night, and the green tea foam to start. It is the cheapest route to the idol glass glow in this edit.",
     items: [
       {
-        role: "Hydrating toner",
+        role: "Green tea serum",
         original: {
-          brand: "Laneige",
-          name: "Cream Skin Refiner",
-          query: "laneige cream skin refiner",
-          price: 33.6,
-          src: "stylekorean.com US$33.60"
+          brand: "Innisfree",
+          name: "Green Tea Seed Hyaluronic Serum 80 ml",
+          query: "innisfree green tea seed hyaluronic serum",
+          price: 25,
+          src: "us.innisfree.com US$25"
         },
         dupe: {
           brand: "The Ordinary",
-          name: "Hyaluronic Acid 2% + B5",
+          name: "Hyaluronic Acid 2% + B5 30 ml",
           price: 8.9,
           retailer: "amazon",
-          query: "the ordinary hyaluronic acid 2% b5",
+          query: "the ordinary hyaluronic acid 2 b5",
           src: "theordinary.com US$8.90"
         },
-        note: "Press two layers in with your palms while skin is still damp. That is the whole glass-skin trick, not the bottle."
+        note: "Hydration first. The Innisfree serum brings green tea and hyaluronic acid; the Ordinary one is the plain hyaluronic layer underneath."
       },
       {
-        role: "Glow cushion",
+        role: "Tone-up serum",
         original: {
-          brand: "CLIO",
-          name: "Kill Cover Mesh Glow Cushion Set",
-          query: "clio kill cover mesh glow cushion",
-          price: 27.7,
-          src: "yesstyle.com US$27.70 (list)"
+          brand: "Innisfree",
+          name: "Vita C 7-Day Tone-Up Serum 30 ml",
+          query: "innisfree vita c 7 day tone up serum",
+          price: 23,
+          src: "innisfree.com, KRW 32,000"
         },
         dupe: {
-          brand: "e.l.f.",
-          name: "Halo Glow Liquid Filter",
-          price: 15,
+          brand: "MISSHA",
+          name: "Vita C Plus Spot Correcting & Firming Ampoule 30 ml",
+          price: 30,
           retailer: "amazon",
-          query: "elf halo glow liquid filter",
-          src: "elfcosmetics.com US$15"
+          query: "missha vita c plus ampoule",
+          src: "yesstyle.com US$30.00 (list)"
         },
-        note: "Mix a drop into your base instead of layering it on top — you get the sheen without the slip. The CLIO set ships with a refill, so the per-gram price is closer than the tag suggests."
+        note: "Vitamin C goes on before moisturiser, not after. Start every other morning if your skin is new to it."
       },
       {
-        role: "Dewy lip",
+        role: "Night ampoule",
         original: {
-          brand: "Laneige",
-          name: "Glaze Craze Tinted Lip Serum",
-          query: "laneige glaze craze lip serum",
-          price: 24,
-          src: "us.laneige.com US$24"
+          brand: "Innisfree",
+          name: "Retinol Green Tea PDRN Skinbooster Ampoule 25 ml",
+          query: "innisfree retinol pdrn ampoule",
+          price: 29,
+          src: "innisfree.com, KRW 40,000"
         },
         dupe: {
-          brand: "e.l.f.",
-          name: "Glow Reviver Lip Oil",
-          price: 9,
+          brand: "CeraVe",
+          name: "Resurfacing Retinol Serum 30 ml",
+          price: 21.99,
           retailer: "amazon",
-          query: "elf glow reviver lip oil",
-          src: "elfcosmetics.com US$9"
-        },
-        note: "Apply to the centre of the lip and blur outward with a fingertip for the gradient. Both are oils; the serum has the stronger tint."
-      },
-      {
-        role: "Cream highlighter",
-        original: {
-          brand: "CLIO",
-          name: "Prism Highlighter",
-          query: "clio prism highlighter",
-          price: 24,
-          src: "yesstyle.com US$24 (list)"
-        },
-        dupe: {
-          brand: "Maybelline",
-          name: "Master Chrome Metallic Highlighter",
-          price: 10.99,
-          retailer: "amazon",
-          query: "maybelline master chrome highlighter",
+          query: "cerave resurfacing retinol serum",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Tap onto the highest point of the cheekbone only. Below that line it starts looking like stage makeup."
+        note: "Retinol is the night step — two pumps, then cream. Both formulas are gentle enough for a first retinoid."
+      },
+      {
+        role: "Cleansing foam",
+        original: {
+          brand: "Innisfree",
+          name: "Green Tea Amino Acid Cleansing Foam 150 ml",
+          query: "innisfree green tea amino acid cleansing foam",
+          price: 14,
+          src: "us.innisfree.com US$14"
+        },
+        dupe: {
+          brand: "COSRX",
+          name: "Low pH Good Morning Gel Cleanser 150 ml",
+          price: 11,
+          retailer: "amazon",
+          query: "cosrx low ph good morning gel cleanser",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "A low-pH foam keeps the barrier intact — worth having if you double cleanse."
       }
     ]
   },
@@ -585,113 +580,108 @@ const LOOKS = [
     ]
   },
   {
-    slug: "olive-young-routine",
+    slug: "karina-chanel-beauty-glow",
     vertical: "beauty",
-    title: "Olive Young Top 4 Glass Skin Routine",
-    celebrity: "",
-    show: "Olive Young",
-    episode: "Olive Young top-4 shelf",
-    shopQuery: { amazon: "korean skincare routine", yesstyle: "korean skincare" },
-    eyebrow: "Olive Young Must-Haves",
-    cat: "oliveyoung",
-    tags: ["oliveyoung", "dupes"],
+    title: "Karina's Chanel Beauty Glow",
+    celebrity: "Karina (aespa)",
+    show: "Brand Campaign",
+    episode: "CHANEL Beauty film",
+    shopQuery: { amazon: "chanel makeup", yesstyle: "lip tint" },
+    eyebrow: "K-Idol Red Carpet",
+    cat: "idol",
+    tags: ["idol", "glass-skin"],
     styles: ["glass-skin"],
-    skinTypes: ["oily", "sensitive"],
-    undertones: ["neutral", "cool"],
-    image: "assets/img/look-oliveyoung-routine.jpg",
-    alt: "Still of a model holding the COSRX Ceramide Skin Barrier Moisturizer against a pale blue backdrop",
-    credit: "COSRX — Ceramide Skin Barrier Moisturizer",
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-karina-chanel.jpg",
+    alt: "Beauty still of Karina of aespa in a red openwork top with a bob haircut, applying a pink lip tint, from her CHANEL Beauty behind-the-scenes film",
+    credit: "CHANEL Beauty — behind-the-scenes film with Karina of aespa",
     referenceLook: {
       platform: "youtube",
-      handle: "@COSRXcosmetic",
+      handle: "@aespa",
       caption:
-        "COSRX's own film for the Ceramide Skin Barrier Moisturizer — the cream that closes the four-step shelf routine this look is built on.",
-      embedUrl: "https://www.youtube.com/embed/Le6I3v6n9nU",
-      postUrl: "https://www.youtube.com/watch?v=Le6I3v6n9nU",
-      instagram: {
-        handle: "@cosrx",
-        name: "COSRX",
-        url: "https://www.instagram.com/cosrx/"
-      }
+        "aespa's behind-the-scenes film of Karina's CHANEL Beauty shoot — a sheer tinted base, a lit cheekbone and a glossy red lip.",
+      embedUrl: "https://www.youtube.com/embed/u97m7gNgBM0",
+      postUrl: "https://www.youtube.com/watch?v=u97m7gNgBM0"
     },
     blurb:
-      "Every haul video lands on the same four steps: heartleaf toner, an arbutin serum, a hyaluronic cream, and a sunscreen you will actually reapply. This is the shelf — Anua, Beauty of Joseon, Torriden, COSRX — and the drugstore version of the same shelf.",
+      "Karina's red-carpet face is all skin: a sheer water-tint base, a glow balm placed high on the cheekbone, a glossy lip and one layer of volume mascara. CHANEL Beauty is the set in the film; the drugstore swaps bring $214 of makeup down to $52.99.",
     items: [
       {
-        role: "Step 1 — Toner",
+        role: "Sheer tint base",
         original: {
-          brand: "Anua",
-          name: "Heartleaf 77% Soothing Toner",
-          query: "anua heartleaf 77 toner",
-          price: 23,
-          src: "amazon.com US$23.00 (list)"
+          brand: "CHANEL",
+          name: "Les Beiges Water-Fresh Tint 30 ml",
+          query: "chanel les beiges water fresh tint",
+          price: 72,
+          src: "chanel.com US$72"
         },
         dupe: {
-          brand: "Thayers",
-          name: "Witch Hazel Facial Toner",
-          price: 10.95,
+          brand: "e.l.f.",
+          name: "Halo Glow Liquid Filter",
+          price: 15,
           retailer: "amazon",
-          query: "thayers witch hazel facial toner",
+          query: "elf halo glow liquid filter",
+          src: "elfcosmetics.com US$15"
+        },
+        note: "A tint, not a foundation: one pump, warmed between the fingers, then pressed on. The glow filter is the closest drugstore texture."
+      },
+      {
+        role: "Glow balm",
+        original: {
+          brand: "CHANEL",
+          name: "Baume Essentiel Multi-Use Glow Stick 8 g",
+          query: "chanel baume essentiel",
+          price: 49,
+          src: "chanel.com US$49"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Halo Glow Beauty Wand",
+          price: 10,
+          retailer: "amazon",
+          query: "elf halo glow beauty wand",
+          src: "elfcosmetics.com US$10"
+        },
+        note: "Tap along the top of the cheekbone and the bridge of the nose. Nowhere else, or it turns into stage makeup."
+      },
+      {
+        role: "Glossy lip",
+        original: {
+          brand: "CHANEL",
+          name: "Rouge Coco Flash 3 g",
+          query: "chanel rouge coco flash",
+          price: 53,
+          src: "macys.com US$53"
+        },
+        dupe: {
+          brand: "Rom&nd",
+          name: "Glasting Melting Balm 3.5 g",
+          price: 14,
+          retailer: "amazon",
+          query: "romand glasting melting balm",
+          src: "yesstyle.com US$14.00 (list)"
+        },
+        note: "The sheer red is the point: one swipe from the centre out, so the edge stays softer than the middle."
+      },
+      {
+        role: "Volume mascara",
+        original: {
+          brand: "CHANEL",
+          name: "Le Volume de Chanel Mascara 6 g",
+          query: "chanel le volume de chanel mascara",
+          price: 40,
+          src: "macys.com US$40"
+        },
+        dupe: {
+          brand: "Maybelline",
+          name: "Lash Sensational Sky High Mascara",
+          price: 13.99,
+          retailer: "amazon",
+          query: "maybelline lash sensational sky high mascara",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Same job: calm redness and prep skin. If your skin is very dry, layer it twice instead of switching products."
-      },
-      {
-        role: "Step 2 — Serum",
-        original: {
-          brand: "Beauty of Joseon",
-          name: "Glow Deep Serum, Rice + Alpha-Arbutin",
-          query: "beauty of joseon glow deep serum",
-          price: 17,
-          src: "beautyofjoseon.com US$17.00"
-        },
-        dupe: {
-          brand: "The Ordinary",
-          name: "Niacinamide 10% + Zinc 1%",
-          price: 6,
-          retailer: "amazon",
-          query: "the ordinary niacinamide 10% zinc 1%",
-          src: "theordinary.com US$6.00"
-        },
-        note: "Arbutin and niacinamide both go at uneven tone. Start the niacinamide every other night; it can sting on a broken barrier."
-      },
-      {
-        role: "Step 3 — Moisturiser",
-        original: {
-          brand: "Torriden",
-          name: "Dive-In Low Molecular Cream",
-          query: "torriden dive in cream",
-          price: 25,
-          src: "yesstyle.com US$25.00 (list)"
-        },
-        dupe: {
-          brand: "CeraVe",
-          name: "Moisturizing Cream, 16 oz",
-          price: 17.99,
-          retailer: "amazon",
-          query: "cerave moisturizing cream 16 oz",
-          src: "amazon.com US$17.99"
-        },
-        note: "The Korean cream is lighter for daytime and comes in 80 ml. The dupe is a 16 oz tub — use less than you think."
-      },
-      {
-        role: "Step 4 — Sunscreen",
-        original: {
-          brand: "COSRX",
-          name: "Aloe Soothing Sun Cream SPF50+",
-          query: "cosrx aloe soothing sun cream",
-          price: 16,
-          src: "yesstyle.com US$16.00 (list)"
-        },
-        dupe: {
-          brand: "Neutrogena",
-          name: "Ultra Sheer Face Serum SPF60",
-          price: 13,
-          retailer: "amazon",
-          query: "neutrogena ultra sheer face serum spf 60",
-          src: "Amazon list price, Dec 2026"
-        },
-        note: "No white cast is the requirement here, not the brand. Two fingers, every morning."
+        note: "Two coats at the outer lashes only — the length is what reads from the front row."
       }
     ]
   },
@@ -807,113 +797,108 @@ const LOOKS = [
     ]
   },
   {
-    slug: "clean-girl-makeup",
+    slug: "winter-espoir-velvet",
     vertical: "beauty",
-    title: "Clean Girl Everyday Makeup Set",
-    celebrity: "Choi So-ra",
-    show: "Olive Young",
-    episode: "CLIO Kill Cover film",
-    shopQuery: { amazon: "clean girl makeup", yesstyle: "makeup" },
-    eyebrow: "Olive Young Must-Haves",
-    cat: "oliveyoung",
-    tags: ["oliveyoung", "dupes"],
+    title: "Winter's Espoir Velvet Cushion Edit",
+    celebrity: "Winter (aespa)",
+    show: "Brand Campaign",
+    episode: "espoir Be Velvet film",
+    shopQuery: { amazon: "espoir makeup", yesstyle: "cushion" },
+    eyebrow: "K-Idol Stage Makeup",
+    cat: "idol",
+    tags: ["idol", "dupes"],
     styles: ["clean-girl"],
     skinTypes: ["oily", "sensitive"],
-    undertones: ["neutral", "warm"],
-    image: "assets/img/look-clean-girl.jpg",
-    alt: "Close-up still of a model's cheek and lips with the CLIO Kill Cover cushion held beside her face",
-    credit: "CLIO — Kill Cover cushion with Choi So-ra",
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-winter-espoir.jpg",
+    alt: "Still of Winter of aespa holding the red espoir Be Velvet cushion beside her face against a soft beige backdrop",
+    credit: "espoir — Pro Tailor Be Velvet Cover Cushion film with Winter",
     referenceLook: {
       platform: "youtube",
-      handle: "@CLIO_official",
+      handle: "@eSpoirstory",
       caption:
-        "CLIO's Kill Cover cushion film with Choi So-ra — one thin layer, the shine kept on the skin instead of pressed away.",
-      embedUrl: "https://www.youtube.com/embed/qhmY5xGsbg0",
-      postUrl: "https://www.youtube.com/watch?v=qhmY5xGsbg0",
-      instagram: {
-        handle: "@clio_official",
-        name: "CLIO",
-        url: "https://www.instagram.com/clio_official/"
-      }
+        "espoir's own Be Velvet film with Winter — a red cushion held to the cheek and the matte-velvet base this look is built on.",
+      embedUrl: "https://www.youtube.com/embed/zZBRns8gjRs",
+      postUrl: "https://www.youtube.com/watch?v=zZBRns8gjRs"
     },
     blurb:
-      "The 7 a.m. routine: a thin base you can still see skin through, brows brushed up rather than filled, a warm tint on lips and cheeks, and nothing else. TIRTIR's red cushion is the one doing the rounds; the rest is under $30 together.",
+      "Winter's stage face is a velvet cushion that never turns shiny under the lights, a glazed lip tint and an eye palette in the same rose-brown family, over a glowy base. espoir is the brand behind all four; the pharmacy swaps bring the set from $111.68 to $48.69.",
     items: [
       {
-        role: "Cushion base",
+        role: "Velvet cushion",
         original: {
-          brand: "TIRTIR",
-          name: "Mask Fit Red Cushion",
-          query: "tirtir mask fit red cushion",
-          price: 25,
-          src: "amazon.com US$25.00 (list)"
+          brand: "espoir",
+          name: "Pro Tailor Be Velvet Cover Cushion 13 g + Refill",
+          query: "espoir be velvet cover cushion",
+          price: 31,
+          src: "yesstyle.com US$31.00 (list)"
+        },
+        dupe: {
+          brand: "MISSHA",
+          name: "M Perfect Cover BB Cream 50 ml",
+          price: 19,
+          retailer: "amazon",
+          query: "missha m perfect cover bb cream",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "Press, don't swipe. The velvet cushion sets matte; the BB cream is the creamier drugstore version with the same full-cover finish."
+      },
+      {
+        role: "Glaze lip tint",
+        original: {
+          brand: "espoir",
+          name: "Couture Lip Tint Glaze 5.5 g",
+          query: "espoir couture lip tint glaze",
+          price: 21.99,
+          src: "espoir.com US$21.99"
+        },
+        dupe: {
+          brand: "Peripera",
+          name: "Ink Mood Glowy Tint 4 g",
+          price: 9.7,
+          retailer: "amazon",
+          query: "peripera ink mood glowy tint",
+          src: "yesstyle.com US$9.70 (list)"
+        },
+        note: "One coat, pressed into the centre of the lip. The glaze gives the wet shine; the tint underneath is what lasts through the encore."
+      },
+      {
+        role: "Eye palette",
+        original: {
+          brand: "espoir",
+          name: "Real Eye Palette 10 g",
+          query: "espoir real eye palette",
+          price: 20.69,
+          src: "espoir.com US$20.69"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Bite-Size Eyeshadow 3.5 g",
+          price: 4,
+          retailer: "amazon",
+          query: "elf bite size eyeshadow",
+          src: "elfcosmetics.com US$4"
+        },
+        note: "Keep to the two mid-tones and the shimmer on the lid only — the palette's rose-browns are the whole point."
+      },
+      {
+        role: "Glow base",
+        original: {
+          brand: "espoir",
+          name: "Pro Tailor Be Glow Foundation New Class SPF27 30 g",
+          query: "espoir pro tailor be glow foundation",
+          price: 38,
+          src: "espoir.com US$38.00"
         },
         dupe: {
           brand: "L'Oréal Paris",
-          name: "True Match Nude Tinted Serum",
+          name: "True Match Nude Tinted Serum 30 ml",
           price: 15.99,
           retailer: "amazon",
           query: "loreal true match nude tinted serum",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Sheer coverage with a skin-like finish. Apply with fingers, not the puff, for the clean-girl version."
-      },
-      {
-        role: "Brow pencil",
-        original: {
-          brand: "Anastasia Beverly Hills",
-          name: "Brow Wiz",
-          query: "anastasia beverly hills brow wiz",
-          price: 25,
-          src: "brand retail US$25"
-        },
-        dupe: {
-          brand: "e.l.f.",
-          name: "Instant Lift Brow Pencil",
-          price: 3,
-          retailer: "amazon",
-          query: "elf instant lift brow pencil",
-          src: "elfcosmetics.com US$3"
-        },
-        note: "Use it on the sparse spots only, then brush up with clear gel. Full brows read older."
-      },
-      {
-        role: "Lip tint",
-        original: {
-          brand: "Peripera",
-          name: "Ink Mood Glowy Tint",
-          query: "peripera ink mood glowy tint",
-          price: 9.7,
-          src: "yesstyle.com US$9.70 (list)"
-        },
-        dupe: {
-          brand: "e.l.f.",
-          name: "Glossy Lip Stain",
-          price: 6,
-          retailer: "amazon",
-          query: "elf glossy lip stain",
-          src: "elfcosmetics.com US$6"
-        },
-        note: "Peach or rose, never red. Same product goes on the cheeks — that is why the tones always match."
-      },
-      {
-        role: "Cream blush",
-        original: {
-          brand: "Rare Beauty",
-          name: "Soft Pinch Liquid Blush",
-          query: "rare beauty soft pinch liquid blush",
-          price: 23,
-          src: "sephora US$23"
-        },
-        dupe: {
-          brand: "e.l.f.",
-          name: "Putty Blush",
-          price: 7,
-          retailer: "amazon",
-          query: "elf putty blush",
-          src: "elfcosmetics.com US$7"
-        },
-        note: "One dot on each cheekbone, blended up and out. Stop before the temple."
+        note: "Lay the glow base underneath the velvet cushion only on the high points — the cheeks, the bridge of the nose."
       }
     ]
   },
@@ -1140,576 +1125,236 @@ const LOOKS = [
     ]
   },
   {
-    slug: "lip-cheek-gradient",
+    slug: "illit-its-me-doll-glow",
     vertical: "beauty",
-    title: "Viral Lip & Cheek Gradient Set",
-    celebrity: "",
-    show: "Olive Young",
-    episode: "3CE LAZY POP film",
-    shopQuery: { amazon: "lip tint blush", yesstyle: "lip tint" },
-    eyebrow: "Budget Dupes Under $25",
-    cat: "dupes",
-    tags: ["dupes", "oliveyoung"],
+    title:
+      "ILLIT's 'It's Me' Lace-Headdress Makeup",
+    celebrity: "ILLIT",
+    show: "Music Video",
+    episode:
+      "ILLIT — 'It's Me' Campaign Film (YouTube)",
+    shopQuery: { amazon: "korean lip gloss", yesstyle: "lip gloss" },
+    eyebrow: "K-Idol Stage Makeup",
+    cat: "idol",
+    tags: ["idol", "glass-skin"],
     styles: ["glass-skin", "clean-girl"],
-    skinTypes: ["sensitive", "dry"],
-    undertones: ["cool", "warm"],
-    image: "assets/img/look-lip-gradient.jpg",
-    alt: "Still of a model in profile with a blurred red lip and matching cheek, from 3CE's LAZY POP lip stain film",
-    credit: "3CE — LAZY POP lip stain film",
-    referenceLook: {
-      platform: "youtube",
-      handle: "@3ce_official",
-      caption:
-        "3CE's LAZY POP main film — the blur at the lip line and the cheek that has to match it, both from the one tint.",
-      embedUrl: "https://www.youtube.com/embed/mLgE1ZjUVGU",
-      postUrl: "https://www.youtube.com/watch?v=mLgE1ZjUVGU",
-      instagram: {
-        handle: "@3ce_official",
-        name: "3CE",
-        url: "https://www.instagram.com/3ce_official/"
-      }
-    },
-    blurb:
-      "The gradient lip that launched a thousand tutorials, plus the cheek that has to match it. Four products, every dupe under $25, and the whole set costs less than one 3CE tint plus a laneige balm at retail.",
-    items: [
-      {
-        role: "Water lip tint",
-        original: {
-          brand: "3CE",
-          name: "Blur Water Tint",
-          query: "3ce blur water tint",
-          price: 17.1,
-          src: "yesstyle.com US$17.10 (list)"
-        },
-        dupe: {
-          brand: "Milani",
-          name: "Keep It Full Plumping Gloss",
-          price: 9.49,
-          retailer: "amazon",
-          query: "milani keep it full plumping gloss",
-          src: "Amazon list price, Dec 2026"
-        },
-        note: "Dab the centre, press your lips together, then blur the edge with a finger. Do not line the whole lip."
-      },
-      {
-        role: "Lip liner",
-        original: {
-          brand: "Dasique",
-          name: "Lip Liner Pencil",
-          query: "dasique lip liner",
-          price: 12,
-          src: "yesstyle list, Dec 2026"
-        },
-        dupe: {
-          brand: "NYX",
-          name: "Slim Lip Pencil",
-          price: 5,
-          retailer: "amazon",
-          query: "nyx slim lip pencil nude",
-          src: "Amazon list price, Dec 2026"
-        },
-        note: "Nude-rose, one shade deeper than your lip. Only the outer corners need it."
-      },
-      {
-        role: "Cream blush",
-        original: {
-          brand: "Dasique",
-          name: "Blending Mood Cheek",
-          query: "dasique blending mood cheek",
-          price: 22,
-          src: "yesstyle.com US$22.00 (list)"
-        },
-        dupe: {
-          brand: "Milani",
-          name: "Cheek Kiss Cream Blush",
-          price: 9.99,
-          retailer: "amazon",
-          query: "milani cheek kiss cream blush",
-          src: "Amazon list price, Dec 2026"
-        },
-        note: "Use the same undertone as the tint. Mixing a cool lip with a warm cheek is what makes it look off."
-      },
-      {
-        role: "Glow balm",
-        original: {
-          brand: "Laneige",
-          name: "Lip Glowy Balm",
-          query: "laneige lip glowy balm",
-          price: 19,
-          src: "us.laneige.com US$19"
-        },
-        dupe: {
-          brand: "Vaseline",
-          name: "Rosy Lips Lip Balm",
-          price: 4,
-          retailer: "amazon",
-          query: "vaseline rosy lips lip balm",
-          src: "Amazon list price, Dec 2026"
-        },
-        note: "Tap over the tint for the wet finish, and a little on the cheekbone for the dewy highlight."
-      }
-    ]
-  },
-  {
-    slug: "song-hye-kyo-ginseng-glow",
-    vertical: "beauty",
-    title: "Song Hye-kyo's Ginseng Glow Routine",
-    celebrity: "Song Hye-kyo",
-    show: "Brand Campaign",
-    episode: "Sulwhasoo First Care film",
-    shopQuery: { amazon: "sulwhasoo skincare set", yesstyle: "korean skincare" },
-    eyebrow: "K-Beauty Icon",
-    cat: "icon",
-    tags: ["icon", "glass-skin"],
-    styles: ["glass-skin"],
     skinTypes: ["dry", "sensitive"],
-    undertones: ["neutral", "warm"],
-    image: "assets/img/look-song-hye-kyo.jpg",
-    alt: "Still of Song Hye-kyo with dewy bare skin beside the Sulwhasoo wordmark, from Sulwhasoo's First Care Activating Serum film",
-    credit: "Sulwhasoo — First Care Activating Serum film with Song Hye-kyo",
+    undertones: ["cool"],
+    image: "assets/img/look-illit-its-me.jpg",
+    alt:
+      "Close-up still of an ILLIT member in a white lace headdress with glossy lips and pale blush, from the 'It's Me' Campaign Film",
+    credit:
+      "HYBE LABELS — ILLIT 'It's Me' Campaign Film",
     referenceLook: {
       platform: "youtube",
-      handle: "@SulwhasooIndonesia",
-      caption:
-        "Sulwhasoo's own First Care Activating Serum film with Song Hye-kyo — the lit-from-within finish this routine is built around.",
-      embedUrl: "https://www.youtube.com/embed/SAmnKmuEDpA",
-      postUrl: "https://www.youtube.com/watch?v=SAmnKmuEDpA"
+      handle: "@HYBELABELS",
+      caption: "HYBE LABELS' 'It's Me' Campaign Film — a white lace headdress, glass lips and the palest flush of blush on an ILLIT member.",
+      embedUrl: "https://www.youtube.com/embed/MZpsjCXKAL4",
+      postUrl: "https://www.youtube.com/watch?v=MZpsjCXKAL4"
     },
     blurb:
-      "Song Hye-kyo's skin is the reference point for glass skin in Korea, and Sulwhasoo's ginseng line is the routine behind it: a cleansing oil, the first-step activating serum, a ginseng capsule serum and the ginseng cream, each pressed in thin. At US retail the shelf runs to $625; the fermented-essence and ginseng swaps below bring it to $90.50.",
+      "ILLIT's 'It's Me' campaign film is the soft-doll makeup the group is known for: glossy jelly lips, a cushion base that still shows skin, blush so pale it looks like cold air, and one sparkling hair clip. It is also the easiest of the idol looks to wear out — nothing here is heavier than a school run.",
     items: [
       {
-        role: "Step 1 — Cleansing oil",
-        original: {
-          brand: "Sulwhasoo",
-          name: "Gentle Cleansing Oil 200 ml",
-          query: "sulwhasoo gentle cleansing oil",
-          price: 40,
-          src: "us.sulwhasoo.com US$40"
-        },
-        dupe: {
-          brand: "ma:nyo",
-          name: "Pure Cleansing Oil 200 ml",
-          price: 19.5,
-          retailer: "amazon",
-          query: "manyo pure cleansing oil",
-          src: "Amazon list price, Dec 2026"
-        },
-        note: "A cleansing oil lifts the cushion and sunscreen in one step without stripping the barrier. Massage it over dry skin, then rinse lukewarm."
+        role: "Glossy lip serum",
+        original: { brand: "Laneige", name: "Glaze Craze Tinted Lip Serum", query: "laneige glaze craze lip serum", price: 24, src: "us.laneige.com US$24" },
+        dupe: { brand: "e.l.f.", name: "Glow Reviver Lip Oil", price: 9, retailer: "amazon", query: "elf glow reviver lip oil", src: "elfcosmetics.com US$9" },
+        note: "One coat on bare lips, then a second on the centre. The serum tints a little harder; the oil wins on shine."
       },
       {
-        role: "Step 2 — First essence",
-        original: {
-          brand: "Sulwhasoo",
-          name: "First Care Activating Serum VI 90 ml",
-          query: "sulwhasoo first care activating serum",
-          price: 110,
-          src: "global.amoremall.com US$110"
-        },
-        dupe: {
-          brand: "MISSHA",
-          name: "Time Revolution The First Essence 5X 150 ml",
-          price: 39,
-          retailer: "yesstyle",
-          query: "missha time revolution first essence",
-          src: "yesstyle.com US$39.00 (list)"
-        },
-        note: "The first thing on bare skin after cleansing. A fermented first essence softens what follows; MISSHA's is the closest thing under $40."
+        role: "Glow cushion",
+        original: { brand: "CLIO", name: "Kill Cover Mesh Glow Cushion Set", query: "clio kill cover mesh glow cushion", price: 27.7, src: "yesstyle.com US$27.70 (list)" },
+        dupe: { brand: "e.l.f.", name: "Halo Glow Liquid Filter", price: 15, retailer: "amazon", query: "elf halo glow liquid filter", src: "elfcosmetics.com US$15" },
+        note: "Mix the halo filter into a thin base rather than wearing it alone. The mesh cushion keeps the finish wet-looking, not sticky."
       },
       {
-        role: "Step 3 — Ginseng serum",
-        original: {
-          brand: "Sulwhasoo",
-          name: "Concentrated Ginseng Rejuvenating Serum 50 ml",
-          query: "sulwhasoo concentrated ginseng serum",
-          price: 215,
-          src: "us.sulwhasoo.com US$215"
-        },
-        dupe: {
-          brand: "Beauty of Joseon",
-          name: "Revive Serum: Ginseng + Snail Mucin 30 ml",
-          price: 17,
-          retailer: "amazon",
-          query: "beauty of joseon revive serum ginseng snail mucin",
-          src: "beautyofjoseon.com US$17.00"
-        },
-        note: "Both lean on ginseng for bounce. The Korean serum is the plainer formula — no retinol, no fragrance — so it layers under anything."
+        role: "Soft pink blush",
+        original: { brand: "dasique", name: "Blending Mood Cheek", query: "dasique blending mood cheek", price: 22, src: "yesstyle.com US$22.00 (list)" },
+        dupe: { brand: "e.l.f.", name: "Putty Blush", price: 8, retailer: "amazon", query: "elf putty blush", src: "amazon.com US$8.00" },
+        note: "Swipe it across the cheekbones and the tip of the nose with the same brush. A cream or putty formula melts in instead of sitting on top."
       },
       {
-        role: "Step 4 — Ginseng cream",
-        original: {
-          brand: "Sulwhasoo",
-          name: "Concentrated Ginseng Rejuvenating Cream 50 ml",
-          query: "sulwhasoo concentrated ginseng cream",
-          price: 260,
-          src: "us.sulwhasoo.com US$260"
-        },
-        dupe: {
-          brand: "Beauty of Joseon",
-          name: "Dynasty Cream 50 ml",
-          price: 15,
-          retailer: "amazon",
-          query: "beauty of joseon dynasty cream",
-          src: "beautyofjoseon.com US$15.00"
-        },
-        note: "The thickest layer goes last, warmed between the palms and pressed on — never rubbed."
+        role: "Crystal hair clip",
+        original: { brand: "Miu Miu", name: "Crystal Hair Clip", query: "miu miu crystal hair clip", price: 479, src: "wconcept.co.kr, KRW 671,000" },
+        dupe: { brand: "Amazon", name: "Crystal Hair Clip", price: 9, retailer: "amazon", query: "crystal hair clip", src: "Amazon search, Dec 2026 range" },
+        note: "Pin everything back on one side so one ear and one earring show. The rhinestones read from the stage and from a phone screen."
       }
     ]
   },
   {
-    slug: "go-youn-jung-clean-glow",
+    slug: "meovv-go-hard-cat-eye",
     vertical: "beauty",
-    title: "Go Youn-jung's Clean Glow Soothing Routine",
+    title:
+      "MEOVV's 'GO HARD' Cat-Eye & Glass Lip",
+    celebrity: "MEOVV",
+    show: "Music Video",
+    episode:
+      "MEOVV — 'GO HARD' M/V (YouTube)",
+    shopQuery: { amazon: "korean eyeliner", yesstyle: "eyeliner" },
+    eyebrow: "K-Idol Stage Makeup",
+    cat: "idol",
+    tags: ["idol", "glam"],
+    styles: ["seoul-street", "glass-skin"],
+    skinTypes: ["oily"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-meovv-go-hard.jpg",
+    alt:
+      "Close-up still of a MEOVV member with winged cat-eye liner and a glossy red lip, from the 'GO HARD' music video",
+    credit:
+      "THEBLACKLABEL — MEOVV 'GO HARD' M/V",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@THEBLACKLABEL",
+      caption: "THEBLACKLABEL's 'GO HARD' M/V — a lifted cat-eye, glass gloss and the sharpest brow in the room on MEOVV.",
+      embedUrl: "https://www.youtube.com/embed/8aKR2Ho--5k",
+      postUrl: "https://www.youtube.com/watch?v=8aKR2Ho--5k"
+    },
+    blurb:
+      "MEOVV's 'GO HARD' is the hardest makeup in the current girl-group wave: a lifted cat-eye, a glassy red lip, highlighter sharp enough to cut and a brow that frames it all. Every piece is a single-product job — the look is won on the eyeliner wing.",
+    items: [
+      {
+        role: "Gel eyeliner",
+        original: { brand: "Bobbi Brown", name: "Long-Wear Gel Eyeliner", query: "bobbi brown long wear gel eyeliner", price: 40, src: "bobbibrown.co.kr, KRW 56,000" },
+        dupe: { brand: "e.l.f.", name: "No Budge Retractable Eyeliner", price: 5, retailer: "amazon", query: "elf no budge eyeliner", src: "Amazon list price, Dec 2026" },
+        note: "Draw the wing first with your eye open, then fill along the lash line. A gel pot stays put on the outer corner where a pencil slides."
+      },
+      {
+        role: "Glass lip gloss",
+        original: { brand: "MAC", name: "Lipglass", query: "mac lipglass", price: 24, src: "maccosmetics.com US$24" },
+        dupe: { brand: "NYX", name: "Butter Gloss", price: 5.99, retailer: "amazon", query: "nyx butter gloss", src: "Amazon list price, Dec 2026" },
+        note: "Line the lip in a deeper red first, then gloss the centre. Clear gloss over a stain gives the glass finish without the weight."
+      },
+      {
+        role: "Liquid highlighter",
+        original: { brand: "Rare Beauty", name: "Positive Light Silky Touch Highlighter", query: "rare beauty positive light highlighter", price: 35, src: "jelly-pop.com, KRW 49,300" },
+        dupe: { brand: "e.l.f.", name: "Halo Glow Beauty Wand", price: 10, retailer: "amazon", query: "elf halo glow beauty wand", src: "elfcosmetics.com US$10" },
+        note: "One line on the cheekbone, one on the nose bridge, blended upward. Powder highlight photographs flatter; liquid catches stage light."
+      },
+      {
+        role: "Second-skin foundation",
+        original: { brand: "NARS", name: "Light Reflecting Foundation", query: "nars light reflecting foundation", price: 52, src: "narscosmetics.com US$52" },
+        dupe: { brand: "Maybelline", name: "Fit Me Matte + Poreless Foundation", price: 8.99, retailer: "amazon", query: "maybelline fit me foundation", src: "Amazon list price, Dec 2026" },
+        note: "Keep it sheer and let the liner and lip carry the look. The NARS leaves a soft glow; the Maybelline is the matte version of the same coverage."
+      }
+    ]
+  },
+  {
+    slug: "can-this-love-goyounjung-glow",
+    vertical: "beauty",
+    title:
+      "Go Youn-jung's Winter Translator Glow",
     celebrity: "Go Youn-jung",
-    show: "Brand Campaign",
-    episode: "goodal Houttuynia film",
-    shopQuery: { amazon: "goodal skincare", yesstyle: "serum" },
+    show: "Can This Love Be Translated?",
+    episode:
+      "Cha Mu-hee's winter promise look",
+    shopQuery: { amazon: "korean makeup", yesstyle: "lip gloss" },
     eyebrow: "K-Beauty It Girl",
     cat: "icon",
     tags: ["icon", "glass-skin"],
-    styles: ["clean-girl", "glass-skin"],
-    skinTypes: ["sensitive", "oily"],
-    undertones: ["cool", "neutral"],
-    image: "assets/img/look-go-youn-jung.jpg",
-    alt: "Still of Go Youn-jung with one hand resting on her cheek, bare skin and a sheer white top, from goodal's Houttuynia Cordata film",
-    credit: "goodal — Houttuynia Cordata Calming line film with Go Youn-jung",
-    referenceLook: {
-      platform: "youtube",
-      handle: "@goodal_official",
-      caption:
-        "goodal's own film with Go Youn-jung — bare, calm skin and the Houttuynia Cordata soothing line this routine is built from.",
-      embedUrl: "https://www.youtube.com/embed/zW50nJg-o6I",
-      postUrl: "https://www.youtube.com/watch?v=zW50nJg-o6I"
-    },
-    blurb:
-      "Go Youn-jung's clean-glow face is less makeup than a barrier calm enough to leave bare. goodal's Heartleaf (houttuynia) line does the work — a clear toner pad, the moisture serum, the gel-cream and a mineral sun cream — so the whole routine starts at $94 and the pharmacy swaps land at $63.99.",
-    items: [
-      {
-        role: "Step 1 — Toner pad",
-        original: {
-          brand: "goodal",
-          name: "Houttuynia Cordata Hyaluron Soothing Clear Pad, 70 pads",
-          query: "goodal houttuynia cordata toner pad",
-          price: 26,
-          src: "stylekorean.com US$26.00"
-        },
-        dupe: {
-          brand: "Amazon",
-          name: "Heartleaf Soothing Toner Pad, 70 pads",
-          price: 16,
-          retailer: "amazon",
-          query: "heartleaf soothing toner pad",
-          src: "Amazon search, Dec 2026 range"
-        },
-        note: "Swipe across damp skin after cleansing — no rubbing. Both pads are soaked in heartleaf; the Amazon version is the thinner, faster-absorbing one."
-      },
-      {
-        role: "Step 2 — Calming serum",
-        original: {
-          brand: "goodal",
-          name: "Houttuynia Cordata Calming Moisture Serum 50 ml",
-          query: "goodal houttuynia cordata calming serum",
-          price: 22,
-          src: "yesstyle.com US$22.00"
-        },
-        dupe: {
-          brand: "COSRX",
-          name: "Pure Fit Cica Serum 30 ml",
-          price: 18,
-          retailer: "amazon",
-          query: "cosrx pure fit cica serum",
-          src: "Amazon list price, Dec 2026"
-        },
-        note: "Heartleaf and cica do the same job here: bring down redness before the cream goes on. Press in one layer while skin is still damp."
-      },
-      {
-        role: "Step 3 — Gel-cream",
-        original: {
-          brand: "goodal",
-          name: "Houttuynia Cordata Calming Moisture Cream 75 ml",
-          query: "goodal houttuynia calming cream",
-          price: 27,
-          src: "stylekorean.com US$27.00"
-        },
-        dupe: {
-          brand: "Purito",
-          name: "Oat-In Calming Gel Cream 100 ml",
-          price: 17,
-          retailer: "amazon",
-          query: "purito oat in calming gel cream",
-          src: "Amazon typical price, Dec 2026"
-        },
-        note: "A watery gel-cream, not an occlusive balm: it sinks in before makeup and leaves no cast."
-      },
-      {
-        role: "Step 4 — Sun cream",
-        original: {
-          brand: "goodal",
-          name: "Heartleaf Calming Mineral Filter Sun Cream SPF50+ 50 ml",
-          query: "goodal heartleaf mineral filter sun cream",
-          price: 19,
-          src: "kbeauty.shop US$19.00"
-        },
-        dupe: {
-          brand: "Amazon",
-          name: "Mineral Face Sunscreen SPF 50, Fragrance Free",
-          price: 12.99,
-          retailer: "amazon",
-          query: "mineral face sunscreen spf 50 sensitive skin",
-          src: "Amazon search, Dec 2026 range"
-        },
-        note: "Mineral filters are the gentle choice for reactive skin. Two fingers, every morning — and reapply before the walk home."
-      }
-    ]
-  },
-  {
-    slug: "wonyoung-innisfree-glow",
-    vertical: "beauty",
-    title: "Wonyoung's Innisfree Tone-Up Glow",
-    celebrity: "Wonyoung (IVE)",
-    show: "Brand Campaign",
-    episode: "Innisfree Vita C film",
-    shopQuery: { amazon: "innisfree skincare", yesstyle: "korean skincare" },
-    eyebrow: "K-Beauty Idol Glow",
-    cat: "idol",
-    tags: ["idol", "glass-skin"],
     styles: ["glass-skin", "clean-girl"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["cool", "neutral"],
-    image: "assets/img/look-wonyoung-innisfree.jpg",
-    alt: "Close-up still of Jang Won-young holding a green tea leaf to her lips for Innisfree's Vita C 7-Day Tone-Up Serum film",
-    credit: "Innisfree — Vita C 7-Day Tone-Up Serum film with Jang Won-young",
+    image: "assets/img/look-can-this-love-goyounjung.jpg",
+    alt:
+      "Still of Go Youn-jung in a denim jacket and blue shirt with a braid over one shoulder, smiling, from the Can This Love Be Translated? trailer",
+    credit:
+      "Netflix — Can This Love Be Translated? official trailer with Go Youn-jung",
     referenceLook: {
       platform: "youtube",
-      handle: "@innisfreeofficial",
-      caption:
-        "Innisfree's own Vita C 7-Day Tone-Up Serum film with Jang Won-young — green tea, a fresh leaf and the tone-up glow the range is sold on.",
-      embedUrl: "https://www.youtube.com/embed/B7Z7wOqfAwI",
-      postUrl: "https://www.youtube.com/watch?v=B7Z7wOqfAwI"
+      handle: "@Netflix",
+      caption: "Netflix's official trailer with Go Youn-jung as interpreter Cha Mu-hee — bare winter skin, a rosy lip and nothing heavy.",
+      embedUrl: "https://www.youtube.com/embed/tNZG1aLBATY",
+      postUrl: "https://www.youtube.com/watch?v=tNZG1aLBATY"
     },
     blurb:
-      "Wonyoung's shelf is the Innisfree green-tea line, rebuilt around the Vita C 7-Day Tone-Up Serum: green tea hyaluronic serum to hydrate, the tone-up serum to brighten, the Retinol PDRN ampoule at night, and the green tea foam to start. It is the cheapest route to the idol glass glow in this edit.",
+      "Go Youn-jung's interpreter Cha Mu-hee lives in denim and blue, but the face is the look: a rosy, jelly-finish lip, a sheer glow base and a flush that reads like cold air rather than blush. It is the soft, outdoor version of her clean glow — four products you can put on in a parked car.",
     items: [
       {
-        role: "Green tea serum",
-        original: {
-          brand: "Innisfree",
-          name: "Green Tea Seed Hyaluronic Serum 80 ml",
-          query: "innisfree green tea seed hyaluronic serum",
-          price: 25,
-          src: "us.innisfree.com US$25"
-        },
-        dupe: {
-          brand: "The Ordinary",
-          name: "Hyaluronic Acid 2% + B5 30 ml",
-          price: 8.9,
-          retailer: "amazon",
-          query: "the ordinary hyaluronic acid 2 b5",
-          src: "theordinary.com US$8.90"
-        },
-        note: "Hydration first. The Innisfree serum brings green tea and hyaluronic acid; the Ordinary one is the plain hyaluronic layer underneath."
+        role: "Glossy jelly lip",
+        original: { brand: "YSL", name: "Candy Glaze Lip Gloss Stick", query: "ysl candy glaze lip gloss stick", price: 45, src: "yslbeautyus.com US$45" },
+        dupe: { brand: "Rom&nd", name: "Glasting Melting Balm", price: 14, retailer: "amazon", query: "romand glasting melting balm", src: "yesstyle.com US$14.00 (list)" },
+        note: "Swipe twice on the centre of the lip and press out with a finger for the blurred edge. The balm version is a touch warmer; the YSL stick is glossier in daylight."
       },
       {
-        role: "Tone-up serum",
-        original: {
-          brand: "Innisfree",
-          name: "Vita C 7-Day Tone-Up Serum 30 ml",
-          query: "innisfree vita c 7 day tone up serum",
-          price: 23,
-          src: "innisfree.com, KRW 32,000"
-        },
-        dupe: {
-          brand: "MISSHA",
-          name: "Vita C Plus Spot Correcting & Firming Ampoule 30 ml",
-          price: 30,
-          retailer: "amazon",
-          query: "missha vita c plus ampoule",
-          src: "yesstyle.com US$30.00 (list)"
-        },
-        note: "Vitamin C goes on before moisturiser, not after. Start every other morning if your skin is new to it."
+        role: "Glow cushion base",
+        original: { brand: "CLIO", name: "Kill Cover Mesh Glow Cushion Set", query: "clio kill cover mesh glow cushion", price: 27.7, src: "yesstyle.com US$27.70 (list)" },
+        dupe: { brand: "Maybelline", name: "Fit Me Matte + Poreless Foundation", price: 8.99, retailer: "amazon", query: "maybelline fit me foundation", src: "Amazon list price, Dec 2026" },
+        note: "Tap the cushion on the high points of the face only — the rest gets a sheer veil. The set ships with a refill, so the CLIO is cheaper per month than it looks."
       },
       {
-        role: "Night ampoule",
-        original: {
-          brand: "Innisfree",
-          name: "Retinol Green Tea PDRN Skinbooster Ampoule 25 ml",
-          query: "innisfree retinol pdrn ampoule",
-          price: 29,
-          src: "innisfree.com, KRW 40,000"
-        },
-        dupe: {
-          brand: "CeraVe",
-          name: "Resurfacing Retinol Serum 30 ml",
-          price: 21.99,
-          retailer: "amazon",
-          query: "cerave resurfacing retinol serum",
-          src: "Amazon list price, Dec 2026"
-        },
-        note: "Retinol is the night step — two pumps, then cream. Both formulas are gentle enough for a first retinoid."
+        role: "Cold-air blush",
+        original: { brand: "NARS", name: "Afterglow Liquid Blush", query: "nars afterglow liquid blush", price: 32, src: "narscosmetics.com US$32" },
+        dupe: { brand: "e.l.f.", name: "Camo Liquid Blush", price: 7, retailer: "amazon", query: "elf camo liquid blush", src: "Amazon search, Dec 2026 range" },
+        note: "One dot high on the cheek, blended up toward the temple. Liquid formulas leave the watery flush this look wants; powder sits heavier."
       },
       {
-        role: "Cleansing foam",
-        original: {
-          brand: "Innisfree",
-          name: "Green Tea Amino Acid Cleansing Foam 150 ml",
-          query: "innisfree green tea amino acid cleansing foam",
-          price: 14,
-          src: "us.innisfree.com US$14"
-        },
-        dupe: {
-          brand: "COSRX",
-          name: "Low pH Good Morning Gel Cleanser 150 ml",
-          price: 11,
-          retailer: "amazon",
-          query: "cosrx low ph good morning gel cleanser",
-          src: "Amazon list price, Dec 2026"
-        },
-        note: "A low-pH foam keeps the barrier intact — worth having if you double cleanse."
+        role: "Barrier moisturiser",
+        original: { brand: "Torriden", name: "Dive-In Low Molecular Cream 80 ml", query: "torriden dive in low molecular cream", price: 25, src: "yesstyle.com US$25.00 (list)" },
+        dupe: { brand: "CeraVe", name: "Moisturizing Cream 16 oz", price: 17.99, retailer: "amazon", query: "cerave moisturizing cream", src: "amazon.com US$17.99" },
+        note: "Press it on while skin is damp so the cushion grips. On cold days, this one step decides whether the base looks dewy or flaky."
       }
     ]
   },
   {
-    slug: "winter-espoir-velvet",
+    slug: "wonyoung-glass-skin",
     vertical: "beauty",
-    title: "Winter's Espoir Velvet Cushion Edit",
-    celebrity: "Winter (aespa)",
+    title: "Glass Skin & Dewy Lip, Idol Edition",
+    celebrity: "Jin",
     show: "Brand Campaign",
-    episode: "espoir Be Velvet film",
-    shopQuery: { amazon: "espoir makeup", yesstyle: "cushion" },
-    eyebrow: "K-Idol Stage Makeup",
+    episode: "Laneige Cream Skin film",
+    shopQuery: { amazon: "korean skincare glass skin", yesstyle: "lip tint" },
+    eyebrow: "K-Idol Airport & Stage",
     cat: "idol",
     tags: ["idol", "dupes"],
-    styles: ["clean-girl"],
-    skinTypes: ["oily", "sensitive"],
-    undertones: ["cool", "neutral"],
-    image: "assets/img/look-winter-espoir.jpg",
-    alt: "Still of Winter of aespa holding the red espoir Be Velvet cushion beside her face against a soft beige backdrop",
-    credit: "espoir — Pro Tailor Be Velvet Cover Cushion film with Winter",
-    referenceLook: {
-      platform: "youtube",
-      handle: "@eSpoirstory",
-      caption:
-        "espoir's own Be Velvet film with Winter — a red cushion held to the cheek and the matte-velvet base this look is built on.",
-      embedUrl: "https://www.youtube.com/embed/zZBRns8gjRs",
-      postUrl: "https://www.youtube.com/watch?v=zZBRns8gjRs"
-    },
-    blurb:
-      "Winter's stage face is a velvet cushion that never turns shiny under the lights, a glazed lip tint and an eye palette in the same rose-brown family, over a glowy base. espoir is the brand behind all four; the pharmacy swaps bring the set from $111.68 to $48.69.",
-    items: [
-      {
-        role: "Velvet cushion",
-        original: {
-          brand: "espoir",
-          name: "Pro Tailor Be Velvet Cover Cushion 13 g + Refill",
-          query: "espoir be velvet cover cushion",
-          price: 31,
-          src: "yesstyle.com US$31.00 (list)"
-        },
-        dupe: {
-          brand: "MISSHA",
-          name: "M Perfect Cover BB Cream 50 ml",
-          price: 19,
-          retailer: "amazon",
-          query: "missha m perfect cover bb cream",
-          src: "Amazon list price, Dec 2026"
-        },
-        note: "Press, don't swipe. The velvet cushion sets matte; the BB cream is the creamier drugstore version with the same full-cover finish."
-      },
-      {
-        role: "Glaze lip tint",
-        original: {
-          brand: "espoir",
-          name: "Couture Lip Tint Glaze 5.5 g",
-          query: "espoir couture lip tint glaze",
-          price: 21.99,
-          src: "espoir.com US$21.99"
-        },
-        dupe: {
-          brand: "Peripera",
-          name: "Ink Mood Glowy Tint 4 g",
-          price: 9.7,
-          retailer: "amazon",
-          query: "peripera ink mood glowy tint",
-          src: "yesstyle.com US$9.70 (list)"
-        },
-        note: "One coat, pressed into the centre of the lip. The glaze gives the wet shine; the tint underneath is what lasts through the encore."
-      },
-      {
-        role: "Eye palette",
-        original: {
-          brand: "espoir",
-          name: "Real Eye Palette 10 g",
-          query: "espoir real eye palette",
-          price: 20.69,
-          src: "espoir.com US$20.69"
-        },
-        dupe: {
-          brand: "e.l.f.",
-          name: "Bite-Size Eyeshadow 3.5 g",
-          price: 4,
-          retailer: "amazon",
-          query: "elf bite size eyeshadow",
-          src: "elfcosmetics.com US$4"
-        },
-        note: "Keep to the two mid-tones and the shimmer on the lid only — the palette's rose-browns are the whole point."
-      },
-      {
-        role: "Glow base",
-        original: {
-          brand: "espoir",
-          name: "Pro Tailor Be Glow Foundation New Class SPF27 30 g",
-          query: "espoir pro tailor be glow foundation",
-          price: 38,
-          src: "espoir.com US$38.00"
-        },
-        dupe: {
-          brand: "L'Oréal Paris",
-          name: "True Match Nude Tinted Serum 30 ml",
-          price: 15.99,
-          retailer: "amazon",
-          query: "loreal true match nude tinted serum",
-          src: "Amazon list price, Dec 2026"
-        },
-        note: "Lay the glow base underneath the velvet cushion only on the high points — the cheeks, the bridge of the nose."
-      }
-    ]
-  },
-  {
-    slug: "karina-chanel-beauty-glow",
-    vertical: "beauty",
-    title: "Karina's Chanel Beauty Glow",
-    celebrity: "Karina (aespa)",
-    show: "Brand Campaign",
-    episode: "CHANEL Beauty film",
-    shopQuery: { amazon: "chanel makeup", yesstyle: "lip tint" },
-    eyebrow: "K-Idol Red Carpet",
-    cat: "idol",
-    tags: ["idol", "glass-skin"],
     styles: ["glass-skin"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["cool", "neutral"],
-    image: "assets/img/look-karina-chanel.jpg",
-    alt: "Beauty still of Karina of aespa in a red openwork top with a bob haircut, applying a pink lip tint, from her CHANEL Beauty behind-the-scenes film",
-    credit: "CHANEL Beauty — behind-the-scenes film with Karina of aespa",
+    image: "assets/img/look-glass-skin.jpg",
+    alt: "Beauty still of Jin of BTS for Laneige, skin lit from the front, one bare shoulder, no powder",
+    credit: "Laneige US — Cream Skin with Jin",
     referenceLook: {
       platform: "youtube",
-      handle: "@aespa",
+      handle: "@LANEIGE_US",
       caption:
-        "aespa's behind-the-scenes film of Karina's CHANEL Beauty shoot — a sheer tinted base, a lit cheekbone and a glossy red lip.",
-      embedUrl: "https://www.youtube.com/embed/u97m7gNgBM0",
-      postUrl: "https://www.youtube.com/watch?v=u97m7gNgBM0"
+        "Laneige's own Cream Skin film with Jin — wet highlight, no powder, the finish this look is rebuilt from.",
+      embedUrl: "https://www.youtube.com/embed/hItAOufK-Oo",
+      postUrl: "https://www.youtube.com/watch?v=hItAOufK-Oo",
+      instagram: {
+        handle: "@laneige_us",
+        name: "LANEIGE U.S.",
+        url: "https://www.instagram.com/laneige_us/"
+      }
     },
     blurb:
-      "Karina's red-carpet face is all skin: a sheer water-tint base, a glow balm placed high on the cheekbone, a glossy lip and one layer of volume mascara. CHANEL Beauty is the set in the film; the drugstore swaps bring $214 of makeup down to $52.99.",
+      "The stage-cam close-up skin everyone screenshots: wet-looking highlight, a lip that reads juicy rather than pigmented, and absolutely no powder. Laneige's Cream Skin does the first layer, a mesh cushion does the second, and the rest is drugstore.",
     items: [
       {
-        role: "Sheer tint base",
+        role: "Hydrating toner",
         original: {
-          brand: "CHANEL",
-          name: "Les Beiges Water-Fresh Tint 30 ml",
-          query: "chanel les beiges water fresh tint",
-          price: 72,
-          src: "chanel.com US$72"
+          brand: "Laneige",
+          name: "Cream Skin Refiner",
+          query: "laneige cream skin refiner",
+          price: 33.6,
+          src: "stylekorean.com US$33.60"
+        },
+        dupe: {
+          brand: "The Ordinary",
+          name: "Hyaluronic Acid 2% + B5",
+          price: 8.9,
+          retailer: "amazon",
+          query: "the ordinary hyaluronic acid 2% b5",
+          src: "theordinary.com US$8.90"
+        },
+        note: "Press two layers in with your palms while skin is still damp. That is the whole glass-skin trick, not the bottle."
+      },
+      {
+        role: "Glow cushion",
+        original: {
+          brand: "CLIO",
+          name: "Kill Cover Mesh Glow Cushion Set",
+          query: "clio kill cover mesh glow cushion",
+          price: 27.7,
+          src: "yesstyle.com US$27.70 (list)"
         },
         dupe: {
           brand: "e.l.f.",
@@ -1719,64 +1364,159 @@ const LOOKS = [
           query: "elf halo glow liquid filter",
           src: "elfcosmetics.com US$15"
         },
-        note: "A tint, not a foundation: one pump, warmed between the fingers, then pressed on. The glow filter is the closest drugstore texture."
+        note: "Mix a drop into your base instead of layering it on top — you get the sheen without the slip. The CLIO set ships with a refill, so the per-gram price is closer than the tag suggests."
       },
       {
-        role: "Glow balm",
+        role: "Dewy lip",
         original: {
-          brand: "CHANEL",
-          name: "Baume Essentiel Multi-Use Glow Stick 8 g",
-          query: "chanel baume essentiel",
-          price: 49,
-          src: "chanel.com US$49"
+          brand: "Laneige",
+          name: "Glaze Craze Tinted Lip Serum",
+          query: "laneige glaze craze lip serum",
+          price: 24,
+          src: "us.laneige.com US$24"
         },
         dupe: {
           brand: "e.l.f.",
-          name: "Halo Glow Beauty Wand",
-          price: 10,
+          name: "Glow Reviver Lip Oil",
+          price: 9,
           retailer: "amazon",
-          query: "elf halo glow beauty wand",
-          src: "elfcosmetics.com US$10"
+          query: "elf glow reviver lip oil",
+          src: "elfcosmetics.com US$9"
         },
-        note: "Tap along the top of the cheekbone and the bridge of the nose. Nowhere else, or it turns into stage makeup."
+        note: "Apply to the centre of the lip and blur outward with a fingertip for the gradient. Both are oils; the serum has the stronger tint."
       },
       {
-        role: "Glossy lip",
+        role: "Cream highlighter",
         original: {
-          brand: "CHANEL",
-          name: "Rouge Coco Flash 3 g",
-          query: "chanel rouge coco flash",
-          price: 53,
-          src: "macys.com US$53"
-        },
-        dupe: {
-          brand: "Rom&nd",
-          name: "Glasting Melting Balm 3.5 g",
-          price: 14,
-          retailer: "amazon",
-          query: "romand glasting melting balm",
-          src: "yesstyle.com US$14.00 (list)"
-        },
-        note: "The sheer red is the point: one swipe from the centre out, so the edge stays softer than the middle."
-      },
-      {
-        role: "Volume mascara",
-        original: {
-          brand: "CHANEL",
-          name: "Le Volume de Chanel Mascara 6 g",
-          query: "chanel le volume de chanel mascara",
-          price: 40,
-          src: "macys.com US$40"
+          brand: "CLIO",
+          name: "Prism Highlighter",
+          query: "clio prism highlighter",
+          price: 24,
+          src: "yesstyle.com US$24 (list)"
         },
         dupe: {
           brand: "Maybelline",
-          name: "Lash Sensational Sky High Mascara",
-          price: 13.99,
+          name: "Master Chrome Metallic Highlighter",
+          price: 10.99,
           retailer: "amazon",
-          query: "maybelline lash sensational sky high mascara",
+          query: "maybelline master chrome highlighter",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Two coats at the outer lashes only — the length is what reads from the front row."
+        note: "Tap onto the highest point of the cheekbone only. Below that line it starts looking like stage makeup."
+      }
+    ]
+  },
+  {
+    slug: "anua-suzy-glass-glow",
+    vertical: "beauty",
+    title:
+      "Suzy's Anua Glass-Glow Routine",
+    celebrity: "Suzy",
+    show: "Brand Campaign",
+    episode:
+      "Anua — '새로운 장르의 수지' film with Suzy",
+    shopQuery: { amazon: "anua skincare", yesstyle: "anua" },
+    eyebrow: "K-Beauty Icon",
+    cat: "icon",
+    tags: ["icon", "glass-skin"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "oily"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-anua-suzy.jpg",
+    alt:
+      "Close-up still of Suzy with dewy bare skin and a glossy pink lip for Anua's 'A New Genre of Suzy' film",
+    credit:
+      "Anua — 'A New Genre of Suzy' film with Suzy",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@anua_official",
+      caption: "Anua's 'A New Genre of Suzy' film — wet hair, bare glass skin and a single pink gloss on Suzy.",
+      embedUrl: "https://www.youtube.com/embed/q5TlVq7FyJw",
+      postUrl: "https://www.youtube.com/watch?v=q5TlVq7FyJw"
+    },
+    blurb:
+      "Anua's film with Suzy is the brand's US breakout moment: the Heartleaf toner, the niacinamide-and-TXA serum and the rice milky toner that have been selling out at Amazon and YesStyle all year. The routine is four layers of water, each one thin, and the skin in the film looks like it after a week.",
+    items: [
+      {
+        role: "Heartleaf 77% Soothing Toner",
+        original: { brand: "Anua", name: "Heartleaf 77% Soothing Toner 250 ml", query: "anua heartleaf 77 soothing toner", price: 23, src: "anua.com US$23.00" },
+        dupe: { brand: "Amazon", name: "Heartleaf Soothing Toner", price: 16, retailer: "amazon", query: "heartleaf toner", src: "Amazon search, Dec 2026 range" },
+        note: "Pour a few drops into the palm and press in twice. It is the calming layer that makes the actives after it sting less."
+      },
+      {
+        role: "Niacinamide 10 + TXA 4 Serum",
+        original: { brand: "Anua", name: "Niacinamide 10 + TXA 4 Serum 30 ml", query: "anua niacinamide 10 txa 4 serum", price: 28, src: "anua.com US$28.00" },
+        dupe: { brand: "Amazon", name: "Niacinamide Tranexamic Acid Serum", price: 15, retailer: "amazon", query: "niacinamide txa serum", src: "Amazon search, Dec 2026 range" },
+        note: "The dark-spot serum. Two drops after the toner at night; layer sunscreen on top in the morning."
+      },
+      {
+        role: "Rice 70 Glow Milky Toner",
+        original: { brand: "Anua", name: "Rice 70 Glow Milky Toner 250 ml", query: "anua rice 70 glow milky toner", price: 23, src: "anua.com US$23.00" },
+        dupe: { brand: "Amazon", name: "Rice Milky Toner", price: 14, retailer: "amazon", query: "rice toner korean", src: "Amazon search, Dec 2026 range" },
+        note: "Thicker and milkier than the heartleaf toner — use it in the morning for the dewy base, or layer the two for a glass finish."
+      },
+      {
+        role: "Heartleaf Quercetinol Cleansing Foam",
+        original: { brand: "Anua", name: "Heartleaf Quercetinol Pore Deep Cleansing Foam 150 ml", query: "anua heartleaf quercetinol cleansing foam", price: 20, src: "anua.com US$20.00" },
+        dupe: { brand: "Amazon", name: "Salicylic Acid Cleanser", price: 11, retailer: "amazon", query: "salicylic acid cleanser", src: "Amazon search, Dec 2026 range" },
+        note: "Massage it on dry skin with a little water for 30 seconds, then rinse. The heartleaf cuts the tight feeling salicylic cleansers leave."
+      }
+    ]
+  },
+  {
+    slug: "amuse-wonyoung-ring-balm",
+    vertical: "beauty",
+    title:
+      "Wonyoung's Amuse Ring Lip Balm Pink Look",
+    celebrity: "Wonyoung (IVE)",
+    show: "Brand Campaign",
+    episode:
+      "Amuse — Ring Lip Balm with Jang Won-young",
+    shopQuery: { amazon: "amuse lip tint", yesstyle: "amuse" },
+    eyebrow: "K-Beauty Idol Glow",
+    cat: "idol",
+    tags: ["idol", "glass-skin"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-amuse-wonyoung.jpg",
+    alt:
+      "Still of Wonyoung in a red strapless top with silver hair clips, holding an Amuse ring lip balm, against a pale grey backdrop",
+    credit:
+      "Amuse — Ring Lip Balm film with Jang Won-young",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@amuse_official",
+      caption: "Amuse's ring lip balm film with Jang Won-young — a red strapless top, silver hair pins and one pink ring balm held to the lip.",
+      embedUrl: "https://www.youtube.com/embed/7NO9Fs9fDXA",
+      postUrl: "https://www.youtube.com/watch?v=7NO9Fs9fDXA"
+    },
+    blurb:
+      "Amuse is the Korean makeup brand US Gen-Z shoppers met on TikTok, and Wonyoung is its face: dewy pink lips, a soft cream blush and the ring lip balm that clips to a finger so you can reapply anywhere. Every product in the line is under $20 at brand prices, which is the other half of the appeal.",
+    items: [
+      {
+        role: "Care & Tint Balm Keyring",
+        original: { brand: "Amuse", name: "Care & Tint Balm Keyring", query: "amuse care and tint balm keyring", price: 14, src: "amuseseoulmakeup.com US$14.00" },
+        dupe: { brand: "Amazon", name: "Tinted Lip Balm", price: 6, retailer: "amazon", query: "tinted lip balm", src: "Amazon search, Dec 2026 range" },
+        note: "The version Wonyoung is holding. A ring clip puts it on one finger, which is the whole reason it went viral."
+      },
+      {
+        role: "Dew Tint",
+        original: { brand: "Amuse", name: "Dew Tint", query: "amuse dew tint", price: 19, src: "amuseseoulmakeup.com US$19.00" },
+        dupe: { brand: "YesStyle", name: "Watery Lip Tint", price: 8, retailer: "yesstyle", query: "lip tint", src: "YesStyle search, Dec 2026 range" },
+        note: "Watery, glossy and buildable. The Dew Tint is the formula the brand built its US reputation on — one coat is a stain, three is the film."
+      },
+      {
+        role: "Powder Velvet Tint",
+        original: { brand: "Amuse", name: "Powder Velvet Tint", query: "amuse powder velvet tint", price: 18, src: "amuseseoulmakeup.com US$18.00" },
+        dupe: { brand: "Amazon", name: "Velvet Lip Tint", price: 9, retailer: "amazon", query: "velvet lip tint", src: "Amazon search, Dec 2026 range" },
+        note: "The matte twin of the Dew Tint, with a blurred lip line. Blot your lips before applying so it does not clump."
+      },
+      {
+        role: "Lip and Cheek Healthy Balm",
+        original: { brand: "Amuse", name: "Lip And Cheek Healthy Balm", query: "amuse lip and cheek healthy balm", price: 20, src: "amuseseoulmakeup.com US$20.00" },
+        dupe: { brand: "Amazon", name: "Cream Blush Stick", price: 9, retailer: "amazon", query: "cream blush stick", src: "Amazon search, Dec 2026 range" },
+        note: "One balm for the cheek and lip keeps the flush the same colour across the face. The pink in the film is the cool-toned shade."
       }
     ]
   },
@@ -2695,59 +2435,108 @@ const LOOKS = [
     ]
   },
   {
-    slug: "can-this-love-goyounjung-glow",
+    slug: "go-youn-jung-clean-glow",
     vertical: "beauty",
-    title:
-      "Go Youn-jung's Winter Translator Glow",
+    title: "Go Youn-jung's Clean Glow Soothing Routine",
     celebrity: "Go Youn-jung",
-    show: "Can This Love Be Translated?",
-    episode:
-      "Cha Mu-hee's winter promise look",
-    shopQuery: { amazon: "korean makeup", yesstyle: "lip gloss" },
+    show: "Brand Campaign",
+    episode: "goodal Houttuynia film",
+    shopQuery: { amazon: "goodal skincare", yesstyle: "serum" },
     eyebrow: "K-Beauty It Girl",
     cat: "icon",
     tags: ["icon", "glass-skin"],
-    styles: ["glass-skin", "clean-girl"],
-    skinTypes: ["dry", "sensitive"],
+    styles: ["clean-girl", "glass-skin"],
+    skinTypes: ["sensitive", "oily"],
     undertones: ["cool", "neutral"],
-    image: "assets/img/look-can-this-love-goyounjung.jpg",
-    alt:
-      "Still of Go Youn-jung in a denim jacket and blue shirt with a braid over one shoulder, smiling, from the Can This Love Be Translated? trailer",
-    credit:
-      "Netflix — Can This Love Be Translated? official trailer with Go Youn-jung",
+    image: "assets/img/look-go-youn-jung.jpg",
+    alt: "Still of Go Youn-jung with one hand resting on her cheek, bare skin and a sheer white top, from goodal's Houttuynia Cordata film",
+    credit: "goodal — Houttuynia Cordata Calming line film with Go Youn-jung",
     referenceLook: {
       platform: "youtube",
-      handle: "@Netflix",
-      caption: "Netflix's official trailer with Go Youn-jung as interpreter Cha Mu-hee — bare winter skin, a rosy lip and nothing heavy.",
-      embedUrl: "https://www.youtube.com/embed/tNZG1aLBATY",
-      postUrl: "https://www.youtube.com/watch?v=tNZG1aLBATY"
+      handle: "@goodal_official",
+      caption:
+        "goodal's own film with Go Youn-jung — bare, calm skin and the Houttuynia Cordata soothing line this routine is built from.",
+      embedUrl: "https://www.youtube.com/embed/zW50nJg-o6I",
+      postUrl: "https://www.youtube.com/watch?v=zW50nJg-o6I"
     },
     blurb:
-      "Go Youn-jung's interpreter Cha Mu-hee lives in denim and blue, but the face is the look: a rosy, jelly-finish lip, a sheer glow base and a flush that reads like cold air rather than blush. It is the soft, outdoor version of her clean glow — four products you can put on in a parked car.",
+      "Go Youn-jung's clean-glow face is less makeup than a barrier calm enough to leave bare. goodal's Heartleaf (houttuynia) line does the work — a clear toner pad, the moisture serum, the gel-cream and a mineral sun cream — so the whole routine starts at $94 and the pharmacy swaps land at $63.99.",
     items: [
       {
-        role: "Glossy jelly lip",
-        original: { brand: "YSL", name: "Candy Glaze Lip Gloss Stick", query: "ysl candy glaze lip gloss stick", price: 45, src: "yslbeautyus.com US$45" },
-        dupe: { brand: "Rom&nd", name: "Glasting Melting Balm", price: 14, retailer: "amazon", query: "romand glasting melting balm", src: "yesstyle.com US$14.00 (list)" },
-        note: "Swipe twice on the centre of the lip and press out with a finger for the blurred edge. The balm version is a touch warmer; the YSL stick is glossier in daylight."
+        role: "Step 1 — Toner pad",
+        original: {
+          brand: "goodal",
+          name: "Houttuynia Cordata Hyaluron Soothing Clear Pad, 70 pads",
+          query: "goodal houttuynia cordata toner pad",
+          price: 26,
+          src: "stylekorean.com US$26.00"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Heartleaf Soothing Toner Pad, 70 pads",
+          price: 16,
+          retailer: "amazon",
+          query: "heartleaf soothing toner pad",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "Swipe across damp skin after cleansing — no rubbing. Both pads are soaked in heartleaf; the Amazon version is the thinner, faster-absorbing one."
       },
       {
-        role: "Glow cushion base",
-        original: { brand: "CLIO", name: "Kill Cover Mesh Glow Cushion Set", query: "clio kill cover mesh glow cushion", price: 27.7, src: "yesstyle.com US$27.70 (list)" },
-        dupe: { brand: "Maybelline", name: "Fit Me Matte + Poreless Foundation", price: 8.99, retailer: "amazon", query: "maybelline fit me foundation", src: "Amazon list price, Dec 2026" },
-        note: "Tap the cushion on the high points of the face only — the rest gets a sheer veil. The set ships with a refill, so the CLIO is cheaper per month than it looks."
+        role: "Step 2 — Calming serum",
+        original: {
+          brand: "goodal",
+          name: "Houttuynia Cordata Calming Moisture Serum 50 ml",
+          query: "goodal houttuynia cordata calming serum",
+          price: 22,
+          src: "yesstyle.com US$22.00"
+        },
+        dupe: {
+          brand: "COSRX",
+          name: "Pure Fit Cica Serum 30 ml",
+          price: 18,
+          retailer: "amazon",
+          query: "cosrx pure fit cica serum",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "Heartleaf and cica do the same job here: bring down redness before the cream goes on. Press in one layer while skin is still damp."
       },
       {
-        role: "Cold-air blush",
-        original: { brand: "NARS", name: "Afterglow Liquid Blush", query: "nars afterglow liquid blush", price: 32, src: "narscosmetics.com US$32" },
-        dupe: { brand: "e.l.f.", name: "Camo Liquid Blush", price: 7, retailer: "amazon", query: "elf camo liquid blush", src: "Amazon search, Dec 2026 range" },
-        note: "One dot high on the cheek, blended up toward the temple. Liquid formulas leave the watery flush this look wants; powder sits heavier."
+        role: "Step 3 — Gel-cream",
+        original: {
+          brand: "goodal",
+          name: "Houttuynia Cordata Calming Moisture Cream 75 ml",
+          query: "goodal houttuynia calming cream",
+          price: 27,
+          src: "stylekorean.com US$27.00"
+        },
+        dupe: {
+          brand: "Purito",
+          name: "Oat-In Calming Gel Cream 100 ml",
+          price: 17,
+          retailer: "amazon",
+          query: "purito oat in calming gel cream",
+          src: "Amazon typical price, Dec 2026"
+        },
+        note: "A watery gel-cream, not an occlusive balm: it sinks in before makeup and leaves no cast."
       },
       {
-        role: "Barrier moisturiser",
-        original: { brand: "Torriden", name: "Dive-In Low Molecular Cream 80 ml", query: "torriden dive in low molecular cream", price: 25, src: "yesstyle.com US$25.00 (list)" },
-        dupe: { brand: "CeraVe", name: "Moisturizing Cream 16 oz", price: 17.99, retailer: "amazon", query: "cerave moisturizing cream", src: "amazon.com US$17.99" },
-        note: "Press it on while skin is damp so the cushion grips. On cold days, this one step decides whether the base looks dewy or flaky."
+        role: "Step 4 — Sun cream",
+        original: {
+          brand: "goodal",
+          name: "Heartleaf Calming Mineral Filter Sun Cream SPF50+ 50 ml",
+          query: "goodal heartleaf mineral filter sun cream",
+          price: 19,
+          src: "kbeauty.shop US$19.00"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Mineral Face Sunscreen SPF 50, Fragrance Free",
+          price: 12.99,
+          retailer: "amazon",
+          query: "mineral face sunscreen spf 50 sensitive skin",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "Mineral filters are the gentle choice for reactive skin. Two fingers, every morning — and reapply before the walk home."
       }
     ]
   },
@@ -3037,116 +2826,165 @@ const LOOKS = [
     ]
   },
   {
-    slug: "illit-its-me-doll-glow",
+    slug: "medicube-wonyoung-booster-pro",
     vertical: "beauty",
     title:
-      "ILLIT's 'It's Me' Lace-Headdress Makeup",
-    celebrity: "ILLIT",
-    show: "Music Video",
+      "Wonyoung's Medicube AGE-R Booster Pro X2 Routine",
+    celebrity: "Wonyoung (IVE)",
+    show: "Brand Campaign",
     episode:
-      "ILLIT — 'It's Me' Campaign Film (YouTube)",
-    shopQuery: { amazon: "korean lip gloss", yesstyle: "lip gloss" },
-    eyebrow: "K-Idol Stage Makeup",
+      "Medicube — AGE-R Booster Pro X2 with Jang Won-young",
+    shopQuery: { amazon: "medicube", yesstyle: "medicube" },
+    eyebrow: "K-Beauty Idol Glow",
     cat: "idol",
     tags: ["idol", "glass-skin"],
-    styles: ["glass-skin", "clean-girl"],
-    skinTypes: ["dry", "sensitive"],
-    undertones: ["cool"],
-    image: "assets/img/look-illit-its-me.jpg",
+    styles: ["glass-skin"],
+    skinTypes: ["dry", "oily"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-medicube-wonyoung.jpg",
     alt:
-      "Close-up still of an ILLIT member in a white lace headdress with glossy lips and pale blush, from the 'It's Me' Campaign Film",
+      "Still of Wonyoung in a pink dress holding the Medicube AGE-R Booster Pro X2 against a pink backdrop",
     credit:
-      "HYBE LABELS — ILLIT 'It's Me' Campaign Film",
+      "Medicube — AGE-R Booster Pro X2 campaign with Jang Won-young",
     referenceLook: {
       platform: "youtube",
-      handle: "@HYBELABELS",
-      caption: "HYBE LABELS' 'It's Me' Campaign Film — a white lace headdress, glass lips and the palest flush of blush on an ILLIT member.",
-      embedUrl: "https://www.youtube.com/embed/MZpsjCXKAL4",
-      postUrl: "https://www.youtube.com/watch?v=MZpsjCXKAL4"
+      handle: "@medicube_official",
+      caption: "Medicube's AGE-R Booster Pro X2 film with Jang Won-young — the pink device in her hand, glass skin on the face.",
+      embedUrl: "https://www.youtube.com/embed/6nIgQKuTzVI",
+      postUrl: "https://www.youtube.com/watch?v=6nIgQKuTzVI"
     },
     blurb:
-      "ILLIT's 'It's Me' campaign film is the soft-doll makeup the group is known for: glossy jelly lips, a cushion base that still shows skin, blush so pale it looks like cold air, and one sparkling hair clip. It is also the easiest of the idol looks to wear out — nothing here is heavier than a school run.",
+      "Wonyoung has been the face of Medicube's AGE-R devices for two years, and the Booster Pro X2 film is the one US shoppers keep seeing on TikTok: a pink home device held to the cheek, then the PDRN and collagen step that follows. The device is the splurge; the jar and pad below it are where the routine becomes affordable.",
     items: [
       {
-        role: "Glossy lip serum",
-        original: { brand: "Laneige", name: "Glaze Craze Tinted Lip Serum", query: "laneige glaze craze lip serum", price: 24, src: "us.laneige.com US$24" },
-        dupe: { brand: "e.l.f.", name: "Glow Reviver Lip Oil", price: 9, retailer: "amazon", query: "elf glow reviver lip oil", src: "elfcosmetics.com US$9" },
-        note: "One coat on bare lips, then a second on the centre. The serum tints a little harder; the oil wins on shine."
+        role: "AGE-R Booster Pro X2",
+        original: { brand: "Medicube", name: "AGE-R Booster Pro X2", query: "medicube age r booster pro x2", price: 299, src: "kmarket365.com US$299" },
+        dupe: { brand: "Amazon", name: "At-Home Microcurrent Beauty Device", price: 59, retailer: "amazon", query: "microcurrent face device", src: "Amazon search, Dec 2026 range" },
+        note: "Use it on clean, damp skin with the booster gel, three minutes a side. The X2 is six modes; the glow mode alone is what the campaign shows."
       },
       {
-        role: "Glow cushion",
-        original: { brand: "CLIO", name: "Kill Cover Mesh Glow Cushion Set", query: "clio kill cover mesh glow cushion", price: 27.7, src: "yesstyle.com US$27.70 (list)" },
-        dupe: { brand: "e.l.f.", name: "Halo Glow Liquid Filter", price: 15, retailer: "amazon", query: "elf halo glow liquid filter", src: "elfcosmetics.com US$15" },
-        note: "Mix the halo filter into a thin base rather than wearing it alone. The mesh cushion keeps the finish wet-looking, not sticky."
+        role: "PDRN Pink Collagen Capsule Cream",
+        original: { brand: "Medicube", name: "PDRN Pink Collagen Capsule Cream 55 g", query: "medicube pdrn pink collagen capsule cream", price: 26, src: "medicube.us US$26" },
+        dupe: { brand: "Amazon", name: "PDRN Collagen Cream", price: 15, retailer: "amazon", query: "pdrn collagen cream", src: "Amazon search, Dec 2026 range" },
+        note: "Mix the capsule into the gel in your palm and press it on after the device. Pink, bouncy and the step that gives the glass finish."
       },
       {
-        role: "Soft pink blush",
-        original: { brand: "dasique", name: "Blending Mood Cheek", query: "dasique blending mood cheek", price: 22, src: "yesstyle.com US$22.00 (list)" },
-        dupe: { brand: "e.l.f.", name: "Putty Blush", price: 8, retailer: "amazon", query: "elf putty blush", src: "amazon.com US$8.00" },
-        note: "Swipe it across the cheekbones and the tip of the nose with the same brush. A cream or putty formula melts in instead of sitting on top."
+        role: "Zero Pore Pad 2.0",
+        original: { brand: "Medicube", name: "Zero Pore Pad 2.0, 70 pads", query: "medicube zero pore pad 2.0", price: 31, src: "yesstyle.com US$31.00 (list)" },
+        dupe: { brand: "Amazon", name: "AHA BHA Pore Toner Pad", price: 14, retailer: "amazon", query: "aha bha toner pad", src: "Amazon search, Dec 2026 range" },
+        note: "Swipe the embossed side over the T-zone first, then the smooth side. Keep it to three nights a week if your skin is dry."
       },
       {
-        role: "Crystal hair clip",
-        original: { brand: "Miu Miu", name: "Crystal Hair Clip", query: "miu miu crystal hair clip", price: 479, src: "wconcept.co.kr, KRW 671,000" },
-        dupe: { brand: "Amazon", name: "Crystal Hair Clip", price: 9, retailer: "amazon", query: "crystal hair clip", src: "Amazon search, Dec 2026 range" },
-        note: "Pin everything back on one side so one ear and one earring show. The rhinestones read from the stage and from a phone screen."
+        role: "Collagen Night Wrapping Mask",
+        original: { brand: "Medicube", name: "Collagen Night Wrapping Mask 75 ml", query: "medicube collagen night wrapping mask", price: 38, src: "shoporielbeauty.com US$38.50" },
+        dupe: { brand: "Amazon", name: "Overnight Collagen Mask", price: 18, retailer: "amazon", query: "overnight collagen mask", src: "Amazon search, Dec 2026 range" },
+        note: "A peel-off film you sleep in — the next morning is when the bounce shows. Use it the night before the device, not the same night."
       }
     ]
   },
   {
-    slug: "meovv-go-hard-cat-eye",
+    slug: "song-hye-kyo-ginseng-glow",
     vertical: "beauty",
-    title:
-      "MEOVV's 'GO HARD' Cat-Eye & Glass Lip",
-    celebrity: "MEOVV",
-    show: "Music Video",
-    episode:
-      "MEOVV — 'GO HARD' M/V (YouTube)",
-    shopQuery: { amazon: "korean eyeliner", yesstyle: "eyeliner" },
-    eyebrow: "K-Idol Stage Makeup",
-    cat: "idol",
-    tags: ["idol", "glam"],
-    styles: ["seoul-street", "glass-skin"],
-    skinTypes: ["oily"],
-    undertones: ["cool", "neutral"],
-    image: "assets/img/look-meovv-go-hard.jpg",
-    alt:
-      "Close-up still of a MEOVV member with winged cat-eye liner and a glossy red lip, from the 'GO HARD' music video",
-    credit:
-      "THEBLACKLABEL — MEOVV 'GO HARD' M/V",
+    title: "Song Hye-kyo's Ginseng Glow Routine",
+    celebrity: "Song Hye-kyo",
+    show: "Brand Campaign",
+    episode: "Sulwhasoo First Care film",
+    shopQuery: { amazon: "sulwhasoo skincare set", yesstyle: "korean skincare" },
+    eyebrow: "K-Beauty Icon",
+    cat: "icon",
+    tags: ["icon", "glass-skin"],
+    styles: ["glass-skin"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["neutral", "warm"],
+    image: "assets/img/look-song-hye-kyo.jpg",
+    alt: "Still of Song Hye-kyo with dewy bare skin beside the Sulwhasoo wordmark, from Sulwhasoo's First Care Activating Serum film",
+    credit: "Sulwhasoo — First Care Activating Serum film with Song Hye-kyo",
     referenceLook: {
       platform: "youtube",
-      handle: "@THEBLACKLABEL",
-      caption: "THEBLACKLABEL's 'GO HARD' M/V — a lifted cat-eye, glass gloss and the sharpest brow in the room on MEOVV.",
-      embedUrl: "https://www.youtube.com/embed/8aKR2Ho--5k",
-      postUrl: "https://www.youtube.com/watch?v=8aKR2Ho--5k"
+      handle: "@SulwhasooIndonesia",
+      caption:
+        "Sulwhasoo's own First Care Activating Serum film with Song Hye-kyo — the lit-from-within finish this routine is built around.",
+      embedUrl: "https://www.youtube.com/embed/SAmnKmuEDpA",
+      postUrl: "https://www.youtube.com/watch?v=SAmnKmuEDpA"
     },
     blurb:
-      "MEOVV's 'GO HARD' is the hardest makeup in the current girl-group wave: a lifted cat-eye, a glassy red lip, highlighter sharp enough to cut and a brow that frames it all. Every piece is a single-product job — the look is won on the eyeliner wing.",
+      "Song Hye-kyo's skin is the reference point for glass skin in Korea, and Sulwhasoo's ginseng line is the routine behind it: a cleansing oil, the first-step activating serum, a ginseng capsule serum and the ginseng cream, each pressed in thin. At US retail the shelf runs to $625; the fermented-essence and ginseng swaps below bring it to $90.50.",
     items: [
       {
-        role: "Gel eyeliner",
-        original: { brand: "Bobbi Brown", name: "Long-Wear Gel Eyeliner", query: "bobbi brown long wear gel eyeliner", price: 40, src: "bobbibrown.co.kr, KRW 56,000" },
-        dupe: { brand: "e.l.f.", name: "No Budge Retractable Eyeliner", price: 5, retailer: "amazon", query: "elf no budge eyeliner", src: "Amazon list price, Dec 2026" },
-        note: "Draw the wing first with your eye open, then fill along the lash line. A gel pot stays put on the outer corner where a pencil slides."
+        role: "Step 1 — Cleansing oil",
+        original: {
+          brand: "Sulwhasoo",
+          name: "Gentle Cleansing Oil 200 ml",
+          query: "sulwhasoo gentle cleansing oil",
+          price: 40,
+          src: "us.sulwhasoo.com US$40"
+        },
+        dupe: {
+          brand: "ma:nyo",
+          name: "Pure Cleansing Oil 200 ml",
+          price: 19.5,
+          retailer: "amazon",
+          query: "manyo pure cleansing oil",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "A cleansing oil lifts the cushion and sunscreen in one step without stripping the barrier. Massage it over dry skin, then rinse lukewarm."
       },
       {
-        role: "Glass lip gloss",
-        original: { brand: "MAC", name: "Lipglass", query: "mac lipglass", price: 24, src: "maccosmetics.com US$24" },
-        dupe: { brand: "NYX", name: "Butter Gloss", price: 5.99, retailer: "amazon", query: "nyx butter gloss", src: "Amazon list price, Dec 2026" },
-        note: "Line the lip in a deeper red first, then gloss the centre. Clear gloss over a stain gives the glass finish without the weight."
+        role: "Step 2 — First essence",
+        original: {
+          brand: "Sulwhasoo",
+          name: "First Care Activating Serum VI 90 ml",
+          query: "sulwhasoo first care activating serum",
+          price: 110,
+          src: "global.amoremall.com US$110"
+        },
+        dupe: {
+          brand: "MISSHA",
+          name: "Time Revolution The First Essence 5X 150 ml",
+          price: 39,
+          retailer: "yesstyle",
+          query: "missha time revolution first essence",
+          src: "yesstyle.com US$39.00 (list)"
+        },
+        note: "The first thing on bare skin after cleansing. A fermented first essence softens what follows; MISSHA's is the closest thing under $40."
       },
       {
-        role: "Liquid highlighter",
-        original: { brand: "Rare Beauty", name: "Positive Light Silky Touch Highlighter", query: "rare beauty positive light highlighter", price: 35, src: "jelly-pop.com, KRW 49,300" },
-        dupe: { brand: "e.l.f.", name: "Halo Glow Beauty Wand", price: 10, retailer: "amazon", query: "elf halo glow beauty wand", src: "elfcosmetics.com US$10" },
-        note: "One line on the cheekbone, one on the nose bridge, blended upward. Powder highlight photographs flatter; liquid catches stage light."
+        role: "Step 3 — Ginseng serum",
+        original: {
+          brand: "Sulwhasoo",
+          name: "Concentrated Ginseng Rejuvenating Serum 50 ml",
+          query: "sulwhasoo concentrated ginseng serum",
+          price: 215,
+          src: "us.sulwhasoo.com US$215"
+        },
+        dupe: {
+          brand: "Beauty of Joseon",
+          name: "Revive Serum: Ginseng + Snail Mucin 30 ml",
+          price: 17,
+          retailer: "amazon",
+          query: "beauty of joseon revive serum ginseng snail mucin",
+          src: "beautyofjoseon.com US$17.00"
+        },
+        note: "Both lean on ginseng for bounce. The Korean serum is the plainer formula — no retinol, no fragrance — so it layers under anything."
       },
       {
-        role: "Second-skin foundation",
-        original: { brand: "NARS", name: "Light Reflecting Foundation", query: "nars light reflecting foundation", price: 52, src: "narscosmetics.com US$52" },
-        dupe: { brand: "Maybelline", name: "Fit Me Matte + Poreless Foundation", price: 8.99, retailer: "amazon", query: "maybelline fit me foundation", src: "Amazon list price, Dec 2026" },
-        note: "Keep it sheer and let the liner and lip carry the look. The NARS leaves a soft glow; the Maybelline is the matte version of the same coverage."
+        role: "Step 4 — Ginseng cream",
+        original: {
+          brand: "Sulwhasoo",
+          name: "Concentrated Ginseng Rejuvenating Cream 50 ml",
+          query: "sulwhasoo concentrated ginseng cream",
+          price: 260,
+          src: "us.sulwhasoo.com US$260"
+        },
+        dupe: {
+          brand: "Beauty of Joseon",
+          name: "Dynasty Cream 50 ml",
+          price: 15,
+          retailer: "amazon",
+          query: "beauty of joseon dynasty cream",
+          src: "beautyofjoseon.com US$15.00"
+        },
+        note: "The thickest layer goes last, warmed between the palms and pressed on — never rubbed."
       }
     ]
   },
@@ -3493,120 +3331,6 @@ const LOOKS = [
     ]
   },
   {
-    slug: "medicube-wonyoung-booster-pro",
-    vertical: "beauty",
-    title:
-      "Wonyoung's Medicube AGE-R Booster Pro X2 Routine",
-    celebrity: "Wonyoung (IVE)",
-    show: "Brand Campaign",
-    episode:
-      "Medicube — AGE-R Booster Pro X2 with Jang Won-young",
-    shopQuery: { amazon: "medicube", yesstyle: "medicube" },
-    eyebrow: "K-Beauty Idol Glow",
-    cat: "idol",
-    tags: ["idol", "glass-skin"],
-    styles: ["glass-skin"],
-    skinTypes: ["dry", "oily"],
-    undertones: ["cool", "neutral"],
-    image: "assets/img/look-medicube-wonyoung.jpg",
-    alt:
-      "Still of Wonyoung in a pink dress holding the Medicube AGE-R Booster Pro X2 against a pink backdrop",
-    credit:
-      "Medicube — AGE-R Booster Pro X2 campaign with Jang Won-young",
-    referenceLook: {
-      platform: "youtube",
-      handle: "@medicube_official",
-      caption: "Medicube's AGE-R Booster Pro X2 film with Jang Won-young — the pink device in her hand, glass skin on the face.",
-      embedUrl: "https://www.youtube.com/embed/6nIgQKuTzVI",
-      postUrl: "https://www.youtube.com/watch?v=6nIgQKuTzVI"
-    },
-    blurb:
-      "Wonyoung has been the face of Medicube's AGE-R devices for two years, and the Booster Pro X2 film is the one US shoppers keep seeing on TikTok: a pink home device held to the cheek, then the PDRN and collagen step that follows. The device is the splurge; the jar and pad below it are where the routine becomes affordable.",
-    items: [
-      {
-        role: "AGE-R Booster Pro X2",
-        original: { brand: "Medicube", name: "AGE-R Booster Pro X2", query: "medicube age r booster pro x2", price: 299, src: "kmarket365.com US$299" },
-        dupe: { brand: "Amazon", name: "At-Home Microcurrent Beauty Device", price: 59, retailer: "amazon", query: "microcurrent face device", src: "Amazon search, Dec 2026 range" },
-        note: "Use it on clean, damp skin with the booster gel, three minutes a side. The X2 is six modes; the glow mode alone is what the campaign shows."
-      },
-      {
-        role: "PDRN Pink Collagen Capsule Cream",
-        original: { brand: "Medicube", name: "PDRN Pink Collagen Capsule Cream 55 g", query: "medicube pdrn pink collagen capsule cream", price: 26, src: "medicube.us US$26" },
-        dupe: { brand: "Amazon", name: "PDRN Collagen Cream", price: 15, retailer: "amazon", query: "pdrn collagen cream", src: "Amazon search, Dec 2026 range" },
-        note: "Mix the capsule into the gel in your palm and press it on after the device. Pink, bouncy and the step that gives the glass finish."
-      },
-      {
-        role: "Zero Pore Pad 2.0",
-        original: { brand: "Medicube", name: "Zero Pore Pad 2.0, 70 pads", query: "medicube zero pore pad 2.0", price: 31, src: "yesstyle.com US$31.00 (list)" },
-        dupe: { brand: "Amazon", name: "AHA BHA Pore Toner Pad", price: 14, retailer: "amazon", query: "aha bha toner pad", src: "Amazon search, Dec 2026 range" },
-        note: "Swipe the embossed side over the T-zone first, then the smooth side. Keep it to three nights a week if your skin is dry."
-      },
-      {
-        role: "Collagen Night Wrapping Mask",
-        original: { brand: "Medicube", name: "Collagen Night Wrapping Mask 75 ml", query: "medicube collagen night wrapping mask", price: 38, src: "shoporielbeauty.com US$38.50" },
-        dupe: { brand: "Amazon", name: "Overnight Collagen Mask", price: 18, retailer: "amazon", query: "overnight collagen mask", src: "Amazon search, Dec 2026 range" },
-        note: "A peel-off film you sleep in — the next morning is when the bounce shows. Use it the night before the device, not the same night."
-      }
-    ]
-  },
-  {
-    slug: "anua-suzy-glass-glow",
-    vertical: "beauty",
-    title:
-      "Suzy's Anua Glass-Glow Routine",
-    celebrity: "Suzy",
-    show: "Brand Campaign",
-    episode:
-      "Anua — '새로운 장르의 수지' film with Suzy",
-    shopQuery: { amazon: "anua skincare", yesstyle: "anua" },
-    eyebrow: "K-Beauty Icon",
-    cat: "icon",
-    tags: ["icon", "glass-skin"],
-    styles: ["glass-skin", "clean-girl"],
-    skinTypes: ["dry", "oily"],
-    undertones: ["cool", "neutral"],
-    image: "assets/img/look-anua-suzy.jpg",
-    alt:
-      "Close-up still of Suzy with dewy bare skin and a glossy pink lip for Anua's 'A New Genre of Suzy' film",
-    credit:
-      "Anua — 'A New Genre of Suzy' film with Suzy",
-    referenceLook: {
-      platform: "youtube",
-      handle: "@anua_official",
-      caption: "Anua's 'A New Genre of Suzy' film — wet hair, bare glass skin and a single pink gloss on Suzy.",
-      embedUrl: "https://www.youtube.com/embed/q5TlVq7FyJw",
-      postUrl: "https://www.youtube.com/watch?v=q5TlVq7FyJw"
-    },
-    blurb:
-      "Anua's film with Suzy is the brand's US breakout moment: the Heartleaf toner, the niacinamide-and-TXA serum and the rice milky toner that have been selling out at Amazon and YesStyle all year. The routine is four layers of water, each one thin, and the skin in the film looks like it after a week.",
-    items: [
-      {
-        role: "Heartleaf 77% Soothing Toner",
-        original: { brand: "Anua", name: "Heartleaf 77% Soothing Toner 250 ml", query: "anua heartleaf 77 soothing toner", price: 23, src: "anua.com US$23.00" },
-        dupe: { brand: "Amazon", name: "Heartleaf Soothing Toner", price: 16, retailer: "amazon", query: "heartleaf toner", src: "Amazon search, Dec 2026 range" },
-        note: "Pour a few drops into the palm and press in twice. It is the calming layer that makes the actives after it sting less."
-      },
-      {
-        role: "Niacinamide 10 + TXA 4 Serum",
-        original: { brand: "Anua", name: "Niacinamide 10 + TXA 4 Serum 30 ml", query: "anua niacinamide 10 txa 4 serum", price: 28, src: "anua.com US$28.00" },
-        dupe: { brand: "Amazon", name: "Niacinamide Tranexamic Acid Serum", price: 15, retailer: "amazon", query: "niacinamide txa serum", src: "Amazon search, Dec 2026 range" },
-        note: "The dark-spot serum. Two drops after the toner at night; layer sunscreen on top in the morning."
-      },
-      {
-        role: "Rice 70 Glow Milky Toner",
-        original: { brand: "Anua", name: "Rice 70 Glow Milky Toner 250 ml", query: "anua rice 70 glow milky toner", price: 23, src: "anua.com US$23.00" },
-        dupe: { brand: "Amazon", name: "Rice Milky Toner", price: 14, retailer: "amazon", query: "rice toner korean", src: "Amazon search, Dec 2026 range" },
-        note: "Thicker and milkier than the heartleaf toner — use it in the morning for the dewy base, or layer the two for a glass finish."
-      },
-      {
-        role: "Heartleaf Quercetinol Cleansing Foam",
-        original: { brand: "Anua", name: "Heartleaf Quercetinol Pore Deep Cleansing Foam 150 ml", query: "anua heartleaf quercetinol cleansing foam", price: 20, src: "anua.com US$20.00" },
-        dupe: { brand: "Amazon", name: "Salicylic Acid Cleanser", price: 11, retailer: "amazon", query: "salicylic acid cleanser", src: "Amazon search, Dec 2026 range" },
-        note: "Massage it on dry skin with a little water for 30 seconds, then rinse. The heartleaf cuts the tight feeling salicylic cleansers leave."
-      }
-    ]
-  },
-  {
     slug: "beauty-of-joseon-tiffany-hanbang",
     vertical: "beauty",
     title:
@@ -3664,59 +3388,335 @@ const LOOKS = [
     ]
   },
   {
-    slug: "amuse-wonyoung-ring-balm",
+    slug: "clean-girl-makeup",
     vertical: "beauty",
-    title:
-      "Wonyoung's Amuse Ring Lip Balm Pink Look",
-    celebrity: "Wonyoung (IVE)",
-    show: "Brand Campaign",
-    episode:
-      "Amuse — Ring Lip Balm with Jang Won-young",
-    shopQuery: { amazon: "amuse lip tint", yesstyle: "amuse" },
-    eyebrow: "K-Beauty Idol Glow",
-    cat: "idol",
-    tags: ["idol", "glass-skin"],
-    styles: ["glass-skin", "clean-girl"],
-    skinTypes: ["dry"],
-    undertones: ["cool", "neutral"],
-    image: "assets/img/look-amuse-wonyoung.jpg",
-    alt:
-      "Still of Wonyoung in a red strapless top with silver hair clips, holding an Amuse ring lip balm, against a pale grey backdrop",
-    credit:
-      "Amuse — Ring Lip Balm film with Jang Won-young",
+    title: "Clean Girl Everyday Makeup Set",
+    celebrity: "Choi So-ra",
+    show: "Olive Young",
+    episode: "CLIO Kill Cover film",
+    shopQuery: { amazon: "clean girl makeup", yesstyle: "makeup" },
+    eyebrow: "Olive Young Must-Haves",
+    cat: "oliveyoung",
+    tags: ["oliveyoung", "dupes"],
+    styles: ["clean-girl"],
+    skinTypes: ["oily", "sensitive"],
+    undertones: ["neutral", "warm"],
+    image: "assets/img/look-clean-girl.jpg",
+    alt: "Close-up still of a model's cheek and lips with the CLIO Kill Cover cushion held beside her face",
+    credit: "CLIO — Kill Cover cushion with Choi So-ra",
     referenceLook: {
       platform: "youtube",
-      handle: "@amuse_official",
-      caption: "Amuse's ring lip balm film with Jang Won-young — a red strapless top, silver hair pins and one pink ring balm held to the lip.",
-      embedUrl: "https://www.youtube.com/embed/7NO9Fs9fDXA",
-      postUrl: "https://www.youtube.com/watch?v=7NO9Fs9fDXA"
+      handle: "@CLIO_official",
+      caption:
+        "CLIO's Kill Cover cushion film with Choi So-ra — one thin layer, the shine kept on the skin instead of pressed away.",
+      embedUrl: "https://www.youtube.com/embed/qhmY5xGsbg0",
+      postUrl: "https://www.youtube.com/watch?v=qhmY5xGsbg0",
+      instagram: {
+        handle: "@clio_official",
+        name: "CLIO",
+        url: "https://www.instagram.com/clio_official/"
+      }
     },
     blurb:
-      "Amuse is the Korean makeup brand US Gen-Z shoppers met on TikTok, and Wonyoung is its face: dewy pink lips, a soft cream blush and the ring lip balm that clips to a finger so you can reapply anywhere. Every product in the line is under $20 at brand prices, which is the other half of the appeal.",
+      "The 7 a.m. routine: a thin base you can still see skin through, brows brushed up rather than filled, a warm tint on lips and cheeks, and nothing else. TIRTIR's red cushion is the one doing the rounds; the rest is under $30 together.",
     items: [
       {
-        role: "Care & Tint Balm Keyring",
-        original: { brand: "Amuse", name: "Care & Tint Balm Keyring", query: "amuse care and tint balm keyring", price: 14, src: "amuseseoulmakeup.com US$14.00" },
-        dupe: { brand: "Amazon", name: "Tinted Lip Balm", price: 6, retailer: "amazon", query: "tinted lip balm", src: "Amazon search, Dec 2026 range" },
-        note: "The version Wonyoung is holding. A ring clip puts it on one finger, which is the whole reason it went viral."
+        role: "Cushion base",
+        original: {
+          brand: "TIRTIR",
+          name: "Mask Fit Red Cushion",
+          query: "tirtir mask fit red cushion",
+          price: 25,
+          src: "amazon.com US$25.00 (list)"
+        },
+        dupe: {
+          brand: "L'Oréal Paris",
+          name: "True Match Nude Tinted Serum",
+          price: 15.99,
+          retailer: "amazon",
+          query: "loreal true match nude tinted serum",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "Sheer coverage with a skin-like finish. Apply with fingers, not the puff, for the clean-girl version."
       },
       {
-        role: "Dew Tint",
-        original: { brand: "Amuse", name: "Dew Tint", query: "amuse dew tint", price: 19, src: "amuseseoulmakeup.com US$19.00" },
-        dupe: { brand: "YesStyle", name: "Watery Lip Tint", price: 8, retailer: "yesstyle", query: "lip tint", src: "YesStyle search, Dec 2026 range" },
-        note: "Watery, glossy and buildable. The Dew Tint is the formula the brand built its US reputation on — one coat is a stain, three is the film."
+        role: "Brow pencil",
+        original: {
+          brand: "Anastasia Beverly Hills",
+          name: "Brow Wiz",
+          query: "anastasia beverly hills brow wiz",
+          price: 25,
+          src: "brand retail US$25"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Instant Lift Brow Pencil",
+          price: 3,
+          retailer: "amazon",
+          query: "elf instant lift brow pencil",
+          src: "elfcosmetics.com US$3"
+        },
+        note: "Use it on the sparse spots only, then brush up with clear gel. Full brows read older."
       },
       {
-        role: "Powder Velvet Tint",
-        original: { brand: "Amuse", name: "Powder Velvet Tint", query: "amuse powder velvet tint", price: 18, src: "amuseseoulmakeup.com US$18.00" },
-        dupe: { brand: "Amazon", name: "Velvet Lip Tint", price: 9, retailer: "amazon", query: "velvet lip tint", src: "Amazon search, Dec 2026 range" },
-        note: "The matte twin of the Dew Tint, with a blurred lip line. Blot your lips before applying so it does not clump."
+        role: "Lip tint",
+        original: {
+          brand: "Peripera",
+          name: "Ink Mood Glowy Tint",
+          query: "peripera ink mood glowy tint",
+          price: 9.7,
+          src: "yesstyle.com US$9.70 (list)"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Glossy Lip Stain",
+          price: 6,
+          retailer: "amazon",
+          query: "elf glossy lip stain",
+          src: "elfcosmetics.com US$6"
+        },
+        note: "Peach or rose, never red. Same product goes on the cheeks — that is why the tones always match."
       },
       {
-        role: "Lip and Cheek Healthy Balm",
-        original: { brand: "Amuse", name: "Lip And Cheek Healthy Balm", query: "amuse lip and cheek healthy balm", price: 20, src: "amuseseoulmakeup.com US$20.00" },
-        dupe: { brand: "Amazon", name: "Cream Blush Stick", price: 9, retailer: "amazon", query: "cream blush stick", src: "Amazon search, Dec 2026 range" },
-        note: "One balm for the cheek and lip keeps the flush the same colour across the face. The pink in the film is the cool-toned shade."
+        role: "Cream blush",
+        original: {
+          brand: "Rare Beauty",
+          name: "Soft Pinch Liquid Blush",
+          query: "rare beauty soft pinch liquid blush",
+          price: 23,
+          src: "sephora US$23"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Putty Blush",
+          price: 7,
+          retailer: "amazon",
+          query: "elf putty blush",
+          src: "elfcosmetics.com US$7"
+        },
+        note: "One dot on each cheekbone, blended up and out. Stop before the temple."
+      }
+    ]
+  },
+  {
+    slug: "olive-young-routine",
+    vertical: "beauty",
+    title: "Olive Young Top 4 Glass Skin Routine",
+    celebrity: "",
+    show: "Olive Young",
+    episode: "Olive Young top-4 shelf",
+    shopQuery: { amazon: "korean skincare routine", yesstyle: "korean skincare" },
+    eyebrow: "Olive Young Must-Haves",
+    cat: "oliveyoung",
+    tags: ["oliveyoung", "dupes"],
+    styles: ["glass-skin"],
+    skinTypes: ["oily", "sensitive"],
+    undertones: ["neutral", "cool"],
+    image: "assets/img/look-oliveyoung-routine.jpg",
+    alt: "Still of a model holding the COSRX Ceramide Skin Barrier Moisturizer against a pale blue backdrop",
+    credit: "COSRX — Ceramide Skin Barrier Moisturizer",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@COSRXcosmetic",
+      caption:
+        "COSRX's own film for the Ceramide Skin Barrier Moisturizer — the cream that closes the four-step shelf routine this look is built on.",
+      embedUrl: "https://www.youtube.com/embed/Le6I3v6n9nU",
+      postUrl: "https://www.youtube.com/watch?v=Le6I3v6n9nU",
+      instagram: {
+        handle: "@cosrx",
+        name: "COSRX",
+        url: "https://www.instagram.com/cosrx/"
+      }
+    },
+    blurb:
+      "Every haul video lands on the same four steps: heartleaf toner, an arbutin serum, a hyaluronic cream, and a sunscreen you will actually reapply. This is the shelf — Anua, Beauty of Joseon, Torriden, COSRX — and the drugstore version of the same shelf.",
+    items: [
+      {
+        role: "Step 1 — Toner",
+        original: {
+          brand: "Anua",
+          name: "Heartleaf 77% Soothing Toner",
+          query: "anua heartleaf 77 toner",
+          price: 23,
+          src: "amazon.com US$23.00 (list)"
+        },
+        dupe: {
+          brand: "Thayers",
+          name: "Witch Hazel Facial Toner",
+          price: 10.95,
+          retailer: "amazon",
+          query: "thayers witch hazel facial toner",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "Same job: calm redness and prep skin. If your skin is very dry, layer it twice instead of switching products."
+      },
+      {
+        role: "Step 2 — Serum",
+        original: {
+          brand: "Beauty of Joseon",
+          name: "Glow Deep Serum, Rice + Alpha-Arbutin",
+          query: "beauty of joseon glow deep serum",
+          price: 17,
+          src: "beautyofjoseon.com US$17.00"
+        },
+        dupe: {
+          brand: "The Ordinary",
+          name: "Niacinamide 10% + Zinc 1%",
+          price: 6,
+          retailer: "amazon",
+          query: "the ordinary niacinamide 10% zinc 1%",
+          src: "theordinary.com US$6.00"
+        },
+        note: "Arbutin and niacinamide both go at uneven tone. Start the niacinamide every other night; it can sting on a broken barrier."
+      },
+      {
+        role: "Step 3 — Moisturiser",
+        original: {
+          brand: "Torriden",
+          name: "Dive-In Low Molecular Cream",
+          query: "torriden dive in cream",
+          price: 25,
+          src: "yesstyle.com US$25.00 (list)"
+        },
+        dupe: {
+          brand: "CeraVe",
+          name: "Moisturizing Cream, 16 oz",
+          price: 17.99,
+          retailer: "amazon",
+          query: "cerave moisturizing cream 16 oz",
+          src: "amazon.com US$17.99"
+        },
+        note: "The Korean cream is lighter for daytime and comes in 80 ml. The dupe is a 16 oz tub — use less than you think."
+      },
+      {
+        role: "Step 4 — Sunscreen",
+        original: {
+          brand: "COSRX",
+          name: "Aloe Soothing Sun Cream SPF50+",
+          query: "cosrx aloe soothing sun cream",
+          price: 16,
+          src: "yesstyle.com US$16.00 (list)"
+        },
+        dupe: {
+          brand: "Neutrogena",
+          name: "Ultra Sheer Face Serum SPF60",
+          price: 13,
+          retailer: "amazon",
+          query: "neutrogena ultra sheer face serum spf 60",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "No white cast is the requirement here, not the brand. Two fingers, every morning."
+      }
+    ]
+  },
+  {
+    slug: "lip-cheek-gradient",
+    vertical: "beauty",
+    title: "Viral Lip & Cheek Gradient Set",
+    celebrity: "",
+    show: "Olive Young",
+    episode: "3CE LAZY POP film",
+    shopQuery: { amazon: "lip tint blush", yesstyle: "lip tint" },
+    eyebrow: "Budget Dupes Under $25",
+    cat: "dupes",
+    tags: ["dupes", "oliveyoung"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["sensitive", "dry"],
+    undertones: ["cool", "warm"],
+    image: "assets/img/look-lip-gradient.jpg",
+    alt: "Still of a model in profile with a blurred red lip and matching cheek, from 3CE's LAZY POP lip stain film",
+    credit: "3CE — LAZY POP lip stain film",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@3ce_official",
+      caption:
+        "3CE's LAZY POP main film — the blur at the lip line and the cheek that has to match it, both from the one tint.",
+      embedUrl: "https://www.youtube.com/embed/mLgE1ZjUVGU",
+      postUrl: "https://www.youtube.com/watch?v=mLgE1ZjUVGU",
+      instagram: {
+        handle: "@3ce_official",
+        name: "3CE",
+        url: "https://www.instagram.com/3ce_official/"
+      }
+    },
+    blurb:
+      "The gradient lip that launched a thousand tutorials, plus the cheek that has to match it. Four products, every dupe under $25, and the whole set costs less than one 3CE tint plus a laneige balm at retail.",
+    items: [
+      {
+        role: "Water lip tint",
+        original: {
+          brand: "3CE",
+          name: "Blur Water Tint",
+          query: "3ce blur water tint",
+          price: 17.1,
+          src: "yesstyle.com US$17.10 (list)"
+        },
+        dupe: {
+          brand: "Milani",
+          name: "Keep It Full Plumping Gloss",
+          price: 9.49,
+          retailer: "amazon",
+          query: "milani keep it full plumping gloss",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "Dab the centre, press your lips together, then blur the edge with a finger. Do not line the whole lip."
+      },
+      {
+        role: "Lip liner",
+        original: {
+          brand: "Dasique",
+          name: "Lip Liner Pencil",
+          query: "dasique lip liner",
+          price: 12,
+          src: "yesstyle list, Dec 2026"
+        },
+        dupe: {
+          brand: "NYX",
+          name: "Slim Lip Pencil",
+          price: 5,
+          retailer: "amazon",
+          query: "nyx slim lip pencil nude",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "Nude-rose, one shade deeper than your lip. Only the outer corners need it."
+      },
+      {
+        role: "Cream blush",
+        original: {
+          brand: "Dasique",
+          name: "Blending Mood Cheek",
+          query: "dasique blending mood cheek",
+          price: 22,
+          src: "yesstyle.com US$22.00 (list)"
+        },
+        dupe: {
+          brand: "Milani",
+          name: "Cheek Kiss Cream Blush",
+          price: 9.99,
+          retailer: "amazon",
+          query: "milani cheek kiss cream blush",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "Use the same undertone as the tint. Mixing a cool lip with a warm cheek is what makes it look off."
+      },
+      {
+        role: "Glow balm",
+        original: {
+          brand: "Laneige",
+          name: "Lip Glowy Balm",
+          query: "laneige lip glowy balm",
+          price: 19,
+          src: "us.laneige.com US$19"
+        },
+        dupe: {
+          brand: "Vaseline",
+          name: "Rosy Lips Lip Balm",
+          price: 4,
+          retailer: "amazon",
+          query: "vaseline rosy lips lip balm",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "Tap over the tint for the wet finish, and a little on the cheekbone for the dewy highlight."
       }
     ]
   },
