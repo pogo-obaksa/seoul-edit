@@ -2803,11 +2803,72 @@ button { font: inherit; color: inherit; }
 }
 .cq-panel-intro { margin: 0 0 16px; font-size: 14px; line-height: 1.7; color: var(--muted); max-width: 50ch; }
 
-.cq-upload { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
-.cq-upload-btn { padding: 12px 20px; min-height: 44px; cursor: pointer; }
+.cq-upload { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.cq-upload-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; width: 100%; max-width: 380px; }
+.cq-upload-btn {
+  padding: 12px 14px;
+  min-height: 44px;
+  cursor: pointer;
+  justify-content: center;
+  text-align: center;
+  white-space: nowrap;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  line-height: 1.2;
+}
 .cq-privacy { margin: 0; font-size: 12px; color: var(--ink-2); }
 .cq-privacy::before { content: "◦ "; color: var(--accent); }
 .cq-hint { margin: 14px 0 0; font-size: 12px; line-height: 1.6; color: var(--muted-2); }
+
+/* in-page selfie camera modal */
+.cq-cam-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(17, 17, 16, 0.82);
+  overscroll-behavior: contain;
+}
+.cq-cam-panel {
+  width: min(420px, 100%);
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  padding: 14px 14px 16px;
+}
+.cq-cam-head { margin-bottom: 10px; }
+.cq-cam-head .cq-step-label { margin: 0; }
+.cq-cam-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: var(--ink);
+  overflow: hidden;
+}
+.cq-cam-video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.cq-cam-video.is-mirrored { transform: scaleX(-1); }
+.cq-cam-guide {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  width: 42%;
+  height: 58%;
+  transform: translate(-50%, -50%);
+  border: 1px dashed rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.cq-cam-status { margin: 10px 0 0; min-height: 2.9em; font-size: 12px; line-height: 1.45; color: var(--muted); }
+.cq-cam-actions { display: flex; gap: 8px; margin-top: 10px; }
+.cq-cam-actions .cq-cam-btn { flex: 1 1 0; justify-content: center; padding: 12px 10px; min-height: 44px; font-size: 10px; letter-spacing: 0.16em; }
+.cq-cam-actions #cq-cam-capture { flex: 1.7 1 0; }
+body.cq-cam-open { overflow: hidden; }
 
 .cq-photo { margin-top: 16px; display: grid; grid-template-columns: minmax(0, 190px) minmax(0, 1fr); gap: 16px; align-items: start; }
 .cq-canvas-wrap { border: 1px solid var(--rule); background: var(--wash); }

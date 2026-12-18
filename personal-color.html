@@ -22,7 +22,7 @@
 <meta name="twitter:image" content="https://unsegol.com/assets/img/look-lip-gradient.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/fonts.css?v=20261219a">
-<link rel="stylesheet" href="assets/style.css?v=20261219a">
+<link rel="stylesheet" href="assets/style.css?v=20261219b">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -121,26 +121,29 @@
     <p class="eyebrow">Color quiz · Korean personal color analysis</p>
     <h1>Find your Korean personal colour — and the K-beauty shades that suit it.</h1>
     <p class="guide-lede">
-      A selfie read and three quick questions sort you into one of the four Korean personal colour
-      seasons — <strong>Spring Warm</strong>, <strong>Summer Cool</strong>, <strong>Autumn Warm</strong> or
-      <strong>Winter Cool</strong> — then match the palette to the lip and blush dupes in the edit.
-      Everything runs in this browser tab: no account, no upload, no server.
+      A selfie read or three quick questions — either one, or both together — sorts you into one of the four
+      Korean personal colour seasons — <strong>Spring Warm</strong>, <strong>Summer Cool</strong>,
+      <strong>Autumn Warm</strong> or <strong>Winter Cool</strong> — then matches the palette to the lip and
+      blush dupes in the edit. Everything runs in this browser tab: no account, no upload, no server.
     </p>
 
     <div class="cq-grid">
       <!-- ------------------------------------------------ 01 selfie read -->
       <section class="cq-panel" aria-labelledby="cq-photo-title">
-        <p class="cq-step-label">01 · Selfie read <span>optional · recommended</span></p>
+        <p class="cq-step-label">01 · Selfie read <span>works on its own</span></p>
         <h2 id="cq-photo-title">Read your skin tone from a photo</h2>
         <p class="cq-panel-intro">
-          Upload a selfie taken in daylight. The middle of the frame is sampled for skin pixels, converted
-          from RGB into CIE Lab and HSV, and turned into three clues: warmth (hue angle), depth (L*) and
-          clarity (chroma).
+          Take a selfie with the in-page camera or upload one taken in daylight. The middle of the frame is
+          sampled for skin pixels, converted from RGB into CIE Lab and HSV, and turned into three clues:
+          warmth (hue angle), depth (L*) and clarity (chroma) — enough on its own for your colour result.
         </p>
 
         <div class="cq-upload">
           <input id="cq-file" class="sr-only" type="file" accept="image/*" aria-describedby="cq-privacy">
-          <label class="btn btn-primary cq-upload-btn" for="cq-file" id="cq-upload-label">Upload a selfie</label>
+          <div class="cq-upload-actions">
+            <button class="btn btn-primary cq-upload-btn" type="button" id="cq-camera-open">Take a selfie</button>
+            <label class="btn btn-ghost cq-upload-btn" for="cq-file" id="cq-upload-label">Upload a photo</label>
+          </div>
           <p class="cq-privacy" id="cq-privacy">Your photo stays in your browser — never uploaded or stored.</p>
         </div>
 
@@ -156,8 +159,12 @@
 
       <!-- ------------------------------------------------ 02 quick quiz -->
       <section class="cq-panel" aria-labelledby="cq-quiz-title">
-        <p class="cq-step-label">02 · Quick quiz <span>3 questions</span></p>
+        <p class="cq-step-label">02 · Quick quiz <span>optional · sharpens the read</span></p>
         <h2 id="cq-quiz-title">Three questions</h2>
+        <p class="cq-panel-intro">
+          No photo? Answer 3 quick questions — or use both together for a sharper read (especially under
+          yellow indoor light).
+        </p>
         <div class="cq-questions" id="cq-questions"></div>
         <div class="cq-quiz-foot">
           <button class="btn btn-primary" type="button" id="cq-see-result" disabled>See my result <span aria-hidden="true">↓</span></button>
@@ -170,7 +177,7 @@
     <section class="cq-result" id="result" aria-live="polite" aria-labelledby="cq-season-name">
       <div class="cq-result-empty" id="cq-result-empty">
         <p class="cq-step-label">03 · Your result</p>
-        <p class="cq-empty-copy">Answer the three questions above to see your season, palette and matched K-beauty dupes. Add a selfie to give the result a second reading.</p>
+        <p class="cq-empty-copy">Upload or take a selfie above — or answer the three questions — to see your season, palette and matched K-beauty dupes.</p>
       </div>
       <div class="cq-result-body" id="cq-result-body" hidden></div>
     </section>
@@ -253,6 +260,25 @@
     </div>
   </div>
 </footer>
+
+<!-- ------------------------------------------------ in-page selfie camera -->
+<div class="cq-cam-modal" id="cq-cam-modal" role="dialog" aria-modal="true" aria-labelledby="cq-cam-title" hidden>
+  <div class="cq-cam-panel">
+    <div class="cq-cam-head">
+      <p class="cq-step-label" id="cq-cam-title">Selfie camera <span>stays on this device</span></p>
+    </div>
+    <div class="cq-cam-stage">
+      <video id="cq-cam-video" class="cq-cam-video is-mirrored" playsinline autoplay muted aria-label="Live selfie camera preview"></video>
+      <div class="cq-cam-guide" aria-hidden="true"></div>
+    </div>
+    <p class="cq-cam-status" id="cq-cam-status" role="status" aria-live="polite">Starting camera…</p>
+    <div class="cq-cam-actions">
+      <button class="btn btn-primary cq-cam-btn" type="button" id="cq-cam-capture">Capture</button>
+      <button class="btn btn-ghost cq-cam-btn" type="button" id="cq-cam-flip" hidden>Flip</button>
+      <button class="btn btn-ghost cq-cam-btn" type="button" id="cq-cam-close">Close</button>
+    </div>
+  </div>
+</div>
 
 <script>
 (function () {
@@ -644,8 +670,10 @@
   function resultMarkup(seasonKey, scores) {
     var s = SEASONS[seasonKey];
     var usedPhoto = !!photo;
-    var sourceBits = [answeredCount() + " quiz answers"];
-    if (usedPhoto) sourceBits.push("selfie read");
+    var answered = answeredCount();
+    var sourceBits = [];
+    if (answered > 0) sourceBits.push(answered + (answered === 1 ? " quiz answer" : " quiz answers"));
+    if (usedPhoto) sourceBits.push(answered > 0 ? "selfie read" : "selfie read only");
     var swatches = s.palette
       .map(function (c) {
         return (
@@ -706,9 +734,9 @@
   function render() {
     var count = answeredCount();
     progressEl.textContent = count + " of 3 answered";
-    seeBtn.disabled = count < 3;
+    seeBtn.disabled = !photo && count < 3;
 
-    if (count < 3) {
+    if (!photo && count < 3) {
       currentSeason = null;
       lastResultText = "";
       resultEmpty.hidden = false;
@@ -910,6 +938,22 @@
     );
   }
 
+  function applyPhotoRead(read) {
+    photo = read;
+    photoWrap.hidden = false;
+    readout.innerHTML = readoutMarkup(read);
+    uploadLabel.textContent = "Choose another photo";
+    photoHint.textContent = answeredCount() < 3
+      ? "Photo read applied — your colour result is ready below. Add the three quick questions for a sharper read."
+      : "Photo read added to your result. You can swap it for a daylight shot any time.";
+    render();
+    if (!resultBody.hidden && resultWrap.scrollIntoView) {
+      window.setTimeout(function () {
+        resultWrap.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 80);
+    }
+  }
+
   fileInput.addEventListener("change", function () {
     var file = fileInput.files && fileInput.files[0];
     if (!file) return;
@@ -926,12 +970,7 @@
         photoHint.textContent = "Could not find a skin area in that photo — try a closer, well-lit selfie.";
         return;
       }
-      photo = read;
-      photoWrap.hidden = false;
-      readout.innerHTML = readoutMarkup(read);
-      uploadLabel.textContent = "Choose another photo";
-      photoHint.textContent = "Photo read added to your result. You can swap it for a daylight shot any time.";
-      render();
+      applyPhotoRead(read);
     };
     img.onerror = function () {
       URL.revokeObjectURL(url);
@@ -945,10 +984,187 @@
     fileInput.value = "";
     photoWrap.hidden = true;
     readout.innerHTML = "";
-    uploadLabel.textContent = "Upload a selfie";
+    uploadLabel.textContent = "Upload a photo";
     photoHint.textContent = "Photo removed. No photo handy? Skip it — the three questions below work on their own.";
     render();
   });
+
+  /* ------------------------------------------------- in-page selfie camera */
+
+  var camModal = document.getElementById("cq-cam-modal");
+  var camVideo = document.getElementById("cq-cam-video");
+  var camStatus = document.getElementById("cq-cam-status");
+  var camCapture = document.getElementById("cq-cam-capture");
+  var camFlip = document.getElementById("cq-cam-flip");
+  var camCloseBtn = document.getElementById("cq-cam-close");
+  var camOpenBtn = document.getElementById("cq-camera-open");
+
+  var cam = { open: false, stream: null, facing: "user", lastFocus: null };
+
+  function camSay(text) {
+    if (camStatus) camStatus.textContent = text;
+  }
+
+  function stopCamStream() {
+    if (cam.stream) {
+      cam.stream.getTracks().forEach(function (t) { try { t.stop(); } catch (e) {} });
+      cam.stream = null;
+    }
+    if (camVideo) {
+      try { camVideo.pause(); } catch (e) {}
+      camVideo.srcObject = null;
+    }
+  }
+
+  function requestCamStream(facing) {
+    return navigator.mediaDevices.getUserMedia({
+      video: { facingMode: facing, width: { ideal: 1280 }, height: { ideal: 1280 } },
+      audio: false
+    }).then(function (stream) {
+      if (!cam.open) {
+        stream.getTracks().forEach(function (t) { try { t.stop(); } catch (e) {} });
+        return null;
+      }
+      var old = cam.stream;
+      cam.stream = stream;
+      cam.facing = facing;
+      if (old) old.getTracks().forEach(function (t) { try { t.stop(); } catch (e) {} });
+      camVideo.srcObject = stream;
+      camVideo.classList.toggle("is-mirrored", facing === "user");
+      var playing = camVideo.play();
+      if (playing && playing.catch) playing.catch(function () {});
+      camSay(
+        facing === "user"
+          ? "Line your face up in the oval, then tap Capture. Daylight by a window gives the fairest read."
+          : "Line your face up in the oval, then tap Capture."
+      );
+      return stream;
+    });
+  }
+
+  function closeCamera(fromUI) {
+    if (!cam.open && !cam.stream) return;
+    stopCamStream();
+    camModal.hidden = true;
+    document.body.classList.remove("cq-cam-open");
+    cam.open = false;
+    /* the fake #camera history entry only exists while the modal is open */
+    if (fromUI && ((history.state && history.state.cqCameraModal) || location.hash === "#camera")) {
+      window.history.back();
+    }
+    if (cam.lastFocus && cam.lastFocus.focus) {
+      try { cam.lastFocus.focus(); } catch (e) {}
+    }
+    cam.lastFocus = null;
+  }
+
+  function openCamera() {
+    var md = navigator.mediaDevices;
+    if (!md || !md.getUserMedia) {
+      photoHint.textContent = "This browser cannot open the camera inside the page — use Upload a photo to pick a selfie from your library instead.";
+      try { fileInput.click(); } catch (e) {}
+      return;
+    }
+    cam.lastFocus = document.activeElement;
+    cam.open = true;
+    cam.facing = "user";
+    camFlip.hidden = true;
+    camFlip.disabled = false;
+    camModal.hidden = false;
+    document.body.classList.add("cq-cam-open");
+    camVideo.classList.add("is-mirrored");
+    camSay("Starting camera…");
+    if (!(history.state && history.state.cqCameraModal)) {
+      window.history.pushState({ cqCameraModal: true }, "", "#camera");
+    }
+    requestCamStream("user").then(function (stream) {
+      if (!stream) return;
+      if (md.enumerateDevices) {
+        md.enumerateDevices().then(function (devices) {
+          var videoInputs = devices.filter(function (d) { return d.kind === "videoinput"; });
+          camFlip.hidden = videoInputs.length < 2;
+        }).catch(function () { camFlip.hidden = true; });
+      }
+      camCapture.focus();
+    }).catch(function (err) {
+      var name = err && err.name;
+      camModal.hidden = true;
+      document.body.classList.remove("cq-cam-open");
+      cam.open = false;
+      if (history.state && history.state.cqCameraModal) window.history.back();
+      photoHint.textContent = name === "NotAllowedError" || name === "SecurityError"
+        ? "Camera permission was blocked. Allow camera access in your browser settings, or use Upload a photo instead."
+        : name === "NotFoundError" || name === "OverconstrainedError" || name === "NotReadableError"
+          ? "No camera could be opened on this device — use Upload a photo instead."
+          : "The camera could not be started — use Upload a photo instead.";
+    });
+  }
+
+  function captureCameraPhoto() {
+    if (!cam.stream || !camVideo.videoWidth || !camVideo.videoHeight) {
+      camSay("The camera is still starting — give it a second and tap Capture again.");
+      return;
+    }
+    var vw = camVideo.videoWidth, vh = camVideo.videoHeight;
+    var side = Math.min(vw, vh);
+    var shot = document.createElement("canvas");
+    shot.width = side;
+    shot.height = side;
+    /* the preview is mirrored with CSS only, so the frame is drawn in its true orientation */
+    shot.getContext("2d").drawImage(camVideo, (vw - side) / 2, (vh - side) / 2, side, side, 0, 0, side, side);
+    var read = analyzeImage(shot);
+    if (!read) {
+      camSay("No skin area found — centre your face inside the oval, face a light, and tap Capture again.");
+      return;
+    }
+    closeCamera(true);
+    applyPhotoRead(read);
+  }
+
+  camOpenBtn.addEventListener("click", openCamera);
+  camCapture.addEventListener("click", captureCameraPhoto);
+  camCloseBtn.addEventListener("click", function () { closeCamera(true); });
+
+  camFlip.addEventListener("click", function () {
+    if (!cam.open || !cam.stream || camFlip.disabled) return;
+    var next = cam.facing === "user" ? "environment" : "user";
+    camFlip.disabled = true;
+    requestCamStream(next).then(function () {
+      camFlip.disabled = false;
+    }).catch(function () {
+      camFlip.disabled = false;
+      camSay("Couldn't switch camera on this device.");
+    });
+  });
+
+  /* backdrop click closes */
+  camModal.addEventListener("click", function (event) {
+    if (event.target === camModal) closeCamera(true);
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if ((event.key === "Escape" || event.key === "Esc") && cam.open) {
+      event.preventDefault();
+      closeCamera(true);
+    }
+  });
+
+  /* Back button while the camera is open: stop the stream and stay on this page */
+  window.addEventListener("popstate", function (event) {
+    if (cam.open) {
+      closeCamera(false);
+      return;
+    }
+    /* Forward button landing on a leftover #camera entry: step past it */
+    if (event.state && event.state.cqCameraModal) {
+      window.history.back();
+    }
+  });
+
+  /* Reload while the modal was open leaves #camera in the URL — drop the stale entry */
+  if (location.hash === "#camera" && history.state && history.state.cqCameraModal) {
+    window.history.replaceState(null, "", location.pathname + location.search);
+  }
 
   /* ------------------------------------------------- events & init */
 
