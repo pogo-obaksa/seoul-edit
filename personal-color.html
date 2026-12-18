@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korean Personal Color Analysis &amp; K-Beauty Shade Finder — COLOR QUIZ | SEOUL EDIT</title>
+<meta name="description" content="Free Korean personal color analysis in your browser: upload a selfie for a Lab-space skin read, answer 3 quick questions, and get your Spring Warm, Summer Cool, Autumn Warm or Winter Cool tone — palette, best shades and matched K-beauty lip and blush dupes. Your photo stays in your browser.">
+<meta name="keywords" content="Korean personal color analysis, personal color quiz, K-beauty shade finder, warm vs cool undertone, Spring Warm, Summer Cool, Autumn Warm, Winter Cool, Korean lip tint shade">
+<link rel="canonical" href="https://unsegol.com/personal-color.html">
+<meta name="theme-color" content="#ffffff">
+<meta name="p:domain_verify" content="0f27e5b6faf8b42210b2b31b94cdf989"/>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SEOUL EDIT">
+<meta property="og:title" content="Korean Personal Color Analysis &amp; K-Beauty Shade Finder — COLOR QUIZ">
+<meta property="og:description" content="Find your Korean personal colour in the browser: a selfie skin read (L*, a*, b*) plus 3 quick questions returns your season, an 8-colour palette and the K-beauty lip and blush dupes matched to it. Your photo never leaves your browser.">
+<meta property="og:url" content="https://unsegol.com/personal-color.html">
+<meta property="og:image" content="https://unsegol.com/assets/img/look-lip-gradient.jpg">
+<meta property="og:image:alt" content="Close-up of dewy gradient lips and blush from SEOUL EDIT's lip and cheek look">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Korean Personal Color Analysis &amp; K-Beauty Shade Finder — COLOR QUIZ">
+<meta name="twitter:description" content="A browser-only personal colour quiz: selfie skin read + 3 questions → Spring Warm, Summer Cool, Autumn Warm or Winter Cool, with the K-beauty dupes for each.">
+<meta name="twitter:image" content="https://unsegol.com/assets/img/look-lip-gradient.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css?v=20261218s">
+<link rel="stylesheet" href="assets/style.css?v=20261218s">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "SEOUL EDIT COLOR QUIZ — Korean Personal Color Analysis & K-Beauty Shade Finder",
+  "url": "https://unsegol.com/personal-color.html",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Any modern browser",
+  "browserRequirements": "Requires JavaScript and canvas",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Free Korean personal colour analysis that runs entirely in the browser: a selfie skin-tone read (RGB to Lab/HSV) plus a 3-question quiz returns Spring Warm, Summer Cool, Autumn Warm or Winter Cool with an 8-colour palette, best and worst shades and matched K-beauty lip and blush dupes. Photos are never uploaded or stored.",
+  "publisher": { "@type": "Organization", "name": "SEOUL EDIT", "url": "https://unsegol.com/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "SEOUL EDIT", "item": "https://unsegol.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Color quiz — Korean personal color analysis" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Korean personal color analysis?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It sorts skin undertone and contrast into four seasons — Spring Warm, Summer Cool, Autumn Warm and Winter Cool — and uses that to choose which colours look best next to the face. Korean beauty brands print shade codes such as 21W and 23C that follow the same warm / cool split." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my selfie uploaded or stored?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. The photo is read with canvas inside your own browser, converted from RGB to Lab colour values on your device, and never uploaded, saved or sent to a server. Close the tab and it is gone." }
+    },
+    {
+      "@type": "Question",
+      "name": "How accurate is a selfie personal color read?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It is an estimate, not a diagnosis. The photo contributes one weighted vote on warmth (Lab hue angle, b* yellowness against a* redness), depth (L*) and chroma, and the 3-question quiz contributes the rest. Daylight by a window gives the fairest read; indoor yellow bulbs push every skin tone warm." }
+    },
+    {
+      "@type": "Question",
+      "name": "Which K-beauty shades suit each season?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Spring Warm leans 21W–23W in peach and coral; Summer Cool leans 21C–23C in rose and mauve; Autumn Warm leans 23W–25W in brick, terracotta and olive; Winter Cool leans 21C–23C in berry, true black and icy contrast." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-top">
+    <div class="header-meta">
+      <span>Seoul</span>
+      <span class="dot" aria-hidden="true"></span>
+      <span>Winter 2026</span>
+    </div>
+
+    <a class="masthead" href="./" aria-label="SEOUL EDIT home">
+      <strong>SEOUL EDIT</strong>
+      <span>K-Beauty &amp; Fashion Archive</span>
+    </a>
+
+    <div class="header-right">
+      <a class="header-link" href="./#compare">Dupe table</a>
+      <a class="header-link" href="guides/">Guides</a>
+      <a class="header-link" href="./#how">How we price it</a>
+      <a class="header-link" href="contact.html">Contact</a>
+      <a class="header-link" href="personal-color.html" aria-current="page">Color quiz</a>
+    </div>
+  </div>
+
+  <div class="tab-bar">
+    <div class="wrap">
+      <nav class="tabs" aria-label="K-Beauty, K-Fashion and Color Quiz">
+        <a class="tab" href="./?vertical=all#looks">All</a>
+        <a class="tab" href="./?vertical=beauty#looks">K-Beauty</a>
+        <a class="tab" href="./?vertical=fashion#looks">K-Fashion</a>
+        <a class="tab" href="personal-color.html" aria-current="page" aria-selected="true">Color Quiz</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main class="page-main cq-main" id="main">
+  <div class="wrap">
+    <p class="crumbs"><a href="./">SEOUL EDIT</a><span>/</span>Color quiz</p>
+    <p class="eyebrow">Color quiz · Korean personal color analysis</p>
+    <h1>Find your Korean personal colour — and the K-beauty shades that suit it.</h1>
+    <p class="guide-lede">
+      A selfie read and three quick questions sort you into one of the four Korean personal colour
+      seasons — <strong>Spring Warm</strong>, <strong>Summer Cool</strong>, <strong>Autumn Warm</strong> or
+      <strong>Winter Cool</strong> — then match the palette to the lip and blush dupes in the edit.
+      Everything runs in this browser tab: no account, no upload, no server.
+    </p>
+
+    <div class="cq-grid">
+      <!-- ------------------------------------------------ 01 selfie read -->
+      <section class="cq-panel" aria-labelledby="cq-photo-title">
+        <p class="cq-step-label">01 · Selfie read <span>optional · recommended</span></p>
+        <h2 id="cq-photo-title">Read your skin tone from a photo</h2>
+        <p class="cq-panel-intro">
+          Upload a selfie taken in daylight. The middle of the frame is sampled for skin pixels, converted
+          from RGB into CIE Lab and HSV, and turned into three clues: warmth (hue angle), depth (L*) and
+          clarity (chroma).
+        </p>
+
+        <div class="cq-upload">
+          <input id="cq-file" class="sr-only" type="file" accept="image/*" aria-describedby="cq-privacy">
+          <label class="btn btn-primary cq-upload-btn" for="cq-file" id="cq-upload-label">Upload a selfie</label>
+          <p class="cq-privacy" id="cq-privacy">Your photo stays in your browser — never uploaded or stored.</p>
+        </div>
+
+        <div class="cq-photo" id="cq-photo" hidden>
+          <div class="cq-canvas-wrap">
+            <canvas id="cq-canvas" width="480" height="480" aria-label="Selfie preview with the sampled skin area marked"></canvas>
+          </div>
+          <div class="cq-readout" id="cq-readout" aria-live="polite"></div>
+          <button class="cq-link-btn" type="button" id="cq-photo-remove">Remove photo</button>
+        </div>
+        <p class="cq-hint" id="cq-photo-hint">No photo handy? Skip it — the three questions below work on their own.</p>
+      </section>
+
+      <!-- ------------------------------------------------ 02 quick quiz -->
+      <section class="cq-panel" aria-labelledby="cq-quiz-title">
+        <p class="cq-step-label">02 · Quick quiz <span>3 questions</span></p>
+        <h2 id="cq-quiz-title">Three questions</h2>
+        <div class="cq-questions" id="cq-questions"></div>
+        <div class="cq-quiz-foot">
+          <button class="btn btn-primary" type="button" id="cq-see-result" disabled>See my result <span aria-hidden="true">↓</span></button>
+          <p class="cq-progress" id="cq-progress">0 of 3 answered</p>
+        </div>
+      </section>
+    </div>
+
+    <!-- ------------------------------------------------ result -->
+    <section class="cq-result" id="result" aria-live="polite" aria-labelledby="cq-season-name">
+      <div class="cq-result-empty" id="cq-result-empty">
+        <p class="cq-step-label">03 · Your result</p>
+        <p class="cq-empty-copy">Answer the three questions above to see your season, palette and matched K-beauty dupes. Add a selfie to give the result a second reading.</p>
+      </div>
+      <div class="cq-result-body" id="cq-result-body" hidden></div>
+    </section>
+
+    <section class="cq-notes">
+      <h2>How the quiz reads you</h2>
+      <div class="cq-notes-grid">
+        <div>
+          <h3>Warmth — the b* / a* split</h3>
+          <p>
+            In CIE Lab, <b>a*</b> runs red–green and <b>b*</b> runs yellow–blue. A skin sample whose Lab hue angle
+            sits high (more b* than a*) leans <b>warm</b>; a lower, redder angle leans <b>cool</b>. The vein and
+            jewellery questions vote on the same axis.
+          </p>
+        </div>
+        <div>
+          <h3>Depth &amp; clarity — L* and chroma</h3>
+          <p>
+            <b>L*</b> is lightness: a high value with bright contrast reads light (Spring, Summer), a lower value
+            or deep lip and hair contrast reads deep (Autumn, Winter). <b>Chroma</b> — the strength of the colour —
+            splits clear from muted.
+          </p>
+        </div>
+        <div>
+          <h3>What the photo cannot do</h3>
+          <p>
+            A phone camera white-balances for the room. Yellow bulbs push everyone warm and window shade pushes
+            everyone cool, so the photo counts as one vote, not the verdict. Compare against a white sheet of paper
+            in the same shot for a fairer read.
+          </p>
+        </div>
+      </div>
+      <p class="cq-fine">
+        This is a colour guide, not a diagnosis, and screens differ. Prices are comparison estimates in USD, checked
+        against retailer pages on 18 December 2026, and move with sales. Some links on this site are affiliate links —
+        <a href="affiliate-disclosure.html">read the disclosure</a>.
+      </p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <strong>SEOUL EDIT</strong>
+        <p>K-beauty and K-fashion looks, decoded into the original pieces and the dupes that look the same.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Explore</h5>
+        <a href="./?vertical=all#looks">All Looks</a>
+        <a href="./?vertical=beauty#looks">K-Beauty</a>
+        <a href="./?vertical=fashion#looks">K-Fashion</a>
+        <a href="personal-color.html">Personal Color Quiz</a>
+        <a href="./#compare">High-end vs. dupe table</a>
+        <a href="guides/most-worn-k-drama-beauty-brands.html">2026 brand report</a>
+      </div>
+      <div class="footer-col">
+        <h5>Information</h5>
+        <a href="guides/">Editorial Guides</a>
+        <a href="guides/warm-vs-cool-undertone-korean-lip-tints.html">Warm vs. cool undertone guide</a>
+        <a href="guides/korean-glass-skin-routine-under-50.html">Glass skin under $50</a>
+        <a href="affiliate-disclosure.html">Affiliate Disclosure</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="/copyright.html">Image Rights</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+
+    <p class="amazon-note">
+      <strong>As an Amazon Associate, we earn from qualifying purchases.</strong>
+      SEOUL EDIT also participates in the YesStyle affiliate programme. Prices are approximate comparison estimates,
+      not live quotes, and change with sales, currencies and shipping — confirm the current price on the retailer’s
+      page. Photographs are credited stills from the brands’ own campaign films, cropped for this edit.
+    </p>
+
+    <div class="footer-bottom">
+      <span>© 2026 SEOUL EDIT · unsegol.com</span>
+      <span>Seoul, Korea · English edition</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var AMAZON_TAG = "kim09f4-20";
+  var PRICE_CHECKED = "18 December 2026";
+  var ASSET_V = "20261218s";
+
+  function amazon(query) {
+    return "https://www.amazon.com/s?k=" + encodeURIComponent(query) + "&tag=" + AMAZON_TAG;
+  }
+  function fmtUSD(v) {
+    var dec = Math.round(v) === v ? 0 : 2;
+    return "$" + v.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function esc(s) {
+    return String(s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+  function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+
+  /* ---------------------------------------------------------- seasons */
+
+  var SEASONS = {
+    spring: {
+      name: "Spring Warm",
+      desc: "Warm undertone with light, clear contrast. Your colours are fresh and bright — peach, coral and sunlit gold — and they should sit close to the face: blush, lip tint and highlighter first.",
+      shade: "Korean shade codes to look for: 21W · 23W — warm, yellow-based cushions and coral or peach lip tints.",
+      best: "Warm coral, peach, apricot and golden honey near the face.",
+      worst: "Icy grey, pure black and cool fuchsia right under the chin.",
+      palette: [
+        { name: "Cream Peach", hex: "#FFE0CC" },
+        { name: "Coral", hex: "#FF7F6B" },
+        { name: "Apricot", hex: "#FFB37B" },
+        { name: "Golden Honey", hex: "#E8A94E" },
+        { name: "Fresh Ivory", hex: "#FFF6E8" },
+        { name: "Tomato Red", hex: "#E8503A" },
+        { name: "Warm Turquoise", hex: "#4EC3B6" },
+        { name: "Caramel", hex: "#B96C3C" }
+      ],
+      picks: [
+        {
+          slug: "pony-natural-goddess",
+          who: "PONY Syndrome",
+          title: "PONY’s Natural Goddess Everyday Makeup",
+          tone: "Warm · Neutral undertone",
+          product: "Soft baby-pink blush",
+          dupeName: "e.l.f. Primer-Infused Matte Blush",
+          dupePrice: 13.5,
+          origName: "Benefit Dandelion Blush",
+          query: "elf powder blush",
+          image: "assets/img/look-creator-pony.jpg",
+          alt: "Close-up still of PONY from her Natural Goddess makeup video, glossy rose lip and soft dewy skin, one hand in her hair"
+        },
+        {
+          slug: "minsco-amuse-winter-grwm",
+          who: "Minsco",
+          title: "Minsco’s Winter Dewy GRWM with Amuse",
+          tone: "Warm · Neutral undertone",
+          product: "Jelly lip gloss",
+          dupeName: "Jelly Lip Gloss",
+          dupePrice: 8,
+          origName: "Laka Jelling Nude Gloss",
+          query: "jelly lip gloss",
+          image: "assets/img/look-minsco-amuse.jpg",
+          alt: "Close-up of Minsco smiling with dewy pink blush and a glossy rose lip, from her winter GRWM video"
+        },
+        {
+          slug: "clean-girl-makeup",
+          who: "Choi So-ra",
+          title: "Clean Girl Everyday Makeup Set",
+          tone: "Neutral · Warm undertone",
+          product: "Lip tint",
+          dupeName: "e.l.f. Glossy Lip Stain",
+          dupePrice: 6,
+          origName: "Peripera Ink Mood Glowy Tint",
+          query: "elf glossy lip stain",
+          image: "assets/img/look-clean-girl.jpg",
+          alt: "Close-up still of a model's cheek and lips with the CLIO Kill Cover cushion held beside her face"
+        }
+      ]
+    },
+    summer: {
+      name: "Summer Cool",
+      desc: "Cool undertone with light, soft contrast. Your colours are powder-soft and slightly muted — rose, lavender and dusty blue — with cool pink or mauve bases instead of yellow ones.",
+      shade: "Korean shade codes to look for: 21C · 23C — pink-based (cool) cushions, rose and mauve lip tints.",
+      best: "Powder rose, lavender, dusty mauve and soft blue near the face.",
+      worst: "Mustard yellow, orange and heavy black.",
+      palette: [
+        { name: "Powder Rose", hex: "#F4C2C8" },
+        { name: "Lavender Mist", hex: "#C9B8E8" },
+        { name: "Dusty Mauve", hex: "#B784A7" },
+        { name: "Soft Blue", hex: "#A9C4E4" },
+        { name: "Cool Ivory", hex: "#F7F4F6" },
+        { name: "Berry Pink", hex: "#C9577E" },
+        { name: "Cool Taupe", hex: "#A7948F" },
+        { name: "Soft Mint", hex: "#BFE3D6" }
+      ],
+      picks: [
+        {
+          slug: "illit-its-me-doll-glow",
+          who: "ILLIT",
+          title: "ILLIT’s ‘It’s Me’ Lace-Headdress Makeup",
+          tone: "Cool undertone",
+          product: "Glossy lip serum",
+          dupeName: "e.l.f. Glow Reviver Lip Oil",
+          dupePrice: 9,
+          origName: "Laneige Glaze Craze Tinted Lip Serum",
+          query: "elf glow reviver lip oil",
+          image: "assets/img/look-illit-its-me.jpg",
+          alt: "Close-up still of an ILLIT member in a white lace headdress with glossy lips and pale blush, from the 'It's Me' Campaign Film"
+        },
+        {
+          slug: "karina-chanel-beauty-glow",
+          who: "Karina (aespa)",
+          title: "Karina’s Chanel Beauty Glow",
+          tone: "Cool · Neutral undertone",
+          product: "Glossy lip",
+          dupeName: "Rom&nd Glasting Melting Balm 3.5 g",
+          dupePrice: 14,
+          origName: "CHANEL Rouge Coco Flash",
+          query: "romand glasting melting balm",
+          image: "assets/img/look-karina-chanel.jpg",
+          alt: "Beauty still of Karina of aespa in a red openwork top with a bob haircut, applying a pink lip tint, from her CHANEL Beauty behind-the-scenes film"
+        },
+        {
+          slug: "winter-espoir-velvet",
+          who: "Winter (aespa)",
+          title: "Winter’s Espoir Velvet Cushion Edit",
+          tone: "Cool · Neutral undertone",
+          product: "Glaze lip tint",
+          dupeName: "Peripera Ink Mood Glowy Tint 4 g",
+          dupePrice: 9.7,
+          origName: "espoir Couture Lip Tint Glaze",
+          query: "peripera ink mood glowy tint",
+          image: "assets/img/look-winter-espoir.jpg",
+          alt: "Still of Winter of aespa holding the red espoir Be Velvet cushion beside her face against a soft beige backdrop"
+        }
+      ]
+    },
+    autumn: {
+      name: "Autumn Warm",
+      desc: "Warm undertone with deep, muted contrast. Your colours look expensive in a matte, earthy way — terracotta, brick, olive and camel — and a velvet lip carries the whole face.",
+      shade: "Korean shade codes to look for: 23W · 25W — beige and golden bases, brick, rose-brown and terracotta lip tints.",
+      best: "Terracotta, brick red, olive, mustard and camel near the face.",
+      worst: "Icy pastels, pure white and neon brights.",
+      palette: [
+        { name: "Terracotta", hex: "#C4603F" },
+        { name: "Brick Red", hex: "#9E3B2E" },
+        { name: "Olive", hex: "#6E7B3F" },
+        { name: "Mustard", hex: "#C9A227" },
+        { name: "Warm Brown", hex: "#7A4B2A" },
+        { name: "Deep Teal", hex: "#2F5D5A" },
+        { name: "Camel", hex: "#C19A6B" },
+        { name: "Cream", hex: "#F3E6CF" }
+      ],
+      picks: [
+        {
+          slug: "100-days-deception-kimyoojung",
+          who: "Kim Yoo-jung",
+          title: "Kim Yoo-jung’s 100 Days of Deception Beauty",
+          tone: "Warm · Neutral undertone",
+          product: "Rose blush",
+          dupeName: "Milani Baked Blush",
+          dupePrice: 9.09,
+          origName: "Dior Rouge Blush — 353 Rose Frisson",
+          query: "milani baked blush",
+          image: "assets/img/look-100-days-kimyoojung.jpg",
+          alt: "Still of Kim Yoo-jung in a cream headband and white collar, smiling, from the 100 Days of Deception trailer"
+        },
+        {
+          slug: "hyojin-cho-song-hye-kyo-glow",
+          who: "Hyojin Cho",
+          title: "Hyojin Cho’s Song Hye-kyo Glow Makeup",
+          tone: "Neutral · Warm undertone",
+          product: "Violet-nude blush",
+          dupeName: "e.l.f. Putty Blush",
+          dupePrice: 8,
+          origName: "dasique Blending Mood Cheek — 05 Violet Knit",
+          query: "elf putty blush",
+          image: "assets/img/look-creator-hyojin.jpg",
+          alt: "Still from Hyojin Cho’s Song Hye-kyo makeup video, a model with rosy cheeks and peach lips above a Korean title strip"
+        },
+        {
+          slug: "beauty-of-joseon-tiffany-hanbang",
+          who: "Tiffany Young",
+          title: "Tiffany Young’s Beauty of Joseon Hanbang Glow",
+          tone: "Warm · Neutral undertone",
+          product: "Glow Deep Serum",
+          dupeName: "Rice Serum",
+          dupePrice: 12,
+          origName: "Beauty of Joseon Glow Deep Serum",
+          query: "rice serum",
+          image: "assets/img/look-beauty-of-joseon-tiffany.jpg",
+          alt: "Still of Tiffany Young in a pale pink hanbok with a deep red lip in an autumn courtyard, from Beauty of Joseon's Hanbang film"
+        }
+      ]
+    },
+    winter: {
+      name: "Winter Cool",
+      desc: "Cool undertone with deep, clear contrast. Your colours are sharp and saturated — berry, true black, pure white and royal blue — and a clean, high-contrast lip and hairline suit you best.",
+      shade: "Korean shade codes to look for: 21C · 23C — neutral-cool bases, berry, cherry and mauve-plum lip tints.",
+      best: "True black, pure white, berry, royal blue and icy pink.",
+      worst: "Beige, mustard and earthy brown near the face.",
+      palette: [
+        { name: "True Black", hex: "#111111" },
+        { name: "Pure White", hex: "#FFFFFF" },
+        { name: "Berry", hex: "#8E1F4B" },
+        { name: "Royal Blue", hex: "#1F3F9E" },
+        { name: "Icy Pink", hex: "#F2C8DC" },
+        { name: "Emerald", hex: "#0F6B4F" },
+        { name: "Silver", hex: "#C9CED6" },
+        { name: "Fuchsia", hex: "#D6247E" }
+      ],
+      picks: [
+        {
+          slug: "risabae-year-end-glow",
+          who: "RISABAE",
+          title: "RISABAE’s Year-End Spotlight Makeup",
+          tone: "Cool · Neutral undertone",
+          product: "Spotlight matte lip",
+          dupeName: "Maybelline Super Stay Matte Ink Liquid Lipstick",
+          dupePrice: 9.82,
+          origName: "rom&nd Zero Matte Lipstick — 22 Mauve Beans",
+          query: "maybelline super stay matte ink",
+          image: "assets/img/look-creator-risabae.jpg",
+          alt: "Close-up still of RISABAE’s year-end makeup from her YouTube video, glossy rose lip and a shimmering inner corner, hands framing her chin"
+        },
+        {
+          slug: "meovv-go-hard-cat-eye",
+          who: "MEOVV",
+          title: "MEOVV’s ‘GO HARD’ Cat-Eye & Glass Lip",
+          tone: "Cool · Neutral undertone",
+          product: "Glass lip gloss",
+          dupeName: "NYX Butter Gloss",
+          dupePrice: 5.99,
+          origName: "MAC Lipglass",
+          query: "nyx butter gloss",
+          image: "assets/img/look-meovv-go-hard.jpg",
+          alt: "Close-up still of a MEOVV member with winged cat-eye liner and a glossy red lip, from the 'GO HARD' music video"
+        },
+        {
+          slug: "amuse-wonyoung-ring-balm",
+          who: "Wonyoung (IVE)",
+          title: "Wonyoung’s Amuse Ring Lip Balm Pink Look",
+          tone: "Cool · Neutral undertone",
+          product: "Powder Velvet Tint",
+          dupeName: "Velvet Lip Tint",
+          dupePrice: 9,
+          origName: "Amuse Powder Velvet Tint",
+          query: "velvet lip tint",
+          image: "assets/img/look-amuse-wonyoung.jpg",
+          alt: "Still of Wonyoung in a red strapless top with silver hair clips, holding an Amuse ring lip balm, against a pale grey backdrop"
+        }
+      ]
+    }
+  };
+
+  /* ---------------------------------------------------------- quiz */
+
+  var QUESTIONS = [
+    {
+      id: "q1",
+      title: "Look at the veins on the inside of your wrist.",
+      hint: "Daylight, palm up — a phone torch works too.",
+      options: [
+        { label: "Green or olive veins", temp: 2 },
+        { label: "Blue or purple veins", temp: -2 },
+        { label: "Honestly both — hard to tell", temp: 0 }
+      ]
+    },
+    {
+      id: "q2",
+      title: "Which jewellery makes your skin look brighter?",
+      hint: "Think about the metal that earns the most compliments.",
+      options: [
+        { label: "Gold", temp: 2 },
+        { label: "Silver", temp: -2 },
+        { label: "Both look fine", temp: 0 }
+      ]
+    },
+    {
+      id: "q3",
+      title: "How does your skin take the sun — and which lip and hair contrast do you reach for?",
+      hint: "Sun reaction plus the lip and hair you feel best in.",
+      options: [
+        { label: "Burns easily · I like soft rose lips with ash-brown or black hair", temp: -2, depth: 2, clarity: -1.5 },
+        { label: "Tans golden · I like warm peach lips with caramel-brown hair", temp: 2, depth: 2, clarity: 1.5 },
+        { label: "Tans easily · I like brick or terracotta lips with dark-brown hair", temp: 2, depth: -2, clarity: -1.5 },
+        { label: "Burns, then tans · I like deep berry lips with jet-black hair", temp: -2, depth: -2, clarity: 1.5 }
+      ]
+    }
+  ];
+
+  var answers = { q1: null, q2: null, q3: null };
+  var photo = null;        /* { warm, light, clear, rgb, lab, hue, chroma } */
+  var currentSeason = null;
+  var lastResultText = "";
+
+  var questionsEl = document.getElementById("cq-questions");
+  var progressEl = document.getElementById("cq-progress");
+  var seeBtn = document.getElementById("cq-see-result");
+  var resultEmpty = document.getElementById("cq-result-empty");
+  var resultBody = document.getElementById("cq-result-body");
+  var resultWrap = document.getElementById("result");
+
+  function questionsMarkup() {
+    return QUESTIONS.map(function (q, qi) {
+      var opts = q.options
+        .map(function (o, oi) {
+          return (
+            '<button class="cq-opt" type="button" data-q="' + q.id + '" data-o="' + oi +
+            '" aria-pressed="false">' + esc(o.label) + "</button>"
+          );
+        })
+        .join("");
+      return (
+        '<fieldset class="cq-question">' +
+          '<legend class="cq-q-title"><span class="cq-q-num">Q' + (qi + 1) + "</span> " + esc(q.title) + "</legend>" +
+          '<p class="cq-q-hint">' + esc(q.hint) + "</p>" +
+          '<div class="cq-opts">' + opts + "</div>" +
+        "</fieldset>"
+      );
+    }).join("");
+  }
+
+  function answeredCount() {
+    return ["q1", "q2", "q3"].filter(function (k) { return answers[k] !== null; }).length;
+  }
+
+  function computeScores() {
+    var temp = 0, depth = 0, clarity = 0;
+    QUESTIONS.forEach(function (q) {
+      var a = answers[q.id];
+      if (a === null) return;
+      var o = q.options[a];
+      temp += o.temp || 0;
+      depth += o.depth || 0;
+      clarity += o.clarity || 0;
+    });
+    if (photo) {
+      temp += photo.warm * 2.5;
+      depth += photo.light * 2.5;
+      clarity += photo.clear * 1.5;
+    }
+    return { temp: temp, depth: depth, clarity: clarity };
+  }
+
+  function resolveSeason(s) {
+    var warm = s.temp >= 0;
+    var light = s.depth >= 0;
+    if (warm && light) return "spring";
+    if (!warm && light) return "summer";
+    if (warm && !light) return "autumn";
+    return "winter";
+  }
+
+  function axisWords(s) {
+    var t = s.temp > 0.5 ? "Warm" : s.temp < -0.5 ? "Cool" : "Warm-neutral";
+    var d = s.depth > 0.5 ? "Light" : s.depth < -0.5 ? "Deep" : "Medium";
+    var c = s.clarity > 0.5 ? "Clear" : s.clarity < -0.5 ? "Muted" : "Soft";
+    return t + " undertone · " + d + " · " + c;
+  }
+
+  function pickMarkup(p, seasonKey) {
+    var href = amazon(p.query);
+    return (
+      '<article class="cq-pick">' +
+        '<a class="cq-pick-media" href="looks/' + p.slug + '.html" aria-label="View the look: ' + esc(p.title) + '">' +
+          '<img src="' + p.image + "?v=" + ASSET_V + '" alt="' + esc(p.alt) + '" width="895" height="1120" loading="lazy" decoding="async">' +
+        "</a>" +
+        '<div class="cq-pick-body">' +
+          '<p class="cq-pick-tone">' + esc(p.tone) + " · " + esc(seasonKey) + " match</p>" +
+          "<h3>" + esc(p.title) + "</h3>" +
+          '<p class="cq-pick-product"><span>' + esc(p.product) + "</span> " + esc(p.dupeName) + " · " + fmtUSD(p.dupePrice) + "</p>" +
+          '<div class="cq-pick-actions">' +
+            '<a class="btn btn-primary" href="' + href + '" target="_blank" rel="noopener noreferrer sponsored" data-affiliate="amazon" data-cq-shop="' + p.slug + '">Shop dupe <span aria-hidden="true">→</span></a>' +
+            '<a class="btn btn-ghost" href="looks/' + p.slug + '.html">View look</a>' +
+          "</div>" +
+        "</div>" +
+      "</article>"
+    );
+  }
+
+  function resultMarkup(seasonKey, scores) {
+    var s = SEASONS[seasonKey];
+    var usedPhoto = !!photo;
+    var sourceBits = [answeredCount() + " quiz answers"];
+    if (usedPhoto) sourceBits.push("selfie read");
+    var swatches = s.palette
+      .map(function (c) {
+        return (
+          '<div class="cq-swatch">' +
+            '<i style="background:' + c.hex + '" aria-hidden="true"></i>' +
+            '<span>' + esc(c.name) + "</span>" +
+            "<small>" + c.hex.toUpperCase() + "</small>" +
+          "</div>"
+        );
+      })
+      .join("");
+    var picks = s.picks.map(function (p) { return pickMarkup(p, s.name); }).join("");
+    return (
+      '<div class="cq-result-card">' +
+        '<p class="cq-step-label">03 · Your result <span>' + esc(sourceBits.join(" + ")) + "</span></p>" +
+        '<p class="cq-season-kicker">' + esc(axisWords(scores)) + "</p>" +
+        '<h2 class="cq-season-name" id="cq-season-name">' + esc(s.name) + "</h2>" +
+        '<p class="cq-season-desc">' + esc(s.desc) + "</p>" +
+        '<p class="cq-shade">' + esc(s.shade) + "</p>" +
+        '<div class="cq-palette" role="list" aria-label="' + esc(s.name) + ' palette">' + swatches + "</div>" +
+        '<div class="cq-guides">' +
+          '<p><span>Best near your face</span>' + esc(s.best) + "</p>" +
+          '<p><span>Skip near your face</span>' + esc(s.worst) + "</p>" +
+        "</div>" +
+        '<div class="cq-result-actions">' +
+          '<button class="btn btn-primary" type="button" id="cq-copy">Copy result</button>' +
+          '<span class="cq-copy-status" id="cq-copy-status" role="status" aria-live="polite"></span>' +
+        "</div>" +
+      "</div>" +
+      '<div class="cq-picks-head">' +
+        "<h3>Shop this tone from the edit</h3>" +
+        "<p>" + esc(s.name) + "-matched looks by undertone tag · price-checked " + PRICE_CHECKED + "</p>" +
+      "</div>" +
+      '<div class="cq-picks">' + picks + "</div>" +
+      '<p class="cq-result-fine">Prices are comparison estimates in USD; as an Amazon Associate we earn from qualifying purchases. ' +
+        'Photos are credited stills from the brands’ own campaign films. <a href="affiliate-disclosure.html">Affiliate disclosure</a>.</p>'
+    );
+  }
+
+  function resultText(seasonKey, scores) {
+    var s = SEASONS[seasonKey];
+    var lines = [
+      "SEOUL EDIT · COLOR QUIZ",
+      "My Korean personal colour: " + s.name + " (" + axisWords(scores) + ")",
+      "Best near my face: " + s.best,
+      "Skip near my face: " + s.worst,
+      s.shade,
+      "Palette: " + s.palette.map(function (c) { return c.name + " " + c.hex; }).join(", "),
+      "Matched looks:",
+      s.picks.map(function (p) {
+        return "· " + p.title + " — " + p.dupeName + " " + fmtUSD(p.dupePrice) + " → https://unsegol.com/looks/" + p.slug + ".html";
+      }).join("\n"),
+      "Take the quiz: https://unsegol.com/personal-color.html"
+    ];
+    return lines.join("\n");
+  }
+
+  function render() {
+    var count = answeredCount();
+    progressEl.textContent = count + " of 3 answered";
+    seeBtn.disabled = count < 3;
+
+    if (count < 3) {
+      currentSeason = null;
+      lastResultText = "";
+      resultEmpty.hidden = false;
+      resultBody.hidden = true;
+      resultBody.innerHTML = "";
+      return;
+    }
+    var scores = computeScores();
+    var seasonKey = resolveSeason(scores);
+    currentSeason = seasonKey;
+    lastResultText = resultText(seasonKey, scores);
+    resultEmpty.hidden = true;
+    resultBody.hidden = false;
+    resultBody.innerHTML = resultMarkup(seasonKey, scores);
+    resultBody.dataset.season = seasonKey;
+
+    var copyBtn = document.getElementById("cq-copy");
+    if (copyBtn) copyBtn.addEventListener("click", copyResult);
+  }
+
+  function copyResult() {
+    if (!lastResultText) return;
+    var status = document.getElementById("cq-copy-status");
+    function done(ok) {
+      if (status) status.textContent = ok ? "Copied to clipboard ✓" : "Copy failed — select the text instead.";
+      var btn = document.getElementById("cq-copy");
+      if (btn && ok) {
+        var old = btn.textContent;
+        btn.textContent = "Copied ✓";
+        setTimeout(function () { btn.textContent = old; }, 1800);
+      }
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastResultText).then(function () { done(true); }, function () { fallbackCopy(done); });
+    } else {
+      fallbackCopy(done);
+    }
+  }
+
+  function fallbackCopy(done) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = lastResultText;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      done(!!ok);
+    } catch (e) {
+      done(false);
+    }
+  }
+
+  /* ------------------------------------------------- photo analysis */
+
+  function srgbToLinear(v) {
+    v = v / 255;
+    return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+  }
+
+  function rgbToLab(r, g, b) {
+    var lr = srgbToLinear(r), lg = srgbToLinear(g), lb = srgbToLinear(b);
+    var x = (0.4124564 * lr + 0.3575761 * lg + 0.1804375 * lb) / 0.95047;
+    var y = (0.2126729 * lr + 0.7151522 * lg + 0.0721750 * lb) / 1.0;
+    var z = (0.0193339 * lr + 0.1191920 * lg + 0.9503041 * lb) / 1.08883;
+    function f(t) { return t > 0.008856 ? Math.cbrt(t) : 7.787 * t + 16 / 116; }
+    var fx = f(x), fy = f(y), fz = f(z);
+    return {
+      L: 116 * fy - 16,
+      a: 500 * (fx - fy),
+      b: 200 * (fy - fz)
+    };
+  }
+
+  function rgbToHsv(r, g, b) {
+    var rn = r / 255, gn = g / 255, bn = b / 255;
+    var max = Math.max(rn, gn, bn), min = Math.min(rn, gn, bn);
+    var h = 0, d = max - min;
+    if (d !== 0) {
+      if (max === rn) h = ((gn - bn) / d) % 6;
+      else if (max === gn) h = (bn - rn) / d + 2;
+      else h = (rn - gn) / d + 4;
+      h *= 60;
+      if (h < 0) h += 360;
+    }
+    var s = max === 0 ? 0 : d / max;
+    return { h: h, s: s * 100, v: max * 100 };
+  }
+
+  function hexOf(r, g, b) {
+    function h(v) { var s = Math.round(clamp(v, 0, 255)).toString(16); return s.length < 2 ? "0" + s : s; }
+    return "#" + h(r) + h(g) + h(b);
+  }
+
+  var fileInput = document.getElementById("cq-file");
+  var photoWrap = document.getElementById("cq-photo");
+  var canvas = document.getElementById("cq-canvas");
+  var readout = document.getElementById("cq-readout");
+  var photoHint = document.getElementById("cq-photo-hint");
+  var uploadLabel = document.getElementById("cq-upload-label");
+  var removeBtn = document.getElementById("cq-photo-remove");
+
+  function analyzeImage(img) {
+    var maxSide = 520;
+    var scale = Math.min(1, maxSide / Math.max(img.naturalWidth || img.width, img.naturalHeight || img.height));
+    var w = Math.max(1, Math.round((img.naturalWidth || img.width) * scale));
+    var h = Math.max(1, Math.round((img.naturalHeight || img.height) * scale));
+    canvas.width = w;
+    canvas.height = h;
+    var ctx = canvas.getContext("2d", { willReadFrequently: true });
+    ctx.drawImage(img, 0, 0, w, h);
+
+    /* sample the central oval — where a face sits in a portrait selfie */
+    var cx = w * 0.5, cy = h * 0.46;
+    var rx = w * 0.16, ry = h * 0.2;
+    var pixels = ctx.getImageData(0, 0, w, h).data;
+    var rs = 0, gs = 0, bs = 0, n = 0;
+    var allR = 0, allG = 0, allB = 0, allN = 0;
+
+    for (var y = Math.floor(cy - ry); y <= Math.ceil(cy + ry); y++) {
+      if (y < 0 || y >= h) continue;
+      for (var x = Math.floor(cx - rx); x <= Math.ceil(cx + rx); x++) {
+        if (x < 0 || x >= w) continue;
+        var dx = (x - cx) / rx, dy = (y - cy) / ry;
+        if (dx * dx + dy * dy > 1) continue;
+        var i = (y * w + x) * 4;
+        var r = pixels[i], g = pixels[i + 1], b = pixels[i + 2];
+        allR += r; allG += g; allB += b; allN++;
+        /* keep skin-like pixels only: red > green > blue, mid brightness, some chroma */
+        var lum = 0.299 * r + 0.587 * g + 0.114 * b;
+        if (lum < 55 || lum > 242) continue;
+        if (r < g || g < b) continue;
+        if (r - b < 10) continue;
+        if (r - g > 70) continue;
+        rs += r; gs += g; bs += b; n++;
+      }
+    }
+    if (n < 60 && allN > 0) {
+      rs = allR; gs = allG; bs = allB; n = allN;
+    }
+    if (!n) return null;
+
+    var R = rs / n, G = gs / n, B = bs / n;
+    var lab = rgbToLab(R, G, B);
+    var hsv = rgbToHsv(R, G, B);
+    var chroma = Math.sqrt(lab.a * lab.a + lab.b * lab.b);
+    var hue = Math.atan2(lab.b, lab.a) * 180 / Math.PI;
+    if (hue < 0) hue += 360;
+
+    /* three axes, each clamped to -1..1 */
+    var warm = clamp((hue - 52) / 8, -1, 1);      /* hue angle: higher = more yellow (b*) = warm */
+    var light = clamp((lab.L - 62) / 12, -1, 1);  /* L*: higher = lighter */
+    var clear = clamp((chroma - 17.5) / 5.5, -1, 1); /* chroma: higher = clearer */
+
+    /* mark the sampled skin area on the preview */
+    ctx.save();
+    ctx.strokeStyle = "#ffffff";
+    ctx.lineWidth = Math.max(2, w / 200);
+    ctx.setLineDash([6, 5]);
+    ctx.beginPath();
+    ctx.ellipse(cx, cy, rx, ry, 0, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = "#111110";
+    ctx.fillRect(cx - 52, cy + ry + 8, 104, 20);
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "600 11px -apple-system, Arial, sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText("SAMPLED SKIN", cx, cy + ry + 22);
+    ctx.restore();
+
+    return { R: R, G: G, B: B, lab: lab, hsv: hsv, hue: hue, chroma: chroma, warm: warm, light: light, clear: clear, n: n };
+  }
+
+  function readoutMarkup(p) {
+    var words = [];
+    words.push(p.warm > 0.12 ? "Warm-leaning" : p.warm < -0.12 ? "Cool-leaning" : "Neutral-ish");
+    words.push(p.light > 0.12 ? "Light" : p.light < -0.12 ? "Deep" : "Medium depth");
+    words.push(p.clear > 0.12 ? "Clear-leaning" : p.clear < -0.12 ? "Muted-leaning" : "Balanced");
+    var swatch = hexOf(p.R, p.G, p.B);
+    return (
+      '<div class="cq-readout-head">' +
+        '<i class="cq-skin-swatch" style="background:' + swatch + '" aria-hidden="true"></i>' +
+        "<div><strong>Skin read</strong><span>" + esc(words.join(" · ")) + "</span></div>" +
+      "</div>" +
+      '<dl class="cq-readout-grid">' +
+        "<div><dt>L*</dt><dd>" + p.lab.L.toFixed(1) + "</dd></div>" +
+        "<div><dt>a*</dt><dd>" + p.lab.a.toFixed(1) + "</dd></div>" +
+        "<div><dt>b*</dt><dd>" + p.lab.b.toFixed(1) + "</dd></div>" +
+        "<div><dt>Hue</dt><dd>" + p.hue.toFixed(1) + "°</dd></div>" +
+        "<div><dt>Chroma</dt><dd>" + p.chroma.toFixed(1) + "</dd></div>" +
+        "<div><dt>HSV</dt><dd>" + Math.round(p.hsv.h) + "° · " + Math.round(p.hsv.s) + "% · " + Math.round(p.hsv.v) + "%</dd></div>" +
+      "</dl>" +
+      '<p class="cq-readout-note">Applied to your result as one weighted vote. ' + esc(swatch.toUpperCase()) +
+      " · " + p.n + " skin pixels sampled. Daylight by a window gives the fairest read.</p>"
+    );
+  }
+
+  fileInput.addEventListener("change", function () {
+    var file = fileInput.files && fileInput.files[0];
+    if (!file) return;
+    if (!/^image\//.test(file.type)) {
+      photoHint.textContent = "That file is not an image — choose a JPG, PNG or HEIC photo.";
+      return;
+    }
+    var url = URL.createObjectURL(file);
+    var img = new Image();
+    img.onload = function () {
+      var read = analyzeImage(img);
+      URL.revokeObjectURL(url);
+      if (!read) {
+        photoHint.textContent = "Could not find a skin area in that photo — try a closer, well-lit selfie.";
+        return;
+      }
+      photo = read;
+      photoWrap.hidden = false;
+      readout.innerHTML = readoutMarkup(read);
+      uploadLabel.textContent = "Choose another photo";
+      photoHint.textContent = "Photo read added to your result. You can swap it for a daylight shot any time.";
+      render();
+    };
+    img.onerror = function () {
+      URL.revokeObjectURL(url);
+      photoHint.textContent = "That image could not be opened — try a different photo.";
+    };
+    img.src = url;
+  });
+
+  removeBtn.addEventListener("click", function () {
+    photo = null;
+    fileInput.value = "";
+    photoWrap.hidden = true;
+    readout.innerHTML = "";
+    uploadLabel.textContent = "Upload a selfie";
+    photoHint.textContent = "Photo removed. No photo handy? Skip it — the three questions below work on their own.";
+    render();
+  });
+
+  /* ------------------------------------------------- events & init */
+
+  questionsEl.innerHTML = questionsMarkup();
+
+  questionsEl.addEventListener("click", function (event) {
+    var btn = event.target.closest(".cq-opt");
+    if (!btn) return;
+    var qid = btn.dataset.q;
+    var oi = Number(btn.dataset.o);
+    answers[qid] = oi;
+    questionsEl.querySelectorAll('[data-q="' + qid + '"]').forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b === btn));
+    });
+    render();
+  });
+
+  seeBtn.addEventListener("click", function () {
+    resultWrap.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

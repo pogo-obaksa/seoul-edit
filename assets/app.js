@@ -71,7 +71,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261218r";
+const ASSET_V = "20261218s";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -4600,6 +4600,330 @@ const EDIT_SECTIONS = [
   }
 ];
 
+
+/* ------------------------------------------- GLASS SKIN ROUTINE BUILDER
+   Four concerns × two budgets. Every routine is three steps:
+   Step 1 toner pad → Step 2 PDRN / active serum → Step 3 barrier cream or
+   mask. Products and prices are the same December 2026 comparison estimates
+   used across the edit; every shop link is an Amazon search with the
+   Associates tag (kim09f4-20). Budget Dupes always total $45 or less.
+   ------------------------------------------------------------------------- */
+
+const ROUTINE_STEPS = [
+  "Step 1 — Toner Pad",
+  "Step 2 — PDRN / Active Serum",
+  "Step 3 — Barrier Cream / Mask"
+];
+
+const ROUTINE_BUDGETS = {
+  dupe: "Budget Dupes ≤ $45",
+  auth: "Authentic K-Beauty Picks"
+};
+
+const ROUTINE_PRODUCTS = {
+  /* authentic K-beauty picks */
+  "medicube-zero-pore-pad": {
+    brand: "Medicube",
+    name: "Zero Pore Pad 2.0, 70 pads",
+    price: 31,
+    query: "medicube zero pore pad 2.0",
+    why: "AHA/BHA pads that sweep out the sebum and dead cells that make pores read larger."
+  },
+  "innisfree-retinol-pdrn": {
+    brand: "Innisfree",
+    name: "Retinol Green Tea PDRN Skinbooster Ampoule 25 ml",
+    price: 29,
+    query: "innisfree retinol green tea pdrn ampoule",
+    why: "Green-tea PDRN with retinol — the night step that firms the texture retinol is for."
+  },
+  "dr-althea-345": {
+    brand: "Dr.Althea",
+    name: "345 Relief Cream 50 ml",
+    price: 22.38,
+    query: "dr althea 345 relief cream",
+    why: "Vegan barrier cream made for blemish-prone skin; seals the actives without clogging."
+  },
+  "goodal-clear-pad": {
+    brand: "goodal",
+    name: "Houttuynia Cordata Hyaluron Soothing Clear Pad, 70 pads",
+    price: 26,
+    query: "goodal houttuynia cordata toner pad",
+    why: "Heartleaf pads that take the heat out of flushed, reactive skin."
+  },
+  "cosrx-cica-serum": {
+    brand: "COSRX",
+    name: "Pure Fit Cica Serum 30 ml",
+    price: 18,
+    query: "cosrx pure fit cica serum",
+    why: "Centella serum for the days the barrier is visibly angry."
+  },
+  "torriden-dive-in": {
+    brand: "Torriden",
+    name: "Dive-In Low Molecular Cream 80 ml",
+    price: 25,
+    query: "torriden dive in low molecular cream",
+    why: "Five-weight hyaluronic cream that disappears — the daytime texture Korean routines are built on."
+  },
+  "anua-heartleaf-pads": {
+    brand: "Anua",
+    name: "Heartleaf 77 Toner Pads, 70 pads",
+    price: 16.3,
+    query: "anua heartleaf 77 toner pads",
+    why: "PHA + centella dual-texture pads that smooth marks without a scrub."
+  },
+  "anua-txa-serum": {
+    brand: "Anua",
+    name: "Niacinamide 10 + TXA 4 Serum 30 ml",
+    price: 28,
+    query: "anua niacinamide 10 txa 4 serum",
+    why: "Niacinamide with tranexamic acid — the pair that fades post-acne marks."
+  },
+  "boj-dynasty-cream": {
+    brand: "Beauty of Joseon",
+    name: "Dynasty Cream 50 ml",
+    price: 15,
+    query: "beauty of joseon dynasty cream",
+    why: "Rice and ginseng barrier cream that brightens while it seals."
+  },
+  "mediheal-watermide-pad": {
+    brand: "Mediheal",
+    name: "Watermide Moisture Pad, 100 pads",
+    price: 22.44,
+    query: "mediheal watermide moisture pad",
+    why: "Gel pads soaked in Icelandic glacial water — a 30-second moisture mask for dry skin."
+  },
+  "anua-pdrn-serum": {
+    brand: "Anua",
+    name: "PDRN Hyaluronic Acid Capsule 100 Serum 30 ml",
+    price: 23.28,
+    query: "anua pdrn capsule 100 serum",
+    why: "PDRN plus hyaluronic acid for the plumped, wet look glass skin is named after."
+  },
+  "biodance-collagen-mask": {
+    brand: "Biodance",
+    name: "Bio-Collagen Real Deep Mask, 4 sheets",
+    price: 16,
+    query: "biodance bio collagen real deep mask",
+    why: "The hydrogel mask that turns clear overnight — the one glass-skin step people film."
+  },
+
+  /* budget dupes (whole routine stays at or under $45) */
+  "aha-bha-pad": {
+    brand: "Amazon find",
+    name: "AHA BHA Pore Toner Pad",
+    price: 14,
+    query: "aha bha toner pad",
+    why: "The same exfoliating job at half the shelf price; ease in if your skin is new to acids."
+  },
+  "ord-niacinamide": {
+    brand: "The Ordinary",
+    name: "Niacinamide 10% + Zinc 1% 30 ml",
+    price: 6,
+    query: "the ordinary niacinamide 10% zinc 1%",
+    why: "Niacinamide and zinc to dial down oil and the look of pores."
+  },
+  "cerave-cream": {
+    brand: "CeraVe",
+    name: "Moisturizing Cream 16 oz",
+    price: 17.99,
+    query: "cerave moisturizing cream",
+    why: "Ceramides and petrolatum — the barrier at the end; a pea-sized amount goes far."
+  },
+  "heartleaf-pad": {
+    brand: "Amazon find",
+    name: "Heartleaf Soothing Toner Pad, 70 pads",
+    price: 16,
+    query: "heartleaf soothing toner pad",
+    why: "Heartleaf pads that calm the flush for a fraction of the K-beauty tub."
+  },
+  "ord-ha": {
+    brand: "The Ordinary",
+    name: "Hyaluronic Acid 2% + B5 30 ml",
+    price: 8.9,
+    query: "the ordinary hyaluronic acid 2 b5",
+    why: "Hyaluronic acid plus B5 — water held against the skin for the price of a coffee."
+  },
+  "purito-oat-cream": {
+    brand: "Purito",
+    name: "Oat-In Calming Gel Cream 100 ml",
+    price: 17,
+    query: "purito oat in calming gel cream",
+    why: "Oat gel-cream for reactive skin; light enough to layer twice."
+  },
+  "niacinamide-txa": {
+    brand: "Amazon find",
+    name: "Niacinamide Tranexamic Acid Serum",
+    price: 15,
+    query: "niacinamide txa serum",
+    why: "The niacinamide + TXA pairing that fades post-acne marks."
+  },
+  "ginseng-cream": {
+    brand: "Amazon find",
+    name: "Ginseng Face Cream",
+    price: 11,
+    query: "ginseng face cream",
+    why: "A rich ginseng cream to seal the routine at drugstore cost."
+  },
+  "rice-milky-toner": {
+    brand: "Amazon find",
+    name: "Rice Milky Toner",
+    price: 14,
+    query: "rice toner korean",
+    why: "Milky rice-water toner — the first pass of glass-skin hydration."
+  },
+  "rice-serum": {
+    brand: "Amazon find",
+    name: "Rice Serum",
+    price: 12,
+    query: "rice serum",
+    why: "Rice and alpha-arbutin to brighten and even as it hydrates."
+  },
+  "overnight-collagen-mask": {
+    brand: "Amazon find",
+    name: "Overnight Collagen Mask",
+    price: 18,
+    query: "overnight collagen mask",
+    why: "Hydrogel collagen mask that plumps overnight — the glass-skin last step."
+  }
+};
+
+const ROUTINES = {
+  pores: {
+    label: "Pores & Texture",
+    sub: "Visible pores, rough texture, an oily T-zone.",
+    dupe: ["aha-bha-pad", "ord-niacinamide", "cerave-cream"],
+    auth: ["medicube-zero-pore-pad", "innisfree-retinol-pdrn", "dr-althea-345"]
+  },
+  redness: {
+    label: "Redness & Sensitive",
+    sub: "Flushing, stinging, a barrier that reacts to everything.",
+    dupe: ["heartleaf-pad", "ord-ha", "purito-oat-cream"],
+    auth: ["goodal-clear-pad", "cosrx-cica-serum", "torriden-dive-in"]
+  },
+  acne: {
+    label: "Acne Marks",
+    sub: "Post-blemish redness and dark marks left behind.",
+    dupe: ["heartleaf-pad", "niacinamide-txa", "ginseng-cream"],
+    auth: ["anua-heartleaf-pads", "anua-txa-serum", "boj-dynasty-cream"]
+  },
+  glow: {
+    label: "Glass Glow Dryness",
+    sub: "Tight, dull and dehydrated — no bounce in the light.",
+    dupe: ["rice-milky-toner", "rice-serum", "overnight-collagen-mask"],
+    auth: ["mediheal-watermide-pad", "anua-pdrn-serum", "biodance-collagen-mask"]
+  }
+};
+
+const routineState = { concern: "pores", budget: "dupe" };
+
+function routineTotal(concernKey, budgetKey) {
+  return ROUTINES[concernKey][budgetKey].reduce(
+    (sum, id) => sum + ROUTINE_PRODUCTS[id].price,
+    0
+  );
+}
+
+function routineStepMarkup(id, index) {
+  const product = ROUTINE_PRODUCTS[id];
+  const href = amazonSearchUrl(product.query);
+  return `
+    <article class="routine-step">
+      <p class="routine-step-label">${ROUTINE_STEPS[index]}</p>
+      <p class="routine-brand">${product.brand}</p>
+      <h3 class="routine-product">${product.name}</h3>
+      <p class="routine-price">${fmtUSD(product.price)}</p>
+      <p class="routine-why">${product.why}</p>
+      <a class="routine-shop" href="${href}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-routine-shop="${id}" data-query="${product.query}">SHOP ON AMAZON <span aria-hidden="true">→</span></a>
+    </article>`;
+}
+
+function routineResultMarkup() {
+  const concern = ROUTINES[routineState.concern];
+  const budget = routineState.budget;
+  const ids = concern[budget];
+  const dupeTotal = routineTotal(routineState.concern, "dupe");
+  const authTotal = routineTotal(routineState.concern, "auth");
+  const total = budget === "dupe" ? dupeTotal : authTotal;
+  const savePct = Math.round((1 - dupeTotal / authTotal) * 100);
+  const compareLine =
+    budget === "dupe"
+      ? `<div class="routine-compare-item"><span>Authentic set</span><b>${fmtUSD(authTotal)}</b></div>
+         <div class="routine-compare-item routine-save"><span>You save</span><b>${savePct}%</b></div>`
+      : `<div class="routine-compare-item"><span>Budget Dupes set</span><b>${fmtUSD(dupeTotal)}</b></div>
+         <div class="routine-compare-item routine-save"><span>Switch to dupes &amp; save</span><b>${savePct}%</b></div>`;
+  return `
+    <div class="routine-steps">
+      ${ids.map(routineStepMarkup).join("")}
+    </div>
+    <div class="routine-total">
+      <div class="routine-total-main">
+        <span class="routine-total-label">3-step total · ${ROUTINE_BUDGETS[budget]}</span>
+        <strong class="routine-total-amount">${fmtUSD(total)}</strong>
+        <span class="routine-total-sub">${concern.label} · ${concern.sub}</span>
+      </div>
+      <div class="routine-compare">${compareLine}</div>
+    </div>`;
+}
+
+function routineBuilderMarkup() {
+  const concernButtons = Object.entries(ROUTINES)
+    .map(
+      ([key, concern]) =>
+        `<button class="routine-chip" type="button" data-routine-concern="${key}" aria-pressed="${
+          routineState.concern === key ? "true" : "false"
+        }">${concern.label}</button>`
+    )
+    .join("");
+  const budgetButtons = Object.entries(ROUTINE_BUDGETS)
+    .map(
+      ([key, label]) =>
+        `<button class="routine-chip routine-chip-budget" type="button" data-routine-budget="${key}" aria-pressed="${
+          routineState.budget === key ? "true" : "false"
+        }">${label}</button>`
+    )
+    .join("");
+  return `
+    <section class="edit-section routine-builder" id="routine-builder" aria-labelledby="edit-routine">
+      <header class="edit-head routine-head">
+        <div class="edit-head-text">
+          <p class="eyebrow routine-kicker">Routine builder · 3 steps · priced both ways</p>
+          <h2 class="edit-title" id="edit-routine">GLASS SKIN ROUTINE BUILDER</h2>
+          <p class="edit-sub">Pick one skin concern and a budget — get a 3-step Korean routine, priced both ways.</p>
+        </div>
+        <a class="routine-guide-link" href="guides/korean-glass-skin-routine-under-50.html">Read the $50 guide <span aria-hidden="true">→</span></a>
+      </header>
+      <div class="routine-controls">
+        <div class="routine-group" role="group" aria-label="Skin concern">
+          <span class="filter-label">Concern</span>
+          ${concernButtons}
+        </div>
+        <div class="routine-group" role="group" aria-label="Budget mode">
+          <span class="filter-label">Budget</span>
+          ${budgetButtons}
+        </div>
+      </div>
+      <div class="routine-result" id="routine-result" aria-live="polite">${routineResultMarkup()}</div>
+    </section>`;
+}
+
+function syncRoutineBuilder() {
+  const result = document.getElementById("routine-result");
+  if (!result) return;
+  result.innerHTML = routineResultMarkup();
+  document.querySelectorAll("[data-routine-concern]").forEach((button) => {
+    button.setAttribute(
+      "aria-pressed",
+      button.dataset.routineConcern === routineState.concern ? "true" : "false"
+    );
+  });
+  document.querySelectorAll("[data-routine-budget]").forEach((button) => {
+    button.setAttribute(
+      "aria-pressed",
+      button.dataset.routineBudget === routineState.budget ? "true" : "false"
+    );
+  });
+}
+
 /* two-line card caption on every screen:
    line 1  celebrity            | from $dupe
    line 2  show / scene        | SAVE n%  (accent) */
@@ -4661,9 +4985,10 @@ function render() {
   if (unfiltered) {
     grid.classList.add("is-sectioned");
     grid.innerHTML =
-      EDIT_SECTIONS.map((section) =>
-        editSectionMarkup(section, LOOKS.filter(section.filter))
-      ).join("") + promo;
+      EDIT_SECTIONS.map((section) => {
+        const markup = editSectionMarkup(section, LOOKS.filter(section.filter));
+        return section.key === "beauty" ? markup + routineBuilderMarkup() : markup;
+      }).join("") + promo;
   } else {
     grid.classList.remove("is-sectioned");
     grid.innerHTML = shown.length
@@ -5296,6 +5621,18 @@ clearFilters.addEventListener("click", () => {
 });
 
 grid.addEventListener("click", (event) => {
+  const concernBtn = event.target.closest("[data-routine-concern]");
+  if (concernBtn) {
+    routineState.concern = concernBtn.dataset.routineConcern;
+    syncRoutineBuilder();
+    return;
+  }
+  const budgetBtn = event.target.closest("[data-routine-budget]");
+  if (budgetBtn) {
+    routineState.budget = budgetBtn.dataset.routineBudget;
+    syncRoutineBuilder();
+    return;
+  }
   const viewAll = event.target.closest("[data-view-all]");
   if (viewAll) {
     const section = viewAll.closest(".edit-section");
@@ -5419,6 +5756,12 @@ const queryParam = new URLSearchParams(location.search).get("q");
 if (queryParam) {
   state.q = queryParam;
   searchInput.value = queryParam;
+}
+
+/* ?vertical= deep link from the static pages (All / K-Beauty / K-Fashion) */
+const verticalParam = new URLSearchParams(location.search).get("vertical");
+if (verticalParam && VERTICAL_LABELS[verticalParam]) {
+  state.vertical = verticalParam;
 }
 
 syncHeaderOffset();

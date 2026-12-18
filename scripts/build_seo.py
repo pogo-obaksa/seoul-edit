@@ -348,6 +348,7 @@ def header_html(prefix: str) -> str:
     <div class="header-right">
       <a class="header-link" href="{prefix}#compare">Dupe table</a>
       <a class="header-link" href="{prefix}guides/">Guides</a>
+      <a class="header-link" href="{prefix}personal-color.html">Color quiz</a>
       <a class="header-link" href="{prefix}#looks">← Lookbooks</a>
     </div>
   </div>
@@ -365,6 +366,7 @@ def footer_html(prefix: str) -> str:
       <div class="footer-col">
         <h5>Explore</h5>
         <a href="{prefix}#looks">All Looks</a>
+        <a href="{prefix}personal-color.html">Personal Color Quiz</a>
         <a href="{prefix}#compare">High-end vs. dupe table</a>
         <a href="{prefix}guides/{REPORT_SLUG}.html">2026 brand report</a>
         <a href="{prefix}#look-k-idol-airport">Airport coat look</a>
@@ -1252,6 +1254,7 @@ def build_sitemap(site: Site, today: str) -> str:
         )
 
     add(f"{SITE}/", "weekly", "1.0")
+    add(f"{SITE}/personal-color.html", "monthly", "0.9")
     add(f"{SITE}/guides/", "monthly", "0.8")
     for slug, pr in GUIDE_SLUGS:
         add(f"{SITE}/guides/{slug}", "monthly", pr)
@@ -1371,7 +1374,7 @@ def main() -> int:
 
     print(f"looks: {written} pages -> {looks_dir}")
     print(f"report: {report_path.relative_to(root)}")
-    print(f"sitemap: {len(site.looks) + 1 + 1 + len(GUIDE_SLUGS) + len(LEGAL_SLUGS)} URLs")
+    print(f"sitemap: {len(site.looks) + 1 + 1 + 1 + len(GUIDE_SLUGS) + len(LEGAL_SLUGS)} URLs")
     print(f"index noscript: {'updated' if changed_index else 'unchanged'}")
     return 0
 
