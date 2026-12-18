@@ -97,17 +97,31 @@ python3 -m http.server 8765
 - **`BROWSE BRANDS`**: `LOOKS` 정품/듀프 브랜드를 자동 집계(`Amazon`·`YesStyle`·`Vintage` 제외)해 상위 12개(`e.l.f. 14 · COS 8 · Chanel 6 · espoir · goodal · Innisfree · Miu Miu · Sulwhasoo · Maybelline …`)를 3열(모바일 2열) 보더 격자로 표시. 클릭 시 검색창에 브랜드명을 넣고 `state.brand` 정확 매칭(예: `COS`가 `cosmetics`를 잡지 않게)으로 해당 브랜드 룩만 표시.
 - **검증**: 1280×720 · 390×844 — 좌측 정렬 `x=48` / `x=20`(섹션 타이틀 6개·첫 카드 동일), `overflowX 0`, 카드 이미지 23/23 로드(전체 이미지 32개 데스크톱 32/32), 콘솔·페이지 오류 0건. 모바일 `item-bar` 가로 스크롤(`scrollWidth 795 > clientWidth 390`), show 2열·brand 2열.
 
+## 2026-12-18 SEO 빌드 — 룩별 정적 페이지 · 2026 리포트 · 사이트맵
+
+- **`scripts/build_seo.py`**: `assets/app.js`의 `LOOKS`를 직접 읽어(노드 불필요) 다음을 자동 생성합니다. 멱등이라 룩이 추가될 때마다 다시 실행하면 됩니다.
+  - `looks/{slug}.html` — 룩 23개 전용 정적 페이지(SEO `<title>` `"{celebrity} {show} Outfit & Makeup Dupes — Save {savePct}% | SEOUL EDIT"`, meta/OG/Twitter, `Product` + `ItemList` + `BreadcrumbList` JSON-LD, 4:5 대표 이미지, 공식 YouTube 임베드, Original vs Dupe 비교표, `SHOP ORIGINAL`/`SHOP DUPE` 제휴 버튼(`tag=kim09f4-20`), 관련 룩 링크, `Open Interactive Archive` 버튼).
+  - `guides/most-worn-k-drama-beauty-brands.html` — 2026 브랜드 리포트(원본 브랜드 순위 · 듀프 브랜드 · 절약률 상위 · 인물/작품 집계 · 전체 룩 링크).
+  - `sitemap.xml` — 메인 + 가이드 5편 + 인덱스 + 법정 4개 + `/looks/*.html` 23개 = 34 URL.
+  - `index.html` `<noscript>` 목록(`SEO:LOOKS-NOSCRIPT` 마커 사이)을 룩 페이지 링크로 갱신.
+- **메인 강화**: `index.html` `<title>`·`<meta description>`·`og:description`·`WebSite` JSON-LD(`SearchAction` → `/?q=`)에 `K-drama outfit finder`·`K-beauty dupes`·`Korean celebrity fashion`·`Olive Young alternatives`·`Save up to 99%` 반영. 모달에 `Permalink / Share` 링크, 룩 카드 그리드 하단 가이드 섹션에 리포트 카드 05 추가.
+- **실행**: `python3 scripts/build_seo.py` (옵션 `--date YYYY-MM-DD`). 14:00 루틴에서 룩 추가 후 실행하도록 `scheduled-actions/✨-seoul-edit-화·금-업데이트-및-핀터레스트/action.md`에도 안내 추가.
+- **검증(로컬 HTTP + Playwright)**: `/looks/k-idol-airport.html`(= Han So Hee 공항 룩, 2026-12-18 기준 실제 슬러그), `/looks/kim-jiwon-queen-of-tears-glam.html`, `/guides/most-worn-k-drama-beauty-brands.html` 등 — 이미지 로드 정상, 콘솔·페이지 오류 0, Amazon 링크 전부 `tag=kim09f4-20`, 모바일 `overflowX 0`. `/looks/han-so-hee-airport-coat.html` 슬러그는 데이터에 없어 생성되지 않음(실제 슬러그는 `k-idol-airport`).
+
 ## 폴더 구조
 
 ```
 web/kfit-magazine/
 ├── index.html                 # 메인(컴팩트 히어로 · ALL/K-BEAUTY/K-FASHION 탭 · 접는 필터 6종 · FASHION/BEAUTY EDIT 섹션 · 듀프 비교표 · 가이드 섹션)
-├── guides/                    # 영문 가이드 4편 + 인덱스
+├── looks/{slug}.html          # 룩별 정적 SEO 페이지 23개 (scripts/build_seo.py가 자동 생성)
+├── guides/                    # 영문 가이드 5편 + 인덱스
 │   ├── index.html
 │   ├── korean-glass-skin-routine-under-50.html
 │   ├── warm-vs-cool-undertone-korean-lip-tints.html
 │   ├── where-to-buy-k-beauty.html
-│   └── high-end-vs-k-beauty-dupes.html
+│   ├── high-end-vs-k-beauty-dupes.html
+│   └── most-worn-k-drama-beauty-brands.html
+├── scripts/build_seo.py       # looks/*.html · 2026 리포트 · sitemap.xml · index noscript 자동 생성
 ├── affiliate-disclosure.html · privacy.html · contact.html
 ├── robots.txt · sitemap.xml
 ├── preview/                   # 검수 스크린샷(아래 표)

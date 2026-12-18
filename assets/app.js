@@ -3458,6 +3458,7 @@ function openLook(slug) {
         <p class="modal-eyebrow">Look ${String(index).padStart(2, "0")} · ${VERTICAL_LABELS[look.vertical]}${look.celebrity ? " · " + look.celebrity : ""} · ${look.show}</p>
         <h2 class="modal-title" id="modal-title">${look.title}</h2>
         <p class="look-note">${look.episode} · Skin ${look.skinTypes.map((s) => SKIN_SHORT[s]).join(" / ")} · ${look.undertones.map((u) => UNDERTONE_SHORT[u]).join(" / ")} undertone · ${look.items.length} pieces</p>
+        <p class="look-permalink"><a href="looks/${look.slug}.html">Permalink / Share <span aria-hidden="true">→</span></a></p>
         <p class="modal-blurb">${look.blurb}</p>
 
         <div class="price-compare">
@@ -3477,6 +3478,7 @@ function openLook(slug) {
         <div class="modal-cta">
           <a class="btn btn-primary" href="${amazonSearchUrl(look.shopQuery ? look.shopQuery.amazon : look.title)}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-item="${look.title}">Shop the dupe set on Amazon</a>
           <a class="btn btn-ghost" href="${affiliateUrl("yesstyle", look.shopQuery ? look.shopQuery.yesstyle : look.title)}"${affiliateLinkAttrs("yesstyle")} data-affiliate="yesstyle" data-item="${look.title}">Shop on YesStyle</a>
+          <a class="btn btn-ghost" href="looks/${look.slug}.html">Permalink / Share</a>
           <p class="fine">Prices checked ${PRICE_CHECKED}, in USD, and they are comparison estimates rather than live quotes — confirm on the retailer’s page. As an Amazon Associate we earn from qualifying purchases.</p>
         </div>
       </div>
@@ -3690,6 +3692,13 @@ if (window.ResizeObserver) {
 }
 
 /* ------------------------------------------------------------------- init */
+
+/* ?q= deep link (the SearchAction in the WebSite JSON-LD points here) */
+const queryParam = new URLSearchParams(location.search).get("q");
+if (queryParam) {
+  state.q = queryParam;
+  searchInput.value = queryParam;
+}
 
 syncHeaderOffset();
 fillStats();

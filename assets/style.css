@@ -2047,6 +2047,42 @@ button { font: inherit; color: inherit; }
   margin-top: 30px;
 }
 
+/* ---------- static look pages ------------------------------------------- */
+
+.look-main { padding: clamp(24px, 3vw, 46px) 0 80px; }
+.look-main .crumbs { margin-bottom: 18px; }
+.look-page { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); }
+.look-page .modal-grid { min-height: 0; }
+.look-page .modal-body { min-width: 0; }
+.guide-prose { min-width: 0; }
+.look-page .modal-visual { top: var(--header-h, 0px); }
+.look-page .modal-title { max-width: 26ch; padding-right: 0; }
+.look-subhead {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 24px;
+  letter-spacing: -0.01em;
+  margin: 34px 0 4px;
+}
+.look-compare-table { min-width: 640px; }
+.look-compare-table .look-table-total td { border-top: 1px solid var(--ink); border-bottom: 0; }
+.look-related { margin-top: 56px; }
+.look-related h2 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(28px, 3vw, 38px);
+  letter-spacing: -0.02em;
+  margin: 0 0 18px;
+}
+.look-permalink {
+  margin: -12px 0 20px;
+  font-size: 9.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.look-permalink a { border-bottom: 1px solid var(--rule-2); padding-bottom: 2px; }
+.look-permalink a:hover { border-color: var(--ink); }
+
 /* ---------- responsive --------------------------------------------------- */
 
 @media (max-width: 1180px) {
