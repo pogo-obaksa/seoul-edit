@@ -71,7 +71,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261218s";
+const ASSET_V = "20261218t";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -700,6 +700,8 @@ const LOOKS = [
         note: "Tap along the top of the cheekbone and the bridge of the nose. Nowhere else, or it turns into stage makeup.",
         matchScore: "80% Formula Match",
         compareNote: "Same: dewy balm stick for cheekbone and nose bridge · Diff: creamier, less balmy melt, more shimmer",
+        swatchOriginal: "#E8C9B6",
+        swatchDupe: "#E9CDBA",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -722,6 +724,8 @@ const LOOKS = [
         note: "The sheer red is the point: one swipe from the centre out, so the edge stays softer than the middle.",
         matchScore: "78% Shade Match",
         compareNote: "Same: sheer glossy tint, soft edge in one swipe · Diff: balm texture instead of lipstick, warmer tone",
+        swatchOriginal: "#C9666F",
+        swatchDupe: "#CC646F",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -941,6 +945,8 @@ const LOOKS = [
         note: "One coat, pressed into the centre of the lip. The glaze gives the wet shine; the tint underneath is what lasts through the encore.",
         matchScore: "80% Shade Match",
         compareNote: "Same: wet-look glaze over a tinted base · Diff: thinner wear time, cooler shade range",
+        swatchOriginal: "#D06A72",
+        swatchDupe: "#CC6A70",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -1235,7 +1241,626 @@ const LOOKS = [
       }
     ]
   },
+   {
+    slug: "korean-lip-combo-romand-unleashia",
+    vertical: "beauty",
+    title: "Korean Over-Lip Combo: rom&nd × Unleashia",
+    celebrity: "",
+    cardLabel: "Lip Combo",
+    show: "Brand Campaign",
+    episode: "rom&nd — Cream Nude Gloss film",
+    shopQuery: { amazon: "korean lip gloss", yesstyle: "lip tint" },
+    eyebrow: "K-Beauty Lip Combo",
+    cat: "dupes",
+    tags: ["lip-combo", "dupes", "oliveyoung"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "oily"],
+    undertones: ["warm", "cool"],
+    image: "assets/img/look-lip-combo-romand.jpg",
+    alt: "Close-up still of a model applying rom&nd Cream Nude Gloss to her lips with the doe-foot applicator, from rom&nd's official Cream Nude Gloss film",
+    credit: "rom&nd — Cream Nude Gloss film",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@romand8164",
+      caption:
+        "rom&nd's Cream Nude Gloss film — the creamy, glassy coat that finishes a Korean over-lip combo.",
+      embedUrl: "https://www.youtube.com/embed/nLEjWfDqW3I",
+      postUrl: "https://www.youtube.com/watch?v=nLEjWfDqW3I"
+    },
+    blurb:
+      "Over-lip is the Korean lip look US TikTok turned into a three-step combo: a soft liner pulled past the natural edge, a glossy tint pressed into the centre, then a glass balm over the top. rom&nd's Lip Mate Pencil and Juicy Lasting Tint build the base, and Unleashia's Sunset Dazzle Gloss Balm gives it the wet shine — the four-piece set runs about $46 at Seoul shelf prices and $26 rebuilt with Amazon dupes.",
+    items: [
+      {
+        role: "Over-lip liner",
+        original: {
+          brand: "rom&nd",
+          name: "Lip Mate Pencil — 03 Kaya Beige",
+          query: "romand lip mate pencil",
+          price: 11.2,
+          src: "amazon.com US$11.20 (typical US$14.00)"
+        },
+        dupe: {
+          brand: "NYX",
+          name: "Slim Lip Pencil — Nude",
+          price: 5,
+          retailer: "amazon",
+          query: "nyx slim lip pencil nude",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "Draw a hair outside the Cupid's bow and blur the line inward with the brush end. Kaya Beige is the shadow shade Korean makeup artists put under a rose tint; the NYX nude runs a touch warmer, so keep the line soft.",
+        matchScore: "90% Shade Match",
+        compareNote: "Same: slim semi-matte liner that blurs past the natural lip line · Diff: rom&nd has a blending brush and a cooler beige cast",
+        swatchOriginal: "#9A6461",
+        swatchDupe: "#9C665F",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Base lip tint",
+        original: {
+          brand: "rom&nd",
+          name: "Juicy Lasting Tint — 23 Nucadamia 5.5 g",
+          query: "romand juicy lasting tint",
+          price: 11.2,
+          src: "amazon.com US$11.20 (list US$15.00)"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Glossy Lip Stain",
+          price: 6,
+          retailer: "amazon",
+          query: "elf glossy lip stain",
+          src: "elfcosmetics.com US$6"
+        },
+        note: "Press one coat into the centre and leave the outer edge soft. Nucadamia is the warm brown-rose that reads like your own lips but better; the e.l.f. stain is sheerer, so build it in two passes.",
+        matchScore: "86% Shade Match",
+        compareNote: "Same: glossy, non-drying stain worn as a soft gradient · Diff: e.l.f. is thinner and sets faster, with less brown in the base",
+        swatchOriginal: "#B4525F",
+        swatchDupe: "#B55560",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Over-lip gloss balm",
+        original: {
+          brand: "UNLEASHIA",
+          name: "Sunset Dazzle Gloss Balm — No.2 Bondi 10 g",
+          query: "unleashia sunset dazzle gloss balm",
+          price: 9.99,
+          src: "amazon.com US$9.99 (list US$15.90)"
+        },
+        dupe: {
+          brand: "NYX",
+          name: "Butter Gloss — Praline",
+          price: 5.99,
+          retailer: "amazon",
+          query: "nyx butter gloss",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "The balm step is what makes the over-lip look glassy rather than matte. Bondi is a rosy nude with fine shimmer; NYX Butter Gloss is the closest cheap finish and comfortable enough to reapply.",
+        matchScore: "84% Shade Match",
+        compareNote: "Same: sheer rosy balm with a wet, slightly shimmery shine · Diff: NYX is sweeter, thicker and wears off sooner",
+        swatchOriginal: "#C96F72",
+        swatchDupe: "#C97477",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Glass top balm",
+        original: {
+          brand: "rom&nd",
+          name: "Glasting Melting Balm — 02 Lovey Pink 3.5 g",
+          query: "romand glasting melting balm",
+          price: 14,
+          src: "yesstyle.com US$14.00 (list)"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Glow Reviver Lip Oil",
+          price: 9,
+          retailer: "amazon",
+          query: "elf glow reviver lip oil",
+          src: "elfcosmetics.com US$9"
+        },
+        note: "Finish with a clear coat on the centre only, so the liner stays readable at the edge. Lovey Pink is a milky rose balm; the e.l.f. lip oil gives the same shine with a thinner film.",
+        matchScore: "82% Shade Match",
+        compareNote: "Same: glossy, cushiony top layer that catches the light · Diff: the balm is creamier and rosier, the lip oil is sheerer and shinier",
+        swatchOriginal: "#D88790",
+        swatchDupe: "#D98B95",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
   {
+    slug: "biodance-collagen-pdrn-gel-mask",
+    vertical: "beauty",
+    title: "Biodance Bio-Collagen Mask & Medicube PDRN Glass Glow",
+    celebrity: "",
+    cardLabel: "PDRN Mask",
+    show: "Brand Campaign",
+    episode: "Biodance — Bio-Collagen Real Deep Mask film",
+    shopQuery: { amazon: "korean skincare glass skin", yesstyle: "korean skincare" },
+    eyebrow: "K-Beauty PDRN & Gel Mask",
+    cat: "dupes",
+    tags: ["pdrn", "glass-skin", "dupes"],
+    styles: ["glass-skin"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-biodance-collagen-mask.jpg",
+    alt: "Close-up still of a model with dewy glass skin touching her cheek, from Biodance's official hydrogel mask film",
+    credit: "Biodance — Biodance Hydrogel Mask film",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@biodance.official",
+      caption:
+        "Biodance's official hydrogel mask film — the overnight collagen mask that turns glass-clear as it sets.",
+      embedUrl: "https://www.youtube.com/embed/1mI5-58xWls",
+      postUrl: "https://www.youtube.com/watch?v=1mI5-58xWls"
+    },
+    blurb:
+      "The overnight gel mask US Amazon cannot keep in stock: Biodance's Bio-Collagen Real Deep Mask turns glass-clear over four hours, then Medicube's PDRN capsule cream and Innisfree's green-tea PDRN ampoule carry the salmon-DNA glow into the morning. The four-step set is $116 at full K-beauty prices and about $62 with Amazon swaps.",
+    items: [
+      {
+        role: "Overnight collagen gel mask",
+        original: {
+          brand: "Medicube",
+          name: "Collagen Night Wrapping Mask 75 ml",
+          query: "medicube collagen night wrapping mask",
+          price: 38,
+          src: "shoporielbeauty.com US$38.50"
+        },
+        dupe: {
+          brand: "Biodance",
+          name: "Bio-Collagen Real Deep Mask, 4 sheets",
+          price: 16,
+          retailer: "amazon",
+          query: "biodance bio collagen real deep mask",
+          src: "amazon.com US$16.00 (list US$19.00)"
+        },
+        note: "Biodance is the one people film: the sheet starts opaque and turns clear as the collagen gel sinks in, so leave it on for at least four hours. Medicube's wrapping mask does a similar overnight seal in a thicker film.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: overnight collagen seal that leaves skin plump and glassy · Diff: Biodance is a separate hydrogel sheet, Medicube is a leave-on film you wash off",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "PDRN capsule cream",
+        original: {
+          brand: "Medicube",
+          name: "PDRN Pink Collagen Capsule Cream 55 g",
+          query: "medicube pdrn pink collagen capsule cream",
+          price: 26,
+          src: "medicube.us US$26"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "PDRN Collagen Cream",
+          price: 15,
+          retailer: "amazon",
+          query: "pdrn collagen cream",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "Press the capsules into the cream and pat it on damp skin after the mask. The Medicube jar is a salmon-DNA cream with a light pink tint; the Amazon dupe is plainer and thicker, so use it at night.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: PDRN and collagen cream for a plumped, bouncy finish · Diff: dupe has no capsule pearls, heavier texture, less slip",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "PDRN hydration serum",
+        original: {
+          brand: "Anua",
+          name: "PDRN Hyaluronic Acid Capsule 100 Serum 30 ml",
+          query: "anua pdrn capsule 100 serum",
+          price: 23.28,
+          src: "amazon.com US$23.28"
+        },
+        dupe: {
+          brand: "The Ordinary",
+          name: "Hyaluronic Acid 2% + B5",
+          price: 8.9,
+          retailer: "amazon",
+          query: "the ordinary hyaluronic acid 2 b5",
+          src: "theordinary.com US$8.90"
+        },
+        note: "A watery layer under the cream is what keeps the glass look from going tight. Anua adds PDRN to hyaluronic acid; the Ordinary serum is the plain hydration step if PDRN is not in the budget.",
+        matchScore: "74% Formula Match",
+        compareNote: "Same: watery hyaluronic hydration that plumps before cream · Diff: no PDRN capsules or peptides, thinner and slightly tacky",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Green-tea PDRN ampoule",
+        original: {
+          brand: "Innisfree",
+          name: "Retinol Green Tea PDRN Skinbooster Ampoule 25 ml",
+          query: "innisfree retinol pdrn ampoule",
+          price: 29,
+          src: "innisfree.com, KRW 40,000"
+        },
+        dupe: {
+          brand: "CeraVe",
+          name: "Resurfacing Retinol Serum 30 ml",
+          price: 21.99,
+          retailer: "amazon",
+          query: "cerave resurfacing retinol serum",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "Retinol is the night step that firms texture, and the green-tea PDRN ampoule is the gentle Korean version. Start every other night; the CeraVe is a stronger retinol and not a PDRN product.",
+        matchScore: "72% Formula Match",
+        compareNote: "Same: nighttime retinol step for smoother texture · Diff: dupe has no PDRN or green tea, lighter serum texture",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "medicube-age-r-booster-pro-device-dupe",
+    vertical: "beauty",
+    title: "K-Beauty Glass Glow Device: Medicube AGE-R Booster Pro vs LED Dupe",
+    celebrity: "",
+    cardLabel: "Glass Glow Device",
+    show: "Brand Campaign",
+    episode: "Medicube_Global — How to use AGE-R Booster Pro",
+    shopQuery: { amazon: "medicube", yesstyle: "korean skincare" },
+    eyebrow: "K-Beauty Device",
+    cat: "dupes",
+    tags: ["device", "glass-skin", "dupes"],
+    styles: ["glass-skin"],
+    skinTypes: ["dry", "oily"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-medicube-booster-pro-device.jpg",
+    alt: "Still of a model holding the Medicube AGE-R Booster Pro to her cheek, from Medicube_Global's official how-to film",
+    credit: "Medicube_Global — How to use AGE-R Booster Pro",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@medicube_global_official",
+      caption:
+        "Medicube_Global's official AGE-R Booster Pro how-to — the device, its modes and the cheek-sweep technique.",
+      embedUrl: "https://www.youtube.com/embed/zvgBLwsNNhk",
+      postUrl: "https://www.youtube.com/watch?v=zvgBLwsNNhk"
+    },
+    blurb:
+      "The $230 home device US TikTok keeps showing on glass-skin cheeks, plus the $50 LED mask and microcurrent wand that do part of the job for a fraction. Medicube's AGE-R Booster Pro is a six-mode splurge; the four-piece set drops from about $450 to $132 when the device and mask are swapped for Amazon dupes.",
+    items: [
+      {
+        role: "6-in-1 glow device",
+        original: {
+          brand: "Medicube",
+          name: "AGE-R Booster Pro",
+          query: "medicube",
+          price: 230,
+          src: "medicube.us US$230 (regular US$249)"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "At-Home Microcurrent Beauty Device",
+          price: 59,
+          retailer: "amazon",
+          query: "microcurrent face device",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "Use it on clean, damp skin with the booster gel, three minutes a side. The Booster Pro runs six modes — electroporation, microcurrent, EMS, nano needles, LED and sonic — while the dupe is microcurrent only.",
+        matchScore: "60% Formula Match",
+        compareNote: "Same: at-home microcurrent glow device on clean, damp skin · Diff: one mode vs six, no LED or nano-needle pairing — check the return policy",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "LED face mask",
+        original: {
+          brand: "Aphrona",
+          name: "Moonlight PRO LED Facial Mask — 450 LED chips",
+          query: "led face mask",
+          price: 179.99,
+          src: "amazon.com US$179.99 (FDA-cleared)"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Red Light Therapy Mask, 7 Colors LED Face Mask with 860nm NIR",
+          price: 48.72,
+          retailer: "amazon",
+          query: "led face mask",
+          src: "amazon.com US$48.72 (typical US$51.29)"
+        },
+        note: "Red and near-infrared light are the two modes worth using, ten to fifteen minutes at a time. The FDA-cleared Aphrona is the safer splurge; the cheap 7-colour masks work but the fit and LED count vary.",
+        matchScore: "68% Formula Match",
+        compareNote: "Same: red LED and near-infrared face mask for at-home glow · Diff: the dupe has fewer LEDs, looser fit and no FDA clearance",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Booster gel serum",
+        original: {
+          brand: "Medicube",
+          name: "Age-R Booster Gel Serum 100 ml",
+          query: "medicube",
+          price: 14.6,
+          src: "amazon.com US$14.60"
+        },
+        dupe: {
+          brand: "The Ordinary",
+          name: "Hyaluronic Acid 2% + B5 30 ml",
+          price: 8.9,
+          retailer: "amazon",
+          query: "the ordinary hyaluronic acid 2 b5",
+          src: "theordinary.com US$8.90"
+        },
+        note: "The device needs a slick layer to glide without dragging. Medicube's gel serum is made for it; a hyaluronic serum is the budget stand-in and needs a little more re-wetting mid-routine.",
+        matchScore: "66% Formula Match",
+        compareNote: "Same: hydrating slip layer for the device to glide on · Diff: a plain HA serum is not conductive gel, so it absorbs faster and dries sooner",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "PDRN finish cream",
+        original: {
+          brand: "Medicube",
+          name: "PDRN Pink Collagen Capsule Cream 55 g",
+          query: "medicube pdrn pink collagen capsule cream",
+          price: 26,
+          src: "medicube.us US$26"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "PDRN Collagen Cream",
+          price: 15,
+          retailer: "amazon",
+          query: "pdrn collagen cream",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "The device step comes first, then this cream seals the routine. Medicube's capsule cream is the one in the campaign; the Amazon dupe is thicker and plainer, so use it at night.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: PDRN and collagen cream for a plumped, bouncy finish · Diff: dupe has no capsule pearls, heavier texture, less slip",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "fwee-glass-cheek-aegyo-sal",
+    vertical: "beauty",
+    title: "fwee Glass Cheek & Aegyo Sal Jelly Pot Look",
+    celebrity: "",
+    cardLabel: "Glass Cheek",
+    show: "Brand Campaign",
+    episode: "fwee US — fwee Jelly Pot 19-shade swatch film",
+    shopQuery: { amazon: "korean makeup", yesstyle: "lip tint" },
+    eyebrow: "K-Beauty Aegyo Sal & Cheek",
+    cat: "dupes",
+    tags: ["aegyo-sal", "glass-skin", "dupes"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "oily"],
+    undertones: ["warm", "cool"],
+    image: "assets/img/look-fwee-glass-cheek.jpg",
+    alt: "Still of a model with dewy pink glass cheeks holding the fwee Jelly Pot beside her face, from fwee US's official 19-shade swatch film",
+    credit: "fwee US — fwee Jelly Pot 19-shade swatch film",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@fwee_US",
+      caption:
+        "fwee US's official 19-shade Jelly Pot swatch film — the dewy lip-and-cheek pot worn as a glass cheek blush.",
+      embedUrl: "https://www.youtube.com/embed/u9F-p5kx22Q",
+      postUrl: "https://www.youtube.com/watch?v=u9F-p5kx22Q"
+    },
+    blurb:
+      "The US TikTok cheek routine of the moment: a wet-look jelly pot on the high point of the cheek, a champagne aegyo-sal pencil underneath the lash line, and a sheer gloss on the lips. fwee's Glowy Jelly Pot anchors the look; the four pieces come to about $60 at K-beauty prices and $32 with Amazon dupes.",
+    items: [
+      {
+        role: "Glass cheek jelly pot",
+        original: {
+          brand: "fwee",
+          name: "Lip & Cheek Glowy Jelly Pot — JC02 Mellow Mango 4 g",
+          query: "fwee jelly pot",
+          price: 14.4,
+          src: "amazon.com US$14.40 (list US$18.00)"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Putty Blush",
+          price: 8,
+          retailer: "amazon",
+          query: "elf putty blush",
+          src: "amazon.com US$8.00"
+        },
+        note: "Tap the jelly pot high on the cheekbone and blend upward with fingers — the finish is wet, not powdery. Mellow Mango is a juicy pink-peach; e.l.f. Putty Blush is a matte cream, so use less and let the highlighter do the glass part.",
+        matchScore: "82% Shade Match",
+        compareNote: "Same: buildable pink-peach flush placed high on the cheek · Diff: jelly pot leaves a dewy wet finish, putty blush dries soft-matte",
+        swatchOriginal: "#EF9A94",
+        swatchDupe: "#E7A3A8",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Aegyo-sal highlighter",
+        original: {
+          brand: "Too Cool for School",
+          name: "Artclass Frottage Pencil — 01 Shining Linen",
+          query: "too cool for school frottage pencil",
+          price: 9.99,
+          src: "amazon.com US$9.99"
+        },
+        dupe: {
+          brand: "COLORGRAM",
+          name: "Under Eye Highlighter Stick — 03 Real Tone",
+          price: 5.6,
+          retailer: "amazon",
+          query: "too cool for school frottage pencil",
+          src: "amazon.com US$5.60 (list US$13.99)"
+        },
+        note: "Draw a short line just under the lash line and pat it out with a fingertip so it melts into the under-eye. Shining Linen is the champagne-beige shading pencil that mimics a natural aegyo sal; COLORGRAM is the same pearly stick for half the price.",
+        matchScore: "88% Shade Match",
+        compareNote: "Same: creamy champagne pencil that catches the light under the eye · Diff: COLORGRAM is a touch more glittery and softer in the bullet",
+        swatchOriginal: "#EAD3B8",
+        swatchDupe: "#EAD5BC",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Powder blush flush",
+        original: {
+          brand: "dasique",
+          name: "Blending Mood Cheek — 08 Blueberry Sorbet",
+          query: "dasique blending mood cheek",
+          price: 22,
+          src: "amazon.com US$22.00"
+        },
+        dupe: {
+          brand: "Milani",
+          name: "Baked Blush",
+          price: 9.09,
+          retailer: "amazon",
+          query: "milani baked blush",
+          src: "amazon.com US$9.09"
+        },
+        note: "Layer the powder over the jelly pot on the apples to lock the colour in. Blueberry Sorbet is a cool lilac-pink; Milani's baked blush gives a similar cool flush with more shimmer, so dust it lightly.",
+        matchScore: "78% Shade Match",
+        compareNote: "Same: soft cool-toned blush that layers over cream · Diff: Milani is more shimmery and less blue, with stronger pigment",
+        swatchOriginal: "#DFA6BF",
+        swatchDupe: "#E1A9C0",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Glass lip gloss",
+        original: {
+          brand: "fwee",
+          name: "3D Voluming Gloss — 30% Sheer, Aengdu 5.3 g",
+          query: "fwee jelly pot",
+          price: 13.6,
+          src: "amazon.com US$13.60 (list US$17.00)"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Glow Reviver Lip Oil",
+          price: 9,
+          retailer: "amazon",
+          query: "elf glow reviver lip oil",
+          src: "elfcosmetics.com US$9"
+        },
+        note: "Finish the cheek with a sheer gloss on the lips and a dot on the Cupid's bow. fwee's 3D Voluming Gloss is a non-sticky gel; the e.l.f. lip oil is the affordable glass finish.",
+        matchScore: "84% Shade Match",
+        compareNote: "Same: sheer non-sticky gloss worn alone or over tint · Diff: fwee is a thicker gel, e.l.f. is a thinner oil with a fruit scent",
+        swatchOriginal: "#D9929C",
+        swatchDupe: "#D98B95",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "3ce-glass-cheek-aegyo-sal",
+    vertical: "beauty",
+    title: "3CE Glass Cheek & Soft Aegyo Sal Edit",
+    celebrity: "",
+    cardLabel: "3CE Glass Cheek",
+    show: "Brand Campaign",
+    episode: "3CE — I blush, I bloom film",
+    shopQuery: { amazon: "korean makeup", yesstyle: "korean makeup" },
+    eyebrow: "K-Beauty Aegyo Sal & Cheek",
+    cat: "dupes",
+    tags: ["aegyo-sal", "glass-skin", "dupes"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-3ce-glass-cheek.jpg",
+    alt: "Still of a model in a pink veil with blurred rosy glass cheeks holding a 3CE blush compact, from 3CE's I blush, I bloom film",
+    credit: "3CE — I blush, I bloom (Face Blush) film",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@3ce_official",
+      caption:
+        "3CE's I blush, I bloom film — a blurred, bloomed glass cheek from the new Face Blush range.",
+      embedUrl: "https://www.youtube.com/embed/7eik6bL9Q74",
+      postUrl: "https://www.youtube.com/watch?v=7eik6bL9Q74"
+    },
+    blurb:
+      "3CE's I blush, I bloom film turns the cheek into the whole look: a milky-pink blur high on the face, a beige shimmer for the aegyo sal, and a soft rose lip to match. The four-piece set is $79 at K-beauty prices and $35 with Amazon dupes.",
+    items: [
+      {
+        role: "Blurred face blush",
+        original: {
+          brand: "3CE",
+          name: "Mood Recipe Face Blush — Mono Pink 5.5 g",
+          query: "3ce face blush",
+          price: 20.72,
+          src: "amazon.com US$20.72 (typical US$22.98)"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Putty Blush",
+          price: 8,
+          retailer: "amazon",
+          query: "elf putty blush",
+          src: "amazon.com US$8.00"
+        },
+        note: "Take a fluffy brush and tap the blush on the apples, then sweep the leftover up toward the temple. Mono Pink is a cool milky pink that blurs rather than stripes; the putty blush needs a lighter hand because it is creamier.",
+        matchScore: "86% Shade Match",
+        compareNote: "Same: soft cool-pink flush with a blurred edge · Diff: putty blush is a cream and lays down more pigment",
+        swatchOriginal: "#E7A2AE",
+        swatchDupe: "#E7A3A8",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Nude cream cheek layer",
+        original: {
+          brand: "dasique",
+          name: "Blending Mood Cheek — 10 Muted Nuts",
+          query: "dasique blending mood cheek",
+          price: 22,
+          src: "amazon.com US$22.00"
+        },
+        dupe: {
+          brand: "Milani",
+          name: "Cheek Kiss Cream Blush",
+          price: 9.99,
+          retailer: "amazon",
+          query: "milani cheek kiss cream blush",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "Sweep the nude shade over the pink at the outer cheekbone to shape the face. Muted Nuts is a neutral beige-rose palette; the Milani cream blush blends with fingers and dries to a soft satin.",
+        matchScore: "80% Shade Match",
+        compareNote: "Same: neutral nude-rose cheek layer that shapes the face · Diff: the Milani is a cream pan with more slip and shine than the powder",
+        swatchOriginal: "#C9A292",
+        swatchDupe: "#C9A196",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Aegyo-sal shimmer palette",
+        original: {
+          brand: "dasique",
+          name: "Shadow Palette — 15 Beige Knit",
+          query: "dasique shadow palette beige knit",
+          price: 19.4,
+          src: "amazon.com US$19.40"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Bite-Size Eyeshadow Palette",
+          price: 7.66,
+          retailer: "amazon",
+          query: "elf bite size eyeshadow palette",
+          src: "amazon.com US$7.66"
+        },
+        note: "The lightest beige shimmer goes right under the lash line, and the matte tan beneath it draws the aegyo-sal line. A flat pencil brush keeps the shimmer from spreading to the outer corner.",
+        matchScore: "80% Shade Match",
+        compareNote: "Same: warm beige matte base with a fine champagne shimmer · Diff: e.l.f. pans are smaller and the shimmer is slightly chunkier",
+        swatchOriginal: "#D9BFA8",
+        swatchDupe: "#DCC2AC",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Glass lip tint",
+        original: {
+          brand: "3CE",
+          name: "Blur Water Tint",
+          query: "3ce blur water tint",
+          price: 17.1,
+          src: "yesstyle.com US$17.10 (list)"
+        },
+        dupe: {
+          brand: "Peripera",
+          name: "Ink Mood Glowy Tint",
+          price: 9.7,
+          retailer: "amazon",
+          query: "peripera ink mood glowy tint",
+          src: "yesstyle.com US$9.70 (list)"
+        },
+        note: "Match the lip to the cheek: one soft layer in the centre, blurred out with a finger. 3CE's Blur Water Tint is a thin watery stain; Peripera is glossier and slightly sweeter in tone.",
+        matchScore: "84% Shade Match",
+        compareNote: "Same: watery, buildable rose tint worn sheer · Diff: Peripera is glossier and wears shorter, 3CE blurs softer",
+        swatchOriginal: "#C86970",
+        swatchDupe: "#CC6A70",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+ {
     slug: "illit-its-me-doll-glow",
     vertical: "beauty",
     title:
@@ -1273,6 +1898,8 @@ const LOOKS = [
         note: "One coat on bare lips, then a second on the centre. The serum tints a little harder; the oil wins on shine.",
         matchScore: "80% Shade Match",
         compareNote: "Same: glossy oil-serum finish with a sheer tint · Diff: lighter tint, more shine, needs more reapplying",
+        swatchOriginal: "#D96B74",
+        swatchDupe: "#DA6F78",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -1291,6 +1918,8 @@ const LOOKS = [
         note: "Swipe it across the cheekbones and the tip of the nose with the same brush. A cream or putty formula melts in instead of sitting on top.",
         matchScore: "84% Shade Match",
         compareNote: "Same: soft cool-pink flush on cheeks and nose tip · Diff: putty cream instead of powder, blends sheerer",
+        swatchOriginal: "#E7A6B0",
+        swatchDupe: "#E8AAB4",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -1351,6 +1980,8 @@ const LOOKS = [
         note: "Line the lip in a deeper red first, then gloss the centre. Clear gloss over a stain gives the glass finish without the weight.",
         matchScore: "82% Shade Match",
         compareNote: "Same: glassy shine over a deeper lip stain · Diff: sweeter scent, less sticky, slightly thinner film",
+        swatchOriginal: "#C4717B",
+        swatchDupe: "#C67780",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -1412,6 +2043,8 @@ const LOOKS = [
         note: "Swipe twice on the centre of the lip and press out with a finger for the blurred edge. The balm version is a touch warmer; the YSL stick is glossier in daylight.",
         matchScore: "84% Shade Match",
         compareNote: "Same: glossy jelly balm, blurred centre swipe · Diff: warmer tone, slightly less mirror shine",
+        swatchOriginal: "#C85F6C",
+        swatchDupe: "#CB636F",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -1430,6 +2063,8 @@ const LOOKS = [
         note: "One dot high on the cheek, blended up toward the temple. Liquid formulas leave the watery flush this look wants; powder sits heavier.",
         matchScore: "83% Shade Match",
         compareNote: "Same: watery liquid flush high on the cheek · Diff: stronger pigmentation, blend faster",
+        swatchOriginal: "#D98A8C",
+        swatchDupe: "#D98C93",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -1540,6 +2175,8 @@ const LOOKS = [
         note: "Apply to the centre of the lip and blur outward with a fingertip for the gradient. Both are oils; the serum has the stronger tint.",
         matchScore: "80% Shade Match",
         compareNote: "Same: glossy dewy lip with a soft gradient · Diff: weaker tint, more shine",
+        swatchOriginal: "#D96B74",
+        swatchDupe: "#DA6F78",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -1673,6 +2310,8 @@ const LOOKS = [
         note: "The version Wonyoung is holding. A ring clip puts it on one finger, which is the whole reason it went viral.",
         matchScore: "78% Shade Match",
         compareNote: "Same: tinted balm in a soft pink wash · Diff: no ring keyring, tube format, less glossy",
+        swatchOriginal: "#D57884",
+        swatchDupe: "#D67C87",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -1682,6 +2321,8 @@ const LOOKS = [
         note: "Watery, glossy and buildable. The Dew Tint is the formula the brand built its US reputation on — one coat is a stain, three is the film.",
         matchScore: "82% Shade Match",
         compareNote: "Same: watery, buildable glossy tint · Diff: thinner wear, smaller shade range",
+        swatchOriginal: "#D06975",
+        swatchDupe: "#CE6D78",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -1691,6 +2332,8 @@ const LOOKS = [
         note: "The matte twin of the Dew Tint, with a blurred lip line. Blot your lips before applying so it does not clump.",
         matchScore: "84% Shade Match",
         compareNote: "Same: soft-matte velvet tint with a blurred edge · Diff: dries quicker, less blurring",
+        swatchOriginal: "#B85A5E",
+        swatchDupe: "#B85E62",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -1700,6 +2343,8 @@ const LOOKS = [
         note: "One balm for the cheek and lip keeps the flush the same colour across the face. The pink in the film is the cool-toned shade.",
         matchScore: "82% Shade Match",
         compareNote: "Same: one cream balm for lip and cheek · Diff: stick format, drier finish, fewer cool-pink shades",
+        swatchOriginal: "#D88A86",
+        swatchDupe: "#D98D8B",
         checkedAt: "Checked Dec 2026"
       }
     ]
@@ -2411,6 +3056,8 @@ const LOOKS = [
         note: "Dust it on the apple of the cheek and sweep upward, not down. The Benefit is the cooler baby pink; the e.l.f. reads a shade warmer and needs a lighter hand.",
         matchScore: "82% Shade Match",
         compareNote: "Same: soft baby-pink flush on the apple · Diff: warmer tone, primer-infused matte finish",
+        swatchOriginal: "#F0B6C0",
+        swatchDupe: "#EDB8C2",
         checkedAt: "Checked Dec 2026"
       }
     ]
@@ -2491,6 +3138,8 @@ const LOOKS = [
         note: "Blot once and reapply at the centre so the colour stays put through dinner. The rom&nd is a soft, weightless matte; the Maybelline is liquid and locks harder.",
         matchScore: "82% Shade Match",
         compareNote: "Same: soft matte mauve, blotted centre · Diff: liquid formula locks harder, less weightless",
+        swatchOriginal: "#A85A6A",
+        swatchDupe: "#A95D6C",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -2535,6 +3184,8 @@ const LOOKS = [
         note: "A cool rose on the high cheek, blended up toward the temple. The Dior is finely milled and barely there; the Milani has more shimmer, so pick a shade one step lighter.",
         matchScore: "76% Shade Match",
         compareNote: "Same: cool rose high on the cheek · Diff: more shimmer, pick a shade lighter",
+        swatchOriginal: "#D98B96",
+        swatchDupe: "#DC929D",
         checkedAt: "Checked Dec 2026"
       }
     ]
@@ -2610,6 +3261,8 @@ const LOOKS = [
         note: "A cool lilac-rose placed high on the cheek and under the eye. The dasique compact is a soft powder; the e.l.f. putty is cream, so use a tapping brush and less than you think.",
         matchScore: "78% Shade Match",
         compareNote: "Same: cool lilac-rose high on the cheek · Diff: cream putty instead of powder, tap on lightly",
+        swatchOriginal: "#B58AA6",
+        swatchDupe: "#B992AB",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -2654,6 +3307,8 @@ const LOOKS = [
         note: "Line the outer edge, fill the centre and press your lips together once. The YSL is a firm satin-matte bullet; the rom&nd tint is a soft velvet and lasts through a meal.",
         matchScore: "84% Shade Match",
         compareNote: "Same: satin-matte beige rose, lined edge · Diff: velvet tint texture, softer than a bullet",
+        swatchOriginal: "#B97A73",
+        swatchDupe: "#B97D75",
         checkedAt: "Checked Dec 2026"
       }
     ]
@@ -2885,6 +3540,8 @@ const LOOKS = [
         note: "Blot the first layer, then build the colour in the centre. A pointed bullet lets you draw the small, rounded shape the era asks for.",
         matchScore: "84% Shade Match",
         compareNote: "Same: deep crimson, soft-matte bullet shape · Diff: tint texture, slightly cooler red",
+        swatchOriginal: "#A83A44",
+        swatchDupe: "#A83E48",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -2903,6 +3560,8 @@ const LOOKS = [
         note: "Dust it under the cheekbone, not on the apple — period makeup reads better low on the face. Both are baked, both need a light brush.",
         matchScore: "76% Shade Match",
         compareNote: "Same: baked rose, low on the cheekbone · Diff: more shimmer, use a lighter brush",
+        swatchOriginal: "#D98B96",
+        swatchDupe: "#DC929D",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -3963,6 +4622,8 @@ const LOOKS = [
         note: "Peach or rose, never red. Same product goes on the cheeks — that is why the tones always match.",
         matchScore: "82% Shade Match",
         compareNote: "Same: peach or rose glossy stain for lips and cheeks · Diff: thinner stain, smaller wand tip",
+        swatchOriginal: "#C76B70",
+        swatchDupe: "#C96E75",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -3985,6 +4646,8 @@ const LOOKS = [
         note: "One dot on each cheekbone, blended up and out. Stop before the temple.",
         matchScore: "80% Shade Match",
         compareNote: "Same: cream flush on the cheekbone, blended up · Diff: putty texture, apply lighter",
+        swatchOriginal: "#DD8E98",
+        swatchDupe: "#E0A0AB",
         checkedAt: "Checked Dec 2026"
       }
     ]
@@ -4165,6 +4828,8 @@ const LOOKS = [
         note: "Dab the centre, press your lips together, then blur the edge with a finger. Do not line the whole lip.",
         matchScore: "72% Shade Match",
         compareNote: "Same: soft gradient centre that blurs outward · Diff: gloss formula, not a water tint, more shine",
+        swatchOriginal: "#C86970",
+        swatchDupe: "#C46C77",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -4187,6 +4852,8 @@ const LOOKS = [
         note: "Nude-rose, one shade deeper than your lip. Only the outer corners need it.",
         matchScore: "90% Shade Match",
         compareNote: "Same: nude-rose slim pencil, one shade deeper · Diff: firmer wax, sharper tip",
+        swatchOriginal: "#8E5258",
+        swatchDupe: "#93565B",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -4209,6 +4876,8 @@ const LOOKS = [
         note: "Use the same undertone as the tint. Mixing a cool lip with a warm cheek is what makes it look off.",
         matchScore: "84% Shade Match",
         compareNote: "Same: cream blush in the tint's undertone · Diff: cream pan instead of powder-balm, blend with fingers",
+        swatchOriginal: "#E29AA5",
+        swatchDupe: "#E19CA6",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -4231,6 +4900,8 @@ const LOOKS = [
         note: "Tap over the tint for the wet finish, and a little on the cheekbone for the dewy highlight.",
         matchScore: "82% Formula Match",
         compareNote: "Same: sheer rosy gloss tapped over the tint · Diff: no glossy shine, heavier occlusive feel",
+        swatchOriginal: "#D77C88",
+        swatchDupe: "#D98C93",
         checkedAt: "Checked Dec 2026"
       }
     ]
@@ -4275,6 +4946,8 @@ const LOOKS = [
         note: "The shade Minsco runs through the whole video. One coat for a blurred lip, two for the glass finish.",
         matchScore: "84% Shade Match",
         compareNote: "Same: muted oat-rose, blurred one-coat stain · Diff: thinner wear, less glassy on the second coat",
+        swatchOriginal: "#C47B79",
+        swatchDupe: "#C57F7E",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -4284,6 +4957,8 @@ const LOOKS = [
         note: "She layers it over the tint on the centre of the lip. It is the shine, not the colour, so a cheaper gloss does the same job.",
         matchScore: "82% Shade Match",
         compareNote: "Same: clear jelly shine layered on the lip centre · Diff: slightly thicker, warmer scent",
+        swatchOriginal: "#CE8B84",
+        swatchDupe: "#CE928B",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -5445,6 +6120,57 @@ function compareNoteMarkup(note) {
   return `<p class="item-compare">${cells.join(" ")}</p>`;
 }
 
+/* colour swatch pair (TruHue-style): original dot ↔ dupe dot with HEX and tone label */
+function hexTone(hex) {
+  const m = /^#?([0-9a-f]{6})$/i.exec(String(hex || "").trim());
+  if (!m) return "";
+  const n = parseInt(m[1], 16), r = ((n >> 16) & 255) / 255, g = ((n >> 8) & 255) / 255, b = (n & 255) / 255;
+  const mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2;
+  let h = 0, s = 0;
+  if (mx !== mn) {
+    const d = mx - mn;
+    s = l > 0.5 ? d / (2 - mx - mn) : d / (mx + mn);
+    if (mx === r) h = (g - b) / d + (g < b ? 6 : 0);
+    else if (mx === g) h = (b - r) / d + 2;
+    else h = (r - g) / d + 4;
+    h *= 60;
+  }
+  const hue = ((h % 360) + 360) % 360;
+  let family, temp;
+  if (s < 0.18) {
+    family = "nude";
+    temp = l > 0.72 ? "light" : "soft";
+  } else if (hue >= 345 || hue < 15) { family = "rose red"; temp = "warm"; }
+  else if (hue < 40) { family = "coral"; temp = "warm"; }
+  else if (hue < 70) { family = "peach"; temp = "warm"; }
+  else if (hue < 160) { family = "brown"; temp = "warm"; }
+  else if (hue < 260) { family = "berry"; temp = "cool"; }
+  else if (hue < 320) { family = "mauve"; temp = "cool"; }
+  else { family = "rose"; temp = "cool"; }
+  const depth = s >= 0.18 && l < 0.45 ? "deep " : "";
+  const label = depth + temp + " " + family;
+  return label.charAt(0).toUpperCase() + label.slice(1);
+}
+
+function swatchMarkup(item) {
+  if (!item.swatchOriginal || !item.swatchDupe) return "";
+  const o = String(item.swatchOriginal).trim();
+  const d = String(item.swatchDupe).trim();
+  const to = hexTone(o), td = hexTone(d);
+  return `
+      <div class="item-swatch" aria-label="Color comparison: original ${o} ${to} versus dupe ${d} ${td}">
+        <div class="swatch-side">
+          <span class="swatch-dot" style="--swatch: ${o}" title="Original ${o}"></span>
+          <span class="swatch-copy"><span class="swatch-label">Original color</span><span class="swatch-hex">${o}</span><span class="swatch-tone">${to}</span></span>
+        </div>
+        <span class="swatch-arrow" aria-hidden="true">↔</span>
+        <div class="swatch-side is-dupe">
+          <span class="swatch-dot" style="--swatch: ${d}" title="Dupe ${d}"></span>
+          <span class="swatch-copy"><span class="swatch-label">Dupe color</span><span class="swatch-hex">${d}</span><span class="swatch-tone">${td}</span></span>
+        </div>
+      </div>`;
+}
+
 function itemMarkup(item) {
   const retailer = item.dupe.retailer;
   const dupeQuery = item.dupe.query || `${item.dupe.brand} ${item.dupe.name}`;
@@ -5455,12 +6181,14 @@ function itemMarkup(item) {
   const match = item.matchScore ? `<span class="item-match">${item.matchScore}</span>` : "";
   const compare = compareNoteMarkup(item.compareNote);
   const checked = item.checkedAt ? `<p class="item-checked">${item.checkedAt}</p>` : "";
+  const swatch = swatchMarkup(item);
   return `
     <div class="item">
       <div class="item-head">
         <p class="item-role">${item.role}</p>
         ${match}
       </div>
+      ${swatch}
       <div class="item-cols">
         <div class="item-col orig">
           <span class="item-badge">Original</span>

@@ -489,6 +489,69 @@ def reference_section(site: Site, look) -> str:
         </section>'''
 
 
+def hex_tone(hex_color) -> str:
+    """Map a HEX colour to a short tone label (mirrors assets/app.js hexTone)."""
+    m = re.match(r"^#?([0-9a-fA-F]{6})$", str(hex_color or "").strip())
+    if not m:
+        return ""
+    n = int(m.group(1), 16)
+    r, g, b = ((n >> 16) & 255) / 255.0, ((n >> 8) & 255) / 255.0, (n & 255) / 255.0
+    mx, mn = max(r, g, b), min(r, g, b)
+    l = (mx + mn) / 2
+    h = s = 0.0
+    if mx != mn:
+        d = mx - mn
+        s = d / (2 - mx - mn) if l > 0.5 else d / (mx + mn)
+        if mx == r:
+            h = (g - b) / d + (6 if g < b else 0)
+        elif mx == g:
+            h = (b - r) / d + 2
+        else:
+            h = (r - g) / d + 4
+        h *= 60
+    hue = ((h % 360) + 360) % 360
+    if s < 0.18:
+        family, temp = "nude", ("light" if l > 0.72 else "soft")
+    elif hue >= 345 or hue < 15:
+        family, temp = "rose red", "warm"
+    elif hue < 40:
+        family, temp = "coral", "warm"
+    elif hue < 70:
+        family, temp = "peach", "warm"
+    elif hue < 160:
+        family, temp = "brown", "warm"
+    elif hue < 260:
+        family, temp = "berry", "cool"
+    elif hue < 320:
+        family, temp = "mauve", "cool"
+    else:
+        family, temp = "rose", "cool"
+    depth = "deep " if (s >= 0.18 and l < 0.45) else ""
+    label = depth + temp + " " + family
+    return label[0].upper() + label[1:]
+
+
+def swatch_html(item) -> str:
+    """TruHue-style colour compare strip: original dot ↔ dupe dot with HEX + tone."""
+    o = str(item.get("swatchOriginal") or "").strip()
+    d = str(item.get("swatchDupe") or "").strip()
+    if not o or not d:
+        return ""
+    to, td = hex_tone(o), hex_tone(d)
+    return f'''
+          <div class="item-swatch" aria-label="Color comparison: original {attr(o)} {attr(to)} versus dupe {attr(d)} {attr(td)}">
+            <div class="swatch-side">
+              <span class="swatch-dot" style="--swatch: {attr(o)}" title="Original {attr(o)}"></span>
+              <span class="swatch-copy"><span class="swatch-label">Original color</span><span class="swatch-hex">{esc(o)}</span><span class="swatch-tone">{esc(to)}</span></span>
+            </div>
+            <span class="swatch-arrow" aria-hidden="true">↔</span>
+            <div class="swatch-side is-dupe">
+              <span class="swatch-dot" style="--swatch: {attr(d)}" title="Dupe {attr(d)}"></span>
+              <span class="swatch-copy"><span class="swatch-label">Dupe color</span><span class="swatch-hex">{esc(d)}</span><span class="swatch-tone">{esc(td)}</span></span>
+            </div>
+          </div>'''
+
+
 def compare_note_html(note) -> str:
     """"Same: … · Diff: …" one-liner, each half toned separately."""
     if not note:
@@ -517,12 +580,14 @@ def item_markup(site: Site, item) -> str:
     compare = compare_note_html(item.get("compareNote"))
     checked = (f'<p class="item-checked">{esc(item["checkedAt"])}</p>'
                if item.get("checkedAt") else "")
+    swatch = swatch_html(item)
     return f'''
         <div class="item">
           <div class="item-head">
             <p class="item-role">{esc(item["role"])}</p>
             {match}
           </div>
+          {swatch}
           <div class="item-cols">
             <div class="item-col orig">
               <span class="item-badge">Original</span>
@@ -556,6 +621,11 @@ def comparison_table(look, t) -> str:
         compare = esc(item.get("compareNote", ""))
         checked = esc(item.get("checkedAt", ""))
         match_cell = ""
+        if item.get("swatchOriginal") and item.get("swatchDupe"):
+            match_cell += (f'<span class="tbl-swatch" aria-label="Original {attr(item["swatchOriginal"])} vs dupe {attr(item["swatchDupe"])}">'
+                           f'<span class="swatch-dot swatch-dot-sm" style="--swatch: {attr(item["swatchOriginal"])}"></span>'
+                           f'<span class="swatch-arrow" aria-hidden="true">↔</span>'
+                           f'<span class="swatch-dot swatch-dot-sm" style="--swatch: {attr(item["swatchDupe"])}"></span></span>')
         if match_score:
             match_cell += f'<span class="tbl-match">{match_score}</span>'
         if compare:
