@@ -2763,7 +2763,7 @@ function itemMarkup(item) {
   const dupeHref = affiliateUrl(retailer, dupeQuery);
   const origQuery = item.original.query || `${item.original.brand} ${item.original.name}`;
   const origHref = amazonSearchUrl(origQuery);
-  const itemSave = Math.max(0, Math.round((1 - item.dupe.price / item.original.price) * 100));
+  const itemSave = Math.min(99, Math.max(0, Math.round((1 - item.dupe.price / item.original.price) * 100)));
   return `
     <div class="item">
       <p class="item-role">${item.role}</p>
