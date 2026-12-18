@@ -1765,6 +1765,18 @@ button { font: inherit; color: inherit; }
   .modal-panel { max-height: 94vh; }
 }
 
+/* phones and portrait tablets: only the header tab bar switches All / K-Beauty / K-Fashion.
+   The filter bar scrolls away with the page instead of sticking under the masthead,
+   and its content sits on the same side gutter as the lookbook cards. */
+@media (max-width: 900px) {
+  .toolbar { position: static; }
+  .v-switch { display: none; }
+  .toolbar-inner,
+  .search-box,
+  .toolbar-filters { box-sizing: border-box; }
+  .toolbar-inner { padding-inline: var(--gutter); }
+}
+
 @media (max-width: 780px) {
   :root { --gutter: 20px; }
 
@@ -1784,10 +1796,7 @@ button { font: inherit; color: inherit; }
   .hero h1 { font-size: clamp(34px, 9.6vw, 48px); max-width: 20ch; }
   .hero .lede { font-size: 14.5px; }
 
-  .toolbar { position: static; }
-  .toolbar-inner { display: grid; grid-template-columns: 1fr; gap: 12px; padding: 14px 0 16px; }
-  .v-switch { width: 100%; }
-  .v-tab { flex: 1 1 0; padding: 11px 8px; text-align: center; }
+  .toolbar-inner { display: grid; grid-template-columns: 1fr; gap: 12px; padding: 14px var(--gutter) 16px; }
   .toolbar-filters { grid-template-columns: 1fr; gap: 12px; padding-top: 12px; }
   .filter-group {
     flex-wrap: nowrap;
