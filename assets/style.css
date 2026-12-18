@@ -2753,6 +2753,72 @@ button { font: inherit; color: inherit; }
 .routine-compare-item b { font-size: 15px; font-weight: 500; }
 .routine-save b { color: var(--accent); font-family: var(--display); font-weight: 400; font-size: 26px; line-height: 1; }
 
+/* collapsible builder: one-line summary + toggle; STEP 1–3 details open on demand */
+.rb-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding: 10px 0 2px;
+  border-top: 1px solid var(--ink);
+}
+.rb-summary-line {
+  display: flex;
+  align-items: baseline;
+  gap: 0 6px;
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.rb-summary-steps {
+  flex: 0 0 auto;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  white-space: nowrap;
+}
+.rb-summary-sep { flex: 0 0 auto; color: var(--muted-2); }
+.rb-summary-products {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--ink-2);
+}
+.rb-summary-total { flex: 0 0 auto; font-weight: 600; color: var(--ink); white-space: nowrap; }
+.rb-toggle {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+.rb-toggle:hover,
+.rb-toggle[aria-expanded="true"] { background: var(--ink); color: var(--paper); }
+.rb-toggle[aria-expanded="true"]:hover { background: #2a2825; border-color: #2a2825; }
+.rb-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.rb-toggle-icon { font-size: 11px; line-height: 1; letter-spacing: 0; }
+.rb-details { padding-top: 2px; }
+.rb-details .routine-steps { border-top: 1px solid var(--rule); }
+
 @media (max-width: 780px) {
   .edit-section.routine-builder {
     margin-top: 18px;
@@ -2765,6 +2831,9 @@ button { font: inherit; color: inherit; }
   .routine-group { display: block; }
   .routine-group .filter-label { display: block; min-width: 0; margin: 0 0 2px; }
   .routine-chip { display: inline-flex; align-items: center; min-height: 44px; margin-right: 12px; font-size: 13px; }
+  .rb-summary { flex-direction: column; align-items: stretch; gap: 8px; padding: 10px 0 2px; }
+  .rb-summary-line { width: 100%; font-size: 11.5px; }
+  .rb-toggle { width: 100%; min-height: 44px; font-size: 10px; }
   .routine-steps { grid-template-columns: 1fr; }
   .routine-step { padding: 14px 0 16px; }
   .routine-step + .routine-step { padding-left: 0; border-left: 0; border-top: 1px solid var(--rule); }

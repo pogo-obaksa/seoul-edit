@@ -71,7 +71,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261219a";
+const ASSET_V = "20261219c";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -6837,7 +6837,9 @@ const ROUTINES = {
   }
 };
 
-const routineState = { concern: "pores", budget: "dupe" };
+const routineState = { concern: "pores", budget: "dupe", expanded: false };
+const ROUTINE_TOGGLE_LABELS = { collapsed: "View 3-step routine", expanded: "Hide 3-step routine" };
+const ROUTINE_TOGGLE_ICONS = { collapsed: "↓", expanded: "↑" };
 
 function routineTotal(concernKey, budgetKey) {
   return ROUTINES[concernKey][budgetKey].reduce(
@@ -6860,6 +6862,31 @@ function routineStepMarkup(id, index) {
     </article>`;
 }
 
+function routineSummaryMarkup() {
+  const ids = ROUTINES[routineState.concern][routineState.budget];
+  const total = routineTotal(routineState.concern, routineState.budget);
+  const products = ids
+    .map((id) => `${ROUTINE_PRODUCTS[id].name} (${fmtUSD(ROUTINE_PRODUCTS[id].price)})`)
+    .join(" + ");
+  const mode = routineState.expanded ? "expanded" : "collapsed";
+  return `
+    <div class="rb-summary">
+      <p class="rb-summary-line">
+        <span class="rb-summary-steps">${ids.length} steps</span>
+        <span class="rb-summary-sep" aria-hidden="true">·</span>
+        <span class="rb-summary-products" title="${products}">${products}</span>
+        <span class="rb-summary-sep" aria-hidden="true">·</span>
+        <span class="rb-summary-total">Total ${fmtUSD(total)}</span>
+      </p>
+      <button class="rb-toggle" type="button" data-routine-toggle aria-expanded="${
+        routineState.expanded ? "true" : "false"
+      }" aria-controls="rb-details">
+        <span class="rb-toggle-label">${ROUTINE_TOGGLE_LABELS[mode]}</span>
+        <span class="rb-toggle-icon" aria-hidden="true">${ROUTINE_TOGGLE_ICONS[mode]}</span>
+      </button>
+    </div>`;
+}
+
 function routineResultMarkup() {
   const concern = ROUTINES[routineState.concern];
   const budget = routineState.budget;
@@ -6875,16 +6902,19 @@ function routineResultMarkup() {
       : `<div class="routine-compare-item"><span>Budget Dupes set</span><b>${fmtUSD(dupeTotal)}</b></div>
          <div class="routine-compare-item routine-save"><span>Switch to dupes &amp; save</span><b>${savePct}%</b></div>`;
   return `
-    <div class="routine-steps">
-      ${ids.map(routineStepMarkup).join("")}
-    </div>
-    <div class="routine-total">
-      <div class="routine-total-main">
-        <span class="routine-total-label">3-step total · ${ROUTINE_BUDGETS[budget]}</span>
-        <strong class="routine-total-amount">${fmtUSD(total)}</strong>
-        <span class="routine-total-sub">${concern.label} · ${concern.sub}</span>
+    ${routineSummaryMarkup()}
+    <div class="rb-details" id="rb-details"${routineState.expanded ? "" : " hidden"}>
+      <div class="routine-steps">
+        ${ids.map(routineStepMarkup).join("")}
       </div>
-      <div class="routine-compare">${compareLine}</div>
+      <div class="routine-total">
+        <div class="routine-total-main">
+          <span class="routine-total-label">3-step total · ${ROUTINE_BUDGETS[budget]}</span>
+          <strong class="routine-total-amount">${fmtUSD(total)}</strong>
+          <span class="routine-total-sub">${concern.label} · ${concern.sub}</span>
+        </div>
+        <div class="routine-compare">${compareLine}</div>
+      </div>
     </div>`;
 }
 
@@ -6932,6 +6962,8 @@ function routineBuilderMarkup() {
 function syncRoutineBuilder() {
   const result = document.getElementById("routine-result");
   if (!result) return;
+  const active = document.activeElement;
+  const focusWasToggle = Boolean(active && active.hasAttribute && active.hasAttribute("data-routine-toggle"));
   result.innerHTML = routineResultMarkup();
   document.querySelectorAll("[data-routine-concern]").forEach((button) => {
     button.setAttribute(
@@ -6945,6 +6977,10 @@ function syncRoutineBuilder() {
       button.dataset.routineBudget === routineState.budget ? "true" : "false"
     );
   });
+  if (focusWasToggle) {
+    const toggle = result.querySelector("[data-routine-toggle]");
+    if (toggle) toggle.focus({ preventScroll: true });
+  }
 }
 
 /* two-line card caption on every screen:
@@ -7700,12 +7736,20 @@ grid.addEventListener("click", (event) => {
   const concernBtn = event.target.closest("[data-routine-concern]");
   if (concernBtn) {
     routineState.concern = concernBtn.dataset.routineConcern;
+    routineState.expanded = true;
     syncRoutineBuilder();
     return;
   }
   const budgetBtn = event.target.closest("[data-routine-budget]");
   if (budgetBtn) {
     routineState.budget = budgetBtn.dataset.routineBudget;
+    routineState.expanded = true;
+    syncRoutineBuilder();
+    return;
+  }
+  const routineToggle = event.target.closest("[data-routine-toggle]");
+  if (routineToggle) {
+    routineState.expanded = !routineState.expanded;
     syncRoutineBuilder();
     return;
   }
