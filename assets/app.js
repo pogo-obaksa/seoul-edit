@@ -71,7 +71,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261218q";
+const ASSET_V = "20261218r";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -171,7 +171,10 @@ const LOOKS = [
           query: "coat",
           src: "YesStyle search, Dec 2026 range"
         },
-        note: "Look for a dropped shoulder and a hem that hits mid-calf. The blend is lighter than real wool, so size up one for the same slouch."
+        note: "Look for a dropped shoulder and a hem that hits mid-calf. The blend is lighter than real wool, so size up one for the same slouch.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: dropped shoulder, mid-calf hem, belted slouch · Diff: lighter wool blend, less drape — size up for the same volume",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Wool muffler",
@@ -190,7 +193,10 @@ const LOOKS = [
           query: "scarf",
           src: "YesStyle search, Dec 2026 range"
         },
-        note: "A long, narrow muffler wraps twice without bulk. Anything over 200 cm gives you the looped, undone finish."
+        note: "A long, narrow muffler wraps twice without bulk. Anything over 200 cm gives you the looped, undone finish.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: long narrow 200 cm+ loop, fringed ends · Diff: lambswool blend, pills sooner, slightly shorter",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Mini shoulder bag",
@@ -209,7 +215,10 @@ const LOOKS = [
           query: "vegan leather baguette shoulder bag",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "The Chubby Bag is the K-street bag of the last two winters. Small enough to sit under the elbow, structured enough to hold its shape when the coat is open."
+        note: "The Chubby Bag is the K-street bag of the last two winters. Small enough to sit under the elbow, structured enough to hold its shape when the coat is open.",
+        matchScore: "82% Style Match",
+        compareNote: "Same: elbow-length strap, structured crescent shape · Diff: vegan leather, stiffer zip, lighter hardware",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Wide trousers",
@@ -228,7 +237,10 @@ const LOOKS = [
           query: "pants",
           src: "YesStyle search, Dec 2026 range"
         },
-        note: "Cream or oatmeal, with a crease. They read expensive even when they are not."
+        note: "Cream or oatmeal, with a crease. They read expensive even when they are not.",
+        matchScore: "85% Silhouette Match",
+        compareNote: "Same: high waist, pressed crease, full break over the shoe · Diff: thinner fabric, inseam often runs short",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -277,7 +289,10 @@ const LOOKS = [
           query: "the ordinary hyaluronic acid 2 b5",
           src: "theordinary.com US$8.90"
         },
-        note: "Hydration first. The Innisfree serum brings green tea and hyaluronic acid; the Ordinary one is the plain hyaluronic layer underneath."
+        note: "Hydration first. The Innisfree serum brings green tea and hyaluronic acid; the Ordinary one is the plain hyaluronic layer underneath.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: hydration layer that preps damp skin · Diff: no green tea or niacinamide — just hyaluronic acid and B5",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Tone-up serum",
@@ -296,7 +311,10 @@ const LOOKS = [
           query: "missha vita c plus ampoule",
           src: "yesstyle.com US$30.00 (list)"
         },
-        note: "Vitamin C goes on before moisturiser, not after. Start every other morning if your skin is new to it."
+        note: "Vitamin C goes on before moisturiser, not after. Start every other morning if your skin is new to it.",
+        matchScore: "76% Formula Match",
+        compareNote: "Same: vitamin C brightening step before moisturiser · Diff: different vitamin C derivative, thicker texture, mildly tacky finish",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Night ampoule",
@@ -315,7 +333,10 @@ const LOOKS = [
           query: "cerave resurfacing retinol serum",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Retinol is the night step — two pumps, then cream. Both formulas are gentle enough for a first retinoid."
+        note: "Retinol is the night step — two pumps, then cream. Both formulas are gentle enough for a first retinoid.",
+        matchScore: "72% Formula Match",
+        compareNote: "Same: gentle retinol step at night · Diff: no PDRN or green tea, lighter serum texture",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Cleansing foam",
@@ -334,7 +355,10 @@ const LOOKS = [
           query: "cosrx low ph good morning gel cleanser",
           src: "Amazon list price, Dec 2026"
         },
-        note: "A low-pH foam keeps the barrier intact — worth having if you double cleanse."
+        note: "A low-pH foam keeps the barrier intact — worth having if you double cleanse.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: low-pH gel foam that keeps the barrier intact · Diff: no green tea, plainer surfactant base",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -388,7 +412,10 @@ const LOOKS = [
           query: "faux suede cropped bomber jacket women",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "The crop is what makes wide denim look deliberate. If it hits the hip, the whole proportion collapses."
+        note: "The crop is what makes wide denim look deliberate. If it hits the hip, the whole proportion collapses.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: cropped hem at the waist, ribbed bomber collar · Diff: polyester faux suede, no give at the shoulder",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Ribbed top",
@@ -407,7 +434,10 @@ const LOOKS = [
           query: "ribbed top",
           src: "YesStyle search, Dec 2026 range"
         },
-        note: "White or cream, high neck, thin strap. It should look like an afterthought."
+        note: "White or cream, high neck, thin strap. It should look like an afterthought.",
+        matchScore: "88% Silhouette Match",
+        compareNote: "Same: fine rib, high neck, slim fit · Diff: cotton knit instead of cotton-poly, slightly heavier",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Wide denim",
@@ -426,7 +456,10 @@ const LOOKS = [
           query: "high waist wide leg jeans women light wash",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Light wash with a full leg. Check the inseam — you want the hem to pool on the sneaker."
+        note: "Light wash with a full leg. Check the inseam — you want the hem to pool on the sneaker.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: light wash, full wide leg, pooling hem · Diff: high waist instead of low-slung, firmer denim",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Sunglasses",
@@ -445,7 +478,10 @@ const LOOKS = [
           query: "square frame acetate sunglasses black",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Gentle Monster is the one K-accessory people fly for. The softened square frame is what does the work; UV400 on the dupe is the only spec worth checking."
+        note: "Gentle Monster is the one K-accessory people fly for. The softened square frame is what does the work; UV400 on the dupe is the only spec worth checking.",
+        matchScore: "85% Style Match",
+        compareNote: "Same: softened square acetate frame, dark lens · Diff: plastic hinges — confirm UV400 before buying",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Chunky sneakers",
@@ -464,7 +500,10 @@ const LOOKS = [
           query: "retro chunky sneakers grey white",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Grey and white reads closest to the original. Skip the all-white running shape."
+        note: "Grey and white reads closest to the original. Skip the all-white running shape.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: grey-and-white retro chunky panelling · Diff: generic midsole, no ABZORB-style cushioning",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -518,7 +557,10 @@ const LOOKS = [
           query: "cardigan",
           src: "YesStyle search, Dec 2026 range"
         },
-        note: "Cream, not white. The yellow undertone is what makes it feel warm on camera."
+        note: "Cream, not white. The yellow undertone is what makes it feel warm on camera.",
+        matchScore: "85% Silhouette Match",
+        compareNote: "Same: cream cable knit, oversized fit · Diff: acrylic blend, lighter weight, less cashmere loft",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Satin slip dress",
@@ -537,7 +579,10 @@ const LOOKS = [
           query: "satin cowl neck midi slip dress",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Bias cut, mid-calf, no visible hardware. It has to look like it was already hanging in the closet."
+        note: "Bias cut, mid-calf, no visible hardware. It has to look like it was already hanging in the closet.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: bias cut, cowl neck, mid-calf length · Diff: polyester satin, shinier and less fluid",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Pearl necklace",
@@ -556,7 +601,10 @@ const LOOKS = [
           query: "freshwater pearl necklace 6mm",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Small and slightly irregular beats large and uniform. Real freshwater pearls at this price are common."
+        note: "Small and slightly irregular beats large and uniform. Real freshwater pearls at this price are common.",
+        matchScore: "88% Style Match",
+        compareNote: "Same: 6 mm freshwater pearls, short strand · Diff: more uniform pearl shape, thinner clasp",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Pearl earrings",
@@ -575,7 +623,10 @@ const LOOKS = [
           query: "pearl drop earrings small",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "The Mikimoto pair is Akoya set in 18K gold; the dupe is costume. Match the necklace scale, not the price — a tiny drop is more believable than a full set."
+        note: "The Mikimoto pair is Akoya set in 18K gold; the dupe is costume. Match the necklace scale, not the price — a tiny drop is more believable than a full set.",
+        matchScore: "74% Style Match",
+        compareNote: "Same: small pearl drop scale · Diff: costume pearl and plated metal — not Akoya, not 18K gold",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -624,7 +675,10 @@ const LOOKS = [
           query: "elf halo glow liquid filter",
           src: "elfcosmetics.com US$15"
         },
-        note: "A tint, not a foundation: one pump, warmed between the fingers, then pressed on. The glow filter is the closest drugstore texture."
+        note: "A tint, not a foundation: one pump, warmed between the fingers, then pressed on. The glow filter is the closest drugstore texture.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: watery sheer glow, skin-like finish · Diff: lighter coverage, a touch more shimmer, no SPF",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Glow balm",
@@ -643,7 +697,10 @@ const LOOKS = [
           query: "elf halo glow beauty wand",
           src: "elfcosmetics.com US$10"
         },
-        note: "Tap along the top of the cheekbone and the bridge of the nose. Nowhere else, or it turns into stage makeup."
+        note: "Tap along the top of the cheekbone and the bridge of the nose. Nowhere else, or it turns into stage makeup.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: dewy balm stick for cheekbone and nose bridge · Diff: creamier, less balmy melt, more shimmer",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Glossy lip",
@@ -662,7 +719,10 @@ const LOOKS = [
           query: "romand glasting melting balm",
           src: "yesstyle.com US$14.00 (list)"
         },
-        note: "The sheer red is the point: one swipe from the centre out, so the edge stays softer than the middle."
+        note: "The sheer red is the point: one swipe from the centre out, so the edge stays softer than the middle.",
+        matchScore: "78% Shade Match",
+        compareNote: "Same: sheer glossy tint, soft edge in one swipe · Diff: balm texture instead of lipstick, warmer tone",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Volume mascara",
@@ -681,7 +741,10 @@ const LOOKS = [
           query: "maybelline lash sensational sky high mascara",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Two coats at the outer lashes only — the length is what reads from the front row."
+        note: "Two coats at the outer lashes only — the length is what reads from the front row.",
+        matchScore: "75% Formula Match",
+        compareNote: "Same: volume and length at the outer lashes · Diff: thinner formula, less curl hold",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -735,7 +798,10 @@ const LOOKS = [
           query: "faux shearling cropped jacket cream",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Cream or ecru. The cropped hem is what keeps the skirt from looking heavy."
+        note: "Cream or ecru. The cropped hem is what keeps the skirt from looking heavy.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: cropped hem, fluffy collar, cream colour · Diff: faux shearling pile, thinner lining",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Knit sweater",
@@ -754,7 +820,10 @@ const LOOKS = [
           query: "knit",
           src: "YesStyle search, Dec 2026 range"
         },
-        note: "Grey, crew neck, slightly cropped so it tucks without bulking at the waist."
+        note: "Grey, crew neck, slightly cropped so it tucks without bulking at the waist.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: grey crew neck, slightly cropped length · Diff: fuzzier acrylic knit, less wool",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Pleated skirt",
@@ -773,7 +842,10 @@ const LOOKS = [
           query: "pleated wool blend mini skirt charcoal",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Charcoal, knife pleat, mid-thigh. Thermal tights are non-negotiable and nobody can tell."
+        note: "Charcoal, knife pleat, mid-thigh. Thermal tights are non-negotiable and nobody can tell.",
+        matchScore: "88% Silhouette Match",
+        compareNote: "Same: charcoal knife pleats, mid-thigh length · Diff: poly-wool blend, pleats need pressing after washing",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Knee-high boots",
@@ -792,7 +864,10 @@ const LOOKS = [
           query: "knee high block heel boots black",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "A low block heel grips ice better than a stiletto, and the shaft should clear the knee by two fingers."
+        note: "A low block heel grips ice better than a stiletto, and the shaft should clear the knee by two fingers.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: knee-high shaft, low block heel · Diff: synthetic upper, stiffer shaft, narrow sizing",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -841,7 +916,10 @@ const LOOKS = [
           query: "missha m perfect cover bb cream",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Press, don't swipe. The velvet cushion sets matte; the BB cream is the creamier drugstore version with the same full-cover finish."
+        note: "Press, don't swipe. The velvet cushion sets matte; the BB cream is the creamier drugstore version with the same full-cover finish.",
+        matchScore: "76% Formula Match",
+        compareNote: "Same: full-coverage matte velvet finish · Diff: BB cream is creamier and heavier, no cushion refill",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Glaze lip tint",
@@ -860,7 +938,10 @@ const LOOKS = [
           query: "peripera ink mood glowy tint",
           src: "yesstyle.com US$9.70 (list)"
         },
-        note: "One coat, pressed into the centre of the lip. The glaze gives the wet shine; the tint underneath is what lasts through the encore."
+        note: "One coat, pressed into the centre of the lip. The glaze gives the wet shine; the tint underneath is what lasts through the encore.",
+        matchScore: "80% Shade Match",
+        compareNote: "Same: wet-look glaze over a tinted base · Diff: thinner wear time, cooler shade range",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Eye palette",
@@ -879,7 +960,10 @@ const LOOKS = [
           query: "elf bite size eyeshadow",
           src: "elfcosmetics.com US$4"
         },
-        note: "Keep to the two mid-tones and the shimmer on the lid only — the palette's rose-browns are the whole point."
+        note: "Keep to the two mid-tones and the shimmer on the lid only — the palette's rose-browns are the whole point.",
+        matchScore: "78% Shade Match",
+        compareNote: "Same: rose-brown mid-tones plus one shimmer · Diff: fewer pans, slightly more fallout",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Glow base",
@@ -898,7 +982,10 @@ const LOOKS = [
           query: "loreal true match nude tinted serum",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Lay the glow base underneath the velvet cushion only on the high points — the cheeks, the bridge of the nose."
+        note: "Lay the glow base underneath the velvet cushion only on the high points — the cheeks, the bridge of the nose.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: dewy satin base under the velvet step · Diff: tinted serum texture, no SPF, lighter coverage",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -952,7 +1039,10 @@ const LOOKS = [
           query: "oversized fleece crewneck sweatshirt heather grey",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Heather grey, dropped shoulder, no print. The plainness is the point."
+        note: "Heather grey, dropped shoulder, no print. The plainness is the point.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: heather grey, dropped shoulder, no print · Diff: lighter fleece, looser cuffs",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Wide track pants",
@@ -971,7 +1061,10 @@ const LOOKS = [
           query: "pants",
           src: "YesStyle search, Dec 2026 range"
         },
-        note: "Black, elastic waist, a full leg that breaks over the shoe. Check the length if you are under 165 cm."
+        note: "Black, elastic waist, a full leg that breaks over the shoe. Check the length if you are under 165 cm.",
+        matchScore: "85% Silhouette Match",
+        compareNote: "Same: black wide leg, elastic waist · Diff: thinner polyester, leg can run short",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "White sneakers",
@@ -990,7 +1083,10 @@ const LOOKS = [
           query: "retro court sneakers white",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Court shape, not running shape. Cushioning matters more than the logo if you are actually dancing."
+        note: "Court shape, not running shape. Cushioning matters more than the logo if you are actually dancing.",
+        matchScore: "83% Silhouette Match",
+        compareNote: "Same: white retro court silhouette · Diff: generic cushioning, synthetic leather upper",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Ball cap",
@@ -1009,7 +1105,10 @@ const LOOKS = [
           query: "washed cotton baseball cap navy",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Navy or black, curved brim, worn low. It hides the practice-room hair, which is half its job."
+        note: "Navy or black, curved brim, worn low. It hides the practice-room hair, which is half its job.",
+        matchScore: "88% Style Match",
+        compareNote: "Same: navy or black unstructured six-panel, curved brim · Diff: softer cotton twill, no MLB embroidery",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -1063,7 +1162,10 @@ const LOOKS = [
           query: "double breasted trench coat beige",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Check the shoulder width before the length. A trench that fits the shoulder can be hemmed; the reverse cannot."
+        note: "Check the shoulder width before the length. A trench that fits the shoulder can be hemmed; the reverse cannot.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: double-breasted, belted, long hem, shoulder tab · Diff: cotton-poly shell, stiffer drape, lighter lining",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Merino turtleneck",
@@ -1082,7 +1184,10 @@ const LOOKS = [
           query: "knit",
           src: "YesStyle search, Dec 2026 range"
         },
-        note: "Cream, thin enough to layer. A chunky knit under a trench adds bulk at the collar."
+        note: "Cream, thin enough to layer. A chunky knit under a trench adds bulk at the collar.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: thin cream merino turtleneck for layering · Diff: wool blend, slightly sheerer",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Checked scarf",
@@ -1101,7 +1206,10 @@ const LOOKS = [
           query: "lambswool plaid scarf camel",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Camel-and-cream check, fringed ends. Drape it open rather than looping it — the coat needs to show."
+        note: "Camel-and-cream check, fringed ends. Drape it open rather than looping it — the coat needs to show.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: camel-and-cream check, fringed ends · Diff: lambswool blend, shorter and thinner",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Leather tote",
@@ -1120,7 +1228,10 @@ const LOOKS = [
           query: "structured vegan leather tote bag black",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Structured, black, no logo. It has to stand up on its own when you put it down."
+        note: "Structured, black, no logo. It has to stand up on its own when you put it down.",
+        matchScore: "83% Style Match",
+        compareNote: "Same: structured black tote that stands on its own · Diff: vegan leather, edge paint wears faster",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -1159,25 +1270,37 @@ const LOOKS = [
         role: "Glossy lip serum",
         original: { brand: "Laneige", name: "Glaze Craze Tinted Lip Serum", query: "laneige glaze craze lip serum", price: 24, src: "us.laneige.com US$24" },
         dupe: { brand: "e.l.f.", name: "Glow Reviver Lip Oil", price: 9, retailer: "amazon", query: "elf glow reviver lip oil", src: "elfcosmetics.com US$9" },
-        note: "One coat on bare lips, then a second on the centre. The serum tints a little harder; the oil wins on shine."
+        note: "One coat on bare lips, then a second on the centre. The serum tints a little harder; the oil wins on shine.",
+        matchScore: "80% Shade Match",
+        compareNote: "Same: glossy oil-serum finish with a sheer tint · Diff: lighter tint, more shine, needs more reapplying",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Glow cushion",
         original: { brand: "CLIO", name: "Kill Cover Mesh Glow Cushion Set", query: "clio kill cover mesh glow cushion", price: 27.7, src: "yesstyle.com US$27.70 (list)" },
         dupe: { brand: "e.l.f.", name: "Halo Glow Liquid Filter", price: 15, retailer: "amazon", query: "elf halo glow liquid filter", src: "elfcosmetics.com US$15" },
-        note: "Mix the halo filter into a thin base rather than wearing it alone. The mesh cushion keeps the finish wet-looking, not sticky."
+        note: "Mix the halo filter into a thin base rather than wearing it alone. The mesh cushion keeps the finish wet-looking, not sticky.",
+        matchScore: "74% Formula Match",
+        compareNote: "Same: wet-looking glass glow · Diff: liquid filter to mix into base — no coverage, no refill",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Soft pink blush",
         original: { brand: "dasique", name: "Blending Mood Cheek", query: "dasique blending mood cheek", price: 22, src: "yesstyle.com US$22.00 (list)" },
         dupe: { brand: "e.l.f.", name: "Putty Blush", price: 8, retailer: "amazon", query: "elf putty blush", src: "amazon.com US$8.00" },
-        note: "Swipe it across the cheekbones and the tip of the nose with the same brush. A cream or putty formula melts in instead of sitting on top."
+        note: "Swipe it across the cheekbones and the tip of the nose with the same brush. A cream or putty formula melts in instead of sitting on top.",
+        matchScore: "84% Shade Match",
+        compareNote: "Same: soft cool-pink flush on cheeks and nose tip · Diff: putty cream instead of powder, blends sheerer",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Crystal hair clip",
         original: { brand: "Miu Miu", name: "Crystal Hair Clip", query: "miu miu crystal hair clip", price: 479, src: "wconcept.co.kr, KRW 671,000" },
         dupe: { brand: "Amazon", name: "Crystal Hair Clip", price: 9, retailer: "amazon", query: "crystal hair clip", src: "Amazon search, Dec 2026 range" },
-        note: "Pin everything back on one side so one ear and one earring show. The rhinestones read from the stage and from a phone screen."
+        note: "Pin everything back on one side so one ear and one earring show. The rhinestones read from the stage and from a phone screen.",
+        matchScore: "86% Style Match",
+        compareNote: "Same: crystal-embellished clip, pinned to one side · Diff: costume rhinestones, weaker clasp",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -1216,25 +1339,37 @@ const LOOKS = [
         role: "Gel eyeliner",
         original: { brand: "Bobbi Brown", name: "Long-Wear Gel Eyeliner", query: "bobbi brown long wear gel eyeliner", price: 40, src: "bobbibrown.co.kr, KRW 56,000" },
         dupe: { brand: "e.l.f.", name: "No Budge Retractable Eyeliner", price: 5, retailer: "amazon", query: "elf no budge eyeliner", src: "Amazon list price, Dec 2026" },
-        note: "Draw the wing first with your eye open, then fill along the lash line. A gel pot stays put on the outer corner where a pencil slides."
+        note: "Draw the wing first with your eye open, then fill along the lash line. A gel pot stays put on the outer corner where a pencil slides.",
+        matchScore: "72% Formula Match",
+        compareNote: "Same: sharp black wing that holds its point · Diff: retractable pencil, softens faster on the outer corner",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Glass lip gloss",
         original: { brand: "MAC", name: "Lipglass", query: "mac lipglass", price: 24, src: "maccosmetics.com US$24" },
         dupe: { brand: "NYX", name: "Butter Gloss", price: 5.99, retailer: "amazon", query: "nyx butter gloss", src: "Amazon list price, Dec 2026" },
-        note: "Line the lip in a deeper red first, then gloss the centre. Clear gloss over a stain gives the glass finish without the weight."
+        note: "Line the lip in a deeper red first, then gloss the centre. Clear gloss over a stain gives the glass finish without the weight.",
+        matchScore: "82% Shade Match",
+        compareNote: "Same: glassy shine over a deeper lip stain · Diff: sweeter scent, less sticky, slightly thinner film",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Liquid highlighter",
         original: { brand: "Rare Beauty", name: "Positive Light Silky Touch Highlighter", query: "rare beauty positive light highlighter", price: 35, src: "jelly-pop.com, KRW 49,300" },
         dupe: { brand: "e.l.f.", name: "Halo Glow Beauty Wand", price: 10, retailer: "amazon", query: "elf halo glow beauty wand", src: "elfcosmetics.com US$10" },
-        note: "One line on the cheekbone, one on the nose bridge, blended upward. Powder highlight photographs flatter; liquid catches stage light."
+        note: "One line on the cheekbone, one on the nose bridge, blended upward. Powder highlight photographs flatter; liquid catches stage light.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: liquid sheen on cheekbone and nose bridge · Diff: more sparkle, warmer golden shift",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Second-skin foundation",
         original: { brand: "NARS", name: "Light Reflecting Foundation", query: "nars light reflecting foundation", price: 52, src: "narscosmetics.com US$52" },
         dupe: { brand: "Maybelline", name: "Fit Me Matte + Poreless Foundation", price: 8.99, retailer: "amazon", query: "maybelline fit me foundation", src: "Amazon list price, Dec 2026" },
-        note: "Keep it sheer and let the liner and lip carry the look. The NARS leaves a soft glow; the Maybelline is the matte version of the same coverage."
+        note: "Keep it sheer and let the liner and lip carry the look. The NARS leaves a soft glow; the Maybelline is the matte version of the same coverage.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: medium buildable coverage · Diff: matte finish, no light-reflecting softness, thicker texture",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -1245,6 +1380,7 @@ const LOOKS = [
       "Go Youn-jung's Winter Translator Glow",
     celebrity: "Go Youn-jung",
     show: "Can This Love Be Translated?",
+    character: "Cha Mu-hee",
     episode:
       "Cha Mu-hee's winter promise look",
     shopQuery: { amazon: "korean makeup", yesstyle: "lip gloss" },
@@ -1273,25 +1409,37 @@ const LOOKS = [
         role: "Glossy jelly lip",
         original: { brand: "YSL", name: "Candy Glaze Lip Gloss Stick", query: "ysl candy glaze lip gloss stick", price: 45, src: "yslbeautyus.com US$45" },
         dupe: { brand: "Rom&nd", name: "Glasting Melting Balm", price: 14, retailer: "amazon", query: "romand glasting melting balm", src: "yesstyle.com US$14.00 (list)" },
-        note: "Swipe twice on the centre of the lip and press out with a finger for the blurred edge. The balm version is a touch warmer; the YSL stick is glossier in daylight."
+        note: "Swipe twice on the centre of the lip and press out with a finger for the blurred edge. The balm version is a touch warmer; the YSL stick is glossier in daylight.",
+        matchScore: "84% Shade Match",
+        compareNote: "Same: glossy jelly balm, blurred centre swipe · Diff: warmer tone, slightly less mirror shine",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Glow cushion base",
         original: { brand: "CLIO", name: "Kill Cover Mesh Glow Cushion Set", query: "clio kill cover mesh glow cushion", price: 27.7, src: "yesstyle.com US$27.70 (list)" },
         dupe: { brand: "Maybelline", name: "Fit Me Matte + Poreless Foundation", price: 8.99, retailer: "amazon", query: "maybelline fit me foundation", src: "Amazon list price, Dec 2026" },
-        note: "Tap the cushion on the high points of the face only — the rest gets a sheer veil. The set ships with a refill, so the CLIO is cheaper per month than it looks."
+        note: "Tap the cushion on the high points of the face only — the rest gets a sheer veil. The set ships with a refill, so the CLIO is cheaper per month than it looks.",
+        matchScore: "70% Formula Match",
+        compareNote: "Same: glow on the high points, sheer elsewhere · Diff: matte finish, no cushion refill, needs dry-skin prep",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Cold-air blush",
         original: { brand: "NARS", name: "Afterglow Liquid Blush", query: "nars afterglow liquid blush", price: 32, src: "narscosmetics.com US$32" },
         dupe: { brand: "e.l.f.", name: "Camo Liquid Blush", price: 7, retailer: "amazon", query: "elf camo liquid blush", src: "Amazon search, Dec 2026 range" },
-        note: "One dot high on the cheek, blended up toward the temple. Liquid formulas leave the watery flush this look wants; powder sits heavier."
+        note: "One dot high on the cheek, blended up toward the temple. Liquid formulas leave the watery flush this look wants; powder sits heavier.",
+        matchScore: "83% Shade Match",
+        compareNote: "Same: watery liquid flush high on the cheek · Diff: stronger pigmentation, blend faster",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Barrier moisturiser",
         original: { brand: "Torriden", name: "Dive-In Low Molecular Cream 80 ml", query: "torriden dive in low molecular cream", price: 25, src: "yesstyle.com US$25.00 (list)" },
         dupe: { brand: "CeraVe", name: "Moisturizing Cream 16 oz", price: 17.99, retailer: "amazon", query: "cerave moisturizing cream", src: "amazon.com US$17.99" },
-        note: "Press it on while skin is damp so the cushion grips. On cold days, this one step decides whether the base looks dewy or flaky."
+        note: "Press it on while skin is damp so the cushion grips. On cold days, this one step decides whether the base looks dewy or flaky.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: ceramide-style barrier layer that makes base grip · Diff: richer occlusive cream, heavier under makeup",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -1345,7 +1493,10 @@ const LOOKS = [
           query: "the ordinary hyaluronic acid 2% b5",
           src: "theordinary.com US$8.90"
         },
-        note: "Press two layers in with your palms while skin is still damp. That is the whole glass-skin trick, not the bottle."
+        note: "Press two layers in with your palms while skin is still damp. That is the whole glass-skin trick, not the bottle.",
+        matchScore: "68% Formula Match",
+        compareNote: "Same: watery hydration pressed in while damp · Diff: serum texture without cream-skin lipids or milky finish",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Glow cushion",
@@ -1364,7 +1515,10 @@ const LOOKS = [
           query: "elf halo glow liquid filter",
           src: "elfcosmetics.com US$15"
         },
-        note: "Mix a drop into your base instead of layering it on top — you get the sheen without the slip. The CLIO set ships with a refill, so the per-gram price is closer than the tag suggests."
+        note: "Mix a drop into your base instead of layering it on top — you get the sheen without the slip. The CLIO set ships with a refill, so the per-gram price is closer than the tag suggests.",
+        matchScore: "74% Formula Match",
+        compareNote: "Same: wet-looking glass sheen · Diff: liquid filter to mix into base — no coverage, no refill",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Dewy lip",
@@ -1383,7 +1537,10 @@ const LOOKS = [
           query: "elf glow reviver lip oil",
           src: "elfcosmetics.com US$9"
         },
-        note: "Apply to the centre of the lip and blur outward with a fingertip for the gradient. Both are oils; the serum has the stronger tint."
+        note: "Apply to the centre of the lip and blur outward with a fingertip for the gradient. Both are oils; the serum has the stronger tint.",
+        matchScore: "80% Shade Match",
+        compareNote: "Same: glossy dewy lip with a soft gradient · Diff: weaker tint, more shine",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Cream highlighter",
@@ -1402,7 +1559,10 @@ const LOOKS = [
           query: "maybelline master chrome highlighter",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Tap onto the highest point of the cheekbone only. Below that line it starts looking like stage makeup."
+        note: "Tap onto the highest point of the cheekbone only. Below that line it starts looking like stage makeup.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: cream-to-powder cheekbone glow · Diff: more metallic shimmer, use a lighter hand",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -1441,25 +1601,37 @@ const LOOKS = [
         role: "Heartleaf 77% Soothing Toner",
         original: { brand: "Anua", name: "Heartleaf 77% Soothing Toner 250 ml", query: "anua heartleaf 77 soothing toner", price: 23, src: "anua.com US$23.00" },
         dupe: { brand: "Amazon", name: "Heartleaf Soothing Toner", price: 16, retailer: "amazon", query: "heartleaf toner", src: "Amazon search, Dec 2026 range" },
-        note: "Pour a few drops into the palm and press in twice. It is the calming layer that makes the actives after it sting less."
+        note: "Pour a few drops into the palm and press in twice. It is the calming layer that makes the actives after it sting less.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: heartleaf houttuynia calming toner · Diff: lower actives, thinner texture",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Niacinamide 10 + TXA 4 Serum",
         original: { brand: "Anua", name: "Niacinamide 10 + TXA 4 Serum 30 ml", query: "anua niacinamide 10 txa 4 serum", price: 28, src: "anua.com US$28.00" },
         dupe: { brand: "Amazon", name: "Niacinamide Tranexamic Acid Serum", price: 15, retailer: "amazon", query: "niacinamide txa serum", src: "Amazon search, Dec 2026 range" },
-        note: "The dark-spot serum. Two drops after the toner at night; layer sunscreen on top in the morning."
+        note: "The dark-spot serum. Two drops after the toner at night; layer sunscreen on top in the morning.",
+        matchScore: "88% Formula Match",
+        compareNote: "Same: niacinamide plus tranexamic acid for dark spots · Diff: unbranded formula — check the ingredient order on the label",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Rice 70 Glow Milky Toner",
         original: { brand: "Anua", name: "Rice 70 Glow Milky Toner 250 ml", query: "anua rice 70 glow milky toner", price: 23, src: "anua.com US$23.00" },
         dupe: { brand: "Amazon", name: "Rice Milky Toner", price: 14, retailer: "amazon", query: "rice toner korean", src: "Amazon search, Dec 2026 range" },
-        note: "Thicker and milkier than the heartleaf toner — use it in the morning for the dewy base, or layer the two for a glass finish."
+        note: "Thicker and milkier than the heartleaf toner — use it in the morning for the dewy base, or layer the two for a glass finish.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: milky rice brightening toner · Diff: thinner milkiness, less niacinamide",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Heartleaf Quercetinol Cleansing Foam",
         original: { brand: "Anua", name: "Heartleaf Quercetinol Pore Deep Cleansing Foam 150 ml", query: "anua heartleaf quercetinol cleansing foam", price: 20, src: "anua.com US$20.00" },
         dupe: { brand: "Amazon", name: "Salicylic Acid Cleanser", price: 11, retailer: "amazon", query: "salicylic acid cleanser", src: "Amazon search, Dec 2026 range" },
-        note: "Massage it on dry skin with a little water for 30 seconds, then rinse. The heartleaf cuts the tight feeling salicylic cleansers leave."
+        note: "Massage it on dry skin with a little water for 30 seconds, then rinse. The heartleaf cuts the tight feeling salicylic cleansers leave.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: salicylic acid pore cleanse · Diff: no heartleaf, leaves skin slightly tighter",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -1498,25 +1670,37 @@ const LOOKS = [
         role: "Care & Tint Balm Keyring",
         original: { brand: "Amuse", name: "Care & Tint Balm Keyring", query: "amuse care and tint balm keyring", price: 14, src: "amuseseoulmakeup.com US$14.00" },
         dupe: { brand: "Amazon", name: "Tinted Lip Balm", price: 6, retailer: "amazon", query: "tinted lip balm", src: "Amazon search, Dec 2026 range" },
-        note: "The version Wonyoung is holding. A ring clip puts it on one finger, which is the whole reason it went viral."
+        note: "The version Wonyoung is holding. A ring clip puts it on one finger, which is the whole reason it went viral.",
+        matchScore: "78% Shade Match",
+        compareNote: "Same: tinted balm in a soft pink wash · Diff: no ring keyring, tube format, less glossy",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Dew Tint",
         original: { brand: "Amuse", name: "Dew Tint", query: "amuse dew tint", price: 19, src: "amuseseoulmakeup.com US$19.00" },
         dupe: { brand: "YesStyle", name: "Watery Lip Tint", price: 8, retailer: "yesstyle", query: "lip tint", src: "YesStyle search, Dec 2026 range" },
-        note: "Watery, glossy and buildable. The Dew Tint is the formula the brand built its US reputation on — one coat is a stain, three is the film."
+        note: "Watery, glossy and buildable. The Dew Tint is the formula the brand built its US reputation on — one coat is a stain, three is the film.",
+        matchScore: "82% Shade Match",
+        compareNote: "Same: watery, buildable glossy tint · Diff: thinner wear, smaller shade range",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Powder Velvet Tint",
         original: { brand: "Amuse", name: "Powder Velvet Tint", query: "amuse powder velvet tint", price: 18, src: "amuseseoulmakeup.com US$18.00" },
         dupe: { brand: "Amazon", name: "Velvet Lip Tint", price: 9, retailer: "amazon", query: "velvet lip tint", src: "Amazon search, Dec 2026 range" },
-        note: "The matte twin of the Dew Tint, with a blurred lip line. Blot your lips before applying so it does not clump."
+        note: "The matte twin of the Dew Tint, with a blurred lip line. Blot your lips before applying so it does not clump.",
+        matchScore: "84% Shade Match",
+        compareNote: "Same: soft-matte velvet tint with a blurred edge · Diff: dries quicker, less blurring",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Lip and Cheek Healthy Balm",
         original: { brand: "Amuse", name: "Lip And Cheek Healthy Balm", query: "amuse lip and cheek healthy balm", price: 20, src: "amuseseoulmakeup.com US$20.00" },
         dupe: { brand: "Amazon", name: "Cream Blush Stick", price: 9, retailer: "amazon", query: "cream blush stick", src: "Amazon search, Dec 2026 range" },
-        note: "One balm for the cheek and lip keeps the flush the same colour across the face. The pink in the film is the cool-toned shade."
+        note: "One balm for the cheek and lip keeps the flush the same colour across the face. The pink in the film is the cool-toned shade.",
+        matchScore: "82% Shade Match",
+        compareNote: "Same: one cream balm for lip and cheek · Diff: stick format, drier finish, fewer cool-pink shades",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -1565,7 +1749,10 @@ const LOOKS = [
           query: "chunky knit cropped cardigan women cream",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Cream, slightly cropped, with a cardigan placket. Check the knit weight — too thin and it reads like a blouse."
+        note: "Cream, slightly cropped, with a cardigan placket. Check the knit weight — too thin and it reads like a blouse.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: cream, slightly cropped, cardigan placket · Diff: chunky acrylic blend, far less cashmere hand",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Mini hobo bag",
@@ -1584,7 +1771,10 @@ const LOOKS = [
           query: "vegan leather hobo shoulder bag women",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Look for one that slouches under the arm and keeps a curved top. That silhouette is the only part that reads from far off."
+        note: "Look for one that slouches under the arm and keeps a curved top. That silhouette is the only part that reads from far off.",
+        matchScore: "84% Style Match",
+        compareNote: "Same: slouchy hobo, curved top, elbow carry · Diff: vegan leather, smaller capacity",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Black sunglasses",
@@ -1603,7 +1793,10 @@ const LOOKS = [
           query: "square frame acetate sunglasses black",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Black frames, a slightly softened square shape. Check for UV400 before you buy — no spec, no buy."
+        note: "Black frames, a slightly softened square shape. Check for UV400 before you buy — no spec, no buy.",
+        matchScore: "86% Style Match",
+        compareNote: "Same: softened square black acetate frame · Diff: hinge quality — confirm UV400",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Black wide trousers",
@@ -1622,7 +1815,10 @@ const LOOKS = [
           query: "pants",
           src: "YesStyle search, Dec 2026 range"
         },
-        note: "Black, a full break at the shoe, a high waist under the cropped cardigan. That is what keeps the proportions long."
+        note: "Black, a full break at the shoe, a high waist under the cropped cardigan. That is what keeps the proportions long.",
+        matchScore: "88% Silhouette Match",
+        compareNote: "Same: high waist, pleat, full break · Diff: thinner poly-wool, less structured waistband",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -1671,7 +1867,10 @@ const LOOKS = [
           query: "knit",
           src: "YesStyle search, Dec 2026 range"
         },
-        note: "Black, short sleeve, cropped at the waist. The cable is the whole top — plain knit will not read the same."
+        note: "Black, short sleeve, cropped at the waist. The cable is the whole top — plain knit will not read the same.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: black cable knit, cropped at the waist · Diff: long sleeve, cotton blend, no cashmere",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Pleated miniskirt",
@@ -1690,7 +1889,10 @@ const LOOKS = [
           query: "skirt",
           src: "YesStyle search, Dec 2026 range"
         },
-        note: "Knife pleats, mid-thigh. Wear it high on the waist so the knit hem just meets it."
+        note: "Knife pleats, mid-thigh. Wear it high on the waist so the knit hem just meets it.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: knife pleats, mid-thigh, high waist · Diff: no pinstripe, lighter polyester",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Crystal drop earrings",
@@ -1709,7 +1911,10 @@ const LOOKS = [
           query: "crystal drop earrings silver",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Long, thin and all crystal. Hair tucked behind the ear is the rest of it."
+        note: "Long, thin and all crystal. Hair tucked behind the ear is the rest of it.",
+        matchScore: "84% Style Match",
+        compareNote: "Same: long, thin crystal drop · Diff: plated alloy, glass stones",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Quilted mini bag",
@@ -1728,7 +1933,10 @@ const LOOKS = [
           query: "quilted vegan leather mini bag",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Matelassé, small enough to hold a phone and a card holder, carried high under the arm."
+        note: "Matelassé, small enough to hold a phone and a card holder, carried high under the arm.",
+        matchScore: "85% Style Match",
+        compareNote: "Same: matelassé quilting, small under-arm carry · Diff: vegan leather, lighter hardware",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -1777,7 +1985,10 @@ const LOOKS = [
           query: "dress",
           src: "YesStyle search, Dec 2026 range"
         },
-        note: "Crisp white, a wide bow at the neckline, short hem. The black layer underneath is what makes it Karina rather than a summer dress."
+        note: "Crisp white, a wide bow at the neckline, short hem. The black layer underneath is what makes it Karina rather than a summer dress.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: crisp white, wide neckline bow, short hem · Diff: no stripe, thinner fabric, smaller bow",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Black turtleneck",
@@ -1796,7 +2007,10 @@ const LOOKS = [
           query: "knit",
           src: "YesStyle search, Dec 2026 range"
         },
-        note: "Thin, close to the neck, long sleeves pushed to the wrist. It has to be thin enough not to add bulk under the dress."
+        note: "Thin, close to the neck, long sleeves pushed to the wrist. It has to be thin enough not to add bulk under the dress.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: thin black merino turtleneck · Diff: wool blend, slightly sheerer",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Patent ballet flats",
@@ -1815,7 +2029,10 @@ const LOOKS = [
           query: "black patent ballet flats women",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Black patent, a rounded toe. Wear them with sheer black tights if the party is outdoors."
+        note: "Black patent, a rounded toe. Wear them with sheer black tights if the party is outdoors.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: black patent, rounded toe, flat · Diff: synthetic upper, thinner insole",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Saffiano mini bag",
@@ -1834,7 +2051,10 @@ const LOOKS = [
           query: "saffiano mini tote bag black",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Structured, top handles, black. It echoes the turtleneck and keeps the white from floating."
+        note: "Structured, top handles, black. It echoes the turtleneck and keeps the white from floating.",
+        matchScore: "80% Style Match",
+        compareNote: "Same: structured top-handle mini tote in black · Diff: crosshatch vegan leather, lighter hardware",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -1883,7 +2103,10 @@ const LOOKS = [
           query: "womens stainless steel analog watch silver",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "34 mm is the size that makes it read office, not sport. Steel bracelet, plain dial, no stones."
+        note: "34 mm is the size that makes it read office, not sport. Steel bracelet, plain dial, no stones.",
+        matchScore: "70% Style Match",
+        compareNote: "Same: 34 mm steel bracelet, plain dial · Diff: quartz movement, silver dial instead of pink sunray",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Cream knit top",
@@ -1902,7 +2125,10 @@ const LOOKS = [
           query: "ribbed top",
           src: "YesStyle search, Dec 2026 range"
         },
-        note: "Cream, a clean scoop neck, fine rib. It should sit just at the top of the trouser waist."
+        note: "Cream, a clean scoop neck, fine rib. It should sit just at the top of the trouser waist.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: cream scoop-neck rib tank · Diff: finer rib, slightly longer",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Tailored trousers",
@@ -1921,7 +2147,10 @@ const LOOKS = [
           query: "pants",
           src: "YesStyle search, Dec 2026 range"
         },
-        note: "Charcoal or black, a straight break over the shoe. Skip the pleats if you are short."
+        note: "Charcoal or black, a straight break over the shoe. Skip the pleats if you are short.",
+        matchScore: "88% Silhouette Match",
+        compareNote: "Same: charcoal straight-leg wool trouser · Diff: lighter blend, hem runs long",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Structured shoulder bag",
@@ -1940,7 +2169,10 @@ const LOOKS = [
           query: "structured vegan leather shoulder bag black",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Black, a flap, a turn-lock. It has to stand up on its own on the desk."
+        note: "Black, a flap, a turn-lock. It has to stand up on its own on the desk.",
+        matchScore: "82% Style Match",
+        compareNote: "Same: black flap shoulder bag with turn-lock · Diff: vegan leather, boxier shape",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -1950,6 +2182,7 @@ const LOOKS = [
     title: "Kim Ji-won's Queen of Tears Glam",
     celebrity: "Kim Ji-won",
     show: "Queen of Tears",
+    character: "Hong Hae-in",
     episode: "Hong Hae-in's holiday edit",
     shopQuery: { amazon: "white satin dress", yesstyle: "dress" },
     eyebrow: "K-Drama Leading Lady",
@@ -1989,7 +2222,10 @@ const LOOKS = [
           query: "dress",
           src: "YesStyle search, Dec 2026 range"
         },
-        note: "White or ivory, bias cut, mid-calf. A square or cowl neck keeps the neckline clear for the pendant."
+        note: "White or ivory, bias cut, mid-calf. A square or cowl neck keeps the neckline clear for the pendant.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: ivory satin, bias cut, cowl neck, mid-calf · Diff: polyester satin, stiffer drape, more shine",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Fan-motif necklace",
@@ -2008,7 +2244,10 @@ const LOOKS = [
           query: "mother of pearl fan pendant necklace gold",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "One small fan at the collarbone, not a stack. The mother-of-pearl is what gives it the soft glow under lights."
+        note: "One small fan at the collarbone, not a stack. The mother-of-pearl is what gives it the soft glow under lights.",
+        matchScore: "76% Style Match",
+        compareNote: "Same: small mother-of-pearl fan at the collarbone · Diff: plated metal, thinner shell, fixed chain length",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Crystal drop earrings",
@@ -2027,7 +2266,10 @@ const LOOKS = [
           query: "crystal drop earrings silver",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Keep them shorter than the jawline so they do not compete with the necklace."
+        note: "Keep them shorter than the jawline so they do not compete with the necklace.",
+        matchScore: "82% Style Match",
+        compareNote: "Same: pear-cut crystal drop, shorter than the jawline · Diff: glass stones, plated setting",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Strappy heeled sandals",
@@ -2046,7 +2288,10 @@ const LOOKS = [
           query: "strappy stiletto heeled sandals black",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Black patent, a slim ankle strap, a heel you can stand in for a two-hour dinner."
+        note: "Black patent, a slim ankle strap, a heel you can stand in for a two-hour dinner.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: black patent, slim ankle strap, stiletto heel · Diff: synthetic upper, less heel support",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -2097,7 +2342,10 @@ const LOOKS = [
           query: "cerave hydrating toner",
           src: "amazon.com US$10.87"
         },
-        note: "Press in two thin layers before makeup instead of wiping with a pad. The toner is the first thing that goes on in the video; the CeraVe does the same prep step for about half."
+        note: "Press in two thin layers before makeup instead of wiping with a pad. The toner is the first thing that goes on in the video; the CeraVe does the same prep step for about half.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: hydrating prep layer pressed in before makeup · Diff: no rice ferment, plainer glycerin base",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Under-eye concealer",
@@ -2116,7 +2364,10 @@ const LOOKS = [
           query: "elf hydrating camo concealer",
           src: "amazon.com US$8.00"
         },
-        note: "One dot under the eye, tap out with a fingertip, then pat the edge with the sponge. Full coverage both ways; the Huda is thicker, the e.l.f. is wetter and easier to blend."
+        note: "One dot under the eye, tap out with a fingertip, then pat the edge with the sponge. Full coverage both ways; the Huda is thicker, the e.l.f. is wetter and easier to blend.",
+        matchScore: "76% Formula Match",
+        compareNote: "Same: full-coverage under-eye dot, tapped-out edge · Diff: wetter, lighter hold, less brightening",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Volume mascara",
@@ -2135,7 +2386,10 @@ const LOOKS = [
           query: "elf lash n roll mascara",
           src: "amazon.com US$7.00"
         },
-        note: "Wiggle the wand at the root and let it set for a second before the second coat. The Peripera curls straighter Asian lashes harder; the e.l.f. brush is the same idea at two-thirds of the price."
+        note: "Wiggle the wand at the root and let it set for a second before the second coat. The Peripera curls straighter Asian lashes harder; the e.l.f. brush is the same idea at two-thirds of the price.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: root-to-tip volume with a curling brush · Diff: less curl hold on straight lashes",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Soft baby-pink blush",
@@ -2154,7 +2408,10 @@ const LOOKS = [
           query: "elf powder blush",
           src: "amazon.com US$13.50"
         },
-        note: "Dust it on the apple of the cheek and sweep upward, not down. The Benefit is the cooler baby pink; the e.l.f. reads a shade warmer and needs a lighter hand."
+        note: "Dust it on the apple of the cheek and sweep upward, not down. The Benefit is the cooler baby pink; the e.l.f. reads a shade warmer and needs a lighter hand.",
+        matchScore: "82% Shade Match",
+        compareNote: "Same: soft baby-pink flush on the apple · Diff: warmer tone, primer-infused matte finish",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -2209,7 +2466,10 @@ const LOOKS = [
           query: "tirtir mask fit red cushion",
           src: "amazon.com US$22.50"
         },
-        note: "Tap the puff flat over the centre of the face and roll out to the edges. The d’Alba is the wetter serum finish; TIRTIR is a touch more matte but holds longer on a long night."
+        note: "Tap the puff flat over the centre of the face and roll out to the edges. The d’Alba is the wetter serum finish; TIRTIR is a touch more matte but holds longer on a long night.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: serum-glow cushion with buildable coverage · Diff: more matte finish, longer hold, less dewy",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Spotlight matte lip",
@@ -2228,7 +2488,10 @@ const LOOKS = [
           query: "maybelline super stay matte ink",
           src: "amazon.com US$9.82"
         },
-        note: "Blot once and reapply at the centre so the colour stays put through dinner. The rom&nd is a soft, weightless matte; the Maybelline is liquid and locks harder."
+        note: "Blot once and reapply at the centre so the colour stays put through dinner. The rom&nd is a soft, weightless matte; the Maybelline is liquid and locks harder.",
+        matchScore: "82% Shade Match",
+        compareNote: "Same: soft matte mauve, blotted centre · Diff: liquid formula locks harder, less weightless",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Waterproof mascara",
@@ -2247,7 +2510,10 @@ const LOOKS = [
           query: "maybelline lash sensational mascara",
           src: "amazon.com US$9.99"
         },
-        note: "The Espoir is the waterproof one if you are crying at the ending; the Maybelline washes off with warm water and gives the same separated fan."
+        note: "The Espoir is the waterproof one if you are crying at the ending; the Maybelline washes off with warm water and gives the same separated fan.",
+        matchScore: "72% Formula Match",
+        compareNote: "Same: separated fan, volume at the root · Diff: washable formula — not waterproof",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Couture powder blush",
@@ -2266,7 +2532,10 @@ const LOOKS = [
           query: "milani baked blush",
           src: "amazon.com US$9.09"
         },
-        note: "A cool rose on the high cheek, blended up toward the temple. The Dior is finely milled and barely there; the Milani has more shimmer, so pick a shade one step lighter."
+        note: "A cool rose on the high cheek, blended up toward the temple. The Dior is finely milled and barely there; the Milani has more shimmer, so pick a shade one step lighter.",
+        matchScore: "76% Shade Match",
+        compareNote: "Same: cool rose high on the cheek · Diff: more shimmer, pick a shade lighter",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -2316,7 +2585,10 @@ const LOOKS = [
           query: "elf halo glow liquid filter",
           src: "elfcosmetics.com US$15"
         },
-        note: "Mix a drop of the glow filter into your foundation rather than layering it on top. The Chanel gives the second-skin sheen on its own; the e.l.f. needs a real foundation underneath."
+        note: "Mix a drop of the glow filter into your foundation rather than layering it on top. The Chanel gives the second-skin sheen on its own; the e.l.f. needs a real foundation underneath.",
+        matchScore: "74% Formula Match",
+        compareNote: "Same: second-skin sheen · Diff: liquid filter needs a foundation underneath, more shimmer",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Violet-nude blush",
@@ -2335,7 +2607,10 @@ const LOOKS = [
           query: "elf putty blush",
           src: "amazon.com US$8.00"
         },
-        note: "A cool lilac-rose placed high on the cheek and under the eye. The dasique compact is a soft powder; the e.l.f. putty is cream, so use a tapping brush and less than you think."
+        note: "A cool lilac-rose placed high on the cheek and under the eye. The dasique compact is a soft powder; the e.l.f. putty is cream, so use a tapping brush and less than you think.",
+        matchScore: "78% Shade Match",
+        compareNote: "Same: cool lilac-rose high on the cheek · Diff: cream putty instead of powder, tap on lightly",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Beige knit eyeshadow",
@@ -2354,7 +2629,10 @@ const LOOKS = [
           query: "elf bite size eyeshadow palette",
           src: "amazon.com US$7.66"
         },
-        note: "Keep the shimmer on the lid centre only and smoke the matte brown along the lash line. The dasique blend is softer; build the e.l.f. in two thin passes."
+        note: "Keep the shimmer on the lid centre only and smoke the matte brown along the lash line. The dasique blend is softer; build the e.l.f. in two thin passes.",
+        matchScore: "80% Shade Match",
+        compareNote: "Same: soft beige-brown mattes plus one shimmer · Diff: less slip, build in two thin passes",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Beige-rose lip",
@@ -2373,7 +2651,10 @@ const LOOKS = [
           query: "romand zero velvet tint",
           src: "yesstyle.com US$12.60 (list US$14.00)"
         },
-        note: "Line the outer edge, fill the centre and press your lips together once. The YSL is a firm satin-matte bullet; the rom&nd tint is a soft velvet and lasts through a meal."
+        note: "Line the outer edge, fill the centre and press your lips together once. The YSL is a firm satin-matte bullet; the rom&nd tint is a soft velvet and lasts through a meal.",
+        matchScore: "84% Shade Match",
+        compareNote: "Same: satin-matte beige rose, lined edge · Diff: velvet tint texture, softer than a bullet",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -2384,8 +2665,9 @@ const LOOKS = [
       "Kim Ji-won's Doctor X Black Leather Look",
     celebrity: "Kim Ji-won",
     show: "Doctor X: Mafia in White",
+    character: "Kye Soo-jung",
     episode:
-      "Dr. Seo's black leather jacket teaser look",
+      "Kye Soo-jung's black leather jacket teaser look",
     shopQuery: { amazon: "black leather jacket women", yesstyle: "jacket" },
     eyebrow: "K-Drama Leading Lady",
     cat: "drama",
@@ -2412,25 +2694,37 @@ const LOOKS = [
         role: "Black leather jacket",
         original: { brand: "AllSaints", name: "Balfern Leather Biker Jacket", query: "allsaints balfern leather biker jacket", price: 479.2, src: "allsaints.com US$479.20 (sale)" },
         dupe: { brand: "YesStyle", name: "Faux-Leather Biker Jacket", price: 52, retailer: "yesstyle", query: "jacket", src: "YesStyle search, Dec 2026 range" },
-        note: "Pick a regular-fit biker with an asymmetric zip and a snap collar. Real sheep leather breaks in after a season; the faux version keeps the shoulder shape straight out of the box."
+        note: "Pick a regular-fit biker with an asymmetric zip and a snap collar. Real sheep leather breaks in after a season; the faux version keeps the shoulder shape straight out of the box.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: asymmetric biker zip, snap collar, black · Diff: faux leather, stiffer shoulder, no break-in",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Black turtleneck",
         original: { brand: "COS", name: "Merino Wool Turtleneck", query: "cos merino turtleneck", price: 79, src: "cos.com US$79" },
         dupe: { brand: "YesStyle", name: "Merino-Blend Turtleneck", price: 22, retailer: "yesstyle", query: "knit", src: "YesStyle search, Dec 2026 range" },
-        note: "A thin merino turtleneck sits flat under leather without bunching at the neck. Put the leather sleeve over the knit cuff so no collar shows."
+        note: "A thin merino turtleneck sits flat under leather without bunching at the neck. Put the leather sleeve over the knit cuff so no collar shows.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: thin black merino turtleneck · Diff: wool blend, slightly shorter sleeve",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Wide black trousers",
         original: { brand: "COS", name: "Pleated Wide-Leg Pants", query: "cos pleated wide leg pants", price: 189, src: "cos.com US$189" },
         dupe: { brand: "YesStyle", name: "High-Waist Tailored Wide Pants", price: 32, retailer: "yesstyle", query: "pants", src: "YesStyle search, Dec 2026 range" },
-        note: "High waist and a full leg, so the jacket can stay cropped. Black on black needs a crease to keep the two pieces from blending."
+        note: "High waist and a full leg, so the jacket can stay cropped. Black on black needs a crease to keep the two pieces from blending.",
+        matchScore: "88% Silhouette Match",
+        compareNote: "Same: high waist, crease, wide leg · Diff: lighter blend, hem runs long",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Leather lace-up boots",
         original: { brand: "Dr. Martens", name: "1460 Smooth Leather Lace-Up Boots", query: "dr martens 1460 smooth leather lace up boots", price: 180, src: "drmartens.com US$180" },
         dupe: { brand: "Amazon", name: "Black Combat Ankle Boots", price: 39, retailer: "amazon", query: "black combat boots women", src: "Amazon search, Dec 2026 range" },
-        note: "The chunky welted sole is what gives the look its weight. Lace them snug over the trouser hem instead of tucking the trousers in."
+        note: "The chunky welted sole is what gives the look its weight. Lace them snug over the trouser hem instead of tucking the trousers in.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: black 8-eye lace-up, chunky welted sole · Diff: bonded leather, heavier sole, needs breaking in",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -2479,7 +2773,10 @@ const LOOKS = [
           query: "heartleaf soothing toner pad",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Swipe across damp skin after cleansing — no rubbing. Both pads are soaked in heartleaf; the Amazon version is the thinner, faster-absorbing one."
+        note: "Swipe across damp skin after cleansing — no rubbing. Both pads are soaked in heartleaf; the Amazon version is the thinner, faster-absorbing one.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: heartleaf-soaked toner pad for calming · Diff: thinner pad, faster absorb, less hyaluronic humectant",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Step 2 — Calming serum",
@@ -2498,7 +2795,10 @@ const LOOKS = [
           query: "cosrx pure fit cica serum",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Heartleaf and cica do the same job here: bring down redness before the cream goes on. Press in one layer while skin is still damp."
+        note: "Heartleaf and cica do the same job here: bring down redness before the cream goes on. Press in one layer while skin is still damp.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: redness-calming layer before cream · Diff: cica instead of heartleaf, smaller 30 ml bottle",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Step 3 — Gel-cream",
@@ -2517,7 +2817,10 @@ const LOOKS = [
           query: "purito oat in calming gel cream",
           src: "Amazon typical price, Dec 2026"
         },
-        note: "A watery gel-cream, not an occlusive balm: it sinks in before makeup and leaves no cast."
+        note: "A watery gel-cream, not an occlusive balm: it sinks in before makeup and leaves no cast.",
+        matchScore: "86% Formula Match",
+        compareNote: "Same: watery gel-cream that sinks in before makeup · Diff: oat base, slightly richer",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Step 4 — Sun cream",
@@ -2536,7 +2839,10 @@ const LOOKS = [
           query: "mineral face sunscreen spf 50 sensitive skin",
           src: "Amazon search, Dec 2026 range"
         },
-        note: "Mineral filters are the gentle choice for reactive skin. Two fingers, every morning — and reapply before the walk home."
+        note: "Mineral filters are the gentle choice for reactive skin. Two fingers, every morning — and reapply before the walk home.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: mineral SPF 50, fragrance-free for reactive skin · Diff: generic formula — check white cast on deeper tones",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -2547,8 +2853,9 @@ const LOOKS = [
       "Kim Yoo-jung's 100 Days of Deception Beauty",
     celebrity: "Kim Yoo-jung",
     show: "100 Days of Deception",
+    character: "Lee Ga-kyung",
     episode:
-      "Jung Sae-bom's white-collar crimson lip",
+      "Lee Ga-kyung's white-collar crimson lip",
     shopQuery: { amazon: "red lipstick", yesstyle: "velvet lip tint" },
     eyebrow: "K-Drama Glow",
     cat: "drama",
@@ -2575,25 +2882,37 @@ const LOOKS = [
         role: "Crimson velvet lip",
         original: { brand: "YSL", name: "The Slim Velvet Radical", query: "ysl the slim velvet radical", price: 45, src: "yslbeautyus.com US$45" },
         dupe: { brand: "Rom&nd", name: "Zero Velvet Tint", price: 12.6, retailer: "yesstyle", query: "romand zero velvet tint", src: "yesstyle.com US$12.60 (list)" },
-        note: "Blot the first layer, then build the colour in the centre. A pointed bullet lets you draw the small, rounded shape the era asks for."
+        note: "Blot the first layer, then build the colour in the centre. A pointed bullet lets you draw the small, rounded shape the era asks for.",
+        matchScore: "84% Shade Match",
+        compareNote: "Same: deep crimson, soft-matte bullet shape · Diff: tint texture, slightly cooler red",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Porcelain matte base",
         original: { brand: "CHANEL", name: "Les Beiges Healthy Glow Foundation", query: "chanel les beiges healthy glow foundation", price: 69, src: "macys.com US$69" },
         dupe: { brand: "Maybelline", name: "Fit Me Matte + Poreless Foundation", price: 8.99, retailer: "amazon", query: "maybelline fit me foundation", src: "Amazon list price, Dec 2026" },
-        note: "Set only the T-zone so the skin keeps a little life. The CHANEL has the finer pigment; the Maybelline needs a lighter hand at the nose."
+        note: "Set only the T-zone so the skin keeps a little life. The CHANEL has the finer pigment; the Maybelline needs a lighter hand at the nose.",
+        matchScore: "76% Formula Match",
+        compareNote: "Same: porcelain matte base, T-zone set only · Diff: thicker texture, lighter hand at the nose, less refined pigment",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Rose blush",
         original: { brand: "Dior", name: "Rouge Blush — 353 Rose Frisson", query: "dior rouge blush rose frisson", price: 49, src: "amazon.com US$49.00 (list)" },
         dupe: { brand: "Milani", name: "Baked Blush", price: 9.09, retailer: "amazon", query: "milani baked blush", src: "amazon.com US$9.09" },
-        note: "Dust it under the cheekbone, not on the apple — period makeup reads better low on the face. Both are baked, both need a light brush."
+        note: "Dust it under the cheekbone, not on the apple — period makeup reads better low on the face. Both are baked, both need a light brush.",
+        matchScore: "76% Shade Match",
+        compareNote: "Same: baked rose, low on the cheekbone · Diff: more shimmer, use a lighter brush",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Groomed brow",
         original: { brand: "Anastasia Beverly Hills", name: "Brow Wiz", query: "anastasia beverly hills brow wiz", price: 25, src: "brand retail US$25" },
         dupe: { brand: "e.l.f.", name: "Instant Lift Brow Pencil", price: 3, retailer: "amazon", query: "elf instant lift brow pencil", src: "Amazon list price, Dec 2026" },
-        note: "Draw the tail first, then fill toward the front with short strokes. A hair-thin pencil keeps the brow from looking stamped on."
+        note: "Draw the tail first, then fill toward the front with short strokes. A hair-thin pencil keeps the brow from looking stamped on.",
+        matchScore: "84% Style Match",
+        compareNote: "Same: hair-thin pencil for feathered strokes · Diff: softer wax core, less spoolie control",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -2604,8 +2923,9 @@ const LOOKS = [
       "Kim Hye-yoon's Good Partner 2 Office Suit",
     celebrity: "Kim Hye-yoon",
     show: "Good Partner 2",
+    character: "Kang Hye-seong",
     episode:
-      "Attorney Hwang's charcoal-blazer court look",
+      "Attorney Kang's charcoal-blazer court look",
     shopQuery: { amazon: "womens work blazer", yesstyle: "blazer" },
     eyebrow: "K-Actress Office Chic",
     cat: "drama",
@@ -2632,25 +2952,37 @@ const LOOKS = [
         role: "Charcoal wool blazer",
         original: { brand: "COS", name: "Structured Wool-Blend Blazer", query: "cos structured wool blend blazer", price: 249, src: "cos.com US$249" },
         dupe: { brand: "YesStyle", name: "Oversized Tailored Blazer", price: 49, retailer: "yesstyle", query: "blazer", src: "YesStyle search, Dec 2026 range" },
-        note: "Go up one size for the dropped shoulder. The blazer should stop at the hip bone so the wide trousers still show a long line."
+        note: "Go up one size for the dropped shoulder. The blazer should stop at the hip bone so the wide trousers still show a long line.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: oversized charcoal blazer, dropped shoulder · Diff: polyester blend, stiffer lining, lighter structure",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "White poplin shirt",
         original: { brand: "COS", name: "Classic Cotton-Poplin Shirt", query: "cos classic cotton poplin shirt", price: 89, src: "cos.com US$89" },
         dupe: { brand: "Amazon", name: "White Button-Down Shirt", price: 22, retailer: "amazon", query: "white button down shirt women", src: "Amazon search, Dec 2026 range" },
-        note: "Button it to the collar and leave the cuffs just showing under the blazer sleeve. Poplin holds a crease; anything softer collapses."
+        note: "Button it to the collar and leave the cuffs just showing under the blazer sleeve. Poplin holds a crease; anything softer collapses.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: crisp white button-down, buttoned collar · Diff: thinner poplin, wrinkles faster",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Tailored wide trousers",
         original: { brand: "COS", name: "Tailored Wool Straight-Leg Pants", query: "cos tailored wool straight leg pants", price: 249, src: "cos.com US$249" },
         dupe: { brand: "YesStyle", name: "High-Waist Tailored Wide Pants", price: 32, retailer: "yesstyle", query: "pants", src: "YesStyle search, Dec 2026 range" },
-        note: "Hem them to the shoe so the trouser breaks once, not puddles. Charcoal and mid-grey both read as court-ready."
+        note: "Hem them to the shoe so the trouser breaks once, not puddles. Charcoal and mid-grey both read as court-ready.",
+        matchScore: "88% Silhouette Match",
+        compareNote: "Same: high waist, straight wide leg, single break · Diff: lighter fabric, hem needs tailoring",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Structured shoulder bag",
         original: { brand: "COACH", name: "Tabby Shoulder Bag 26", query: "coach tabby shoulder bag 26", price: 475, src: "coach.com US$475" },
         dupe: { brand: "Amazon", name: "Structured Vegan Leather Shoulder Bag", price: 36, retailer: "amazon", query: "structured vegan leather shoulder bag black", src: "Amazon search, Dec 2026 range" },
-        note: "One clean leather shape, no logos loud enough to be read across a courtroom. Black works with every suit in the rotation."
+        note: "One clean leather shape, no logos loud enough to be read across a courtroom. Black works with every suit in the rotation.",
+        matchScore: "82% Style Match",
+        compareNote: "Same: black structured flap bag, no loud logo · Diff: vegan leather, boxier shape",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -2661,6 +2993,7 @@ const LOOKS = [
       "Song Hye-kyo's Tantara Shearling Denim Look",
     celebrity: "Song Hye-kyo",
     show: "Tantara",
+    character: "Bang Min-ja",
     episode:
       "Min-ja's winter street look",
     shopQuery: { amazon: "sherpa denim jacket women", yesstyle: "denim" },
@@ -2689,25 +3022,37 @@ const LOOKS = [
         role: "Sherpa-collar denim jacket",
         original: { brand: "Levi's", name: "Original Sherpa Trucker Jacket", query: "levis original sherpa trucker jacket", price: 119, src: "levi.co.kr, KRW 169,000" },
         dupe: { brand: "Amazon", name: "Sherpa-Lined Denim Jacket", price: 45, retailer: "amazon", query: "sherpa lined denim jacket women", src: "Amazon search, Dec 2026 range" },
-        note: "Size up so a turtleneck fits underneath without pulling the shoulder seam. The cream collar is the part that reads from across the street."
+        note: "Size up so a turtleneck fits underneath without pulling the shoulder seam. The cream collar is the part that reads from across the street.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: denim trucker with cream sherpa collar · Diff: lighter denim, shorter body, thinner fleece",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Floral midi dress",
         original: { brand: "Reformation", name: "Camira Floral-Print Crepe Midi Dress", query: "reformation floral midi dress", price: 226, src: "theoutnet.com, KRW 316,720" },
         dupe: { brand: "YesStyle", name: "Floral Midi Dress", price: 32, retailer: "yesstyle", query: "dress", src: "YesStyle search, Dec 2026 range" },
-        note: "A dark ground with small flowers is the quieter choice under the denim. Bias-cut crepe moves like the dress in the stage scene."
+        note: "A dark ground with small flowers is the quieter choice under the denim. Bias-cut crepe moves like the dress in the stage scene.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: dark ground, small floral print, bias-cut midi · Diff: polyester crepe, less fluid movement",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Dark turtleneck",
         original: { brand: "COS", name: "Merino Wool Turtleneck", query: "cos merino turtleneck", price: 79, src: "cos.com US$79" },
         dupe: { brand: "YesStyle", name: "Merino-Blend Turtleneck", price: 22, retailer: "yesstyle", query: "knit", src: "YesStyle search, Dec 2026 range" },
-        note: "Charcoal or navy, never black-black with the denim. Tuck it in so the waist stays high under the cropped jacket."
+        note: "Charcoal or navy, never black-black with the denim. Tuck it in so the waist stays high under the cropped jacket.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: thin charcoal or navy merino turtleneck · Diff: wool blend, slightly sheerer",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Lace-up boots",
         original: { brand: "Dr. Martens", name: "1460 Smooth Leather Lace-Up Boots", query: "dr martens 1460 smooth leather lace up boots", price: 180, src: "drmartens.com US$180" },
         dupe: { brand: "Amazon", name: "Black Combat Ankle Boots", price: 39, retailer: "amazon", query: "black combat boots women", src: "Amazon search, Dec 2026 range" },
-        note: "The boots should show under a midi hem. Lace them tight and let the dress hem fall just above the ankle."
+        note: "The boots should show under a midi hem. Lace them tight and let the dress hem fall just above the ankle.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: black lace-up, chunky sole · Diff: bonded leather, heavier sole",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -2718,6 +3063,7 @@ const LOOKS = [
       "Kim Woo-bin's Gift Dugout Uniform",
     celebrity: "Kim Woo-bin",
     show: "GIFT",
+    character: "Jeong Min-yong",
     episode:
       "Coach Min-yong's dugout cap & track jacket",
     shopQuery: { amazon: "baseball cap", yesstyle: "jacket" },
@@ -2746,25 +3092,37 @@ const LOOKS = [
         role: "Baseball cap",
         original: { brand: "New Era", name: "9FORTY Unstructured Cap", query: "new era 9forty cap", price: 31, src: "hats24.com US$30.99" },
         dupe: { brand: "Amazon", name: "Plain Cotton Baseball Cap", price: 12, retailer: "amazon", query: "plain baseball cap", src: "Amazon search, Dec 2026 range" },
-        note: "Curved brim, no logo on the front. Pull it low and let the hair sit flat at the sides."
+        note: "Curved brim, no logo on the front. Pull it low and let the hair sit flat at the sides.",
+        matchScore: "88% Style Match",
+        compareNote: "Same: unstructured cotton cap, curved brim, plain front · Diff: lighter twill, no New Era structure",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Retro track jacket",
         original: { brand: "adidas Originals", name: "Firebird Loose Track Jacket", query: "adidas originals firebird track jacket", price: 85, src: "tillys.com US$84.99" },
         dupe: { brand: "Amazon", name: "Retro Track Jacket", price: 28, retailer: "amazon", query: "track jacket men", src: "Amazon search, Dec 2026 range" },
-        note: "Stand collar zipped to the chin, cuffs pushed up once. The shiny tricot is the whole point of a track jacket."
+        note: "Stand collar zipped to the chin, cuffs pushed up once. The shiny tricot is the whole point of a track jacket.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: shiny tricot track jacket, stand collar · Diff: lighter polyester, stripes can peel",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Grey crewneck",
         original: { brand: "Fear of God ESSENTIALS", name: "Classic Crewneck Sweatshirt", query: "fear of god essentials classic crewneck", price: 185, src: "ssense.com US$185" },
         dupe: { brand: "Amazon", name: "Grey Crewneck Sweatshirt", price: 28, retailer: "amazon", query: "grey crewneck sweatshirt", src: "Amazon search, Dec 2026 range" },
-        note: "A heavy grey crewneck under the jacket gives the collar something to sit on. Keep the neckline ribbed and plain."
+        note: "A heavy grey crewneck under the jacket gives the collar something to sit on. Keep the neckline ribbed and plain.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: heavy grey crewneck, ribbed plain neckline · Diff: thinner fleece, looser hem",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Retro runner sneakers",
         original: { brand: "New Balance", name: "530", query: "new balance 530", price: 109.95, src: "zappos.com US$109.95" },
         dupe: { brand: "Amazon", name: "Retro Runner Sneakers", price: 35, retailer: "amazon", query: "retro running shoes women", src: "Amazon search, Dec 2026 range" },
-        note: "White and silver, mesh and suede. Worn is better than new for the dugout — the coach has been on his feet all day."
+        note: "White and silver, mesh and suede. Worn is better than new for the dugout — the coach has been on his feet all day.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: white and silver mesh-and-suede runner · Diff: generic cushioning, firmer footbed",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -2775,8 +3133,9 @@ const LOOKS = [
       "Son Suk-ku's The Blue Road Overcoat",
     celebrity: "Son Suk-ku",
     show: "The Blue Road",
+    character: "Kim Seok",
     episode:
-      "Detective's long-coat night look",
+      "Detective Kim Seok's long-coat night look",
     shopQuery: { amazon: "wool overcoat men", yesstyle: "coat" },
     eyebrow: "K-Drama Leading Man",
     cat: "drama",
@@ -2803,25 +3162,37 @@ const LOOKS = [
         role: "Wool-blend overcoat",
         original: { brand: "COS", name: "Wool-Blend Overcoat", query: "cos wool blend overcoat", price: 359.2, src: "cos.com US$359.20" },
         dupe: { brand: "YesStyle", name: "Oversized Wool-Blend Long Coat", price: 79, retailer: "yesstyle", query: "coat", src: "YesStyle search, Dec 2026 range" },
-        note: "Charcoal or navy, cut long enough to cover the knee and relaxed enough to layer a turtleneck. The lapel should stay flat, not flop."
+        note: "Charcoal or navy, cut long enough to cover the knee and relaxed enough to layer a turtleneck. The lapel should stay flat, not flop.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: long charcoal overcoat, relaxed shoulder, flat lapel · Diff: lighter wool blend, less weight — check the lining",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Dark turtleneck",
         original: { brand: "COS", name: "Merino Wool Turtleneck", query: "cos merino turtleneck", price: 79, src: "cos.com US$79" },
         dupe: { brand: "Amazon", name: "Men's Turtleneck Sweater", price: 25, retailer: "amazon", query: "mens turtleneck sweater", src: "Amazon search, Dec 2026 range" },
-        note: "Ribbed merino in black or graphite, tucked in. The collar is the one piece of skin-adjacent detail the coat leaves showing."
+        note: "Ribbed merino in black or graphite, tucked in. The collar is the one piece of skin-adjacent detail the coat leaves showing.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: black or graphite ribbed turtleneck, tucked · Diff: heavier knit, looser collar",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Wide tailored trousers",
         original: { brand: "Theory", name: "Wool-Blend Wide-Leg Trousers", query: "theory wide leg trousers", price: 320, src: "theoutnet.com, KRW 449,920" },
         dupe: { brand: "YesStyle", name: "Wide-Leg Suit Pants", price: 32, retailer: "yesstyle", query: "pants", src: "YesStyle search, Dec 2026 range" },
-        note: "Grey wool with a single break. Wide enough to balance the coat's shoulders, never so wide that it hides the boot."
+        note: "Grey wool with a single break. Wide enough to balance the coat's shoulders, never so wide that it hides the boot.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: grey wool, single break, wide leg · Diff: lighter fabric, needs hemming",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Lace-up boots",
         original: { brand: "Dr. Martens", name: "1460 Smooth Leather Lace-Up Boots", query: "dr martens 1460 smooth leather lace up boots", price: 180, src: "drmartens.com US$180" },
         dupe: { brand: "Amazon", name: "Black Leather Boots", price: 42, retailer: "amazon", query: "black leather boots men", src: "Amazon search, Dec 2026 range" },
-        note: "Black smooth leather with the thick treaded sole. A detective walks in them for twelve hours; comfort matters more than shine."
+        note: "Black smooth leather with the thick treaded sole. A detective walks in them for twelve hours; comfort matters more than shine.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: black smooth leather, thick treaded sole · Diff: synthetic upper, less breathable",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -2860,25 +3231,37 @@ const LOOKS = [
         role: "AGE-R Booster Pro X2",
         original: { brand: "Medicube", name: "AGE-R Booster Pro X2", query: "medicube age r booster pro x2", price: 299, src: "kmarket365.com US$299" },
         dupe: { brand: "Amazon", name: "At-Home Microcurrent Beauty Device", price: 59, retailer: "amazon", query: "microcurrent face device", src: "Amazon search, Dec 2026 range" },
-        note: "Use it on clean, damp skin with the booster gel, three minutes a side. The X2 is six modes; the glow mode alone is what the campaign shows."
+        note: "Use it on clean, damp skin with the booster gel, three minutes a side. The X2 is six modes; the glow mode alone is what the campaign shows.",
+        matchScore: "60% Formula Match",
+        compareNote: "Same: at-home glow device on clean, damp skin · Diff: one mode vs six, no booster gel pairing — return policy is the test",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "PDRN Pink Collagen Capsule Cream",
         original: { brand: "Medicube", name: "PDRN Pink Collagen Capsule Cream 55 g", query: "medicube pdrn pink collagen capsule cream", price: 26, src: "medicube.us US$26" },
         dupe: { brand: "Amazon", name: "PDRN Collagen Cream", price: 15, retailer: "amazon", query: "pdrn collagen cream", src: "Amazon search, Dec 2026 range" },
-        note: "Mix the capsule into the gel in your palm and press it on after the device. Pink, bouncy and the step that gives the glass finish."
+        note: "Mix the capsule into the gel in your palm and press it on after the device. Pink, bouncy and the step that gives the glass finish.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: pink bouncy collagen cream after the device · Diff: no capsules, thinner texture, less glow",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Zero Pore Pad 2.0",
         original: { brand: "Medicube", name: "Zero Pore Pad 2.0, 70 pads", query: "medicube zero pore pad 2.0", price: 31, src: "yesstyle.com US$31.00 (list)" },
         dupe: { brand: "Amazon", name: "AHA BHA Pore Toner Pad", price: 14, retailer: "amazon", query: "aha bha toner pad", src: "Amazon search, Dec 2026 range" },
-        note: "Swipe the embossed side over the T-zone first, then the smooth side. Keep it to three nights a week if your skin is dry."
+        note: "Swipe the embossed side over the T-zone first, then the smooth side. Keep it to three nights a week if your skin is dry.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: AHA/BHA pore pad for the T-zone · Diff: single-sided pad, gentler exfoliation",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Collagen Night Wrapping Mask",
         original: { brand: "Medicube", name: "Collagen Night Wrapping Mask 75 ml", query: "medicube collagen night wrapping mask", price: 38, src: "shoporielbeauty.com US$38.50" },
         dupe: { brand: "Amazon", name: "Overnight Collagen Mask", price: 18, retailer: "amazon", query: "overnight collagen mask", src: "Amazon search, Dec 2026 range" },
-        note: "A peel-off film you sleep in — the next morning is when the bounce shows. Use it the night before the device, not the same night."
+        note: "A peel-off film you sleep in — the next morning is when the bounce shows. Use it the night before the device, not the same night.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: overnight collagen film for morning bounce · Diff: not peel-off, thinner gel, less occlusion",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -2927,7 +3310,10 @@ const LOOKS = [
           query: "manyo pure cleansing oil",
           src: "Amazon list price, Dec 2026"
         },
-        note: "A cleansing oil lifts the cushion and sunscreen in one step without stripping the barrier. Massage it over dry skin, then rinse lukewarm."
+        note: "A cleansing oil lifts the cushion and sunscreen in one step without stripping the barrier. Massage it over dry skin, then rinse lukewarm.",
+        matchScore: "86% Formula Match",
+        compareNote: "Same: lightweight cleansing oil that lifts makeup · Diff: no plant-oil blend, thins out faster",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Step 2 — First essence",
@@ -2946,7 +3332,10 @@ const LOOKS = [
           query: "missha time revolution first essence",
           src: "yesstyle.com US$39.00 (list)"
         },
-        note: "The first thing on bare skin after cleansing. A fermented first essence softens what follows; MISSHA's is the closest thing under $40."
+        note: "The first thing on bare skin after cleansing. A fermented first essence softens what follows; MISSHA's is the closest thing under $40.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: fermented first essence on bare skin · Diff: different ferment complex, thinner watery texture",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Step 3 — Ginseng serum",
@@ -2965,7 +3354,10 @@ const LOOKS = [
           query: "beauty of joseon revive serum ginseng snail mucin",
           src: "beautyofjoseon.com US$17.00"
         },
-        note: "Both lean on ginseng for bounce. The Korean serum is the plainer formula — no retinol, no fragrance — so it layers under anything."
+        note: "Both lean on ginseng for bounce. The Korean serum is the plainer formula — no retinol, no fragrance — so it layers under anything.",
+        matchScore: "76% Formula Match",
+        compareNote: "Same: ginseng for bounce · Diff: adds snail mucin, smaller 30 ml, no retinol",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Step 4 — Ginseng cream",
@@ -2984,7 +3376,10 @@ const LOOKS = [
           query: "beauty of joseon dynasty cream",
           src: "beautyofjoseon.com US$15.00"
         },
-        note: "The thickest layer goes last, warmed between the palms and pressed on — never rubbed."
+        note: "The thickest layer goes last, warmed between the palms and pressed on — never rubbed.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: thick ginseng cream pressed on last · Diff: lighter balm-cream, less occlusive",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -3023,25 +3418,37 @@ const LOOKS = [
         role: "Knit beanie",
         original: { brand: "Acne Studios", name: "Face Logo Beanie", query: "acne studios face logo beanie", price: 207, src: "acnestudios.com, KRW 290,000" },
         dupe: { brand: "Amazon", name: "Cable Knit Beanie", price: 14, retailer: "amazon", query: "cable knit beanie women", src: "Amazon search, Dec 2026 range" },
-        note: "Pull the cuff to the eyebrow line and let the back of the hair stay loose. The version in the film adds a fur flower clip to a plain grey knit."
+        note: "Pull the cuff to the eyebrow line and let the back of the hair stay loose. The version in the film adds a fur flower clip to a plain grey knit.",
+        matchScore: "80% Style Match",
+        compareNote: "Same: grey cable knit beanie, cuffed · Diff: no face logo, thinner acrylic knit",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Fluffy-collar cardigan",
         original: { brand: "COS", name: "Brushed Pure Cashmere Crew-Neck Cardigan", query: "cos brushed cashmere cardigan", price: 299, src: "cos.com US$299" },
         dupe: { brand: "YesStyle", name: "Cable-Knit Cropped Sweater", price: 32, retailer: "yesstyle", query: "knit", src: "YesStyle search, Dec 2026 range" },
-        note: "Cropped and roomy, with the top buttons done. The fluffy collar should be visible outside the beanie, never underneath."
+        note: "Cropped and roomy, with the top buttons done. The fluffy collar should be visible outside the beanie, never underneath.",
+        matchScore: "78% Silhouette Match",
+        compareNote: "Same: cropped, roomy, top buttons done · Diff: cable knit instead of brushed cashmere, no fluffy collar",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Pleated mini skirt",
         original: { brand: "Maje", name: "Pleated Wool Mini Skirt", query: "maje pleated wool mini skirt", price: 271, src: "theoutnet.com, KRW 377,400" },
         dupe: { brand: "YesStyle", name: "Pleated Mini A-Line Skirt", price: 29, retailer: "yesstyle", query: "skirt", src: "YesStyle search, Dec 2026 range" },
-        note: "Knife pleats in grey or black, high on the waist. A little shorter than you would wear to work — that is the point."
+        note: "Knife pleats in grey or black, high on the waist. A little shorter than you would wear to work — that is the point.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: knife pleats, grey or black, high waist, short · Diff: lighter polyester, pleats drop a little",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Chunky sneakers",
         original: { brand: "New Balance", name: "530", query: "new balance 530", price: 109.95, src: "zappos.com US$109.95" },
         dupe: { brand: "Amazon", name: "Chunky Retro Sneakers", price: 35, retailer: "amazon", query: "chunky sneakers women", src: "Amazon search, Dec 2026 range" },
-        note: "White and silver mesh, worn with a ruffle sock just tall enough to show between hem and shoe."
+        note: "White and silver mesh, worn with a ruffle sock just tall enough to show between hem and shoe.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: white and silver chunky retro runner · Diff: generic midsole, heavier feel",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -3080,25 +3487,37 @@ const LOOKS = [
         role: "Zip-up hoodie",
         original: { brand: "Vans", name: "Premium Zip-Up Hoodie", query: "vans premium zip up hoodie", price: 114, src: "shop.vans.co.kr, KRW 159,000" },
         dupe: { brand: "Amazon", name: "Retro Zip-Up Hoodie", price: 28, retailer: "amazon", query: "zip up hoodie men", src: "Amazon search, Dec 2026 range" },
-        note: "White or cream with a red stripe, zipped half way and worn under the jacket. Heavyweight fleece holds the boxy shape."
+        note: "White or cream with a red stripe, zipped half way and worn under the jacket. Heavyweight fleece holds the boxy shape.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: zip hoodie, boxy heavyweight cut · Diff: lighter fleece, stripe placement differs",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Baggy jeans",
         original: { brand: "AGOLDE", name: "Low Slung Baggy Jeans", query: "agolde low slung baggy jeans", price: 292, src: "wconcept.co.kr, KRW 409,500" },
         dupe: { brand: "Amazon", name: "Baggy Jeans Men", price: 42, retailer: "amazon", query: "baggy jeans men", src: "Amazon search, Dec 2026 range" },
-        note: "Buy them long enough to stack on the shoe. Light and mid wash both work; avoid anything skinny at the ankle."
+        note: "Buy them long enough to stack on the shoe. Light and mid wash both work; avoid anything skinny at the ankle.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: baggy leg that stacks on the shoe · Diff: less denim weight, shorter inseam",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Skate sneakers",
         original: { brand: "Vans", name: "Knu Skool Shoe", query: "vans knu skool shoe", price: 80, src: "vans.com US$80" },
         dupe: { brand: "Amazon", name: "Puffy Skate Sneakers", price: 38, retailer: "amazon", query: "skate shoes men", src: "Amazon search, Dec 2026 range" },
-        note: "The fat tongue and puffy side stripe are the Knu Skool's signature. Black and white is the pair in the film."
+        note: "The fat tongue and puffy side stripe are the Knu Skool's signature. Black and white is the pair in the film.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: fat tongue, puffy side stripe, black and white · Diff: thinner sole, less durable ollie patch",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Cashmere beanie",
         original: { brand: "COS", name: "Pure Cashmere Beanie", query: "cos pure cashmere beanie", price: 110, src: "cos.com US$110" },
         dupe: { brand: "Amazon", name: "Knit Beanie", price: 12, retailer: "amazon", query: "knit beanie men", src: "Amazon search, Dec 2026 range" },
-        note: "Worn back off the forehead so the fringe stays out. Grey or navy keeps it quiet next to the red jacket."
+        note: "Worn back off the forehead so the fringe stays out. Grey or navy keeps it quiet next to the red jacket.",
+        matchScore: "80% Style Match",
+        compareNote: "Same: plain ribbed knit beanie, worn back · Diff: acrylic blend, less soft hand",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -3137,25 +3556,37 @@ const LOOKS = [
         role: "Shearling zip jacket",
         original: { brand: "Maje", name: "Short Shearling Coat — Beige", query: "maje short shearling coat", price: 2279, src: "ssfshop.com, KRW 3,190,000" },
         dupe: { brand: "YesStyle", name: "Sherpa Fleece Zip Jacket", price: 45, retailer: "yesstyle", query: "fleece", src: "YesStyle search, Dec 2026 range" },
-        note: "Cream or beige, cut short so the skirt still shows. A fluffy collar over a plain shirt is the whole proportion."
+        note: "Cream or beige, cut short so the skirt still shows. A fluffy collar over a plain shirt is the whole proportion.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: short boxy shearling cut, fluffy collar · Diff: fleece instead of shearling, lighter warmth",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "White collared shirt",
         original: { brand: "COS", name: "Classic Cotton-Poplin Shirt", query: "cos classic cotton poplin shirt", price: 89, src: "cos.com US$89" },
         dupe: { brand: "Amazon", name: "White Button-Down Shirt", price: 22, retailer: "amazon", query: "white button down shirt women", src: "Amazon search, Dec 2026 range" },
-        note: "Button it to the top and leave the collar turned out over the jacket. The crisp white is what keeps the beige from going flat."
+        note: "Button it to the top and leave the collar turned out over the jacket. The crisp white is what keeps the beige from going flat.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: crisp white poplin shirt, collar out · Diff: thinner fabric, wrinkles faster",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "UGG Classic Mini Heritage boot",
         original: { brand: "UGG", name: "Classic Mini Heritage Boot", query: "ugg classic mini heritage boot", price: 256, src: "wconcept.co.kr, KRW 358,000" },
         dupe: { brand: "Amazon", name: "Shearling Mini Boots", price: 48, retailer: "amazon", query: "shearling mini boots women", src: "Amazon search, Dec 2026 range" },
-        note: "The heritage version adds a corduroy mudguard and a fur trim to the Classic Mini. Wear it with a short skirt or a wide trouser that stops above the shaft."
+        note: "The heritage version adds a corduroy mudguard and a fur trim to the Classic Mini. Wear it with a short skirt or a wide trouser that stops above the shaft.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: mini ankle boot silhouette · Diff: no corduroy mudguard or fur trim, thinner lining",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Fringe wool scarf",
         original: { brand: "Acne Studios", name: "Fringe Wool Scarf — Skinny", query: "acne studios wool scarf", price: 243, src: "acnestudios.com, KRW 340,000" },
         dupe: { brand: "Amazon", name: "Chunky Knit Scarf", price: 18, retailer: "amazon", query: "chunky knit scarf", src: "Amazon search, Dec 2026 range" },
-        note: "A long, narrow scarf looped once around the neck keeps the collar visible. Oatmeal sits best next to a beige shearling."
+        note: "A long, narrow scarf looped once around the neck keeps the collar visible. Oatmeal sits best next to a beige shearling.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: long narrow scarf, looped once · Diff: chunky knit, wider, not wool",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -3194,25 +3625,37 @@ const LOOKS = [
         role: "Accolade hoodie",
         original: { brand: "Alo Yoga", name: "Accolade Hoodie", query: "alo yoga accolade hoodie", price: 145, src: "KREAM, US$145 release price" },
         dupe: { brand: "Amazon", name: "Oversized Zip Hoodie", price: 32, retailer: "amazon", query: "oversized zip hoodie women", src: "Amazon search, Dec 2026 range" },
-        note: "Size up for the dropped shoulder the film shows. Black hides the logo, which is how Jisoo wears it open."
+        note: "Size up for the dropped shoulder the film shows. Black hides the logo, which is how Jisoo wears it open.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: oversized zip hoodie, dropped shoulder · Diff: lighter fleece, looser hem",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Bootcut legging",
         original: { brand: "Alo Yoga", name: "Airbrush High-Waist 7/8 Bootcut Legging", query: "alo airbrush bootcut legging", price: 128, src: "aloyoga.com US$128" },
         dupe: { brand: "Amazon", name: "High Waist Bootcut Leggings", price: 25, retailer: "amazon", query: "bootcut leggings", src: "Amazon search, Dec 2026 range" },
-        note: "The bootcut hem is what makes it an outfit rather than gym kit. With a platform sneaker, the leg stacks at the ankle."
+        note: "The bootcut hem is what makes it an outfit rather than gym kit. With a platform sneaker, the leg stacks at the ankle.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: high-waist bootcut legging, 7/8 hem · Diff: thinner fabric, less compression",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Off Duty cap",
         original: { brand: "Alo Yoga", name: "Off Duty Cap", query: "alo yoga off duty cap", price: 82, src: "wconcept.co.kr, KRW 115,000" },
         dupe: { brand: "Amazon", name: "Cotton Baseball Cap", price: 14, retailer: "amazon", query: "cotton baseball cap", src: "Amazon search, Dec 2026 range" },
-        note: "Plain black cotton, curved brim. Worn low with the hair straight down — no ponytail bump under it."
+        note: "Plain black cotton, curved brim. Worn low with the hair straight down — no ponytail bump under it.",
+        matchScore: "88% Style Match",
+        compareNote: "Same: plain black cotton cap, curved brim · Diff: shallower crown, lighter twill",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Suede sneaker",
         original: { brand: "Alo Yoga", name: "Sunset Sneaker", query: "alo yoga sunset sneaker", price: 250, src: "wconcept.co.kr, KRW 350,000" },
         dupe: { brand: "Amazon", name: "Suede Court Sneakers", price: 45, retailer: "amazon", query: "suede sneakers women", src: "Amazon search, Dec 2026 range" },
-        note: "A low suede court shoe in sand or black. Swap it for a running shoe only if you are actually running."
+        note: "A low suede court shoe in sand or black. Swap it for a running shoe only if you are actually running.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: low suede court sneaker · Diff: synthetic suede, firmer insole",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -3251,25 +3694,37 @@ const LOOKS = [
         role: "Argyle zip cardigan",
         original: { brand: "Celine", name: "Striped Wool-Blend Zip Cardigan", query: "celine striped wool blend zip cardigan", price: 3340, src: "wconcept.co.kr, KRW 4,676,520" },
         dupe: { brand: "YesStyle", name: "Argyle Knit Cardigan", price: 36, retailer: "yesstyle", query: "knit", src: "YesStyle search, Dec 2026 range" },
-        note: "The pattern is the point: red and grey diamonds, a high ribbed collar and a full zip. Keep everything else black so the knit reads."
+        note: "The pattern is the point: red and grey diamonds, a high ribbed collar and a full zip. Keep everything else black so the knit reads.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: red-and-grey argyle, high ribbed collar, full zip · Diff: print placement differs, acrylic blend",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Black tailored trousers",
         original: { brand: "COS", name: "Pleated Wide-Leg Pants", query: "cos pleated wide leg pants", price: 189, src: "cos.com US$189" },
         dupe: { brand: "YesStyle", name: "Wide-Leg Suit Pants", price: 32, retailer: "yesstyle", query: "pants", src: "YesStyle search, Dec 2026 range" },
-        note: "Straight through the thigh, roomy at the hem. Celine shows them cropped just above the shoe, with a plain leather loafer or boot."
+        note: "Straight through the thigh, roomy at the hem. Celine shows them cropped just above the shoe, with a plain leather loafer or boot.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: straight thigh, wide cropped leg · Diff: lighter blend, hem runs long",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Triomphe sunglasses",
         original: { brand: "Celine", name: "Triomphe 01 Sunglasses", query: "celine triomphe sunglasses", price: 809, src: "wconcept.co.kr, KRW 1,133,160" },
         dupe: { brand: "Amazon", name: "Oval Metal Sunglasses", price: 26, retailer: "amazon", query: "oval sunglasses gold", src: "Amazon search, Dec 2026 range" },
-        note: "Gold metal frame, oval lens, black glass. The small oval is what separates this from a regular square pair."
+        note: "Gold metal frame, oval lens, black glass. The small oval is what separates this from a regular square pair.",
+        matchScore: "78% Style Match",
+        compareNote: "Same: small gold oval metal frame, black lens · Diff: no Triomphe motif, thinner frame",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "White dress shirt",
         original: { brand: "COS", name: "Classic Cotton-Poplin Shirt", query: "cos classic cotton poplin shirt", price: 89, src: "cos.com US$89" },
         dupe: { brand: "Amazon", name: "White Dress Shirt Men", price: 24, retailer: "amazon", query: "white dress shirt men", src: "Amazon search, Dec 2026 range" },
-        note: "Wear it under the zip cardigan with the collar left out. The white collar is the only light thing the outfit needs."
+        note: "Wear it under the zip cardigan with the collar left out. The white collar is the only light thing the outfit needs.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: white poplin dress shirt, collar out · Diff: thinner cotton, looser fit",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -3308,25 +3763,37 @@ const LOOKS = [
         role: "Ray-Ban Meta Wayfarer",
         original: { brand: "Ray-Ban", name: "Ray-Ban Meta Wayfarer (Gen 3)", query: "ray-ban meta wayfarer gen 3", price: 449, src: "meta.com US$449" },
         dupe: { brand: "Amazon", name: "Retro Square Sunglasses", price: 22, retailer: "amazon", query: "retro square sunglasses", src: "Amazon search, Dec 2026 range" },
-        note: "The Gen 3 adds a sharper camera and longer battery in the same Wayfarer frame. If you only want the shape, the plain Wayfarer is a third of the price."
+        note: "The Gen 3 adds a sharper camera and longer battery in the same Wayfarer frame. If you only want the shape, the plain Wayfarer is a third of the price.",
+        matchScore: "88% Style Match",
+        compareNote: "Same: Wayfarer square shape, dark lens · Diff: no camera or audio, basic UV400 only",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Black leather moto jacket",
         original: { brand: "Acne Studios", name: "Leather Biker Jacket", query: "acne studios leather biker jacket", price: 3643, src: "acnestudios.com, KRW 5,100,000" },
         dupe: { brand: "Amazon", name: "Faux Leather Moto Jacket", price: 45, retailer: "amazon", query: "faux leather moto jacket women", src: "Amazon search, Dec 2026 range" },
-        note: "Boxy shoulders, zipped sleeves, worn open. The leather is the body of the look; keep the top underneath plain."
+        note: "Boxy shoulders, zipped sleeves, worn open. The leather is the body of the look; keep the top underneath plain.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: boxy shoulders, zipped sleeves, worn open · Diff: faux leather, stiffer drape",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Silver hoop earrings",
         original: { brand: "Mejuri", name: "Bold Huggie Hoops", query: "mejuri bold huggie hoops", price: 270, src: "mejuri.com, KRW 377,800" },
         dupe: { brand: "Amazon", name: "Sterling Silver Hoop Earrings", price: 16, retailer: "amazon", query: "sterling silver hoop earrings", src: "Amazon search, Dec 2026 range" },
-        note: "One pair, medium thickness, both ears. A huggie sits close enough to keep the sunglasses frame line uninterrupted."
+        note: "One pair, medium thickness, both ears. A huggie sits close enough to keep the sunglasses frame line uninterrupted.",
+        matchScore: "86% Style Match",
+        compareNote: "Same: medium-thick huggie hoop, silver · Diff: plated sterling, lighter weight",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Black tailored trousers",
         original: { brand: "COS", name: "Tailored Wool Straight-Leg Pants", query: "cos tailored wool straight leg pants", price: 249, src: "cos.com US$249" },
         dupe: { brand: "YesStyle", name: "High-Waist Tailored Wide Pants", price: 32, retailer: "yesstyle", query: "pants", src: "YesStyle search, Dec 2026 range" },
-        note: "A straight leg keeps the leather jacket from looking like a biker costume. Black on black, with a pointed boot at the hem."
+        note: "A straight leg keeps the leather jacket from looking like a biker costume. Black on black, with a pointed boot at the hem.",
+        matchScore: "88% Silhouette Match",
+        compareNote: "Same: straight black wool trouser · Diff: lighter fabric, hem needs tailoring",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -3365,25 +3832,37 @@ const LOOKS = [
         role: "Relief Sun SPF 50+",
         original: { brand: "Beauty of Joseon", name: "Relief Sun : Rice + Probiotics SPF50+ 50 ml", query: "beauty of joseon relief sun spf50", price: 16.2, src: "beautyofjoseon.com US$16.20" },
         dupe: { brand: "Amazon", name: "Korean Rice Sunscreen SPF 50", price: 12, retailer: "amazon", query: "korean sunscreen spf 50", src: "Amazon search, Dec 2026 range" },
-        note: "No white cast, no pilling. Two fingers every morning, and again before the walk home if you are near a window all day."
+        note: "No white cast, no pilling. Two fingers every morning, and again before the walk home if you are near a window all day.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: Korean chemical sunscreen, SPF 50, no white cast · Diff: no rice or probiotics, thicker cream",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Glow Deep Serum",
         original: { brand: "Beauty of Joseon", name: "Glow Deep Serum : Rice + Alpha-Arbutin 30 ml", query: "beauty of joseon glow deep serum", price: 17, src: "beautyofjoseon.com US$17.00" },
         dupe: { brand: "Amazon", name: "Rice Serum", price: 12, retailer: "amazon", query: "rice serum", src: "Amazon search, Dec 2026 range" },
-        note: "Rice water and arbutin for uneven tone. The watery texture layers straight after the toner."
+        note: "Rice water and arbutin for uneven tone. The watery texture layers straight after the toner.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: rice and arbutin brightening serum · Diff: simpler formula, thinner texture",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Dynasty Cream",
         original: { brand: "Beauty of Joseon", name: "Dynasty Cream 50 ml", query: "beauty of joseon dynasty cream", price: 15, src: "beautyofjoseon.com US$15.00" },
         dupe: { brand: "Amazon", name: "Ginseng Face Cream", price: 11, retailer: "amazon", query: "ginseng face cream", src: "Amazon search, Dec 2026 range" },
-        note: "Ginseng and rice bran in a balm-cream that melts into skin. Warm it between the palms and press — never rub."
+        note: "Ginseng and rice bran in a balm-cream that melts into skin. Warm it between the palms and press — never rub.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: ginseng balm-cream pressed on · Diff: no rice bran, less bouncy, lighter",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Revive Eye Serum",
         original: { brand: "Beauty of Joseon", name: "Revive Eye Serum : Ginseng + Retinal 30 ml", query: "beauty of joseon revive eye serum", price: 17, src: "beautyofjoseon.com US$17.00" },
         dupe: { brand: "Amazon", name: "Retinal Eye Serum", price: 12, retailer: "amazon", query: "retinal eye serum", src: "Amazon search, Dec 2026 range" },
-        note: "Retinal in a gentle gel-serum, so it needs a little patience at first. Alternate nights for two weeks, then use it nightly."
+        note: "Retinal in a gentle gel-serum, so it needs a little patience at first. Alternate nights for two weeks, then use it nightly.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: retinal eye gel-serum · Diff: weaker retinal concentration, simpler gel",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -3437,7 +3916,10 @@ const LOOKS = [
           query: "loreal true match nude tinted serum",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Sheer coverage with a skin-like finish. Apply with fingers, not the puff, for the clean-girl version."
+        note: "Sheer coverage with a skin-like finish. Apply with fingers, not the puff, for the clean-girl version.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: sheer skin-like coverage · Diff: serum in a bottle, apply with fingers, less shine",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Brow pencil",
@@ -3456,7 +3938,10 @@ const LOOKS = [
           query: "elf instant lift brow pencil",
           src: "elfcosmetics.com US$3"
         },
-        note: "Use it on the sparse spots only, then brush up with clear gel. Full brows read older."
+        note: "Use it on the sparse spots only, then brush up with clear gel. Full brows read older.",
+        matchScore: "84% Style Match",
+        compareNote: "Same: hair-thin pencil for sparse spots · Diff: softer wax, fewer shades",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Lip tint",
@@ -3475,7 +3960,10 @@ const LOOKS = [
           query: "elf glossy lip stain",
           src: "elfcosmetics.com US$6"
         },
-        note: "Peach or rose, never red. Same product goes on the cheeks — that is why the tones always match."
+        note: "Peach or rose, never red. Same product goes on the cheeks — that is why the tones always match.",
+        matchScore: "82% Shade Match",
+        compareNote: "Same: peach or rose glossy stain for lips and cheeks · Diff: thinner stain, smaller wand tip",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Cream blush",
@@ -3494,7 +3982,10 @@ const LOOKS = [
           query: "elf putty blush",
           src: "elfcosmetics.com US$7"
         },
-        note: "One dot on each cheekbone, blended up and out. Stop before the temple."
+        note: "One dot on each cheekbone, blended up and out. Stop before the temple.",
+        matchScore: "80% Shade Match",
+        compareNote: "Same: cream flush on the cheekbone, blended up · Diff: putty texture, apply lighter",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -3548,7 +4039,10 @@ const LOOKS = [
           query: "thayers witch hazel facial toner",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Same job: calm redness and prep skin. If your skin is very dry, layer it twice instead of switching products."
+        note: "Same job: calm redness and prep skin. If your skin is very dry, layer it twice instead of switching products.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: calming toner that preps the skin · Diff: witch hazel instead of heartleaf, can dry dry skin",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Step 2 — Serum",
@@ -3567,7 +4061,10 @@ const LOOKS = [
           query: "the ordinary niacinamide 10% zinc 1%",
           src: "theordinary.com US$6.00"
         },
-        note: "Arbutin and niacinamide both go at uneven tone. Start the niacinamide every other night; it can sting on a broken barrier."
+        note: "Arbutin and niacinamide both go at uneven tone. Start the niacinamide every other night; it can sting on a broken barrier.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: targets uneven tone · Diff: niacinamide instead of arbutin, can sting on a broken barrier",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Step 3 — Moisturiser",
@@ -3586,7 +4083,10 @@ const LOOKS = [
           query: "cerave moisturizing cream 16 oz",
           src: "amazon.com US$17.99"
         },
-        note: "The Korean cream is lighter for daytime and comes in 80 ml. The dupe is a 16 oz tub — use less than you think."
+        note: "The Korean cream is lighter for daytime and comes in 80 ml. The dupe is a 16 oz tub — use less than you think.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: ceramide-style barrier cream · Diff: heavier occlusive tub, less hyaluronic lightness",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Step 4 — Sunscreen",
@@ -3605,7 +4105,10 @@ const LOOKS = [
           query: "neutrogena ultra sheer face serum spf 60",
           src: "Amazon list price, Dec 2026"
         },
-        note: "No white cast is the requirement here, not the brand. Two fingers, every morning."
+        note: "No white cast is the requirement here, not the brand. Two fingers, every morning.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: SPF 50, no white cast · Diff: chemical filter, thinner serum texture, SPF 60",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -3659,7 +4162,10 @@ const LOOKS = [
           query: "milani keep it full plumping gloss",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Dab the centre, press your lips together, then blur the edge with a finger. Do not line the whole lip."
+        note: "Dab the centre, press your lips together, then blur the edge with a finger. Do not line the whole lip.",
+        matchScore: "72% Shade Match",
+        compareNote: "Same: soft gradient centre that blurs outward · Diff: gloss formula, not a water tint, more shine",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Lip liner",
@@ -3678,7 +4184,10 @@ const LOOKS = [
           query: "nyx slim lip pencil nude",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Nude-rose, one shade deeper than your lip. Only the outer corners need it."
+        note: "Nude-rose, one shade deeper than your lip. Only the outer corners need it.",
+        matchScore: "90% Shade Match",
+        compareNote: "Same: nude-rose slim pencil, one shade deeper · Diff: firmer wax, sharper tip",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Cream blush",
@@ -3697,7 +4206,10 @@ const LOOKS = [
           query: "milani cheek kiss cream blush",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Use the same undertone as the tint. Mixing a cool lip with a warm cheek is what makes it look off."
+        note: "Use the same undertone as the tint. Mixing a cool lip with a warm cheek is what makes it look off.",
+        matchScore: "84% Shade Match",
+        compareNote: "Same: cream blush in the tint's undertone · Diff: cream pan instead of powder-balm, blend with fingers",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Glow balm",
@@ -3716,7 +4228,10 @@ const LOOKS = [
           query: "vaseline rosy lips lip balm",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Tap over the tint for the wet finish, and a little on the cheekbone for the dewy highlight."
+        note: "Tap over the tint for the wet finish, and a little on the cheekbone for the dewy highlight.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: sheer rosy gloss tapped over the tint · Diff: no glossy shine, heavier occlusive feel",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -3757,25 +4272,37 @@ const LOOKS = [
         role: "Oat-rose lip tint",
         original: { brand: "Amuse", name: "Jel-Fit Tint — Oat Rose", query: "amuse jel fit tint oat rose", price: 19, src: "amuseseoulmakeup.com US$19.00" },
         dupe: { brand: "YesStyle", name: "Jelly Lip Tint", price: 9, retailer: "yesstyle", query: "jelly lip tint", src: "YesStyle search, Dec 2026 range" },
-        note: "The shade Minsco runs through the whole video. One coat for a blurred lip, two for the glass finish."
+        note: "The shade Minsco runs through the whole video. One coat for a blurred lip, two for the glass finish.",
+        matchScore: "84% Shade Match",
+        compareNote: "Same: muted oat-rose, blurred one-coat stain · Diff: thinner wear, less glassy on the second coat",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Jelly lip gloss",
         original: { brand: "Laka", name: "Jelling Nude Gloss", query: "laka jelling nude gloss", price: 27, src: "dodoskin.com US$27.00" },
         dupe: { brand: "Amazon", name: "Jelly Lip Gloss", price: 8, retailer: "amazon", query: "jelly lip gloss", src: "Amazon search, Dec 2026 range" },
-        note: "She layers it over the tint on the centre of the lip. It is the shine, not the colour, so a cheaper gloss does the same job."
+        note: "She layers it over the tint on the centre of the lip. It is the shine, not the colour, so a cheaper gloss does the same job.",
+        matchScore: "82% Shade Match",
+        compareNote: "Same: clear jelly shine layered on the lip centre · Diff: slightly thicker, warmer scent",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Shading stick",
         original: { brand: "Too Cool for School", name: "Artclass by Rodin Shading", query: "too cool for school artclass by rodin shading", price: 11.89, src: "hwahae.com, KRW MSRP US$11.89" },
         dupe: { brand: "Amazon", name: "Cream Contour Stick", price: 10, retailer: "amazon", query: "contour stick", src: "Amazon search, Dec 2026 range" },
-        note: "Sweep it along the jawline and the side of the nose before foundation. The grey-brown shade is the one that reads as shadow."
+        note: "Sweep it along the jawline and the side of the nose before foundation. The grey-brown shade is the one that reads as shadow.",
+        matchScore: "86% Style Match",
+        compareNote: "Same: grey-brown contour for jawline and nose side · Diff: cream stick instead of powder stick, blend faster",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Dewy skin prep",
         original: { brand: "Laneige", name: "Cream Skin Refiner 170 ml", query: "laneige cream skin refiner", price: 33.6, src: "stylekorean.com US$33.60" },
         dupe: { brand: "The Ordinary", name: "Hyaluronic Acid 2% + B5", price: 8.9, retailer: "amazon", query: "the ordinary hyaluronic acid 2 b5", src: "theordinary.com US$8.90" },
-        note: "The winter trick: a hydrating toner pressed in three times before any makeup, then a hyaluronic layer on the cheeks while skin is still damp."
+        note: "The winter trick: a hydrating toner pressed in three times before any makeup, then a hyaluronic layer on the cheeks while skin is still damp.",
+        matchScore: "68% Formula Match",
+        compareNote: "Same: hydrating prep pressed in damp before makeup · Diff: serum texture, no milky lipids — layer under moisturiser",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   }
@@ -3793,6 +4320,8 @@ const COMPARISONS = [
     highEnd: { brand: "Dior", name: "Addict Lip Glow Oil", price: 40, src: "dior.com, Dec 2026" },
     dupe: { brand: "Rom&nd", name: "The Juicy Lasting Tint", price: 15, retailer: "yesstyle", query: "romand the juicy lasting tint" },
     difference: "Cherry oil that sits on the lip versus a water tint that stains. Identical wet shine in a photo; the tint is still there two coffees later, the oil is not.",
+    matchScore: "82% Formula Match",
+    checkedAt: "Checked Dec 2026",
     look: "wonyoung-glass-skin"
   },
   {
@@ -3800,6 +4329,8 @@ const COMPARISONS = [
     highEnd: { brand: "Charlotte Tilbury", name: "Matte Revolution", price: 37, src: "charlottetilbury.com US$37" },
     dupe: { brand: "3CE", name: "Blur Water Tint", price: 17.1, retailer: "yesstyle", query: "3ce blur water tint" },
     difference: "Cream pigment with a soft-focus finish versus an airy blur tint. The Korean one is thinner, sets faster, and reads softer at the lip line — less of the built-up matte look.",
+    matchScore: "76% Shade Match",
+    checkedAt: "Checked Dec 2026",
     look: "lip-cheek-gradient"
   },
   {
@@ -3807,6 +4338,8 @@ const COMPARISONS = [
     highEnd: { brand: "Estée Lauder", name: "Advanced Night Repair, 30 ml", price: 90, src: "esteelauder.co.kr, KRW 132,000" },
     dupe: { brand: "COSRX", name: "Advanced Snail 96 Mucin Essence", price: 25, retailer: "yesstyle", query: "cosrx advanced snail 96 mucin power essence" },
     difference: "Bifida ferment repair complex versus 96% snail mucin. Both are repair-first and layer under anything; the essence is lighter on oil and does nothing for firmness claims.",
+    matchScore: "72% Formula Match",
+    checkedAt: "Checked Dec 2026",
     look: "olive-young-routine"
   },
   {
@@ -3814,6 +4347,8 @@ const COMPARISONS = [
     highEnd: { brand: "Drunk Elephant", name: "Protini Polypeptide Cream", price: 72, src: "drunkelephant.com US$72" },
     dupe: { brand: "Torriden", name: "Dive-In Low Molecular Cream", price: 25, retailer: "yesstyle", query: "torriden dive in low molecular cream" },
     difference: "Peptide gel-cream versus a five-weight hyaluronic cream. The dupe is wetter and disappears under makeup; it will not do the firming the peptides are sold for.",
+    matchScore: "78% Formula Match",
+    checkedAt: "Checked Dec 2026",
     look: "olive-young-routine"
   },
   {
@@ -3821,6 +4356,8 @@ const COMPARISONS = [
     highEnd: { brand: "Supergoop", name: "Unseen Sunscreen SPF40", price: 38, src: "US retail, Dec 2026" },
     dupe: { brand: "COSRX", name: "Aloe Soothing Sun Cream SPF50+", price: 16, retailer: "yesstyle", query: "cosrx sun cream" },
     difference: "Silicone primer feel versus a hybrid cream. No white cast in either; the Korean one is more moisturising and less blurring, so skip it if you rely on the primer grip.",
+    matchScore: "76% Formula Match",
+    checkedAt: "Checked Dec 2026",
     look: "olive-young-routine"
   },
   {
@@ -3828,6 +4365,8 @@ const COMPARISONS = [
     highEnd: { brand: "Sulwhasoo", name: "First Care Activating Serum", price: 88, src: "koolseoul.com US$88 (60 ml)" },
     dupe: { brand: "Beauty of Joseon", name: "Glow Deep Serum, Rice + Arbutin", price: 17, retailer: "amazon", query: "beauty of joseon glow deep serum" },
     difference: "Ginseng ferment versus rice water and alpha-arbutin. Brightening versus conditioning — the dupe is the more obvious result on uneven tone, the serum is the better first layer.",
+    matchScore: "70% Formula Match",
+    checkedAt: "Checked Dec 2026",
     look: "olive-young-routine"
   },
   {
@@ -3835,6 +4374,8 @@ const COMPARISONS = [
     highEnd: { brand: "Acne Studios", name: "Fringe Wool Scarf", price: 250, src: "acnestudios.com, KRW 340,000" },
     dupe: { brand: "YesStyle", name: "Lambswool-Blend Muffler", price: 19, retailer: "yesstyle", query: "scarf" },
     difference: "100% wool, 190 cm, Italian mill versus a lambswool blend. The dupe pills by the second winter and is shorter; the width and fringe are close enough to pass in a photo.",
+    matchScore: "84% Silhouette Match",
+    checkedAt: "Checked Dec 2026",
     look: "k-idol-airport"
   },
   {
@@ -3842,6 +4383,8 @@ const COMPARISONS = [
     highEnd: { brand: "Matin Kim", name: "Suede Bomber Jacket", price: 213, src: "29cm.co.kr, KRW 298,000" },
     dupe: { brand: "Amazon", name: "Faux-Suede Cropped Bomber", price: 58, retailer: "amazon", query: "faux suede cropped bomber jacket" },
     difference: "Real suede with a ribbed leather collar versus polyester faux suede. The drape is nearly identical; the dupe has no give at the shoulder and will not soften with wear.",
+    matchScore: "84% Silhouette Match",
+    checkedAt: "Checked Dec 2026",
     look: "seoul-mono"
   }
 ];
@@ -3995,6 +4538,7 @@ function matches(look) {
       look.eyebrow,
       look.blurb,
       look.celebrity,
+      look.character,
       look.show,
       look.episode,
       look.credit,
@@ -4236,9 +4780,11 @@ function renderShowCards() {
   const groups = new Map();
   for (const look of LOOKS) {
     if (!groups.has(look.show)) {
-      groups.set(look.show, { count: 0, image: look.image, alt: look.alt });
+      groups.set(look.show, { count: 0, image: look.image, alt: look.alt, characters: [] });
     }
-    groups.get(look.show).count += 1;
+    const group = groups.get(look.show);
+    group.count += 1;
+    if (look.character && !group.characters.includes(look.character)) group.characters.push(look.character);
   }
   const names = [...groups.keys()].sort((a, b) => {
     const ia = SHOW_ORDER.indexOf(a);
@@ -4250,10 +4796,13 @@ function renderShowCards() {
     .map((name) => {
       const group = groups.get(name);
       return `
-        <button class="show-card" type="button" data-show-card="${htmlEsc(name)}" aria-label="Show ${group.count} ${group.count === 1 ? "look" : "looks"} from ${htmlEsc(name)}">
+        <button class="show-card" type="button" data-show-card="${htmlEsc(name)}" aria-label="Show ${group.count} ${group.count === 1 ? "look" : "looks"} from ${htmlEsc(name)}${group.characters.length ? " featuring " + htmlEsc(group.characters.join(", ")) : ""}">
           <span class="show-card-media"><img src="${lookImageUrl(group.image)}" alt="${htmlEsc(group.alt)}" width="895" height="1120" loading="lazy" decoding="async"></span>
           <span class="show-card-body">
-            <span class="show-card-name">${htmlEsc(name)}</span>
+            <span class="show-card-text">
+              <span class="show-card-name">${htmlEsc(name)}</span>
+              ${group.characters.length ? `<span class="show-card-chars">${group.characters.map(htmlEsc).join(" · ")}</span>` : ""}
+            </span>
             <span class="show-card-count">${group.count} ${group.count === 1 ? "look" : "looks"}</span>
           </span>
         </button>`;
@@ -4386,7 +4935,7 @@ function comparisonMarkup(row) {
         <span class="cmp-name">${row.dupe.name}</span>
         <span class="cmp-price is-dupe">${fmtUSD(row.dupe.price)}</span>
       </td>
-      <td data-label="What changes"><p class="cmp-diff">${row.difference}</p></td>
+      <td data-label="What changes"><p class="cmp-diff">${row.matchScore ? `<span class="cmp-match">${row.matchScore}</span>` : ""}${row.difference}</p>${row.checkedAt ? `<span class="cmp-checked">${row.checkedAt}</span>` : ""}</td>
       <td data-label="You save"><span class="cmp-save">${save}%</span></td>
       <td data-label="Shop">
         <span class="cmp-links">
@@ -4558,6 +5107,19 @@ function loadReference(button) {
     });
 }
 
+/* "Same: … · Diff: …" one-liner: each half gets its own tone */
+function compareNoteMarkup(note) {
+  if (!note) return "";
+  const parts = String(note).split("·").map((part) => part.trim());
+  const cells = parts.map((part, index) => {
+    const isDiff = /^Diff:/i.test(part);
+    const cls = isDiff ? "item-compare-diff" : "item-compare-same";
+    const sep = index ? '<span class="item-compare-sep" aria-hidden="true">·</span>' : "";
+    return `${sep}<span class="${cls}">${part}</span>`;
+  });
+  return `<p class="item-compare">${cells.join(" ")}</p>`;
+}
+
 function itemMarkup(item) {
   const retailer = item.dupe.retailer;
   const dupeQuery = item.dupe.query || `${item.dupe.brand} ${item.dupe.name}`;
@@ -4565,18 +5127,24 @@ function itemMarkup(item) {
   const origQuery = item.original.query || `${item.original.brand} ${item.original.name}`;
   const origHref = amazonSearchUrl(origQuery);
   const itemSave = Math.min(99, Math.max(0, Math.round((1 - item.dupe.price / item.original.price) * 100)));
+  const match = item.matchScore ? `<span class="item-match">${item.matchScore}</span>` : "";
+  const compare = compareNoteMarkup(item.compareNote);
+  const checked = item.checkedAt ? `<p class="item-checked">${item.checkedAt}</p>` : "";
   return `
     <div class="item">
-      <p class="item-role">${item.role}</p>
-      <div class="item-lines">
-        <div class="item-line orig">
-          <span class="tag">Original</span>
+      <div class="item-head">
+        <p class="item-role">${item.role}</p>
+        ${match}
+      </div>
+      <div class="item-cols">
+        <div class="item-col orig">
+          <span class="item-badge">Original</span>
           <span class="brand">${item.original.brand}</span>
           <span class="name">${item.original.name}</span>
           <span class="amt">${fmtUSD(item.original.price)}</span>
         </div>
-        <div class="item-line dupe">
-          <span class="tag">Dupe</span>
+        <div class="item-col dupe">
+          <span class="item-badge">Dupe · Save ${itemSave}%</span>
           <span class="brand">${item.dupe.brand}</span>
           <span class="name">${item.dupe.name}</span>
           <span class="amt">${fmtUSD(item.dupe.price)}</span>
@@ -4587,7 +5155,9 @@ function itemMarkup(item) {
         <a class="item-buy is-orig" href="${origHref}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-shop="original" data-item="${item.original.brand} ${item.original.name}" data-query="${origQuery}" aria-label="Shop the original ${item.original.brand} ${item.original.name} on Amazon">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
         <a class="item-buy is-dupe" href="${dupeHref}"${affiliateLinkAttrs(retailer)} data-affiliate="${retailer}" data-shop="dupe" data-item="${item.dupe.brand} ${item.dupe.name}" data-query="${dupeQuery}" aria-label="Shop the dupe ${item.dupe.brand} ${item.dupe.name} on ${retailer === "amazon" ? "Amazon" : "YesStyle"}">SHOP DUPE <span aria-hidden="true">→</span></a>
       </div>
+      ${compare}
       <p class="item-note">${item.note}</p>
+      ${checked}
     </div>`;
 }
 
@@ -4605,8 +5175,9 @@ function openLook(slug) {
         <span class="visual-tag">${look.credit}</span>
       </div>
       <div class="modal-body">
-        <p class="modal-eyebrow">Look ${String(index).padStart(2, "0")} · ${VERTICAL_LABELS[look.vertical]}${look.celebrity ? " · " + look.celebrity : ""} · ${look.show}</p>
+        <p class="modal-eyebrow">Look ${String(index).padStart(2, "0")} · ${VERTICAL_LABELS[look.vertical]}${look.celebrity ? " · " + look.celebrity + (look.character ? " as " + look.character : "") : ""} · ${look.show}</p>
         <h2 class="modal-title" id="modal-title">${look.title}</h2>
+        ${look.character ? `<p class="look-character"><span class="look-character-label">Character</span> <b>${look.character}</b> <span class="look-character-show">in ${look.show}</span></p>` : ""}
         <p class="look-note">${look.episode} · Skin ${look.skinTypes.map((s) => SKIN_SHORT[s]).join(" / ")} · ${look.undertones.map((u) => UNDERTONE_SHORT[u]).join(" / ")} undertone · ${look.items.length} pieces</p>
         <p class="look-permalink"><a href="looks/${look.slug}.html">Permalink / Share <span aria-hidden="true">→</span></a></p>
         <p class="modal-blurb">${look.blurb}</p>

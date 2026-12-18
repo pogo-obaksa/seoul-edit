@@ -5,6 +5,7 @@
 
 - 사이트 전체가 정적 파일입니다. 빌드 도구·서버 코드·외부 라이브러리 없음.
 - 외부로 배포하지 않았습니다(GitHub 푸시·도메인 연결 없음). 검토용 로컬 빌드입니다.
+- **2026-12-18 10차 개편 (Fashion Chingu + SkinSort/Insider Beauty)**: 43개 룩 전 아이템 173개에 **`matchScore`**(`86% Silhouette Match`·`89% Formula Match`·`84% Shade Match`) · **`compareNote`**(`Same: … · Diff: …` 1줄) · **`checkedAt`**(`Checked Dec 2026`)를 추가하고, 모달·`/looks/{slug}.html` 아이템 카드를 **ORIGINAL / DUPE · SAVE n% 2컬럼 배지 비교**로 개편(비교 노트는 accent 좌측 라인, 확인일은 카드 하단 메타). 드라마 7편 + `Queen of Tears` 8개 룩에 실제 확인한 **`character`** 필드(Cha Mu-hee · Hong Hae-in · Kye Soo-jung · Lee Ga-kyung · Kang Hye-seong · Bang Min-ja · Jeong Min-yong · Kim Seok) 추가 — 모달 eyebrow `as 캐릭터`, 전용 페이지 `CHARACTER` 배지, `STYLE FROM THE SHOWS` 카드에 캐릭터명 표시, `?q=`·인라인 검색이 작품명·캐릭터명을 모두 히트. `build_seo.py`의 룩 페이지 비교표에 **Match 컬럼**(일치도 배지 + Same/Diff + 확인일) 추가, 메인 **DUPE TABLE** 8행에도 일치도 배지·확인일 표시. 캐시 버스팅 `20261218r`.
 - **2026-12-18 9차 개편**: `BEAUTY EDIT` 첫 줄을 **K-팝 아이돌·배우 뷰티 컷 우선**으로 재배치 — Wonyoung(Innisfree) · Karina(Chanel) · Winter(Espoir) · ILLIT · MEOVV · Go Youn-jung 순, 장원영 카드 3개는 1·9·12번으로 분산, 일반 모델·제품 카드(`Top 4 Picks`·`Lip & Cheek`)는 맨 뒤로. `LOOKS` 배열에서 `vertical`=`beauty` & `section`≠`creator` 17개 카드의 순서만 이동(fashion·creator 상대 순서 유지), `build_seo.py`로 룩 번호·`sitemap.xml`·noscript 순서 재생성. 캐시 버스팅 `20261218q`.
 - **2026-12-18 8차 개편**: 기본 ALL 화면 섹션 순서를 **`BEAUTY EDIT` → `CREATOR PICKS` → `FASHION EDIT`** 로 변경(뷰티 우선 진열). `EDIT_SECTIONS` 순서 교체, 히어로 리드 문구를 뷰티 우선으로 정리, 필터 바에서 `SKIN`·`UNDERTONE` 뷰티 필터를 `CELEBRITY` 바로 아래로 배치. 캐시 버스팅 `20261218p`.
 - **2026-12-18 7차 개편**: 룩 **23개 → 43개** — 2026년 12월 최신 K-드라마 7편(**Doctor X: Mafia in White**·**Can This Love Be Translated?**·**100 Days of Deception**·**Good Partner 2**·**Tantara**·**GIFT**·**The Blue Road**), 미국 10~20대 K-팝·앰버서더 8편(**ILLIT**·**MEOVV**·**KiiiKiii**·**CORTIS**·**Wonyoung × UGG**·**Jisoo × ALO**·**V × Celine**·**Jennie × Ray-Ban**), K-뷰티·크리에이터 5편(**Medicube**·**Anua**·**Beauty of Joseon**·**Amuse**·**Minsco**) 추가. 전 항목 공식 YouTube 영상 oEmbed 실존 확인 + 해당 영상 프레임 4:5 크롭(895×1120), Amazon(`tag=kim09f4-20`)·YesStyle 검색 0건 없음 검증, 필터 칩·`STYLE FROM THE SHOWS`·`BROWSE BRANDS` 자동 반영, `build_seo.py`로 룩 페이지 43개·리포트·`sitemap.xml` 54 URL 재생성. 캐시 버스팅 `20261218m`.
@@ -151,10 +152,13 @@ web/kfit-magazine/
     role,
     original: { brand, name, query, price, src },       // query = Amazon SHOP ORIGINAL 검색어(tag=kim09f4-20)
     dupe:     { brand, name, price, retailer, query, src }, // query = 제휴 검색어(SHOP DUPE)
-    note
+    note,
+    matchScore, compareNote, checkedAt                   // 10차: 일치도 배지 · Same/Diff 1줄 · 가격 확인일
   }]
 }
 ```
+
+- 룩(드라마·작품) 항목에는 `character`(배역명)가 붙습니다 — 모달·전용 페이지·검색(`matches()` 히어로) 히트.
 
 - 총액·절감률은 JS가 자동 계산합니다. 가격만 고치면 카드·모달·히어로 통계에 모두 반영됩니다.
 - 정적 자산 캐시 버스팅: HTML의 `style.css?v=20261218j` · `fonts.css?v=…` · `app.js?v=…`와 `app.js`의 `ASSET_V`(이미지 `?v=`)를 자산 변경 시 함께 올립니다.

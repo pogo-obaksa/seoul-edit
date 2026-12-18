@@ -397,13 +397,20 @@ def footer_html(prefix: str) -> str:
 
 def seo_title(look, save_pct: int) -> str:
     if look.get("celebrity"):
+        if look.get("character"):
+            return (f"{look['celebrity']} as {look['character']} ({look['show']}) "
+                    f"Outfit & Makeup Dupes — Save {save_pct}% | SEOUL EDIT")
         return f"{look['celebrity']} {look['show']} Outfit & Makeup Dupes — Save {save_pct}% | SEOUL EDIT"
     return f"{look['title']} — Dupes & Prices, Save {save_pct}% | SEOUL EDIT"
 
 
 def meta_description(look, t) -> str:
-    who = (f"{look['celebrity']} {look['show']}" if look.get("celebrity")
-           else (f"{LOOKS_TITLES.get(look['slug'], look['title'])} ({look['show']})"))
+    if look.get("character"):
+        who = f"{look['character']} in {look['show']}, played by {look['celebrity']}"
+    elif look.get("celebrity"):
+        who = f"{look['celebrity']} {look['show']}"
+    else:
+        who = f"{LOOKS_TITLES.get(look['slug'], look['title'])} ({look['show']})"
     first = look["items"][0]
     first_name = f"{first['original']['brand']} {first['original']['name']}"
     desc = (f"{who} look decoded: {first_name} + {len(look['items']) - 1} more, "
@@ -480,6 +487,19 @@ def reference_section(site: Site, look) -> str:
         </section>'''
 
 
+def compare_note_html(note) -> str:
+    """"Same: … · Diff: …" one-liner, each half toned separately."""
+    if not note:
+        return ""
+    parts = [p.strip() for p in str(note).split("·")]
+    cells = []
+    for i, part in enumerate(parts):
+        cls = "item-compare-diff" if part.lower().startswith("diff:") else "item-compare-same"
+        sep = '<span class="item-compare-sep" aria-hidden="true">·</span> ' if i else ""
+        cells.append(f'{sep}<span class="{cls}">{esc(part)}</span>')
+    return f'<p class="item-compare">{" ".join(cells)}</p>'
+
+
 def item_markup(site: Site, item) -> str:
     retailer = item["dupe"].get("retailer", "amazon")
     dupe_query = item["dupe"].get("query") or f"{item['dupe']['brand']} {item['dupe']['name']}"
@@ -490,18 +510,26 @@ def item_markup(site: Site, item) -> str:
     orig_name = f"{item['original']['brand']} {item['original']['name']}"
     dupe_name = f"{item['dupe']['brand']} {item['dupe']['name']}"
     dupe_shop = "Amazon" if retailer == "amazon" else "YesStyle"
+    match = (f'<span class="item-match">{esc(item["matchScore"])}</span>'
+             if item.get("matchScore") else "")
+    compare = compare_note_html(item.get("compareNote"))
+    checked = (f'<p class="item-checked">{esc(item["checkedAt"])}</p>'
+               if item.get("checkedAt") else "")
     return f'''
         <div class="item">
-          <p class="item-role">{esc(item["role"])}</p>
-          <div class="item-lines">
-            <div class="item-line orig">
-              <span class="tag">Original</span>
+          <div class="item-head">
+            <p class="item-role">{esc(item["role"])}</p>
+            {match}
+          </div>
+          <div class="item-cols">
+            <div class="item-col orig">
+              <span class="item-badge">Original</span>
               <span class="brand">{esc(item["original"]["brand"])}</span>
               <span class="name">{esc(item["original"]["name"])}</span>
               <span class="amt">{fmt_usd(item["original"]["price"])}</span>
             </div>
-            <div class="item-line dupe">
-              <span class="tag">Dupe</span>
+            <div class="item-col dupe">
+              <span class="item-badge">Dupe · Save {save}%</span>
               <span class="brand">{esc(item["dupe"]["brand"])}</span>
               <span class="name">{esc(item["dupe"]["name"])}</span>
               <span class="amt">{fmt_usd(item["dupe"]["price"])}</span>
@@ -512,7 +540,9 @@ def item_markup(site: Site, item) -> str:
             <a class="item-buy is-orig" href="{attr(orig_href)}"{site.affiliate_attrs("amazon")} data-affiliate="amazon" data-shop="original" data-item="{attr(orig_name)}" data-query="{attr(orig_query)}" aria-label="Shop the original {attr(orig_name)} on Amazon">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
             <a class="item-buy is-dupe" href="{attr(dupe_href)}"{site.affiliate_attrs(retailer)} data-affiliate="{attr(retailer)}" data-shop="dupe" data-item="{attr(dupe_name)}" data-query="{attr(dupe_query)}" aria-label="Shop the dupe {attr(dupe_name)} on {dupe_shop}">SHOP DUPE <span aria-hidden="true">→</span></a>
           </div>
+          {compare}
           <p class="item-note">{esc(item["note"])}</p>
+          {checked}
         </div>'''
 
 
@@ -520,9 +550,20 @@ def comparison_table(look, t) -> str:
     rows = []
     for item in look["items"]:
         save = item_save_pct(item)
+        match_score = esc(item.get("matchScore", ""))
+        compare = esc(item.get("compareNote", ""))
+        checked = esc(item.get("checkedAt", ""))
+        match_cell = ""
+        if match_score:
+            match_cell += f'<span class="tbl-match">{match_score}</span>'
+        if compare:
+            match_cell += f'<span class="tbl-compare">{compare}</span>'
+        if checked:
+            match_cell += f'<span class="tbl-checked">{checked}</span>'
         rows.append(
             "          <tr>"
             f"<td>{esc(item['role'])}</td>"
+            f"<td class=\"tbl-match-cell\">{match_cell}</td>"
             f"<td><b>{esc(item['original']['brand'])}</b> {esc(item['original']['name'])}</td>"
             f"<td>{fmt_usd(item['original']['price'])}</td>"
             f"<td><b>{esc(item['dupe']['brand'])}</b> {esc(item['dupe']['name'])}</td>"
@@ -533,6 +574,7 @@ def comparison_table(look, t) -> str:
     rows.append(
         "          <tr class=\"look-table-total\">"
         "<td><b>Full set</b></td>"
+        "<td></td>"
         f"<td colspan=\"2\"><b>{fmt_usd(t['orig'])}</b> original set</td>"
         f"<td colspan=\"2\"><b>{fmt_usd(t['dupe'])}</b> dupe set</td>"
         f"<td class=\"save\">Save {t['save']}%</td>"
@@ -541,9 +583,9 @@ def comparison_table(look, t) -> str:
     return f'''
           <div class="guide-table-wrap">
             <table class="guide-table look-compare-table">
-              <caption class="sr-only">{esc(look["title"])} — original vs. dupe price comparison for {len(look["items"])} pieces</caption>
+              <caption class="sr-only">{esc(look["title"])} — original vs. dupe price and match comparison for {len(look["items"])} pieces</caption>
               <thead>
-                <tr><th scope="col">Item</th><th scope="col">Original</th><th scope="col">Original price</th><th scope="col">Dupe</th><th scope="col">Dupe price</th><th scope="col">Save</th></tr>
+                <tr><th scope="col">Item</th><th scope="col">Match</th><th scope="col">Original</th><th scope="col">Original price</th><th scope="col">Dupe</th><th scope="col">Dupe price</th><th scope="col">Save</th></tr>
               </thead>
               <tbody>
 {chr(10).join(rows)}
@@ -602,7 +644,9 @@ def look_jsonld(site: Site, look, t, canonical, desc) -> str:
     product = {
         "@context": "https://schema.org",
         "@type": "Product",
-        "name": f"{look['title']} — {look.get('celebrity') or look['show']}",
+        "name": (f"{look['title']} — {look['celebrity']} as {look['character']} ({look['show']})"
+                 if look.get("celebrity") and look.get("character") else
+                 f"{look['title']} — {look.get('celebrity') or look['show']}"),
         "description": truncate(look.get("blurb", ""), 300),
         "image": site.abs_image(look),
         "brand": {"@type": "Brand", "name": "SEOUL EDIT"},
@@ -682,7 +726,13 @@ def build_look_page(site: Site, look, idx, looks) -> str:
                  f"{' / '.join(SKIN_SHORT.get(s, s) for s in look.get('skinTypes', []))} · "
                  f"{' / '.join(UNDERTONE_SHORT.get(u, u) for u in look.get('undertones', []))} undertone · "
                  f"{len(look['items'])} pieces")
-    eyebrow = f"Look {idx:02d} · {vertical}" + (f" · {look['celebrity']}" if look.get("celebrity") else "") + f" · {look['show']}"
+    eyebrow = (f"Look {idx:02d} · {vertical}"
+               + (f" · {look['celebrity']}" if look.get("celebrity") else "")
+               + (f" as {look['character']}" if look.get("character") else "")
+               + f" · {look['show']}")
+    character_html = (f'<p class="look-character"><span class="look-character-label">Character</span> '
+                      f'<b>{esc(look["character"])}</b> <span class="look-character-show">in {esc(look["show"])}</span></p>'
+                      if look.get("character") else "")
 
     set_amazon_q = look.get("shopQuery", {}).get("amazon") or look["title"]
     set_yesstyle_q = look.get("shopQuery", {}).get("yesstyle") or look["title"]
@@ -734,6 +784,7 @@ def build_look_page(site: Site, look, idx, looks) -> str:
         <div class="modal-body">
           <p class="modal-eyebrow">{esc(eyebrow)}</p>
           <h1 class="modal-title">{esc(look["title"])}</h1>
+          {character_html}
           <p class="look-note">{esc(look_note)}</p>
           <p class="modal-blurb">{esc(look["blurb"])}</p>
 
