@@ -72,7 +72,7 @@ web/kfit-magazine/
   skinTypes: ["dry"|"oily"|"sensitive"],
   undertones: ["warm"|"cool"|"neutral"],
   image, alt, credit, blurb,
-  referenceLook: { platform, handle, caption, embedUrl, postUrl },
+  referenceLook: { platform, handle, caption, embedUrl, postUrl, instagram: { handle, name, url } },
   items: [{
     role,
     original: { brand, name, price, src },              // src = 가격 출처 메모(화면 미노출)
@@ -83,6 +83,8 @@ web/kfit-magazine/
 ```
 
 - 총액·절감률은 JS가 자동 계산합니다. 가격만 고치면 카드·모달·히어로 통계에 모두 반영됩니다.
+- 정적 자산 캐시 버스팅: HTML의 `style.css?v=20261218c` · `fonts.css?v=…` · `app.js?v=…`와 `app.js`의 `ASSET_V`(이미지 `?v=`)를 자산 변경 시 함께 올립니다.
+- 히어로 이미지는 **Look 01 (한소희 × MUSINSA STANDARD WOMAN)** 컷 — 2026-12-18 지시로 서양 모델(구 Look 09 트렌치)에서 교체.
 - 히어로 `save-card`(현재 `$954 → $154 · 84%`)와 `<noscript>` 목록은 정적 HTML이라 **가격을 바꾸면 함께 손으로 고쳐야 합니다.**
 
 ## 실측 가격 (2026-12-18 확인)
@@ -157,15 +159,23 @@ const AFFILIATE = {
 
 ## Reference look · Official SNS (상세 모달)
 
-| 룩 | 플랫폼 | 링크 | 상태 |
-| --- | --- | --- | --- |
-| 02 Glass Skin & Dewy Lip | YouTube | `https://www.youtube.com/watch?v=c9U3sySZcL4` (롬앤 공식 채널 @romand8164, Juicy Flash Lip Oil 필름) | **연결됨**(임베드 `…/embed/c9U3sySZcL4`) |
-| 07 Clean Girl Makeup | YouTube | `https://www.youtube.com/watch?v=qhmY5xGsbg0` (클리오 CLIO 공식, 킬커버 쿠션 필름) | **연결됨** |
-| 08 Dance Practice | YouTube | `https://www.youtube.com/watch?v=I8BzqbJYIdk` (IVE 공식 채널, '해야(HEYA)' DANCE PRACTICE) | **연결됨** |
-| 01·03·04·05·06·09·10 | Instagram | — | 슬롯 카드 유지(공식 게시물 URL 미확인) |
+10개 룩 모두 공식 YouTube 영상(임베드)과 **공식 Instagram 계정 링크**(`View on Instagram →`, 모달 헤더의 `@handle` 배지)를 함께 표시합니다. Instagram 계정 URL은 2026-12-18 `web_search`로 실존(공식·인증) 확인했습니다.
 
-- 링크가 있는 루크는 `Load official post` 버튼을 눌러야만 외부 요청이 나갑니다(클릭 전 0건). YouTube는 iframe, Instagram은 `blockquote`+공식 `embed.js` 후 실패 시 슬롯 카드로 복귀.
-- 나머지 7개는 **추측 URL을 넣지 않고** `Official SNS embed slot` 카드로 남겼습니다. 공식 게시물 코드(`instagram.com/p/<code>/`)를 확인하면 `embedUrl`·`postUrl`만 채우면 됩니다.
+| 룩 | YouTube (임베드) | Instagram (공식 계정) |
+| --- | --- | --- |
+| 01 K-Idol Airport | `@musinsa_japan` (MUSINSA STANDARD WOMAN with Han So Hee) | `@musinsa_standard_woman` |
+| 02 Glass Skin & Dewy Lip | `@LANEIGE_US` (Cream Skin with Jin) | `@laneige_us` |
+| 03 Seoul Street Minimalist | `@MATINKIM-is2dm` (Matin Kim × Ningning) | `@matinkim_magazine` |
+| 04 K-Drama Cardigan & Pearl | `@JOYURI_offcl` (Mardi Mercredi — Jo Yuri) | `@mardi_mercredi_official` |
+| 05 Olive Young Routine | `@COSRXcosmetic` | `@cosrx` |
+| 06 Winter Cafe Date | `@terminal27` (Acne Studios — Fluid Ensembles) | `@acnestudios` |
+| 07 Clean Girl Makeup | `@CLIO_official` | `@clio_official` |
+| 08 Dance Practice | IVE (HEYA dance practice) | `@ivestarship` |
+| 09 Trench & Scarf | `@Burberry` | `@burberry` |
+| 10 Lip & Cheek Gradient | `@3ce_official` | `@3ce_official` |
+
+- 임베드는 `Load official post` 버튼을 눌러야만 외부 요청이 나갑니다(클릭 전 0건). YouTube는 iframe, Instagram `postUrl`이 있으면 `blockquote`+공식 `embed.js` 후 실패 시 슬롯 카드로 복귀.
+- Instagram은 게시물 코드가 아니라 **브랜드 공식 계정** 링크로 연결합니다(`referenceLook.instagram.url`). 실제 공식 게시물 URL을 확인하면 `postUrl`·`embedUrl`을 채워 임베드로 바꿀 수 있습니다.
 
 ## 검수 스크린샷 (Playwright Chromium, 2026-12-18)
 
@@ -174,6 +184,7 @@ const AFFILIATE = {
 | 파일 | 내용 |
 | --- | --- |
 | `desktop.png` · `desktop-full.png` | 데스크톱 첫 화면 / 전체 페이지 |
+| `redesign-hero-1366.png` · `redesign-hero-1440.png` · `redesign-hero-1280.png` | 1366×768 · 1440×900 · 1280×720 첫 화면(히어로 + 필터 바 + 룩북 상단) |
 | `desktop-grid.png` | 룩북 그리드 |
 | `compare.png` · `compare-mobile.png` | 듀프 비교표 데스크톱 / 모바일 카드 스택 |
 | `filter-skin.png` | Skin type = Dry 필터 적용(6개 룩) |

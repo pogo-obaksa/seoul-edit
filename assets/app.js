@@ -58,6 +58,10 @@
 
 const PRICE_CHECKED = "18 December 2026";
 
+/* cache-busting version for look photographs (bump when an image changes) */
+const ASSET_V = "20261218c";
+const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
+
 /* ----------------------------------------------------- affiliate plumbing
    Amazon: standard search deep link + Associates tag (live, tag kim09f4-20).
    YesStyle: AWIN deep link (cread.php) wrapping a real YesStyle search URL —
@@ -123,7 +127,12 @@ const LOOKS = [
       caption:
         "MUSINSA STANDARD WOMAN's campaign film with Han So Hee — one long dark coat, hands in the hair, no styling noise around it.",
       embedUrl: "https://www.youtube.com/embed/6sjCZUZNerw",
-      postUrl: "https://www.youtube.com/watch?v=6sjCZUZNerw"
+      postUrl: "https://www.youtube.com/watch?v=6sjCZUZNerw",
+      instagram: {
+        handle: "@musinsa_standard_woman",
+        name: "MUSINSA STANDARD WOMAN",
+        url: "https://www.instagram.com/musinsa_standard_woman/"
+      }
     },
     blurb:
       "The uniform behind every January dispatch photo: a long coat that swallows the shoulders, a scarf thick enough to double as a pillow, and a bag small enough to disappear under the elbow. The Korean pieces here are the ones foreign shoppers actually hunt down — Stand Oil's Chubby Bag and a Low Classic coat — priced against what they cost in Seoul.",
@@ -220,7 +229,12 @@ const LOOKS = [
       caption:
         "Laneige's own Cream Skin film with Jin — wet highlight, no powder, the finish this look is rebuilt from.",
       embedUrl: "https://www.youtube.com/embed/hItAOufK-Oo",
-      postUrl: "https://www.youtube.com/watch?v=hItAOufK-Oo"
+      postUrl: "https://www.youtube.com/watch?v=hItAOufK-Oo",
+      instagram: {
+        handle: "@laneige_us",
+        name: "LANEIGE U.S.",
+        url: "https://www.instagram.com/laneige_us/"
+      }
     },
     blurb:
       "The stage-cam close-up skin everyone screenshots: wet-looking highlight, a lip that reads juicy rather than pigmented, and absolutely no powder. Laneige's Cream Skin does the first layer, a mesh cushion does the second, and the rest is drugstore.",
@@ -317,7 +331,12 @@ const LOOKS = [
       caption:
         "Matin Kim's own campaign with Ningning — cap worn low, brown tee, a jacket off the shoulder. The Seongsu frame.",
       embedUrl: "https://www.youtube.com/embed/QGISa6I2kqQ",
-      postUrl: "https://www.youtube.com/watch?v=QGISa6I2kqQ"
+      postUrl: "https://www.youtube.com/watch?v=QGISa6I2kqQ",
+      instagram: {
+        handle: "@matinkim_magazine",
+        name: "Matin Kim",
+        url: "https://www.instagram.com/matinkim_magazine/"
+      }
     },
     blurb:
       "Seongsu-dong in one outfit: a cropped bomber that ends exactly at the waist, denim wide enough to hide the shoes, Gentle Monster frames on the face, and one grey sneaker doing all the talking. Keep the palette to black, indigo and metal and it works anywhere.",
@@ -432,7 +451,12 @@ const LOOKS = [
       caption:
         "Jo Yuri's 'Mardi Mercredi' short film for the label — red knit, small pearls, hair pushed back. The cardigan-and-pearl styling in the brand's own frame.",
       embedUrl: "https://www.youtube.com/embed/ipuXy59fW8s",
-      postUrl: "https://www.youtube.com/watch?v=ipuXy59fW8s"
+      postUrl: "https://www.youtube.com/watch?v=ipuXy59fW8s",
+      instagram: {
+        handle: "@mardi_mercredi_official",
+        name: "Mardi Mercredi",
+        url: "https://www.instagram.com/mardi_mercredi_official/"
+      }
     },
     blurb:
       "The cardigan scene: cable knit a size too big, a slip dress underneath, pearls small enough to look inherited. Mardi Mercredi's flower-intarsia knits are the ones being resold abroad at three times Korean retail — here is what they cost at home.",
@@ -529,7 +553,12 @@ const LOOKS = [
       caption:
         "COSRX's own film for the Ceramide Skin Barrier Moisturizer — the cream that closes the four-step shelf routine this look is built on.",
       embedUrl: "https://www.youtube.com/embed/Le6I3v6n9nU",
-      postUrl: "https://www.youtube.com/watch?v=Le6I3v6n9nU"
+      postUrl: "https://www.youtube.com/watch?v=Le6I3v6n9nU",
+      instagram: {
+        handle: "@cosrx",
+        name: "COSRX",
+        url: "https://www.instagram.com/cosrx/"
+      }
     },
     blurb:
       "Every haul video lands on the same four steps: heartleaf toner, an arbutin serum, a hyaluronic cream, and a sunscreen you will actually reapply. This is the shelf — Anua, Beauty of Joseon, Torriden, COSRX — and the drugstore version of the same shelf.",
@@ -626,7 +655,12 @@ const LOOKS = [
       caption:
         "Acne Studios' 'Fluid Ensembles' film — an openwork knit over a sheer layer, pearls at the collarbone. Winter layering without a coat.",
       embedUrl: "https://www.youtube.com/embed/A4lFFNYt5O0",
-      postUrl: "https://www.youtube.com/watch?v=A4lFFNYt5O0"
+      postUrl: "https://www.youtube.com/watch?v=A4lFFNYt5O0",
+      instagram: {
+        handle: "@acnestudios",
+        name: "Acne Studios",
+        url: "https://www.instagram.com/acnestudios/"
+      }
     },
     blurb:
       "The outfit that survives a Seoul December: cropped shearling for warmth without the bulk, a pleated skirt that keeps the silhouette short on top and long in the leg, and boots that can handle ice.",
@@ -723,7 +757,12 @@ const LOOKS = [
       caption:
         "CLIO's Kill Cover cushion film with Choi So-ra — one thin layer, the shine kept on the skin instead of pressed away.",
       embedUrl: "https://www.youtube.com/embed/qhmY5xGsbg0",
-      postUrl: "https://www.youtube.com/watch?v=qhmY5xGsbg0"
+      postUrl: "https://www.youtube.com/watch?v=qhmY5xGsbg0",
+      instagram: {
+        handle: "@clio_official",
+        name: "CLIO",
+        url: "https://www.instagram.com/clio_official/"
+      }
     },
     blurb:
       "The 7 a.m. routine: a thin base you can still see skin through, brows brushed up rather than filled, a warm tint on lips and cheeks, and nothing else. TIRTIR's red cushion is the one doing the rounds; the rest is under $30 together.",
@@ -820,7 +859,12 @@ const LOOKS = [
       caption:
         "IVE's official dance practice for 'HEYA' — oversized grey crewneck, wide black track pants, white court sneakers, cap worn low.",
       embedUrl: "https://www.youtube.com/embed/I8BzqbJYIdk",
-      postUrl: "https://www.youtube.com/watch?v=I8BzqbJYIdk"
+      postUrl: "https://www.youtube.com/watch?v=I8BzqbJYIdk",
+      instagram: {
+        handle: "@ivestarship",
+        name: "IVE",
+        url: "https://www.instagram.com/ivestarship/"
+      }
     },
     blurb:
       "Every dance practice video, same formula: an oversized grey crewneck, black wide-leg track pants, white sneakers and a cap. The look was rebuilt from IVE's own practice footage, which is linked in the breakdown below.",
@@ -917,7 +961,12 @@ const LOOKS = [
       caption:
         "Burberry's 'The Trench, Portraits of an Icon' — one belted trench, one stool, nothing else in the frame.",
       embedUrl: "https://www.youtube.com/embed/Z9XfKGj6HPg",
-      postUrl: "https://www.youtube.com/watch?v=Z9XfKGj6HPg"
+      postUrl: "https://www.youtube.com/watch?v=Z9XfKGj6HPg",
+      instagram: {
+        handle: "@burberry",
+        name: "Burberry",
+        url: "https://www.instagram.com/burberry/"
+      }
     },
     blurb:
       "The last two weeks of autumn, when the ginkgo turns and everyone in Seoul wears the same coat. Belt it, add a checked scarf and a black tote, and it works for an office, a gallery, and a 3 p.m. coffee.",
@@ -1014,7 +1063,12 @@ const LOOKS = [
       caption:
         "3CE's LAZY POP main film — the blur at the lip line and the cheek that has to match it, both from the one tint.",
       embedUrl: "https://www.youtube.com/embed/mLgE1ZjUVGU",
-      postUrl: "https://www.youtube.com/watch?v=mLgE1ZjUVGU"
+      postUrl: "https://www.youtube.com/watch?v=mLgE1ZjUVGU",
+      instagram: {
+        handle: "@3ce_official",
+        name: "3CE",
+        url: "https://www.instagram.com/3ce_official/"
+      }
     },
     blurb:
       "The gradient lip that launched a thousand tutorials, plus the cheek that has to match it. Four products, every dupe under $25, and the whole set costs less than one 3CE tint plus a laneige balm at retail.",
@@ -1275,7 +1329,7 @@ function cardMarkup(look, index) {
   return `
     <button class="card" type="button" data-slug="${look.slug}" aria-label="${look.title} — view breakdown">
       <figure class="card-media">
-        <img src="${look.image}" alt="${look.alt}" width="895" height="1120" ${index > 2 ? 'loading="lazy"' : ""} decoding="async">
+        <img src="${lookImageUrl(look.image)}" alt="${look.alt}" width="895" height="1120" ${index > 2 ? 'loading="lazy"' : ""} decoding="async">
       </figure>
       <div class="card-body">
         <p class="card-kicker">${kicker}</p>
@@ -1426,11 +1480,22 @@ function referenceMarkup(look) {
     ? `<a class="ref-open" href="${ref.postUrl}" target="_blank" rel="noopener nofollow">Open official post <span aria-hidden="true">→</span></a>`
     : `<button class="ref-open is-slot" type="button" data-ref-slot="${look.slug}">Open official post <span aria-hidden="true">→</span></button>`;
 
+  const ig = ref.instagram && ref.instagram.url ? ref.instagram : null;
+  const igBadge = ig
+    ? `<a class="ref-badge ref-badge-ig" href="${ig.url}" target="_blank" rel="noopener nofollow">${REF_PLATFORMS.instagram.icon}${ig.handle}</a>`
+    : "";
+  const igOpen = ig
+    ? `<a class="ref-open ref-ig" href="${ig.url}" target="_blank" rel="noopener nofollow">View on Instagram <span aria-hidden="true">→</span></a>`
+    : "";
+
   return `
     <section class="ref-look" aria-labelledby="${titleId}">
       <div class="ref-head">
         <h3 class="ref-title" id="${titleId}">Reference look <span aria-hidden="true">·</span> <small>Official SNS</small></h3>
-        <span class="ref-badge" data-platform="${platform}">${meta.icon}${meta.label}</span>
+        <span class="ref-badges">
+          <span class="ref-badge" data-platform="${platform}">${meta.icon}${meta.label}</span>
+          ${igBadge}
+        </span>
       </div>
       <div class="ref-media" data-platform="${platform}"${live ? "" : ' data-state="slot"'}>
         ${slot}
@@ -1439,7 +1504,7 @@ function referenceMarkup(look) {
       <div class="ref-foot">
         <span class="ref-handle">${handle}</span>
         <p class="ref-caption">${ref.caption || ""}</p>
-        ${open}
+        <span class="ref-links">${open}${igOpen}</span>
       </div>
       <p class="ref-fine">Only the brand's own channel is embedded here — never a re-upload. The still at the top of this panel is one frame of that film, credited on the card.</p>
     </section>`;
@@ -1557,7 +1622,7 @@ function openLook(slug) {
   modalInner.innerHTML = `
     <div class="modal-grid">
       <div class="modal-visual">
-        <img src="${look.image}" alt="${look.alt}" width="895" height="1120">
+        <img src="${lookImageUrl(look.image)}" alt="${look.alt}" width="895" height="1120">
         <span class="visual-tag">${look.credit}</span>
       </div>
       <div class="modal-body">
