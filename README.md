@@ -134,24 +134,26 @@ web/kfit-magazine/
 
 > **재확인 필요**: Amazon/YesStyle 가격은 프로모션에 따라 며칠 단위로 바뀝니다. 실제 제휴 링크를 걸기 전에 `app.js`의 `src` 메모를 기준으로 한 번 더 확인하고, `PRICE_CHECKED` 상수와 각 페이지의 "checked … 2026" 문구를 갱신하세요.
 
-## 제휴 링크 (지금은 플레이스홀더)
+## 제휴 링크 (Amazon 태그 적용 · YesStyle 대기)
 
 `assets/app.js` 상단 한 곳에서 관리합니다.
 
 ```js
 const AFFILIATE = {
-  live: false,               // true로 바꾸면 클릭이 실제 제휴 URL로 이동
-  amazonTag: "YOUR_TAG-20",  // Amazon Associates 태그
+  amazonLive: true,          // Amazon: 태그 발급됨 → 클릭이 실제 제휴 URL로 이동
+  amazonTag: "kim09f4-20",   // Amazon Associates 태그
+  yesstyleLive: false,       // YesStyle(AWIN) mid/affid 미발급 → 일반 검색으로 열림
   awinMid:   "YOUR_AWIN_MID",   // YesStyle(AWIN) 광고주 ID
   awinAffid: "YOUR_AWIN_AFFID"  // AWIN 게시자 ID
 };
 ```
 
-- **Amazon**: `https://www.amazon.com/s?k=<검색어>&tag=<amazonTag>` — 실제 검색 URL 구조 그대로이고 태그만 자리표시자입니다.
-- **YesStyle**: `https://www.awin1.com/cread.php?awinmid=…&awinaffid=…&ued=<YesStyle 검색 URL>` — YesStyle 프로그램은 AWIN 딥링크만 허용하므로 이 구조를 씁니다.
-- 검색어는 아이템별 `dupe.query`(없으면 `브랜드 + 제품명`)로 만들어지므로, 태그만 채우면 **모든 버튼이 그 자리에서 동작**합니다.
-- `live: false`인 동안 클릭하면 "Search preview — Amazon for “loreal true match nude tinted serum”. URL is live except for the placeholder: tag=YOUR_TAG-20" 토스트가 떠서 검색어와 남은 자리표시자를 바로 확인할 수 있습니다(`preview/affiliate-preview.png`).
+- **Amazon(적용됨)**: `https://www.amazon.com/s?k=<검색어>&tag=kim09f4-20` — 새 탭(`target="_blank" rel="noopener noreferrer sponsored"`)으로 열립니다.
+- **YesStyle(대기)**: `yesstyleLive: false`인 동안에는 `https://www.yesstyle.com/en/list.html?q=<검색어>` 일반 검색으로 열립니다. 가짜 `awinmid=YOUR_AWIN_MID`가 붙은 `awin1.com/cread.php` 링크로는 나가지 않습니다. AWIN mid/affid를 발급받으면 두 값을 채우고 `yesstyleLive: true`로 바꾸면 그때부터 `cread.php` 딥링크로 전환됩니다.
+- 검색어는 아이템별 `dupe.query`(없으면 `브랜드 + 제품명`)로 만들어집니다.
+- `sponsored` 속성은 실제 추적 ID가 붙은 링크에만 들어갑니다(Amazon만 해당).
 - 아마존 어소시에이트 필수 문구는 푸터·`affiliate-disclosure.html`·모달 하단에 들어 있습니다.
+- `preview/affiliate-preview.png`(검색어 프리뷰 토스트)는 자리표시자 시절 캡처입니다. 지금은 Amazon 버튼이 실제로 아마존으로 이동하고, YesStyle 버튼은 안내 토스트 없이 일반 검색으로 바로 열립니다.
 
 ## Reference look · Official SNS (상세 모달)
 
@@ -183,7 +185,7 @@ const AFFILIATE = {
 | `detail-modal.png` · `detail-items.png` | 상세 모달 / 아이템 분해 |
 | `detail-reference.png` | 공식 SNS 슬롯(미연결 룩) |
 | `detail-reference-live.png` · `detail-reference-embed.png` | 연결된 룩의 로드 버튼 / 실제 YouTube 임베드 |
-| `affiliate-preview.png` | 제휴 링크 클릭 시 검색어 프리뷰 토스트 |
+| `affiliate-preview.png` | 제휴 링크 클릭 시 검색어 프리뷰 토스트(자리표시자 시절 캡처) |
 | `mobile.png` · `mobile-full.png` · `mobile-filters.png` | 모바일 메인 / 전체 / 필터 바 |
 | `mobile-detail.png` · `mobile-detail-items.png` · `mobile-detail-reference.png` | 모바일 모달 |
 | `mobile-guide.png` | 모바일 가이드 페이지 |
@@ -194,7 +196,7 @@ const AFFILIATE = {
 
 ## 배포 전 체크리스트
 
-1. **제휴 태그 삽입**: `AFFILIATE`의 `amazonTag`·`awinMid`·`awinAffid` 채우고 `live: true`. (Amazon Associates(페이오니아 정산)·YesStyle(AWIN))
+1. **제휴 태그 삽입**: Amazon은 `amazonTag: "kim09f4-20"`로 적용 완료. YesStyle(AWIN)은 mid/affid 발급 후 `awinMid`·`awinAffid`를 채우고 `yesstyleLive: true`로 전환.
 2. **가격 재확인**: 위 표의 `src` 기준으로 한 번 더 확인 후 `PRICE_CHECKED`·각 페이지 날짜 갱신.
 3. **도메인 연결**: `unsegol.com`은 현재 Cloudflare 도메인 + Vercel에 직접 배포된 상태(운세골). 새 사이트를 GitHub Pages/Vercel에 올린 뒤 DNS만 교체하면 기존 사이트는 건드리지 않고 전환됩니다.
 4. **검색 등록**: `sitemap.xml`(9 URL)·`robots.txt` 그대로 사용. Google Search Console·Bing 제출, 가이드 4편 색인 요청.

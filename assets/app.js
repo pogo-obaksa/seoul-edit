@@ -1,7 +1,8 @@
 /* ==========================================================================
    SEOUL EDIT lookbook data + rendering
-   Preview build: affiliate URLs carry placeholder tracking values
-   (AFFILIATE.*), so every search URL is real and only the tag is missing.
+   Affiliate links: Amazon carries the live Associates tag (kim09f4-20) and
+   opens in a new tab; YesStyle (AWIN) ids are not issued yet, so those buttons
+   open a plain YesStyle search with no tracking parameters.
 
    --------------------------------------------------------------------------
    PRICE SOURCES — every figure below was checked against a retailer or brand
@@ -58,33 +59,44 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* ----------------------------------------------------- affiliate plumbing
-   Amazon: standard search deep link + Associates tag.
+   Amazon: standard search deep link + Associates tag (live, tag kim09f4-20).
    YesStyle: AWIN deep link (cread.php) wrapping a real YesStyle search URL —
-   that is the only form YesStyle's programme accepts.
-   Flip `live` to true once the tag and AWIN ids are issued; until then the
-   click handler shows a search preview instead of leaving the site.
+   that is the only form YesStyle's programme accepts. The mid/affid are not
+   issued yet, so `yesstyleLive` stays false and the button opens a plain
+   YesStyle search instead of a cread.php link carrying placeholder ids.
    ------------------------------------------------------------------------- */
 const AFFILIATE = {
-  live: false,
-  amazonTag: "YOUR_TAG-20",
+  amazonLive: true,
+  amazonTag: "kim09f4-20",
+  yesstyleLive: false,
   awinMid: "YOUR_AWIN_MID",
   awinAffid: "YOUR_AWIN_AFFID"
 };
 
+/* a link only carries the sponsored attribute when a tracking id is attached */
+const isLive = (retailer) =>
+  retailer === "amazon" ? AFFILIATE.amazonLive : AFFILIATE.yesstyleLive;
+
 const amazonSearchUrl = (query) =>
   "https://www.amazon.com/s?k=" + encodeURIComponent(query) + "&tag=" + AFFILIATE.amazonTag;
 
-const yesstyleSearchUrl = (query) => {
-  const target = "https://www.yesstyle.com/en/list.html?q=" + encodeURIComponent(query);
-  return (
-    "https://www.awin1.com/cread.php?awinmid=" + AFFILIATE.awinMid +
-    "&awinaffid=" + AFFILIATE.awinAffid +
-    "&ued=" + encodeURIComponent(target)
-  );
+const yesstyleSearchUrl = (query) =>
+  "https://www.yesstyle.com/en/list.html?q=" + encodeURIComponent(query);
+
+const yesstyleAwinUrl = (query) =>
+  "https://www.awin1.com/cread.php?awinmid=" + AFFILIATE.awinMid +
+  "&awinaffid=" + AFFILIATE.awinAffid +
+  "&ued=" + encodeURIComponent(yesstyleSearchUrl(query));
+
+const affiliateUrl = (retailer, query) => {
+  if (retailer === "amazon") return amazonSearchUrl(query);
+  return AFFILIATE.yesstyleLive ? yesstyleAwinUrl(query) : yesstyleSearchUrl(query);
 };
 
-const affiliateUrl = (retailer, query) =>
-  retailer === "amazon" ? amazonSearchUrl(query) : yesstyleSearchUrl(query);
+const affiliateLinkAttrs = (retailer) =>
+  isLive(retailer)
+    ? ' target="_blank" rel="noopener noreferrer sponsored"'
+    : ' target="_blank" rel="noopener noreferrer"';
 
 /* ==========================================================================
    LOOKS
@@ -1349,7 +1361,7 @@ function comparisonMarkup(row) {
       <td data-label="You save"><span class="cmp-save">${save}%</span></td>
       <td data-label="Shop">
         <span class="cmp-links">
-          <a class="cmp-link" href="${affiliateUrl(row.dupe.retailer, row.dupe.query)}" data-affiliate="${row.dupe.retailer}" data-item="${row.dupe.brand} ${row.dupe.name}" data-query="${row.dupe.query}">${row.dupe.retailer === "amazon" ? "Amazon" : "YesStyle"} <span aria-hidden="true">→</span></a>
+          <a class="cmp-link" href="${affiliateUrl(row.dupe.retailer, row.dupe.query)}"${affiliateLinkAttrs(row.dupe.retailer)} data-affiliate="${row.dupe.retailer}" data-item="${row.dupe.brand} ${row.dupe.name}" data-query="${row.dupe.query}">${row.dupe.retailer === "amazon" ? "Amazon" : "YesStyle"} <span aria-hidden="true">→</span></a>
           ${look ? `<a class="cmp-link is-look" href="#look-${look.slug}">Styled in Look ${String(LOOKS.indexOf(look) + 1).padStart(2, "0")} <span aria-hidden="true">→</span></a>` : ""}
         </span>
       </td>
@@ -1523,7 +1535,7 @@ function itemMarkup(item) {
         </div>
       </div>
       <div class="item-foot">
-        <a class="item-buy" href="${href}" data-affiliate="${retailer}" data-item="${item.dupe.brand} ${item.dupe.name}" data-query="${query}">${label}</a>
+        <a class="item-buy" href="${href}"${affiliateLinkAttrs(retailer)} data-affiliate="${retailer}" data-item="${item.dupe.brand} ${item.dupe.name}" data-query="${query}">${label}</a>
         <p class="item-note">${item.note}</p>
       </div>
     </div>`;
@@ -1564,8 +1576,8 @@ function openLook(slug) {
         ${look.items.map(itemMarkup).join("")}
 
         <div class="modal-cta">
-          <a class="btn btn-primary" href="${amazonSearchUrl(look.title)}" data-affiliate="amazon" data-item="${look.title}">Shop the dupe set on Amazon</a>
-          <a class="btn btn-ghost" href="${yesstyleSearchUrl(look.title)}" data-affiliate="yesstyle" data-item="${look.title}">Shop on YesStyle</a>
+          <a class="btn btn-primary" href="${amazonSearchUrl(look.title)}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-item="${look.title}">Shop the dupe set on Amazon</a>
+          <a class="btn btn-ghost" href="${affiliateUrl("yesstyle", look.title)}"${affiliateLinkAttrs("yesstyle")} data-affiliate="yesstyle" data-item="${look.title}">Shop on YesStyle</a>
           <p class="fine">Prices checked ${PRICE_CHECKED}, in USD, and they are comparison estimates rather than live quotes — confirm on the retailer’s page. As an Amazon Associate we earn from qualifying purchases.</p>
         </div>
       </div>
@@ -1671,11 +1683,6 @@ modal.addEventListener("click", (event) => {
     showToast("Preview slot — this look has no official post linked yet.");
     return;
   }
-  const buy = event.target.closest("[data-affiliate]");
-  if (buy) {
-    event.preventDefault();
-    affiliateToast(buy);
-  }
 });
 
 document.addEventListener("keydown", (event) => {
@@ -1702,28 +1709,6 @@ window.addEventListener("hashchange", () => {
     closeLook();
   }
 });
-
-/* affiliate links outside the modal (hero, comparison table, footer) */
-document.querySelectorAll("a[data-affiliate]").forEach((link) => {
-  if (link.closest("#look-modal")) return;
-  link.addEventListener("click", (event) => {
-    event.preventDefault();
-    affiliateToast(link);
-  });
-});
-
-function affiliateToast(link) {
-  const retailer = link.dataset.affiliate === "amazon" ? "Amazon" : "YesStyle";
-  const term = link.dataset.query || link.dataset.item || "";
-  const tagLine =
-    link.dataset.affiliate === "amazon"
-      ? `tag=${AFFILIATE.amazonTag}`
-      : `awinmid=${AFFILIATE.awinMid}&awinaffid=${AFFILIATE.awinAffid}`;
-  showToast(
-    `Search preview — ${retailer} for <b>“${term}”</b>.<br>
-     <span class="toast-sub">URL is live except for the placeholder: ${tagLine}. Swap it in <code>AFFILIATE</code> and every button works.</span>`
-  );
-}
 
 let toastTimer;
 function showToast(message) {
