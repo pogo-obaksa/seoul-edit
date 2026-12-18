@@ -59,7 +59,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261218e";
+const ASSET_V = "20261218f";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -111,6 +111,7 @@ const affiliateLinkAttrs = (retailer) =>
 const LOOKS = [
   {
     slug: "k-idol-airport",
+    vertical: "fashion",
     title: "K-Idol Airport Cozy Winter Look",
     shopQuery: { amazon: "oversized wool coat women", yesstyle: "wool coat" },
     eyebrow: "K-Idol Airport & Stage",
@@ -143,6 +144,7 @@ const LOOKS = [
         original: {
           brand: "LOW CLASSIC",
           name: "Oversized Wool Tailored Coat",
+          query: "low classic wool coat",
           price: 306,
           src: "lowclassic.com, KRW 429,000"
         },
@@ -161,6 +163,7 @@ const LOOKS = [
         original: {
           brand: "Acne Studios",
           name: "Fringe Wool Scarf — Skinny",
+          query: "acne studios wool scarf",
           price: 243,
           src: "acnestudios.com, KRW 340,000"
         },
@@ -179,6 +182,7 @@ const LOOKS = [
         original: {
           brand: "Stand Oil",
           name: "Chubby Bag",
+          query: "stand oil chubby bag",
           price: 85,
           src: "standoil.kr, KRW 119,000"
         },
@@ -197,6 +201,7 @@ const LOOKS = [
         original: {
           brand: "Theory",
           name: "Wool-Blend Wide-Leg Trousers",
+          query: "theory wide leg trousers",
           price: 320,
           src: "theoutnet.com, KRW 449,920"
         },
@@ -214,6 +219,7 @@ const LOOKS = [
   },
   {
     slug: "wonyoung-glass-skin",
+    vertical: "beauty",
     title: "Glass Skin & Dewy Lip, Idol Edition",
     shopQuery: { amazon: "korean skincare glass skin", yesstyle: "lip tint" },
     eyebrow: "K-Idol Airport & Stage",
@@ -246,6 +252,7 @@ const LOOKS = [
         original: {
           brand: "Laneige",
           name: "Cream Skin Refiner",
+          query: "laneige cream skin refiner",
           price: 33.6,
           src: "stylekorean.com US$33.60"
         },
@@ -264,6 +271,7 @@ const LOOKS = [
         original: {
           brand: "CLIO",
           name: "Kill Cover Mesh Glow Cushion Set",
+          query: "clio kill cover mesh glow cushion",
           price: 27.7,
           src: "yesstyle.com US$27.70 (list)"
         },
@@ -282,6 +290,7 @@ const LOOKS = [
         original: {
           brand: "Laneige",
           name: "Glaze Craze Tinted Lip Serum",
+          query: "laneige glaze craze lip serum",
           price: 24,
           src: "us.laneige.com US$24"
         },
@@ -300,6 +309,7 @@ const LOOKS = [
         original: {
           brand: "CLIO",
           name: "Prism Highlighter",
+          query: "clio prism highlighter",
           price: 24,
           src: "yesstyle.com US$24 (list)"
         },
@@ -317,6 +327,7 @@ const LOOKS = [
   },
   {
     slug: "seoul-mono",
+    vertical: "fashion",
     title: "Seoul Street Minimalist Monochrome",
     shopQuery: { amazon: "wide leg jeans women", yesstyle: "wide leg pants" },
     eyebrow: "K-Idol Airport & Stage",
@@ -349,6 +360,7 @@ const LOOKS = [
         original: {
           brand: "Matin Kim",
           name: "Suede Bomber Jacket",
+          query: "matin kim bomber jacket",
           price: 213,
           src: "29cm.co.kr, KRW 298,000"
         },
@@ -367,6 +379,7 @@ const LOOKS = [
         original: {
           brand: "COS",
           name: "Slim Ribbed Cotton Tank Top",
+          query: "cos ribbed tank top",
           price: 25,
           src: "cos.com US$25"
         },
@@ -385,6 +398,7 @@ const LOOKS = [
         original: {
           brand: "AGOLDE",
           name: "Low Slung Baggy Jeans",
+          query: "agolde low slung baggy jeans",
           price: 292,
           src: "wconcept.co.kr, KRW 409,500"
         },
@@ -403,6 +417,7 @@ const LOOKS = [
         original: {
           brand: "Gentle Monster",
           name: "Lilit 01 Sunglasses",
+          query: "gentle monster lilit sunglasses",
           price: 269,
           src: "stockx retail US$269"
         },
@@ -421,6 +436,7 @@ const LOOKS = [
         original: {
           brand: "New Balance",
           name: "530",
+          query: "new balance 530",
           price: 109.95,
           src: "zappos.com US$109.95"
         },
@@ -438,6 +454,7 @@ const LOOKS = [
   },
   {
     slug: "drama-cardigan-pearl",
+    vertical: "fashion",
     title: "K-Drama Lead Romantic Cardigan & Pearl",
     shopQuery: { amazon: "cable knit cardigan women", yesstyle: "cardigan" },
     eyebrow: "K-Drama Glow",
@@ -470,6 +487,7 @@ const LOOKS = [
         original: {
           brand: "Mardi Mercredi",
           name: "Cashmere Blend Cardigan, Argyle",
+          query: "mardi mercredi cardigan",
           price: 118,
           src: "mardimercredi.com, KRW 165,000"
         },
@@ -488,6 +506,7 @@ const LOOKS = [
         original: {
           brand: "Nothing Written",
           name: "Satin Midi Slip Dress",
+          query: "nothing written slip dress",
           price: 189,
           src: "Korean brand retail, Dec 2026"
         },
@@ -506,6 +525,7 @@ const LOOKS = [
         original: {
           brand: "Vintage",
           name: "Freshwater Pearl Strand, 6 mm",
+          query: "freshwater pearl strand 6mm",
           price: 90,
           src: "resale average, Dec 2026"
         },
@@ -524,6 +544,7 @@ const LOOKS = [
         original: {
           brand: "Mikimoto",
           name: "Akoya Pearl Stud Earrings, 18K",
+          query: "mikimoto akoya pearl stud earrings",
           price: 820,
           src: "mikimotoamerica.com US$820"
         },
@@ -541,6 +562,7 @@ const LOOKS = [
   },
   {
     slug: "olive-young-routine",
+    vertical: "beauty",
     title: "Olive Young Top 4 Glass Skin Routine",
     shopQuery: { amazon: "korean skincare routine", yesstyle: "korean skincare" },
     eyebrow: "Olive Young Must-Haves",
@@ -573,6 +595,7 @@ const LOOKS = [
         original: {
           brand: "Anua",
           name: "Heartleaf 77% Soothing Toner",
+          query: "anua heartleaf 77 toner",
           price: 23,
           src: "amazon.com US$23.00 (list)"
         },
@@ -591,6 +614,7 @@ const LOOKS = [
         original: {
           brand: "Beauty of Joseon",
           name: "Glow Deep Serum, Rice + Alpha-Arbutin",
+          query: "beauty of joseon glow deep serum",
           price: 17,
           src: "beautyofjoseon.com US$17.00"
         },
@@ -609,6 +633,7 @@ const LOOKS = [
         original: {
           brand: "Torriden",
           name: "Dive-In Low Molecular Cream",
+          query: "torriden dive in cream",
           price: 25,
           src: "yesstyle.com US$25.00 (list)"
         },
@@ -627,6 +652,7 @@ const LOOKS = [
         original: {
           brand: "COSRX",
           name: "Aloe Soothing Sun Cream SPF50+",
+          query: "cosrx aloe soothing sun cream",
           price: 16,
           src: "yesstyle.com US$16.00 (list)"
         },
@@ -644,6 +670,7 @@ const LOOKS = [
   },
   {
     slug: "winter-cafe-date",
+    vertical: "fashion",
     title: "Winter Seoul Cafe Date Outfit",
     shopQuery: { amazon: "faux shearling jacket women", yesstyle: "knit sweater" },
     eyebrow: "K-Drama Glow",
@@ -676,6 +703,7 @@ const LOOKS = [
         original: {
           brand: "Matin Kim",
           name: "Cropped Shearling Jacket",
+          query: "matin kim shearling jacket",
           price: 340,
           src: "Korean brand retail, Dec 2026"
         },
@@ -694,6 +722,7 @@ const LOOKS = [
         original: {
           brand: "COS",
           name: "Wool-Blend Crew Sweater",
+          query: "cos wool crew sweater",
           price: 99,
           src: "cos.com US$99"
         },
@@ -712,6 +741,7 @@ const LOOKS = [
         original: {
           brand: "Maje",
           name: "Pleated Wool-Blend Mini Skirt",
+          query: "maje pleated skirt",
           price: 265,
           src: "theoutnet.com, KRW 377,400"
         },
@@ -730,6 +760,7 @@ const LOOKS = [
         original: {
           brand: "Sam Edelman",
           name: "Porter Knee-High Boots",
+          query: "sam edelman porter knee high boots",
           price: 240,
           src: "brand retail US$240"
         },
@@ -747,6 +778,7 @@ const LOOKS = [
   },
   {
     slug: "clean-girl-makeup",
+    vertical: "beauty",
     title: "Clean Girl Everyday Makeup Set",
     shopQuery: { amazon: "clean girl makeup", yesstyle: "makeup" },
     eyebrow: "Olive Young Must-Haves",
@@ -779,6 +811,7 @@ const LOOKS = [
         original: {
           brand: "TIRTIR",
           name: "Mask Fit Red Cushion",
+          query: "tirtir mask fit red cushion",
           price: 25,
           src: "amazon.com US$25.00 (list)"
         },
@@ -797,6 +830,7 @@ const LOOKS = [
         original: {
           brand: "Anastasia Beverly Hills",
           name: "Brow Wiz",
+          query: "anastasia beverly hills brow wiz",
           price: 25,
           src: "brand retail US$25"
         },
@@ -815,6 +849,7 @@ const LOOKS = [
         original: {
           brand: "Peripera",
           name: "Ink Mood Glowy Tint",
+          query: "peripera ink mood glowy tint",
           price: 9.7,
           src: "yesstyle.com US$9.70 (list)"
         },
@@ -833,6 +868,7 @@ const LOOKS = [
         original: {
           brand: "Rare Beauty",
           name: "Soft Pinch Liquid Blush",
+          query: "rare beauty soft pinch liquid blush",
           price: 23,
           src: "sephora US$23"
         },
@@ -850,6 +886,7 @@ const LOOKS = [
   },
   {
     slug: "dance-practice",
+    vertical: "fashion",
     title: "K-Pop Dance Practice Athleisure Look",
     shopQuery: { amazon: "wide leg track pants", yesstyle: "wide leg pants" },
     eyebrow: "K-Idol Airport & Stage",
@@ -882,6 +919,7 @@ const LOOKS = [
         original: {
           brand: "Fear of God ESSENTIALS",
           name: "Classic Crewneck Sweatshirt",
+          query: "fear of god essentials crewneck",
           price: 185,
           src: "ssense.com US$185"
         },
@@ -900,6 +938,7 @@ const LOOKS = [
         original: {
           brand: "Nike",
           name: "Solo Swoosh Fleece Pants",
+          query: "nike solo swoosh fleece pants",
           price: 80,
           src: "nike.com US$80"
         },
@@ -918,6 +957,7 @@ const LOOKS = [
         original: {
           brand: "New Balance",
           name: "550",
+          query: "new balance 550",
           price: 110,
           src: "brand retail US$110"
         },
@@ -936,6 +976,7 @@ const LOOKS = [
         original: {
           brand: "MLB",
           name: "Unstructured Ball Cap",
+          query: "mlb unstructured ball cap",
           price: 36,
           src: "en.mlb-korea.com US$36"
         },
@@ -953,6 +994,7 @@ const LOOKS = [
   },
   {
     slug: "trench-scarf",
+    vertical: "fashion",
     title: "Classic Trench & Scarf, Seoul Autumn",
     shopQuery: { amazon: "double breasted trench coat women", yesstyle: "trench coat" },
     eyebrow: "K-Drama Glow",
@@ -985,6 +1027,7 @@ const LOOKS = [
         original: {
           brand: "LOW CLASSIC",
           name: "Belted Trench Coat",
+          query: "low classic trench coat",
           price: 428,
           src: "Korean brand retail, Dec 2026"
         },
@@ -1003,6 +1046,7 @@ const LOOKS = [
         original: {
           brand: "COS",
           name: "Merino Wool Turtleneck",
+          query: "cos merino wool turtleneck",
           price: 79,
           src: "cos.com US$79"
         },
@@ -1021,6 +1065,7 @@ const LOOKS = [
         original: {
           brand: "Acne Studios",
           name: "Plaid Wool Scarf",
+          query: "acne studios plaid wool scarf",
           price: 250,
           src: "brand retail US$250"
         },
@@ -1039,6 +1084,7 @@ const LOOKS = [
         original: {
           brand: "Matin Kim",
           name: "Leather Tote Bag",
+          query: "matin kim leather tote bag",
           price: 259,
           src: "Korean brand retail, Dec 2026"
         },
@@ -1056,6 +1102,7 @@ const LOOKS = [
   },
   {
     slug: "lip-cheek-gradient",
+    vertical: "beauty",
     title: "Viral Lip & Cheek Gradient Set",
     shopQuery: { amazon: "lip tint blush", yesstyle: "lip tint" },
     eyebrow: "Budget Dupes Under $25",
@@ -1088,6 +1135,7 @@ const LOOKS = [
         original: {
           brand: "3CE",
           name: "Blur Water Tint",
+          query: "3ce blur water tint",
           price: 17.1,
           src: "yesstyle.com US$17.10 (list)"
         },
@@ -1106,6 +1154,7 @@ const LOOKS = [
         original: {
           brand: "Dasique",
           name: "Lip Liner Pencil",
+          query: "dasique lip liner",
           price: 12,
           src: "yesstyle list, Dec 2026"
         },
@@ -1124,6 +1173,7 @@ const LOOKS = [
         original: {
           brand: "Dasique",
           name: "Blending Mood Cheek",
+          query: "dasique blending mood cheek",
           price: 22,
           src: "yesstyle.com US$22.00 (list)"
         },
@@ -1142,6 +1192,7 @@ const LOOKS = [
         original: {
           brand: "Laneige",
           name: "Lip Glowy Balm",
+          query: "laneige lip glowy balm",
           price: 19,
           src: "us.laneige.com US$19"
         },
@@ -1239,20 +1290,10 @@ const totals = (look) => {
 
 const allDupesUnder = (look, cap) => look.items.every((item) => item.dupe.price <= cap);
 
-const CATEGORY_LABELS = {
+const VERTICAL_LABELS = {
   all: "All Looks",
-  idol: "K-Idol Airport & Stage",
-  drama: "K-Drama Glow",
-  oliveyoung: "Olive Young Must-Haves",
-  dupes: "Budget Dupes Under $25"
-};
-
-/* short forms for the card kicker line */
-const CATEGORY_SHORT = {
-  idol: "K-Idol",
-  drama: "K-Drama",
-  oliveyoung: "Olive Young",
-  dupes: "Dupes"
+  beauty: "K-Beauty",
+  fashion: "K-Fashion"
 };
 
 const STYLE_LABELS = {
@@ -1278,12 +1319,10 @@ const UNDERTONE_LABELS = {
 const SKIN_SHORT = { dry: "Dry", oily: "Oily", sensitive: "Sensitive" };
 const UNDERTONE_SHORT = { warm: "Warm", cool: "Cool", neutral: "Neutral" };
 
-const inCategory = (look, cat) => cat === "all" || look.cat === cat || look.tags.includes(cat);
-
 /* ----------------------------------------------------------------- state */
 
 const state = {
-  cat: "all",
+  vertical: "all",
   budget: "any",
   style: "any",
   skin: "any",
@@ -1301,7 +1340,7 @@ const searchInput = document.getElementById("search");
 const toast = document.getElementById("toast");
 
 function matches(look) {
-  if (!inCategory(look, state.cat)) return false;
+  if (state.vertical !== "all" && look.vertical !== state.vertical) return false;
   if (state.budget !== "any" && !allDupesUnder(look, Number(state.budget))) return false;
   if (state.style !== "any" && !look.styles.includes(state.style)) return false;
   if (state.skin !== "any" && !look.skinTypes.includes(state.skin)) return false;
@@ -1311,6 +1350,7 @@ function matches(look) {
       look.title,
       look.eyebrow,
       look.blurb,
+      VERTICAL_LABELS[look.vertical] || look.vertical,
       ...look.styles.map((style) => STYLE_LABELS[style] || style),
       ...look.skinTypes.map((skin) => SKIN_LABELS[skin] || skin),
       ...look.undertones.map((tone) => UNDERTONE_LABELS[tone] || tone),
@@ -1333,7 +1373,7 @@ function cardMarkup(look, index) {
   const t = totals(look);
   const kicker = [
     "Look " + String(index + 1).padStart(2, "0"),
-    CATEGORY_SHORT[look.cat] || look.eyebrow,
+    VERTICAL_LABELS[look.vertical] || look.eyebrow,
     look.items.length + " pieces"
   ].join(" · ");
   return `
@@ -1353,7 +1393,7 @@ function cardMarkup(look, index) {
 function render() {
   const shown = LOOKS.filter(matches);
   const unfiltered =
-    state.cat === "all" &&
+    state.vertical === "all" &&
     state.budget === "any" &&
     state.style === "any" &&
     state.skin === "any" &&
@@ -1372,7 +1412,7 @@ function render() {
 
   resultCount.textContent = shown.length;
   const bits = [];
-  if (state.cat !== "all") bits.push(CATEGORY_LABELS[state.cat]);
+  if (state.vertical !== "all") bits.push(VERTICAL_LABELS[state.vertical]);
   if (state.style !== "any") bits.push(STYLE_LABELS[state.style]);
   if (state.skin !== "any") bits.push(SKIN_LABELS[state.skin]);
   if (state.undertone !== "any") bits.push(UNDERTONE_LABELS[state.undertone] + " undertone");
@@ -1380,7 +1420,7 @@ function render() {
   if (state.q) bits.push(`“${state.q}”`);
   resultContext.textContent = bits.length ? bits.join(" · ") : "The full winter edit";
   clearFilters.hidden = !(
-    state.cat !== "all" ||
+    state.vertical !== "all" ||
     state.style !== "any" ||
     state.skin !== "any" ||
     state.undertone !== "any" ||
@@ -1388,9 +1428,9 @@ function render() {
     state.q
   );
 
-  document.querySelectorAll("[data-cat]").forEach((tab) => {
-    tab.setAttribute("aria-selected", tab.dataset.cat === state.cat ? "true" : "false");
-    tab.tabIndex = tab.dataset.cat === state.cat ? 0 : -1;
+  document.querySelectorAll("[data-vertical]").forEach((tab) => {
+    tab.setAttribute("aria-selected", tab.dataset.vertical === state.vertical ? "true" : "false");
+    if (tab.getAttribute("role") === "tab") tab.tabIndex = tab.dataset.vertical === state.vertical ? 0 : -1;
   });
   document.querySelectorAll("[data-budget]").forEach((chip) => {
     chip.setAttribute("aria-pressed", chip.dataset.budget === state.budget ? "true" : "false");
@@ -1601,9 +1641,10 @@ function loadReference(button) {
 
 function itemMarkup(item) {
   const retailer = item.dupe.retailer;
-  const label = retailer === "amazon" ? "Shop on Amazon" : "Shop on YesStyle";
-  const query = item.dupe.query || `${item.dupe.brand} ${item.dupe.name}`;
-  const href = affiliateUrl(retailer, query);
+  const dupeQuery = item.dupe.query || `${item.dupe.brand} ${item.dupe.name}`;
+  const dupeHref = affiliateUrl(retailer, dupeQuery);
+  const origQuery = item.original.query || `${item.original.brand} ${item.original.name}`;
+  const origHref = amazonSearchUrl(origQuery);
   return `
     <div class="item">
       <p class="item-role">${item.role}</p>
@@ -1621,10 +1662,11 @@ function itemMarkup(item) {
           <span class="amt">${fmtUSD(item.dupe.price)}</span>
         </div>
       </div>
-      <div class="item-foot">
-        <a class="item-buy" href="${href}"${affiliateLinkAttrs(retailer)} data-affiliate="${retailer}" data-item="${item.dupe.brand} ${item.dupe.name}" data-query="${query}">${label}</a>
-        <p class="item-note">${item.note}</p>
+      <div class="item-actions">
+        <a class="item-buy is-orig" href="${origHref}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-shop="original" data-item="${item.original.brand} ${item.original.name}" data-query="${origQuery}" aria-label="Shop the original ${item.original.brand} ${item.original.name} on Amazon">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
+        <a class="item-buy is-dupe" href="${dupeHref}"${affiliateLinkAttrs(retailer)} data-affiliate="${retailer}" data-shop="dupe" data-item="${item.dupe.brand} ${item.dupe.name}" data-query="${dupeQuery}" aria-label="Shop the dupe ${item.dupe.brand} ${item.dupe.name} on ${retailer === "amazon" ? "Amazon" : "YesStyle"}">SHOP DUPE <span aria-hidden="true">→</span></a>
       </div>
+      <p class="item-note">${item.note}</p>
     </div>`;
 }
 
@@ -1642,7 +1684,7 @@ function openLook(slug) {
         <span class="visual-tag">${look.credit}</span>
       </div>
       <div class="modal-body">
-        <p class="modal-eyebrow">Look ${String(index).padStart(2, "0")} · ${look.eyebrow}</p>
+        <p class="modal-eyebrow">Look ${String(index).padStart(2, "0")} · ${VERTICAL_LABELS[look.vertical]} · ${look.eyebrow}</p>
         <h2 class="modal-title" id="modal-title">${look.title}</h2>
         <p class="look-note">Skin ${look.skinTypes.map((s) => SKIN_SHORT[s]).join(" / ")} · ${look.undertones.map((u) => UNDERTONE_SHORT[u]).join(" / ")} undertone · ${look.items.length} pieces</p>
         <p class="modal-blurb">${look.blurb}</p>
@@ -1694,11 +1736,13 @@ function openFromHash() {
 
 /* ----------------------------------------------------------------- events */
 
-document.querySelectorAll("[data-cat]").forEach((tab) => {
+document.querySelectorAll("[data-vertical]").forEach((tab) => {
   tab.addEventListener("click", () => {
-    state.cat = tab.dataset.cat;
+    state.vertical = tab.dataset.vertical;
     render();
-    document.getElementById("looks").scrollIntoView({ behavior: "smooth", block: "start" });
+    if (tab.closest(".tab-bar")) {
+      document.getElementById("looks").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   });
 });
 
@@ -1736,7 +1780,7 @@ searchInput.addEventListener("input", (event) => {
 });
 
 clearFilters.addEventListener("click", () => {
-  state.cat = "all";
+  state.vertical = "all";
   state.budget = "any";
   state.style = "any";
   state.skin = "any";
@@ -1820,9 +1864,9 @@ function fillStats() {
   /* the numbers live in the cards themselves now — nothing to fill */
 }
 
-document.querySelectorAll("[data-cat-link]").forEach((link) => {
+document.querySelectorAll("[data-vertical-link]").forEach((link) => {
   link.addEventListener("click", () => {
-    state.cat = link.dataset.catLink;
+    state.vertical = link.dataset.verticalLink;
     render();
   });
 });
@@ -1837,6 +1881,15 @@ if (searchJump) {
 }
 
 window.addEventListener("resize", syncHeaderOffset);
+window.addEventListener("load", syncHeaderOffset);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncHeaderOffset);
+if (window.ResizeObserver) {
+  const headerObserver = new ResizeObserver(syncHeaderOffset);
+  const headerEl = document.querySelector(".site-header");
+  const toolbarEl = document.querySelector(".toolbar");
+  if (headerEl) headerObserver.observe(headerEl);
+  if (toolbarEl) headerObserver.observe(toolbarEl);
+}
 
 /* ------------------------------------------------------------------- init */
 

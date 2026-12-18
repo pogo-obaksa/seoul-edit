@@ -5,6 +5,7 @@
 
 - 사이트 전체가 정적 파일입니다. 빌드 도구·서버 코드·외부 라이브러리 없음.
 - 외부로 배포하지 않았습니다(GitHub 푸시·도메인 연결 없음). 검토용 로컬 빌드입니다.
+- **2026-12-18 3차 개편**: 상단·필터 바에 **ALL / K-BEAUTY / K-FASHION** 수직축 탭 분리, 상세 모달 아이템마다 **SHOP ORIGINAL + SHOP DUPE** 버튼 나란히 배치(원본 Amazon 검색어 41개 전부 0건 없음 검증).
 - **2026-12-18 2차 고도화**: 피부타입·언더톤 필터, 듀프 비교표, 영문 가이드 4편, 실측 가격·공식 SNS 링크 반영.
 
 ## 로컬에서 보기
@@ -46,7 +47,7 @@ python3 -m http.server 8765
 
 ```
 web/kfit-magazine/
-├── index.html                 # 메인(히어로 · 필터 4종 · 그리드 · 듀프 비교표 · 듀프 계산 설명 · 가이드 섹션)
+├── index.html                 # 메인(히어로 · ALL/K-BEAUTY/K-FASHION 탭 · 세부 필터 4종 · 그리드 · 듀프 비교표 · 가이드 섹션)
 ├── guides/                    # 영문 가이드 4편 + 인덱스
 │   ├── index.html
 │   ├── korean-glass-skin-routine-under-50.html
@@ -68,22 +69,22 @@ web/kfit-magazine/
 
 ```js
 {
-  slug, title, eyebrow, cat, tags[], styles[],
+  slug, title, vertical: "beauty"|"fashion", eyebrow, cat, tags[], styles[],
   skinTypes: ["dry"|"oily"|"sensitive"],
   undertones: ["warm"|"cool"|"neutral"],
   image, alt, credit, blurb,
   referenceLook: { platform, handle, caption, embedUrl, postUrl, instagram: { handle, name, url } },
   items: [{
     role,
-    original: { brand, name, price, src },              // src = 가격 출처 메모(화면 미노출)
-    dupe:     { brand, name, price, retailer, query, src }, // query = 제휴 검색어
+    original: { brand, name, query, price, src },       // query = Amazon SHOP ORIGINAL 검색어(tag=kim09f4-20)
+    dupe:     { brand, name, price, retailer, query, src }, // query = 제휴 검색어(SHOP DUPE)
     note
   }]
 }
 ```
 
 - 총액·절감률은 JS가 자동 계산합니다. 가격만 고치면 카드·모달·히어로 통계에 모두 반영됩니다.
-- 정적 자산 캐시 버스팅: HTML의 `style.css?v=20261218e` · `fonts.css?v=…` · `app.js?v=…`와 `app.js`의 `ASSET_V`(이미지 `?v=`)를 자산 변경 시 함께 올립니다.
+- 정적 자산 캐시 버스팅: HTML의 `style.css?v=20261218f` · `fonts.css?v=…` · `app.js?v=…`와 `app.js`의 `ASSET_V`(이미지 `?v=`)를 자산 변경 시 함께 올립니다.
 - 히어로 이미지는 **Look 01 (한소희 × MUSINSA STANDARD WOMAN)** 컷 — 2026-12-18 지시로 서양 모델(구 Look 09 트렌치)에서 교체.
 - 히어로 `save-card`(현재 `$954 → $154 · 84%`)와 `<noscript>` 목록은 정적 HTML이라 **가격을 바꾸면 함께 손으로 고쳐야 합니다.**
 
