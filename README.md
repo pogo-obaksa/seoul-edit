@@ -6,6 +6,7 @@
 - 사이트 전체가 정적 파일입니다. 빌드 도구·서버 코드·외부 라이브러리 없음.
 - 외부로 배포하지 않았습니다(GitHub 푸시·도메인 연결 없음). 검토용 로컬 빌드입니다.
 - **2026-12-18 3차 개편**: 상단·필터 바에 **ALL / K-BEAUTY / K-FASHION** 수직축 탭 분리, 상세 모달 아이템마다 **SHOP ORIGINAL + SHOP DUPE** 버튼 나란히 배치(원본 Amazon 검색어 41개 전부 0건 없음 검증).
+- **2026-12-18 5차 개편 (모바일·theworne 스타일)**: 기본 ALL 화면을 **FASHION EDIT / BEAUTY EDIT** 두 섹션으로 분리, 모바일(≤780px)은 1열 대형 카드를 폐지하고 **2.15열 가로 스와이프 트랙 + `VIEW ALL →` 토글**(확장 시 2열 그리드), 탭·필터·검색 적용 시 2열 그리드로 바로 표시. 카드 캡션은 모바일·데스크톱 모두 **2줄**(`연예인 | from $듀프` / `작품·장면 | SAVE n%`). ≤900px 필터 6줄은 **`FILTERS ⌄` 토글**(활성 필터 수 표시) 뒤로 접고 검색창과 한 줄에 배치. 히어로의 한소희(Look 01) 중복 사진을 제거하고 데스크톱은 3분할 썸네일 스트립·모바일은 숨김으로 컴팩트화(첫 화면 390×844에 FASHION EDIT 카드 노출). 캐시 버스팅 `20261218j`.
 - **2026-12-18 4차 업그레이드**: 룩 **10개 → 20개**(K-뷰티 5 · K-패션 5 추가, Song Hye-kyo·Go Youn-jung·Jennie·Wonyoung·Winter·Karina·Suzy·Kim Ji-won), **`/copyright.html`(Image Rights & Takedown)** 신설·전 페이지 푸터 `Image Rights` 링크, 카드·모달 상단 **`$954 → $154 · SAVE 84%`** 절약률 표시, 아이템 행 `Original → Dupe · SAVE %` + 버튼 강화, 시인성(대비 #111/#555·터치 44px), **CELEBRITY · SHOW / SCENE 필터 라인**과 `celebrity`·`show`·`episode` 검색, 캐시 버스팅 `20261218i`.
 - **2026-12-18 2차 고도화**: 피부타입·언더톤 필터, 듀프 비교표, 영문 가이드 4편, 실측 가격·공식 SNS 링크 반영.
 
@@ -58,26 +59,35 @@ python3 -m http.server 8765
 - `index.html`·`affiliate-disclosure.html`·`privacy.html`·`contact.html`·`guides/*.html` 푸터에 `Image Rights`(`/copyright.html`) 링크, `sitemap.xml`에 `copyright.html` 추가.
 
 ### 3. 가격 비교 표시
-- 카드: `$954 → $154` 옆에 `SAVE 84%`(accent #96382b, 대문자 자간, 둥근 알약 없음). 히어로 캡션도 `$954 $154 · SAVE 84%`.
+- 5차 개편에서 카드 캡션을 2줄(`이름 | from $154` / `장면 | SAVE 84%`)로 압축하면서 원본가·타이틀·크레딧은 카드 위가 아니라 모달 안에서 보여 줍니다(같은 정보는 `.sr-only`로 카드에도 유지).
 - 모달 상단: `$214 → $52.99 · SAVE 75%` 헤드라인 + Original/Dupe set 금액 + `You save …` 유지.
 - 아이템 행마다 `Original $40 → Dupe $19.50 · SAVE 51%` 한 줄과 `SHOP ORIGINAL`(검정 테두리) / `SHOP DUPE`(검정 채움) 버튼, 최소 높이 44px.
 
 ### 4. 시인성 · 캐시 버스팅
-- 텍스트 색 `--ink #111110`, `--ink-2 #2c2a27`, `--muted #55524d`, `--muted-2 #6f6b64`; 카드 제목 23~28px, 가격 15/17.5px; 모바일 카드 제목 25px·가격 15.5/18.5px.
-- 모바일(≤780px) 터치 영역: 필터 칩·탭·검색창·버튼 모두 최소 44px 높이.
-- `ASSET_V`·모든 HTML `?v=` = `20261218i`, `web/kfit-magazine/` 동기화.
-- 1280×720 · 390×844 Playwright 검증: 카드 20장 이미지 전부 `complete && naturalWidth > 0`, 콘솔/페이지 오류 0건, 좌측 정렬선 x=48(데스크톱)·x=20(모바일) 유지, `copyright.html` 200 로드.
+- 텍스트 색 `--ink #111110`, `--ink-2 #2c2a27`, `--muted #55524d`, `--muted-2 #6f6b64`; 카드 캡션 이름 15px·`from $` 13px / 장면 12.5px·`SAVE %` 12px, 모바일은 이름 13px·`from $` 11px / 장면 10.5px·`SAVE %` 10.5px.
+- 모바일(≤780px) 터치 영역: 필터 칩·탭·검색창·`FILTERS` 토글·버튼 모두 최소 44px 높이.
+- `ASSET_V`·모든 HTML `?v=` = `20261218j`, `web/kfit-magazine/` 동기화.
+- 1280×720 · 390×844 Playwright 검증: 카드 20장 이미지 전부 `complete && naturalWidth > 0`(히어로 스트립 3장 포함 23/23), 콘솔/페이지 오류 0건, 좌측 정렬선 x=48(데스크톱)·x=20(모바일) 유지, 가로 스크롤 0px, `copyright.html` 200 로드.
 
 ### 5. 인물·작품 검색 라인 (추가 요청 반영)
 - `LOOKS` 20개 항목에 `celebrity`, `show`, `episode` 필드.
 - 검색창 플레이스홀더 `Search a look, celebrity, show, episode or dupe…` — `celebrity`·`show`·`episode`·`title`·`items` 전체 실시간 검색.
 - 툴바에 **CELEBRITY** 칩 15명(+All)과 **SHOW / SCENE** 칩 5개(+All: Airport Fashion · Queen of Tears · Dance Practice · Olive Young · Brand Campaign) 라인. 칩 값은 단어 경계 정규식으로 매칭해 `IVE`가 다른 이름에 걸리지 않게 처리. 좌측 `--gutter` 정렬선 유지.
 
+## 2026-12-18 5차 개편 — theworne 스타일 2열 카드 · 접는 필터 · 컴팩트 히어로
+
+- **섹션 분리(기본 ALL)**: `render()`는 필터·검색이 하나도 없으면 `#grid.is-sectioned`로 전환하고 `EDIT_SECTIONS`의 **FASHION EDIT**(K-Fashion 11개) · **BEAUTY EDIT**(K-Beauty 9개) 섹션을 그립니다. 각 섹션은 `섹션 제목 + 한 줄 부제 + VIEW ALL →` 헤더와 `.edit-track` 카드 트랙. 탭·칩·검색이 적용되면 섹션 없이 매칭 룩만 그리드로 표시합니다.
+- **모바일(≤780px) 2.15열 스와이프 트랙**: `.edit-track`이 화면 가장자리까지 블리드되는 flex 가로 스크롤(`scroll-snap-type: x mandatory`, `scroll-padding-left: 20px`)로 바뀌고 카드 폭은 `calc((100vw - var(--gutter) - 10px) / 2.15)` ≈ 167px(390 뷰포트 기준). 오른쪽에 3번째 카드가 15px 보입니다. `VIEW ALL →`를 누르면 `.edit-section.is-expanded`가 되어 **2열 그리드**로 펼쳐지고 버튼은 `SHOW LESS`가 됩니다. 필터·검색 결과와 모바일 `K-FASHION`/`K-BEAUTY` 탭도 2열 그리드입니다.
+- **2줄 카드 캡션**: 모든 카드가 `.card-row` 2줄 — 1줄 `이름`(괄호 그룹 제거: `Jennie (BLACKPINK)`→`Jennie`) + `from $154`, 2줄 `장면` + `SAVE 84%`(accent `#96382b`). 셀럽이 없는 룩 4개는 `CARD_LABELS`의 짧은 라벨(`Top 4 Picks` · `Winter Cafe Date` · `Trench & Scarf` · `Lip & Cheek`)을 씁니다. 룩 타이틀·원본가·크레딧은 `.sr-only`로 카드 안에 남고 모달에서 전체 표시합니다.
+- **접는 필터(≤900px)**: `.toolbar-filters`는 기본 `display: none`, 검색창 옆 `#filters-toggle`(`FILTERS ⌄`, 활성 칩 수 `(1)` accent 표시, `aria-expanded`)을 누르면 `.toolbar.is-filters-open`으로 6줄(CELEBRITY·SHOW/SCENE·SKIN·UNDERTONE·BUDGET·STYLE)이 펼쳐집니다. 데스크톱(≥901px)은 토글 없이 기존처럼 항상 펼침.
+- **컴팩트 히어로**: `.hero-lead`(한소희 Look 01 대형 사진) 삭제 → 데스크톱은 `.hero-strip` 3분할 썸네일(Song Hye-kyo · Jennie · Kim Ji-won, 4:5), 모바일은 `display: none`. 모바일 h1 27~34px·리드 2줄 클램프·버튼 44px — 390×844 첫 화면에 FASHION EDIT 첫 카드 2장(본문 하단 y≈757)이 들어옵니다.
+- **검증**: 1280×720 데스크톱 x=48·`overflowX 0` / 390×844 모바일 x=20·`overflowX 0`·트랙 `scrollWidth 1982 > clientWidth 390`·잘린 캡션 0건·카드 이미지 20/20 로드·콘솔/페이지 오류 0건. 820×1180 태블릿에서도 필터 접힘·2열 트랙 확인.
+
 ## 폴더 구조
 
 ```
 web/kfit-magazine/
-├── index.html                 # 메인(히어로 · ALL/K-BEAUTY/K-FASHION 탭 · 세부 필터 4종 · 그리드 · 듀프 비교표 · 가이드 섹션)
+├── index.html                 # 메인(컴팩트 히어로 · ALL/K-BEAUTY/K-FASHION 탭 · 접는 필터 6종 · FASHION/BEAUTY EDIT 섹션 · 듀프 비교표 · 가이드 섹션)
 ├── guides/                    # 영문 가이드 4편 + 인덱스
 │   ├── index.html
 │   ├── korean-glass-skin-routine-under-50.html
@@ -116,8 +126,8 @@ web/kfit-magazine/
 ```
 
 - 총액·절감률은 JS가 자동 계산합니다. 가격만 고치면 카드·모달·히어로 통계에 모두 반영됩니다.
-- 정적 자산 캐시 버스팅: HTML의 `style.css?v=20261218i` · `fonts.css?v=…` · `app.js?v=…`와 `app.js`의 `ASSET_V`(이미지 `?v=`)를 자산 변경 시 함께 올립니다.
-- 히어로 이미지는 **Look 01 (한소희 × MUSINSA STANDARD WOMAN)** 컷 — 2026-12-18 지시로 서양 모델(구 Look 09 트렌치)에서 교체.
+- 정적 자산 캐시 버스팅: HTML의 `style.css?v=20261218j` · `fonts.css?v=…` · `app.js?v=…`와 `app.js`의 `ASSET_V`(이미지 `?v=`)를 자산 변경 시 함께 올립니다.
+- 히어로 이미지는 5차 개편에서 **3분할 썸네일 스트립**(Song Hye-kyo · Jennie · Kim Ji-won)으로 교체 — Look 01 한소희 사진이 히어로와 첫 카드에 연달아 두 번 나오던 중복을 없앴고, 모바일에서는 스트립을 숨깁니다.
 - 히어로 `save-card`(현재 `$954 → $154 · 84%`)와 `<noscript>` 목록은 정적 HTML이라 **가격을 바꾸면 함께 손으로 고쳐야 합니다.**
 
 ## 실측 가격 (2026-12-18 확인)
@@ -220,7 +230,7 @@ const AFFILIATE = {
 
 - 모달이 열리면(룩 카드 클릭 시) 공식 YouTube iframe이 **자동으로 즉시 로드**됩니다 — `Load official post` 대기 버튼 없음. 인스타그램 `postUrl`이 있는 룩은 `blockquote`+공식 `embed.js` 후 실패 시 슬롯 카드로 복귀.
 - 모달 레이아웃: 패널 `min(1040px, 92vw)`, 좌 36%(4:5 비율·sticky·max-height 480px) : 우 64% 본문. 작은 노트북(1280~1366px)에서도 좌우 잘림 없음.
-- 모바일 필터 바(`max-width: 900px` 이하): `.toolbar`는 `position: static`으로 페이지와 함께 스크롤되어 사라지고, 상단 헤더의 `ALL / K-BEAUTY / K-FASHION` 탭 1벌만 남깁니다(필터 바 안 `.v-switch`는 `display: none`). `.toolbar-inner`는 `padding-inline: var(--gutter)`(780px 이하 20px)로 검색창 돋보기·필터 라벨이 룩북 카드와 같은 좌우 여백선에 맞습니다. 데스크톱(901px 이상)은 기존 sticky 필터 바 + `.v-switch` 그대로입니다.
+- 모바일 필터 바(`max-width: 900px` 이하): `.toolbar`는 `position: static`으로 페이지와 함께 스크롤되어 사라지고, 상단 헤더의 `ALL / K-BEAUTY / K-FASHION` 탭 1벌만 남깁니다(필터 바 안 `.v-switch`는 `display: none`). 5차 개편부터 검색창 + `FILTERS ⌄` 토글 1줄만 보이고 6줄 칩은 기본 접힘입니다. `.toolbar-inner`는 `padding-inline: var(--gutter)`(780px 이하 20px)로 검색창 돋보기·필터 라벨·카드가 같은 좌우 여백선에 맞습니다. 데스크톱(901px 이상)은 기존 sticky 필터 바 + `.v-switch` + 항상 펼친 필터 그대로입니다.
 - Instagram은 게시물 코드가 아니라 **브랜드 공식 계정** 링크로 연결합니다(`referenceLook.instagram.url`). 실제 공식 게시물 URL을 확인하면 `postUrl`·`embedUrl`을 채워 임베드로 바꿀 수 있습니다.
 
 ## 검수 스크린샷 (Playwright Chromium, 2026-12-18)
@@ -229,6 +239,10 @@ const AFFILIATE = {
 
 | 파일 | 내용 |
 | --- | --- |
+| `v3-desktop.png` · `v3-desktop-full.png` | 5차 개편 1280×720 첫 화면(3분할 히어로 스트립) / 전체(섹션 2개 + 20개 룩) |
+| `v3-mobile.png` | 5차 개편 390×844 첫 화면 — 컴팩트 히어로 + `FILTERS ⌄` + FASHION EDIT 2.15열 카드 |
+| `v3-mobile-filters-open.png` · `v3-mobile-filtered.png` | 필터 펼침(6줄·활성 수 `(1)`) / 필터 적용 2열 결과 |
+| `v3-mobile-expanded.png` · `v3-mobile-tab-fashion.png` | `VIEW ALL` 펼친 2열 그리드 / K-FASHION 탭 2열 그리드 |
 | `v2-desktop.png` · `v2-desktop-full.png` | 4차 개편 1280×720 첫 화면 / 전체(20개 룩) |
 | `v2-mobile.png` | 4차 개편 390×844 첫 화면 |
 | `v2-grid-desktop.png` · `v2-mobile-toolbar.png` · `v2-mobile-grid.png` | 20개 룩 그리드 · 모바일 필터(CELEBRITY/SHOW-SCENE 44px 칩) |

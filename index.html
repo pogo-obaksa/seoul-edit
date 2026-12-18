@@ -17,8 +17,8 @@
 <meta property="og:image" content="https://unsegol.com/assets/img/look-airport.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/fonts.css?v=20261218i">
-<link rel="stylesheet" href="assets/style.css?v=20261218i">
+<link rel="stylesheet" href="assets/fonts.css?v=20261218j">
+<link rel="stylesheet" href="assets/style.css?v=20261218j">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -83,13 +83,11 @@
         </div>
       </div>
 
-      <figure class="hero-lead">
-        <img src="assets/img/look-airport.jpg?v=20261218i" alt="Campaign still of Han So Hee in a long black coat, hands raised to her hair, for MUSINSA STANDARD WOMAN" width="895" height="1120" fetchpriority="high">
-        <figcaption>
-          <b>Look 01</b> The airport coat and the scarf, Seoul winter
-          <span class="price"><s>$954</s> $154 <span class="save">· SAVE 84%</span></span>
-        </figcaption>
-      </figure>
+      <div class="hero-strip" aria-label="Three looks from the winter edit">
+        <figure><img src="assets/img/look-song-hye-kyo.jpg?v=20261218j" alt="Still of Song Hye-kyo with dewy bare skin beside the Sulwhasoo wordmark, from Sulwhasoo's First Care Activating Serum film" width="895" height="1120" loading="lazy" decoding="async"></figure>
+        <figure><img src="assets/img/look-jennie-chanel.jpg?v=20261218j" alt="Still of Jennie in a cream textured cardigan and black trousers on a city street, a white CHANEL 25 bag under her arm" width="895" height="1120" loading="lazy" decoding="async"></figure>
+        <figure><img src="assets/img/look-kim-jiwon.jpg?v=20261218j" alt="Still of Kim Ji-won in a white square-neck top with a gold pendant, smiling beside a Bvlgari display" width="895" height="1120" loading="lazy" decoding="async"></figure>
+      </div>
     </div>
   </section>
 
@@ -102,9 +100,14 @@
       </div>
       <div class="search-box">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
-        <input id="search" type="search" placeholder="Search a look, celebrity, show, episode or dupe…" aria-label="Search looks by celebrity, show, episode, brand or dupe" autocomplete="off">
+        <input id="search" type="search" placeholder="Search a look, celebrity, show…" aria-label="Search looks by celebrity, show, episode, brand or dupe" autocomplete="off">
       </div>
-      <div class="toolbar-filters">
+      <button class="filters-toggle" type="button" id="filters-toggle" aria-expanded="false" aria-controls="toolbar-filters" aria-label="Filters">
+        <span>Filters</span>
+        <span class="filters-count" id="filters-count" hidden></span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="toolbar-filters" id="toolbar-filters">
         <div class="filter-group is-wide" role="group" aria-label="Celebrity filter">
           <span class="filter-label">Celebrity</span>
           <button class="chip" type="button" data-celebrity="any" aria-pressed="true">All</button>
@@ -415,6 +418,6 @@
   </div>
 </noscript>
 
-<script src="assets/app.js?v=20261218i" defer></script>
+<script src="assets/app.js?v=20261218j" defer></script>
 </body>
 </html>

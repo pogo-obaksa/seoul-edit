@@ -59,7 +59,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261218i";
+const ASSET_V = "20261218j";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -2437,6 +2437,9 @@ const resultContext = document.getElementById("result-context");
 const clearFilters = document.getElementById("clear-filters");
 const searchInput = document.getElementById("search");
 const toast = document.getElementById("toast");
+const toolbar = document.querySelector(".toolbar");
+const filtersToggle = document.getElementById("filters-toggle");
+const filtersCount = document.getElementById("filters-count");
 
 function matches(look) {
   if (state.vertical !== "all" && look.vertical !== state.vertical) return false;
@@ -2474,26 +2477,71 @@ function matches(look) {
   return true;
 }
 
-function cardMarkup(look, index) {
+const shortName = (name) => name.replace(/\s*\([^)]*\)\s*/g, "").trim();
+
+/* looks with no celebrity get a short editorial label on line 1 of the card */
+const CARD_LABELS = {
+  "olive-young-routine": "Top 4 Picks",
+  "winter-cafe-date": "Winter Cafe Date",
+  "trench-scarf": "Trench & Scarf",
+  "lip-cheek-gradient": "Lip & Cheek"
+};
+
+const cardName = (look) =>
+  look.celebrity
+    ? shortName(look.celebrity)
+    : CARD_LABELS[look.slug] || look.eyebrow || look.show;
+
+/* default All view splits into two theworne-style sections */
+const EDIT_SECTIONS = [
+  {
+    key: "fashion",
+    title: "Fashion Edit",
+    sub: "Airport coats, drama stills, campaigns."
+  },
+  {
+    key: "beauty",
+    title: "Beauty Edit",
+    sub: "The Olive Young shelf and the campaign glow."
+  }
+];
+
+/* two-line card caption on every screen:
+   line 1  celebrity            | from $dupe
+   line 2  show / scene        | SAVE n%  (accent) */
+function cardMarkup(look) {
   const t = totals(look);
-  const kicker = [
-    "Look " + String(index + 1).padStart(2, "0"),
-    VERTICAL_LABELS[look.vertical] || look.eyebrow,
-    look.celebrity || look.show,
-    look.items.length + " pieces"
-  ].join(" · ");
   return `
     <button class="card" type="button" data-slug="${look.slug}" aria-label="${look.title} — view breakdown">
-      <figure class="card-media">
-        <img src="${lookImageUrl(look.image)}" alt="${look.alt}" width="895" height="1120" ${index > 2 ? 'loading="lazy"' : ""} decoding="async">
-      </figure>
-      <div class="card-body">
-        <p class="card-kicker">${kicker}</p>
-        <h3 class="card-title">${look.title}</h3>
-        <p class="card-price"><s>${fmtUSD(t.orig)}</s><span class="to" aria-hidden="true">→</span><b>${fmtUSD(t.dupe)}</b><span class="card-save">SAVE ${t.save}%</span></p>
-        <p class="card-credit">${look.celebrity ? look.celebrity + " · " : ""}${look.show} · Still: ${look.credit}</p>
-      </div>
+      <span class="card-media">
+        <img src="${lookImageUrl(look.image)}" alt="${look.alt}" width="895" height="1120" loading="lazy" decoding="async">
+      </span>
+      <span class="card-body">
+        <span class="card-row card-row-top">
+          <span class="card-name">${cardName(look)}</span>
+          <span class="card-from">from ${fmtUSD(t.dupe)}</span>
+        </span>
+        <span class="card-row card-row-bottom">
+          <span class="card-scene">${look.show}</span>
+          <span class="card-save">Save ${t.save}%</span>
+        </span>
+        <span class="sr-only">${look.title} · Original ${fmtUSD(t.orig)} → dupe ${fmtUSD(t.dupe)} · ${look.credit}</span>
+      </span>
     </button>`;
+}
+
+function editSectionMarkup(section, looks) {
+  return `
+    <section class="edit-section" data-edit="${section.key}" aria-labelledby="edit-${section.key}">
+      <header class="edit-head">
+        <div class="edit-head-text">
+          <h2 class="edit-title" id="edit-${section.key}">${section.title}</h2>
+          <p class="edit-sub">${section.sub}</p>
+        </div>
+        <button class="edit-view-all" type="button" data-view-all aria-expanded="false"><span class="edit-view-label">View all</span> <span aria-hidden="true">→</span></button>
+      </header>
+      <div class="edit-track">${looks.map(cardMarkup).join("")}</div>
+    </section>`;
 }
 
 function render() {
@@ -2514,9 +2562,18 @@ function render() {
       <p>Airport dispatches, drama stills and the shelf from this month’s Olive Young haul — decoded the same way, original and dupe.</p>
       <a class="link-arrow" href="#how">How the edit is made</a>
     </aside>`;
-  grid.innerHTML = shown.length
-    ? shown.map((look, i) => cardMarkup(look, i)).join("") + (unfiltered ? promo : "")
-    : `<div class="empty"><strong>No looks match that combo</strong>Try clearing the skin type or undertone filter — the full edit has ${LOOKS.length} looks.</div>`;
+  if (unfiltered) {
+    grid.classList.add("is-sectioned");
+    grid.innerHTML =
+      EDIT_SECTIONS.map((section) =>
+        editSectionMarkup(section, LOOKS.filter((look) => look.vertical === section.key))
+      ).join("") + promo;
+  } else {
+    grid.classList.remove("is-sectioned");
+    grid.innerHTML = shown.length
+      ? shown.map((look) => cardMarkup(look)).join("")
+      : `<div class="empty"><strong>No looks match that combo</strong>Try clearing the skin type or undertone filter — the full edit has ${LOOKS.length} looks.</div>`;
+  }
 
   resultCount.textContent = shown.length;
   const bits = [];
@@ -2539,6 +2596,17 @@ function render() {
     state.budget !== "any" ||
     state.q
   );
+
+  /* mobile Filters toggle: count the chip filters that are not on "any" */
+  const activeFilters = ["celebrity", "show", "style", "skin", "undertone", "budget"]
+    .filter((key) => state[key] !== "any").length;
+  if (filtersCount) {
+    filtersCount.textContent = activeFilters ? `(${activeFilters})` : "";
+    filtersCount.hidden = activeFilters === 0;
+  }
+  if (filtersToggle) {
+    filtersToggle.setAttribute("aria-label", activeFilters ? `Filters, ${activeFilters} active` : "Filters");
+  }
 
   document.querySelectorAll("[data-vertical]").forEach((tab) => {
     tab.setAttribute("aria-selected", tab.dataset.vertical === state.vertical ? "true" : "false");
@@ -2929,9 +2997,25 @@ clearFilters.addEventListener("click", () => {
 });
 
 grid.addEventListener("click", (event) => {
+  const viewAll = event.target.closest("[data-view-all]");
+  if (viewAll) {
+    const section = viewAll.closest(".edit-section");
+    const expanded = section.classList.toggle("is-expanded");
+    viewAll.setAttribute("aria-expanded", expanded ? "true" : "false");
+    const label = viewAll.querySelector(".edit-view-label");
+    if (label) label.textContent = expanded ? "Show less" : "View all";
+    return;
+  }
   const card = event.target.closest(".card");
   if (card) openLook(card.dataset.slug);
 });
+
+if (filtersToggle) {
+  filtersToggle.addEventListener("click", () => {
+    const open = toolbar.classList.toggle("is-filters-open");
+    filtersToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+}
 
 modal.addEventListener("click", (event) => {
   if (event.target.closest(".modal-close") || event.target.classList.contains("modal-backdrop")) {
