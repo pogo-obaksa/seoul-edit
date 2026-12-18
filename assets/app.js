@@ -59,7 +59,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261218h";
+const ASSET_V = "20261218i";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -113,7 +113,10 @@ const LOOKS = [
     slug: "k-idol-airport",
     vertical: "fashion",
     title: "K-Idol Airport Cozy Winter Look",
-    shopQuery: { amazon: "oversized wool coat women", yesstyle: "wool coat" },
+    celebrity: "Han So Hee",
+    show: "Airport Fashion",
+    episode: "ICN Departure · MUSINSA STANDARD WOMAN film",
+    shopQuery: { amazon: "oversized wool coat women", yesstyle: "coat" },
     eyebrow: "K-Idol Airport & Stage",
     cat: "idol",
     tags: ["idol", "airport"],
@@ -153,7 +156,7 @@ const LOOKS = [
           name: "Oversized Wool-Blend Long Coat",
           price: 79,
           retailer: "yesstyle",
-          query: "wool coat",
+          query: "coat",
           src: "YesStyle search, Dec 2026 range"
         },
         note: "Look for a dropped shoulder and a hem that hits mid-calf. The blend is lighter than real wool, so size up one for the same slouch."
@@ -210,7 +213,7 @@ const LOOKS = [
           name: "High-Waist Tailored Wide Pants",
           price: 32,
           retailer: "yesstyle",
-          query: "wide leg pants",
+          query: "pants",
           src: "YesStyle search, Dec 2026 range"
         },
         note: "Cream or oatmeal, with a crease. They read expensive even when they are not."
@@ -221,6 +224,9 @@ const LOOKS = [
     slug: "wonyoung-glass-skin",
     vertical: "beauty",
     title: "Glass Skin & Dewy Lip, Idol Edition",
+    celebrity: "Jin",
+    show: "Brand Campaign",
+    episode: "Laneige Cream Skin film",
     shopQuery: { amazon: "korean skincare glass skin", yesstyle: "lip tint" },
     eyebrow: "K-Idol Airport & Stage",
     cat: "idol",
@@ -329,7 +335,10 @@ const LOOKS = [
     slug: "seoul-mono",
     vertical: "fashion",
     title: "Seoul Street Minimalist Monochrome",
-    shopQuery: { amazon: "wide leg jeans women", yesstyle: "wide leg pants" },
+    celebrity: "Ningning (aespa)",
+    show: "Brand Campaign",
+    episode: "Matin Kim campaign",
+    shopQuery: { amazon: "wide leg jeans women", yesstyle: "pants" },
     eyebrow: "K-Idol Airport & Stage",
     cat: "idol",
     tags: ["idol", "street"],
@@ -456,6 +465,9 @@ const LOOKS = [
     slug: "drama-cardigan-pearl",
     vertical: "fashion",
     title: "K-Drama Lead Romantic Cardigan & Pearl",
+    celebrity: "Jo Yuri",
+    show: "Brand Campaign",
+    episode: "Mardi Mercredi short film",
     shopQuery: { amazon: "cable knit cardigan women", yesstyle: "cardigan" },
     eyebrow: "K-Drama Glow",
     cat: "drama",
@@ -564,6 +576,9 @@ const LOOKS = [
     slug: "olive-young-routine",
     vertical: "beauty",
     title: "Olive Young Top 4 Glass Skin Routine",
+    celebrity: "",
+    show: "Olive Young",
+    episode: "Olive Young top-4 shelf",
     shopQuery: { amazon: "korean skincare routine", yesstyle: "korean skincare" },
     eyebrow: "Olive Young Must-Haves",
     cat: "oliveyoung",
@@ -672,7 +687,10 @@ const LOOKS = [
     slug: "winter-cafe-date",
     vertical: "fashion",
     title: "Winter Seoul Cafe Date Outfit",
-    shopQuery: { amazon: "faux shearling jacket women", yesstyle: "knit sweater" },
+    celebrity: "",
+    show: "Brand Campaign",
+    episode: "Acne Studios 'Fluid Ensembles'",
+    shopQuery: { amazon: "faux shearling jacket women", yesstyle: "knit" },
     eyebrow: "K-Drama Glow",
     cat: "drama",
     tags: ["drama"],
@@ -731,7 +749,7 @@ const LOOKS = [
           name: "Fuzzy Knit Sweater",
           price: 26,
           retailer: "yesstyle",
-          query: "knit sweater",
+          query: "knit",
           src: "YesStyle search, Dec 2026 range"
         },
         note: "Grey, crew neck, slightly cropped so it tucks without bulking at the waist."
@@ -780,6 +798,9 @@ const LOOKS = [
     slug: "clean-girl-makeup",
     vertical: "beauty",
     title: "Clean Girl Everyday Makeup Set",
+    celebrity: "Choi So-ra",
+    show: "Olive Young",
+    episode: "CLIO Kill Cover film",
     shopQuery: { amazon: "clean girl makeup", yesstyle: "makeup" },
     eyebrow: "Olive Young Must-Haves",
     cat: "oliveyoung",
@@ -888,7 +909,10 @@ const LOOKS = [
     slug: "dance-practice",
     vertical: "fashion",
     title: "K-Pop Dance Practice Athleisure Look",
-    shopQuery: { amazon: "wide leg track pants", yesstyle: "wide leg pants" },
+    celebrity: "IVE",
+    show: "Dance Practice",
+    episode: "IVE 'HEYA' dance practice",
+    shopQuery: { amazon: "wide leg track pants", yesstyle: "pants" },
     eyebrow: "K-Idol Airport & Stage",
     cat: "idol",
     tags: ["idol", "street"],
@@ -947,7 +971,7 @@ const LOOKS = [
           name: "Wide-Leg Track Pants",
           price: 28,
           retailer: "yesstyle",
-          query: "wide leg pants",
+          query: "pants",
           src: "YesStyle search, Dec 2026 range"
         },
         note: "Black, elastic waist, a full leg that breaks over the shoe. Check the length if you are under 165 cm."
@@ -996,7 +1020,10 @@ const LOOKS = [
     slug: "trench-scarf",
     vertical: "fashion",
     title: "Classic Trench & Scarf, Seoul Autumn",
-    shopQuery: { amazon: "double breasted trench coat women", yesstyle: "trench coat" },
+    celebrity: "",
+    show: "Brand Campaign",
+    episode: "Burberry 'Portraits of an Icon'",
+    shopQuery: { amazon: "double breasted trench coat women", yesstyle: "coat" },
     eyebrow: "K-Drama Glow",
     cat: "drama",
     tags: ["drama"],
@@ -1055,7 +1082,7 @@ const LOOKS = [
           name: "Merino-Blend Turtleneck",
           price: 22,
           retailer: "yesstyle",
-          query: "turtleneck",
+          query: "knit",
           src: "YesStyle search, Dec 2026 range"
         },
         note: "Cream, thin enough to layer. A chunky knit under a trench adds bulk at the collar."
@@ -1104,6 +1131,9 @@ const LOOKS = [
     slug: "lip-cheek-gradient",
     vertical: "beauty",
     title: "Viral Lip & Cheek Gradient Set",
+    celebrity: "",
+    show: "Olive Young",
+    episode: "3CE LAZY POP film",
     shopQuery: { amazon: "lip tint blush", yesstyle: "lip tint" },
     eyebrow: "Budget Dupes Under $25",
     cat: "dupes",
@@ -1205,6 +1235,1066 @@ const LOOKS = [
           src: "Amazon list price, Dec 2026"
         },
         note: "Tap over the tint for the wet finish, and a little on the cheekbone for the dewy highlight."
+      }
+    ]
+  },
+  {
+    slug: "song-hye-kyo-ginseng-glow",
+    vertical: "beauty",
+    title: "Song Hye-kyo's Ginseng Glow Routine",
+    celebrity: "Song Hye-kyo",
+    show: "Brand Campaign",
+    episode: "Sulwhasoo First Care film",
+    shopQuery: { amazon: "sulwhasoo skincare set", yesstyle: "korean skincare" },
+    eyebrow: "K-Beauty Icon",
+    cat: "icon",
+    tags: ["icon", "glass-skin"],
+    styles: ["glass-skin"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["neutral", "warm"],
+    image: "assets/img/look-song-hye-kyo.jpg",
+    alt: "Still of Song Hye-kyo with dewy bare skin beside the Sulwhasoo wordmark, from Sulwhasoo's First Care Activating Serum film",
+    credit: "Sulwhasoo — First Care Activating Serum film with Song Hye-kyo",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@SulwhasooIndonesia",
+      caption:
+        "Sulwhasoo's own First Care Activating Serum film with Song Hye-kyo — the lit-from-within finish this routine is built around.",
+      embedUrl: "https://www.youtube.com/embed/SAmnKmuEDpA",
+      postUrl: "https://www.youtube.com/watch?v=SAmnKmuEDpA"
+    },
+    blurb:
+      "Song Hye-kyo's skin is the reference point for glass skin in Korea, and Sulwhasoo's ginseng line is the routine behind it: a cleansing oil, the first-step activating serum, a ginseng capsule serum and the ginseng cream, each pressed in thin. At US retail the shelf runs to $625; the fermented-essence and ginseng swaps below bring it to $90.50.",
+    items: [
+      {
+        role: "Step 1 — Cleansing oil",
+        original: {
+          brand: "Sulwhasoo",
+          name: "Gentle Cleansing Oil 200 ml",
+          query: "sulwhasoo gentle cleansing oil",
+          price: 40,
+          src: "us.sulwhasoo.com US$40"
+        },
+        dupe: {
+          brand: "ma:nyo",
+          name: "Pure Cleansing Oil 200 ml",
+          price: 19.5,
+          retailer: "amazon",
+          query: "manyo pure cleansing oil",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "A cleansing oil lifts the cushion and sunscreen in one step without stripping the barrier. Massage it over dry skin, then rinse lukewarm."
+      },
+      {
+        role: "Step 2 — First essence",
+        original: {
+          brand: "Sulwhasoo",
+          name: "First Care Activating Serum VI 90 ml",
+          query: "sulwhasoo first care activating serum",
+          price: 110,
+          src: "global.amoremall.com US$110"
+        },
+        dupe: {
+          brand: "MISSHA",
+          name: "Time Revolution The First Essence 5X 150 ml",
+          price: 39,
+          retailer: "yesstyle",
+          query: "missha time revolution first essence",
+          src: "yesstyle.com US$39.00 (list)"
+        },
+        note: "The first thing on bare skin after cleansing. A fermented first essence softens what follows; MISSHA's is the closest thing under $40."
+      },
+      {
+        role: "Step 3 — Ginseng serum",
+        original: {
+          brand: "Sulwhasoo",
+          name: "Concentrated Ginseng Rejuvenating Serum 50 ml",
+          query: "sulwhasoo concentrated ginseng serum",
+          price: 215,
+          src: "us.sulwhasoo.com US$215"
+        },
+        dupe: {
+          brand: "Beauty of Joseon",
+          name: "Revive Serum: Ginseng + Snail Mucin 30 ml",
+          price: 17,
+          retailer: "amazon",
+          query: "beauty of joseon revive serum ginseng snail mucin",
+          src: "beautyofjoseon.com US$17.00"
+        },
+        note: "Both lean on ginseng for bounce. The Korean serum is the plainer formula — no retinol, no fragrance — so it layers under anything."
+      },
+      {
+        role: "Step 4 — Ginseng cream",
+        original: {
+          brand: "Sulwhasoo",
+          name: "Concentrated Ginseng Rejuvenating Cream 50 ml",
+          query: "sulwhasoo concentrated ginseng cream",
+          price: 260,
+          src: "us.sulwhasoo.com US$260"
+        },
+        dupe: {
+          brand: "Beauty of Joseon",
+          name: "Dynasty Cream 50 ml",
+          price: 15,
+          retailer: "amazon",
+          query: "beauty of joseon dynasty cream",
+          src: "beautyofjoseon.com US$15.00"
+        },
+        note: "The thickest layer goes last, warmed between the palms and pressed on — never rubbed."
+      }
+    ]
+  },
+  {
+    slug: "go-youn-jung-clean-glow",
+    vertical: "beauty",
+    title: "Go Youn-jung's Clean Glow Soothing Routine",
+    celebrity: "Go Youn-jung",
+    show: "Brand Campaign",
+    episode: "goodal Houttuynia film",
+    shopQuery: { amazon: "goodal skincare", yesstyle: "serum" },
+    eyebrow: "K-Beauty It Girl",
+    cat: "icon",
+    tags: ["icon", "glass-skin"],
+    styles: ["clean-girl", "glass-skin"],
+    skinTypes: ["sensitive", "oily"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-go-youn-jung.jpg",
+    alt: "Still of Go Youn-jung with one hand resting on her cheek, bare skin and a sheer white top, from goodal's Houttuynia Cordata film",
+    credit: "goodal — Houttuynia Cordata Calming line film with Go Youn-jung",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@goodal_official",
+      caption:
+        "goodal's own film with Go Youn-jung — bare, calm skin and the Houttuynia Cordata soothing line this routine is built from.",
+      embedUrl: "https://www.youtube.com/embed/zW50nJg-o6I",
+      postUrl: "https://www.youtube.com/watch?v=zW50nJg-o6I"
+    },
+    blurb:
+      "Go Youn-jung's clean-glow face is less makeup than a barrier calm enough to leave bare. goodal's Heartleaf (houttuynia) line does the work — a clear toner pad, the moisture serum, the gel-cream and a mineral sun cream — so the whole routine starts at $94 and the pharmacy swaps land at $63.99.",
+    items: [
+      {
+        role: "Step 1 — Toner pad",
+        original: {
+          brand: "goodal",
+          name: "Houttuynia Cordata Hyaluron Soothing Clear Pad, 70 pads",
+          query: "goodal houttuynia cordata toner pad",
+          price: 26,
+          src: "stylekorean.com US$26.00"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Heartleaf Soothing Toner Pad, 70 pads",
+          price: 16,
+          retailer: "amazon",
+          query: "heartleaf soothing toner pad",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "Swipe across damp skin after cleansing — no rubbing. Both pads are soaked in heartleaf; the Amazon version is the thinner, faster-absorbing one."
+      },
+      {
+        role: "Step 2 — Calming serum",
+        original: {
+          brand: "goodal",
+          name: "Houttuynia Cordata Calming Moisture Serum 50 ml",
+          query: "goodal houttuynia cordata calming serum",
+          price: 22,
+          src: "yesstyle.com US$22.00"
+        },
+        dupe: {
+          brand: "COSRX",
+          name: "Pure Fit Cica Serum 30 ml",
+          price: 18,
+          retailer: "amazon",
+          query: "cosrx pure fit cica serum",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "Heartleaf and cica do the same job here: bring down redness before the cream goes on. Press in one layer while skin is still damp."
+      },
+      {
+        role: "Step 3 — Gel-cream",
+        original: {
+          brand: "goodal",
+          name: "Houttuynia Cordata Calming Moisture Cream 75 ml",
+          query: "goodal houttuynia calming cream",
+          price: 27,
+          src: "stylekorean.com US$27.00"
+        },
+        dupe: {
+          brand: "Purito",
+          name: "Oat-In Calming Gel Cream 100 ml",
+          price: 17,
+          retailer: "amazon",
+          query: "purito oat in calming gel cream",
+          src: "Amazon typical price, Dec 2026"
+        },
+        note: "A watery gel-cream, not an occlusive balm: it sinks in before makeup and leaves no cast."
+      },
+      {
+        role: "Step 4 — Sun cream",
+        original: {
+          brand: "goodal",
+          name: "Heartleaf Calming Mineral Filter Sun Cream SPF50+ 50 ml",
+          query: "goodal heartleaf mineral filter sun cream",
+          price: 19,
+          src: "kbeauty.shop US$19.00"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Mineral Face Sunscreen SPF 50, Fragrance Free",
+          price: 12.99,
+          retailer: "amazon",
+          query: "mineral face sunscreen spf 50 sensitive skin",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "Mineral filters are the gentle choice for reactive skin. Two fingers, every morning — and reapply before the walk home."
+      }
+    ]
+  },
+  {
+    slug: "wonyoung-innisfree-glow",
+    vertical: "beauty",
+    title: "Wonyoung's Innisfree Tone-Up Glow",
+    celebrity: "Wonyoung (IVE)",
+    show: "Brand Campaign",
+    episode: "Innisfree Vita C film",
+    shopQuery: { amazon: "innisfree skincare", yesstyle: "korean skincare" },
+    eyebrow: "K-Beauty Idol Glow",
+    cat: "idol",
+    tags: ["idol", "glass-skin"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-wonyoung-innisfree.jpg",
+    alt: "Close-up still of Jang Won-young holding a green tea leaf to her lips for Innisfree's Vita C 7-Day Tone-Up Serum film",
+    credit: "Innisfree — Vita C 7-Day Tone-Up Serum film with Jang Won-young",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@innisfreeofficial",
+      caption:
+        "Innisfree's own Vita C 7-Day Tone-Up Serum film with Jang Won-young — green tea, a fresh leaf and the tone-up glow the range is sold on.",
+      embedUrl: "https://www.youtube.com/embed/B7Z7wOqfAwI",
+      postUrl: "https://www.youtube.com/watch?v=B7Z7wOqfAwI"
+    },
+    blurb:
+      "Wonyoung's shelf is the Innisfree green-tea line, rebuilt around the Vita C 7-Day Tone-Up Serum: green tea hyaluronic serum to hydrate, the tone-up serum to brighten, the Retinol PDRN ampoule at night, and the green tea foam to start. It is the cheapest route to the idol glass glow in this edit.",
+    items: [
+      {
+        role: "Green tea serum",
+        original: {
+          brand: "Innisfree",
+          name: "Green Tea Seed Hyaluronic Serum 80 ml",
+          query: "innisfree green tea seed hyaluronic serum",
+          price: 25,
+          src: "us.innisfree.com US$25"
+        },
+        dupe: {
+          brand: "The Ordinary",
+          name: "Hyaluronic Acid 2% + B5 30 ml",
+          price: 8.9,
+          retailer: "amazon",
+          query: "the ordinary hyaluronic acid 2 b5",
+          src: "theordinary.com US$8.90"
+        },
+        note: "Hydration first. The Innisfree serum brings green tea and hyaluronic acid; the Ordinary one is the plain hyaluronic layer underneath."
+      },
+      {
+        role: "Tone-up serum",
+        original: {
+          brand: "Innisfree",
+          name: "Vita C 7-Day Tone-Up Serum 30 ml",
+          query: "innisfree vita c 7 day tone up serum",
+          price: 23,
+          src: "innisfree.com, KRW 32,000"
+        },
+        dupe: {
+          brand: "MISSHA",
+          name: "Vita C Plus Spot Correcting & Firming Ampoule 30 ml",
+          price: 30,
+          retailer: "amazon",
+          query: "missha vita c plus ampoule",
+          src: "yesstyle.com US$30.00 (list)"
+        },
+        note: "Vitamin C goes on before moisturiser, not after. Start every other morning if your skin is new to it."
+      },
+      {
+        role: "Night ampoule",
+        original: {
+          brand: "Innisfree",
+          name: "Retinol Green Tea PDRN Skinbooster Ampoule 25 ml",
+          query: "innisfree retinol pdrn ampoule",
+          price: 29,
+          src: "innisfree.com, KRW 40,000"
+        },
+        dupe: {
+          brand: "CeraVe",
+          name: "Resurfacing Retinol Serum 30 ml",
+          price: 21.99,
+          retailer: "amazon",
+          query: "cerave resurfacing retinol serum",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "Retinol is the night step — two pumps, then cream. Both formulas are gentle enough for a first retinoid."
+      },
+      {
+        role: "Cleansing foam",
+        original: {
+          brand: "Innisfree",
+          name: "Green Tea Amino Acid Cleansing Foam 150 ml",
+          query: "innisfree green tea amino acid cleansing foam",
+          price: 14,
+          src: "us.innisfree.com US$14"
+        },
+        dupe: {
+          brand: "COSRX",
+          name: "Low pH Good Morning Gel Cleanser 150 ml",
+          price: 11,
+          retailer: "amazon",
+          query: "cosrx low ph good morning gel cleanser",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "A low-pH foam keeps the barrier intact — worth having if you double cleanse."
+      }
+    ]
+  },
+  {
+    slug: "winter-espoir-velvet",
+    vertical: "beauty",
+    title: "Winter's Espoir Velvet Cushion Edit",
+    celebrity: "Winter (aespa)",
+    show: "Brand Campaign",
+    episode: "espoir Be Velvet film",
+    shopQuery: { amazon: "espoir makeup", yesstyle: "cushion" },
+    eyebrow: "K-Idol Stage Makeup",
+    cat: "idol",
+    tags: ["idol", "dupes"],
+    styles: ["clean-girl"],
+    skinTypes: ["oily", "sensitive"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-winter-espoir.jpg",
+    alt: "Still of Winter of aespa holding the red espoir Be Velvet cushion beside her face against a soft beige backdrop",
+    credit: "espoir — Pro Tailor Be Velvet Cover Cushion film with Winter",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@eSpoirstory",
+      caption:
+        "espoir's own Be Velvet film with Winter — a red cushion held to the cheek and the matte-velvet base this look is built on.",
+      embedUrl: "https://www.youtube.com/embed/zZBRns8gjRs",
+      postUrl: "https://www.youtube.com/watch?v=zZBRns8gjRs"
+    },
+    blurb:
+      "Winter's stage face is a velvet cushion that never turns shiny under the lights, a glazed lip tint and an eye palette in the same rose-brown family, over a glowy base. espoir is the brand behind all four; the pharmacy swaps bring the set from $111.68 to $48.69.",
+    items: [
+      {
+        role: "Velvet cushion",
+        original: {
+          brand: "espoir",
+          name: "Pro Tailor Be Velvet Cover Cushion 13 g + Refill",
+          query: "espoir be velvet cover cushion",
+          price: 31,
+          src: "yesstyle.com US$31.00 (list)"
+        },
+        dupe: {
+          brand: "MISSHA",
+          name: "M Perfect Cover BB Cream 50 ml",
+          price: 19,
+          retailer: "amazon",
+          query: "missha m perfect cover bb cream",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "Press, don't swipe. The velvet cushion sets matte; the BB cream is the creamier drugstore version with the same full-cover finish."
+      },
+      {
+        role: "Glaze lip tint",
+        original: {
+          brand: "espoir",
+          name: "Couture Lip Tint Glaze 5.5 g",
+          query: "espoir couture lip tint glaze",
+          price: 21.99,
+          src: "espoir.com US$21.99"
+        },
+        dupe: {
+          brand: "Peripera",
+          name: "Ink Mood Glowy Tint 4 g",
+          price: 9.7,
+          retailer: "amazon",
+          query: "peripera ink mood glowy tint",
+          src: "yesstyle.com US$9.70 (list)"
+        },
+        note: "One coat, pressed into the centre of the lip. The glaze gives the wet shine; the tint underneath is what lasts through the encore."
+      },
+      {
+        role: "Eye palette",
+        original: {
+          brand: "espoir",
+          name: "Real Eye Palette 10 g",
+          query: "espoir real eye palette",
+          price: 20.69,
+          src: "espoir.com US$20.69"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Bite-Size Eyeshadow 3.5 g",
+          price: 4,
+          retailer: "amazon",
+          query: "elf bite size eyeshadow",
+          src: "elfcosmetics.com US$4"
+        },
+        note: "Keep to the two mid-tones and the shimmer on the lid only — the palette's rose-browns are the whole point."
+      },
+      {
+        role: "Glow base",
+        original: {
+          brand: "espoir",
+          name: "Pro Tailor Be Glow Foundation New Class SPF27 30 g",
+          query: "espoir pro tailor be glow foundation",
+          price: 38,
+          src: "espoir.com US$38.00"
+        },
+        dupe: {
+          brand: "L'Oréal Paris",
+          name: "True Match Nude Tinted Serum 30 ml",
+          price: 15.99,
+          retailer: "amazon",
+          query: "loreal true match nude tinted serum",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "Lay the glow base underneath the velvet cushion only on the high points — the cheeks, the bridge of the nose."
+      }
+    ]
+  },
+  {
+    slug: "karina-chanel-beauty-glow",
+    vertical: "beauty",
+    title: "Karina's Chanel Beauty Glow",
+    celebrity: "Karina (aespa)",
+    show: "Brand Campaign",
+    episode: "CHANEL Beauty film",
+    shopQuery: { amazon: "chanel makeup", yesstyle: "lip tint" },
+    eyebrow: "K-Idol Red Carpet",
+    cat: "idol",
+    tags: ["idol", "glass-skin"],
+    styles: ["glass-skin"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-karina-chanel.jpg",
+    alt: "Beauty still of Karina of aespa in a red openwork top against a scarlet backdrop, from her CHANEL Beauty behind-the-scenes film",
+    credit: "CHANEL Beauty — behind-the-scenes film with Karina of aespa",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@aespa",
+      caption:
+        "aespa's behind-the-scenes film of Karina's CHANEL Beauty shoot — a sheer tinted base, a lit cheekbone and a glossy red lip.",
+      embedUrl: "https://www.youtube.com/embed/u97m7gNgBM0",
+      postUrl: "https://www.youtube.com/watch?v=u97m7gNgBM0"
+    },
+    blurb:
+      "Karina's red-carpet face is all skin: a sheer water-tint base, a glow balm placed high on the cheekbone, a glossy lip and one layer of volume mascara. CHANEL Beauty is the set in the film; the drugstore swaps bring $214 of makeup down to $52.99.",
+    items: [
+      {
+        role: "Sheer tint base",
+        original: {
+          brand: "CHANEL",
+          name: "Les Beiges Water-Fresh Tint 30 ml",
+          query: "chanel les beiges water fresh tint",
+          price: 72,
+          src: "chanel.com US$72"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Halo Glow Liquid Filter",
+          price: 15,
+          retailer: "amazon",
+          query: "elf halo glow liquid filter",
+          src: "elfcosmetics.com US$15"
+        },
+        note: "A tint, not a foundation: one pump, warmed between the fingers, then pressed on. The glow filter is the closest drugstore texture."
+      },
+      {
+        role: "Glow balm",
+        original: {
+          brand: "CHANEL",
+          name: "Baume Essentiel Multi-Use Glow Stick 8 g",
+          query: "chanel baume essentiel",
+          price: 49,
+          src: "chanel.com US$49"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Halo Glow Beauty Wand",
+          price: 10,
+          retailer: "amazon",
+          query: "elf halo glow beauty wand",
+          src: "elfcosmetics.com US$10"
+        },
+        note: "Tap along the top of the cheekbone and the bridge of the nose. Nowhere else, or it turns into stage makeup."
+      },
+      {
+        role: "Glossy lip",
+        original: {
+          brand: "CHANEL",
+          name: "Rouge Coco Flash 3 g",
+          query: "chanel rouge coco flash",
+          price: 53,
+          src: "macys.com US$53"
+        },
+        dupe: {
+          brand: "Rom&nd",
+          name: "Glasting Melting Balm 3.5 g",
+          price: 14,
+          retailer: "amazon",
+          query: "romand glasting melting balm",
+          src: "yesstyle.com US$14.00 (list)"
+        },
+        note: "The sheer red is the point: one swipe from the centre out, so the edge stays softer than the middle."
+      },
+      {
+        role: "Volume mascara",
+        original: {
+          brand: "CHANEL",
+          name: "Le Volume de Chanel Mascara 6 g",
+          query: "chanel le volume de chanel mascara",
+          price: 40,
+          src: "macys.com US$40"
+        },
+        dupe: {
+          brand: "Maybelline",
+          name: "Lash Sensational Sky High Mascara",
+          price: 13.99,
+          retailer: "amazon",
+          query: "maybelline lash sensational sky high mascara",
+          src: "Amazon list price, Dec 2026"
+        },
+        note: "Two coats at the outer lashes only — the length is what reads from the front row."
+      }
+    ]
+  },
+  {
+    slug: "jennie-chanel-25-cashmere",
+    vertical: "fashion",
+    title: "Jennie's City Cashmere & Chanel 25",
+    celebrity: "Jennie (BLACKPINK)",
+    show: "Airport Fashion",
+    episode: "CHANEL 25 city film",
+    shopQuery: { amazon: "cashmere cardigan women", yesstyle: "bag" },
+    eyebrow: "K-Idol Airport & Street",
+    cat: "idol",
+    tags: ["idol", "airport"],
+    styles: ["seoul-street", "office-chic"],
+    skinTypes: ["dry"],
+    undertones: ["warm", "neutral"],
+    image: "assets/img/look-jennie-chanel.jpg",
+    alt: "Still of Jennie in a cream textured cardigan and black trousers on a city street, a white CHANEL 25 bag under her arm",
+    credit: "CHANEL — The CHANEL 25 Handbag campaign with Jennie",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@CHANEL",
+      caption:
+        "CHANEL's own CHANEL 25 Handbag campaign film with Jennie — a cream cardigan, black trousers and one small bag on a city street.",
+      embedUrl: "https://www.youtube.com/embed/lXWJ6xY14x0",
+      postUrl: "https://www.youtube.com/watch?v=lXWJ6xY14x0"
+    },
+    blurb:
+      "Jennie's off-duty formula: a cream cardigan that looks like cashmere, black wide trousers and one small bag doing the work of the whole outfit. The CHANEL 25 campaign is the original. Every piece but the bag it copies comes in under $390, and the whole dupe set is $126.",
+    items: [
+      {
+        role: "Cashmere cardigan",
+        original: {
+          brand: "COS",
+          name: "Brushed Pure Cashmere Crew-Neck Cardigan",
+          query: "cos cashmere cardigan",
+          price: 299,
+          src: "cos.com US$299"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Chunky-Knit Cropped Cardigan",
+          price: 39,
+          retailer: "amazon",
+          query: "chunky knit cropped cardigan women cream",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "Cream, slightly cropped, with a cardigan placket. Check the knit weight — too thin and it reads like a blouse."
+      },
+      {
+        role: "Mini hobo bag",
+        original: {
+          brand: "CHANEL",
+          name: "CHANEL 25 Small Handbag, Grained Calfskin",
+          query: "chanel 25 handbag",
+          price: 6700,
+          src: "US retail, 2026"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Vegan Leather Hobo Shoulder Bag",
+          price: 29,
+          retailer: "amazon",
+          query: "vegan leather hobo shoulder bag women",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "Look for one that slouches under the arm and keeps a curved top. That silhouette is the only part that reads from far off."
+      },
+      {
+        role: "Black sunglasses",
+        original: {
+          brand: "Gentle Monster",
+          name: "Soho 01 Sunglasses",
+          query: "gentle monster soho 01 sunglasses",
+          price: 290,
+          src: "gentlemonster.com US$290"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Square Acetate Sunglasses, UV400",
+          price: 26,
+          retailer: "amazon",
+          query: "square frame acetate sunglasses black",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "Black frames, a slightly softened square shape. Check for UV400 before you buy — no spec, no buy."
+      },
+      {
+        role: "Black wide trousers",
+        original: {
+          brand: "COS",
+          name: "Pleated Wide-Leg Pants",
+          query: "cos pleated wide leg pants",
+          price: 189,
+          src: "cos.com US$189"
+        },
+        dupe: {
+          brand: "YesStyle",
+          name: "High-Waist Tailored Wide Pants",
+          price: 32,
+          retailer: "yesstyle",
+          query: "pants",
+          src: "YesStyle search, Dec 2026 range"
+        },
+        note: "Black, a full break at the shoe, a high waist under the cropped cardigan. That is what keeps the proportions long."
+      }
+    ]
+  },
+  {
+    slug: "wonyoung-miu-miu-select",
+    vertical: "fashion",
+    title: "Wonyoung's Miu Miu Select Look",
+    celebrity: "Wonyoung (IVE)",
+    show: "Brand Campaign",
+    episode: "Miu Miu Select film",
+    shopQuery: { amazon: "cable knit sweater women", yesstyle: "skirt" },
+    eyebrow: "K-Idol Paris Front Row",
+    cat: "idol",
+    tags: ["idol", "dupes"],
+    styles: ["clean-girl", "office-chic"],
+    skinTypes: ["dry"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-wonyoung-miumiu.jpg",
+    alt: "Still of Jang Won-young in a black cable-knit top, a studded choker and long crystal earrings, from Miu Miu's Miu Miu Select film",
+    credit: "Miu Miu — 'Miu Miu Select' film with Wonyoung Jang",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@miumiu",
+      caption:
+        "Miu Miu's own Miu Miu Select film with Wonyoung Jang — a black knit top, a crystal choker, drop earrings and the pleated skirt.",
+      embedUrl: "https://www.youtube.com/embed/yAmEoSgFi7k",
+      postUrl: "https://www.youtube.com/watch?v=yAmEoSgFi7k"
+    },
+    blurb:
+      "Wonyoung's Miu Miu look is the one that flooded the feed: a black cable-knit short-sleeve top, a pleated miniskirt, long crystal earrings and a matelassé mini bag. The original set adds up to $7,484; the same silhouette at YesStyle and Amazon is $102.",
+    items: [
+      {
+        role: "Cable-knit top",
+        original: {
+          brand: "Miu Miu",
+          name: "Wool and Cashmere Cable-Knit Sweater",
+          query: "miu miu wool cashmere sweater",
+          price: 2250,
+          src: "miumiu.com US$2,250"
+        },
+        dupe: {
+          brand: "YesStyle",
+          name: "Cable-Knit Cropped Sweater",
+          price: 32,
+          retailer: "yesstyle",
+          query: "knit",
+          src: "YesStyle search, Dec 2026 range"
+        },
+        note: "Black, short sleeve, cropped at the waist. The cable is the whole top — plain knit will not read the same."
+      },
+      {
+        role: "Pleated miniskirt",
+        original: {
+          brand: "Miu Miu",
+          name: "Pleated Pinstripe Miniskirt",
+          query: "miu miu pleated miniskirt",
+          price: 2150,
+          src: "miumiu.com US$2,150"
+        },
+        dupe: {
+          brand: "YesStyle",
+          name: "Pleated Mini A-Line Skirt",
+          price: 29,
+          retailer: "yesstyle",
+          query: "skirt",
+          src: "YesStyle search, Dec 2026 range"
+        },
+        note: "Knife pleats, mid-thigh. Wear it high on the waist so the knit hem just meets it."
+      },
+      {
+        role: "Crystal drop earrings",
+        original: {
+          brand: "Miu Miu",
+          name: "Crystal-Embellished Pendant Earrings",
+          query: "miu miu crystal earrings",
+          price: 764,
+          src: "miumiu.com KR, KRW 1,070,000"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Crystal Drop Earrings",
+          price: 14,
+          retailer: "amazon",
+          query: "crystal drop earrings silver",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "Long, thin and all crystal. Hair tucked behind the ear is the rest of it."
+      },
+      {
+        role: "Quilted mini bag",
+        original: {
+          brand: "Miu Miu",
+          name: "Wander Matelassé Nappa Leather Hobo Mini-Bag",
+          query: "miu miu wander mini bag",
+          price: 2320,
+          src: "miumiu.com US$2,320"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Quilted Vegan Leather Mini Bag",
+          price: 27,
+          retailer: "amazon",
+          query: "quilted vegan leather mini bag",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "Matelassé, small enough to hold a phone and a card holder, carried high under the arm."
+      }
+    ]
+  },
+  {
+    slug: "karina-prada-holiday",
+    vertical: "fashion",
+    title: "Karina's Prada Holiday Minidress",
+    celebrity: "Karina (aespa)",
+    show: "Brand Campaign",
+    episode: "Prada Holiday film",
+    shopQuery: { amazon: "white mini dress women", yesstyle: "dress" },
+    eyebrow: "K-Idol Holiday Edit",
+    cat: "idol",
+    tags: ["idol", "dupes"],
+    styles: ["clean-girl"],
+    skinTypes: ["dry"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-karina-prada.jpg",
+    alt: "Still of Karina of aespa in a white bow-front minidress over a black turtleneck against a red Prada backdrop",
+    credit: "Prada — 'Prada Holiday: Karina's Gingerbread Cookies'",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@Prada",
+      caption:
+        "Prada's own holiday film with Karina — a white bow-front minidress layered over a black turtleneck, red backdrop.",
+      embedUrl: "https://www.youtube.com/embed/TFM9oZbCBvU",
+      postUrl: "https://www.youtube.com/watch?v=TFM9oZbCBvU"
+    },
+    blurb:
+      "Karina's Prada holiday look is a styling trick more than a single piece: a white bow-front minidress over a black turtleneck, patent ballet flats and a mini bag in the same black. Steal the layering first — the original set is $8,715 and the pieces here come to $127.",
+    items: [
+      {
+        role: "White bow minidress",
+        original: {
+          brand: "Prada",
+          name: "Striped Dress with Bow",
+          query: "prada white bow mini dress",
+          price: 3650,
+          src: "prada.com US$3,650"
+        },
+        dupe: {
+          brand: "YesStyle",
+          name: "Bow-Front Mini Dress",
+          price: 39,
+          retailer: "yesstyle",
+          query: "dress",
+          src: "YesStyle search, Dec 2026 range"
+        },
+        note: "Crisp white, a wide bow at the neckline, short hem. The black layer underneath is what makes it Karina rather than a summer dress."
+      },
+      {
+        role: "Black turtleneck",
+        original: {
+          brand: "COS",
+          name: "Merino Wool Turtleneck",
+          query: "cos merino wool turtleneck",
+          price: 79,
+          src: "cos.com US$79"
+        },
+        dupe: {
+          brand: "YesStyle",
+          name: "Merino-Blend Turtleneck",
+          price: 22,
+          retailer: "yesstyle",
+          query: "knit",
+          src: "YesStyle search, Dec 2026 range"
+        },
+        note: "Thin, close to the neck, long sleeves pushed to the wrist. It has to be thin enough not to add bulk under the dress."
+      },
+      {
+        role: "Patent ballet flats",
+        original: {
+          brand: "Prada",
+          name: "Naplak Patent Leather Ballerinas",
+          query: "prada patent leather ballet flats",
+          price: 1136,
+          src: "KREAM retail, KRW 1,590,000"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Black Patent Ballet Flats",
+          price: 32,
+          retailer: "amazon",
+          query: "black patent ballet flats women",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "Black patent, a rounded toe. Wear them with sheer black tights if the party is outdoors."
+      },
+      {
+        role: "Saffiano mini bag",
+        original: {
+          brand: "Prada",
+          name: "Galleria Saffiano Leather Mini-Bag",
+          query: "prada galleria mini bag",
+          price: 3850,
+          src: "prada.com US$3,850"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Saffiano Mini Tote Bag",
+          price: 34,
+          retailer: "amazon",
+          query: "saffiano mini tote bag black",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "Structured, top handles, black. It echoes the turtleneck and keeps the white from floating."
+      }
+    ]
+  },
+  {
+    slug: "suzy-longines-office",
+    vertical: "fashion",
+    title: "Suzy's Longines Office Elegance",
+    celebrity: "Suzy",
+    show: "Brand Campaign",
+    episode: "Longines Conquest film",
+    shopQuery: { amazon: "womens watch silver", yesstyle: "watch" },
+    eyebrow: "K-Actress Office Chic",
+    cat: "drama",
+    tags: ["drama", "office"],
+    styles: ["office-chic"],
+    skinTypes: ["dry"],
+    undertones: ["warm", "neutral"],
+    image: "assets/img/look-suzy-longines.jpg",
+    alt: "Still of Bae Suzy in a cream sleeveless top, looking down with one hand to her hair and a steel watch on her wrist, from Longines' Conquest film",
+    credit: "Longines — Conquest campaign with Suzy",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@longineswatches",
+      caption:
+        "Longines' own Conquest film with Suzy — a steel watch on a bare wrist, a cream knit and nothing else competing for attention.",
+      embedUrl: "https://www.youtube.com/embed/_YD73BwkFWE",
+      postUrl: "https://www.youtube.com/watch?v=_YD73BwkFWE"
+    },
+    blurb:
+      "Suzy's Longines look is the office uniform for a Seoul January: a cream knit top, tailored trousers, a steel watch and one structured bag. The watch is the splurge; everything else is there at COS prices or a third of it.",
+    items: [
+      {
+        role: "Steel watch",
+        original: {
+          brand: "Longines",
+          name: "Conquest Automatic 34 mm, Pink Sunray",
+          query: "longines conquest 34mm",
+          price: 2400,
+          src: "longines.com US$2,400"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Stainless Steel Analog Watch, Silver Dial",
+          price: 29,
+          retailer: "amazon",
+          query: "womens stainless steel analog watch silver",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "34 mm is the size that makes it read office, not sport. Steel bracelet, plain dial, no stones."
+      },
+      {
+        role: "Cream knit top",
+        original: {
+          brand: "COS",
+          name: "Knitted Scoop-Neck Tank Top",
+          query: "cos knitted scoop neck tank top",
+          price: 69,
+          src: "cos.com US$69"
+        },
+        dupe: {
+          brand: "YesStyle",
+          name: "Ribbed Knit Tank Top",
+          price: 19,
+          retailer: "yesstyle",
+          query: "ribbed top",
+          src: "YesStyle search, Dec 2026 range"
+        },
+        note: "Cream, a clean scoop neck, fine rib. It should sit just at the top of the trouser waist."
+      },
+      {
+        role: "Tailored trousers",
+        original: {
+          brand: "COS",
+          name: "Tailored Wool Straight-Leg Pants",
+          query: "cos tailored wool straight leg pants",
+          price: 249,
+          src: "cos.com US$249"
+        },
+        dupe: {
+          brand: "YesStyle",
+          name: "High-Waist Tailored Wide Pants",
+          price: 32,
+          retailer: "yesstyle",
+          query: "pants",
+          src: "YesStyle search, Dec 2026 range"
+        },
+        note: "Charcoal or black, a straight break over the shoe. Skip the pleats if you are short."
+      },
+      {
+        role: "Structured shoulder bag",
+        original: {
+          brand: "COACH",
+          name: "Tabby Shoulder Bag 26",
+          query: "coach tabby shoulder bag 26",
+          price: 475,
+          src: "coach.com US$475"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Structured Vegan Leather Shoulder Bag",
+          price: 36,
+          retailer: "amazon",
+          query: "structured vegan leather shoulder bag black",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "Black, a flap, a turn-lock. It has to stand up on its own on the desk."
+      }
+    ]
+  },
+  {
+    slug: "kim-jiwon-queen-of-tears-glam",
+    vertical: "fashion",
+    title: "Kim Ji-won's Queen of Tears Glam",
+    celebrity: "Kim Ji-won",
+    show: "Queen of Tears",
+    episode: "Hong Hae-in's holiday edit",
+    shopQuery: { amazon: "white satin dress", yesstyle: "dress" },
+    eyebrow: "K-Drama Leading Lady",
+    cat: "drama",
+    tags: ["drama", "glam"],
+    styles: ["clean-girl", "office-chic"],
+    skinTypes: ["dry"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-kim-jiwon.jpg",
+    alt: "Still of Kim Ji-won in a white square-neck top with a gold pendant, smiling beside a Bvlgari display",
+    credit: "Bvlgari — Divas' Dream holiday film with Kim Ji-won",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@bvlgariofficial",
+      caption:
+        "Bvlgari's own holiday film with Kim Ji-won — a white neckline, one fan-shaped pendant and drop earrings, no other colour in frame.",
+      embedUrl: "https://www.youtube.com/embed/AcWL4DSNzTE",
+      postUrl: "https://www.youtube.com/watch?v=AcWL4DSNzTE"
+    },
+    blurb:
+      "Kim Ji-won's Queen of Tears wardrobe made the office jacket famous, and her Bvlgari holiday film is the after-work version: a white satin dress, the fan-shaped Divas' Dream pendant, crystal drop earrings and a strappy heel. The necklace is the anchor — everything else is there to let it catch the light.",
+    items: [
+      {
+        role: "White satin dress",
+        original: {
+          brand: "Reformation",
+          name: "Lucy Satin Dress",
+          query: "reformation lucy satin dress",
+          price: 248,
+          src: "thereformation.com US$248"
+        },
+        dupe: {
+          brand: "YesStyle",
+          name: "Satin Cowl-Neck Midi Slip",
+          price: 32,
+          retailer: "yesstyle",
+          query: "dress",
+          src: "YesStyle search, Dec 2026 range"
+        },
+        note: "White or ivory, bias cut, mid-calf. A square or cowl neck keeps the neckline clear for the pendant."
+      },
+      {
+        role: "Fan-motif necklace",
+        original: {
+          brand: "Bvlgari",
+          name: "Divas' Dream Necklace, Rose Gold, Mother-of-Pearl",
+          query: "bvlgari divas dream necklace",
+          price: 4107,
+          src: "Bvlgari Korea retail, KRW 5,750,000"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Mother-of-Pearl Fan Pendant Necklace",
+          price: 18,
+          retailer: "amazon",
+          query: "mother of pearl fan pendant necklace gold",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "One small fan at the collarbone, not a stack. The mother-of-pearl is what gives it the soft glow under lights."
+      },
+      {
+        role: "Crystal drop earrings",
+        original: {
+          brand: "Swarovski",
+          name: "Stilla Drop Earrings, Pear Cut",
+          query: "swarovski stilla drop earrings",
+          price: 139,
+          src: "swarovski.com US$139"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Crystal Drop Earrings",
+          price: 16,
+          retailer: "amazon",
+          query: "crystal drop earrings silver",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "Keep them shorter than the jawline so they do not compete with the necklace."
+      },
+      {
+        role: "Strappy heeled sandals",
+        original: {
+          brand: "Sam Edelman",
+          name: "Junie Strappy Sandal",
+          query: "sam edelman junie strappy sandal",
+          price: 140,
+          src: "macys.com US$140"
+        },
+        dupe: {
+          brand: "Amazon",
+          name: "Strappy Stiletto Heeled Sandals",
+          price: 42,
+          retailer: "amazon",
+          query: "strappy stiletto heeled sandals black",
+          src: "Amazon search, Dec 2026 range"
+        },
+        note: "Black patent, a slim ankle strap, a heel you can stand in for a two-hour dinner."
       }
     ]
   }
@@ -1323,11 +2413,20 @@ const UNDERTONE_SHORT = { warm: "Warm", cool: "Cool", neutral: "Neutral" };
 
 const state = {
   vertical: "all",
+  celebrity: "any",
+  show: "any",
   budget: "any",
   style: "any",
   skin: "any",
   undertone: "any",
   q: ""
+};
+
+/* celebrity chips match whole words so "IVE" does not catch "Olivia" */
+const celebrityMatches = (look, name) => {
+  if (!look.celebrity) return false;
+  const esc = name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return new RegExp("(^|[^a-z])" + esc + "([^a-z]|$)", "i").test(look.celebrity);
 };
 
 /* -------------------------------------------------------------- rendering */
@@ -1341,6 +2440,8 @@ const toast = document.getElementById("toast");
 
 function matches(look) {
   if (state.vertical !== "all" && look.vertical !== state.vertical) return false;
+  if (state.celebrity !== "any" && !celebrityMatches(look, state.celebrity)) return false;
+  if (state.show !== "any" && look.show !== state.show) return false;
   if (state.budget !== "any" && !allDupesUnder(look, Number(state.budget))) return false;
   if (state.style !== "any" && !look.styles.includes(state.style)) return false;
   if (state.skin !== "any" && !look.skinTypes.includes(state.skin)) return false;
@@ -1350,6 +2451,10 @@ function matches(look) {
       look.title,
       look.eyebrow,
       look.blurb,
+      look.celebrity,
+      look.show,
+      look.episode,
+      look.credit,
       VERTICAL_LABELS[look.vertical] || look.vertical,
       ...look.styles.map((style) => STYLE_LABELS[style] || style),
       ...look.skinTypes.map((skin) => SKIN_LABELS[skin] || skin),
@@ -1374,6 +2479,7 @@ function cardMarkup(look, index) {
   const kicker = [
     "Look " + String(index + 1).padStart(2, "0"),
     VERTICAL_LABELS[look.vertical] || look.eyebrow,
+    look.celebrity || look.show,
     look.items.length + " pieces"
   ].join(" · ");
   return `
@@ -1384,8 +2490,8 @@ function cardMarkup(look, index) {
       <div class="card-body">
         <p class="card-kicker">${kicker}</p>
         <h3 class="card-title">${look.title}</h3>
-        <p class="card-price"><s>${fmtUSD(t.orig)}</s><span class="to" aria-hidden="true">→</span><b>${fmtUSD(t.dupe)}</b></p>
-        <p class="card-credit">Still: ${look.credit}</p>
+        <p class="card-price"><s>${fmtUSD(t.orig)}</s><span class="to" aria-hidden="true">→</span><b>${fmtUSD(t.dupe)}</b><span class="card-save">SAVE ${t.save}%</span></p>
+        <p class="card-credit">${look.celebrity ? look.celebrity + " · " : ""}${look.show} · Still: ${look.credit}</p>
       </div>
     </button>`;
 }
@@ -1394,6 +2500,8 @@ function render() {
   const shown = LOOKS.filter(matches);
   const unfiltered =
     state.vertical === "all" &&
+    state.celebrity === "any" &&
+    state.show === "any" &&
     state.budget === "any" &&
     state.style === "any" &&
     state.skin === "any" &&
@@ -1413,6 +2521,8 @@ function render() {
   resultCount.textContent = shown.length;
   const bits = [];
   if (state.vertical !== "all") bits.push(VERTICAL_LABELS[state.vertical]);
+  if (state.celebrity !== "any") bits.push(state.celebrity);
+  if (state.show !== "any") bits.push(state.show);
   if (state.style !== "any") bits.push(STYLE_LABELS[state.style]);
   if (state.skin !== "any") bits.push(SKIN_LABELS[state.skin]);
   if (state.undertone !== "any") bits.push(UNDERTONE_LABELS[state.undertone] + " undertone");
@@ -1421,6 +2531,8 @@ function render() {
   resultContext.textContent = bits.length ? bits.join(" · ") : "The full winter edit";
   clearFilters.hidden = !(
     state.vertical !== "all" ||
+    state.celebrity !== "any" ||
+    state.show !== "any" ||
     state.style !== "any" ||
     state.skin !== "any" ||
     state.undertone !== "any" ||
@@ -1431,6 +2543,12 @@ function render() {
   document.querySelectorAll("[data-vertical]").forEach((tab) => {
     tab.setAttribute("aria-selected", tab.dataset.vertical === state.vertical ? "true" : "false");
     if (tab.getAttribute("role") === "tab") tab.tabIndex = tab.dataset.vertical === state.vertical ? 0 : -1;
+  });
+  document.querySelectorAll("[data-celebrity]").forEach((chip) => {
+    chip.setAttribute("aria-pressed", chip.dataset.celebrity === state.celebrity ? "true" : "false");
+  });
+  document.querySelectorAll("[data-show]").forEach((chip) => {
+    chip.setAttribute("aria-pressed", chip.dataset.show === state.show ? "true" : "false");
   });
   document.querySelectorAll("[data-budget]").forEach((chip) => {
     chip.setAttribute("aria-pressed", chip.dataset.budget === state.budget ? "true" : "false");
@@ -1645,6 +2763,7 @@ function itemMarkup(item) {
   const dupeHref = affiliateUrl(retailer, dupeQuery);
   const origQuery = item.original.query || `${item.original.brand} ${item.original.name}`;
   const origHref = amazonSearchUrl(origQuery);
+  const itemSave = Math.max(0, Math.round((1 - item.dupe.price / item.original.price) * 100));
   return `
     <div class="item">
       <p class="item-role">${item.role}</p>
@@ -1662,6 +2781,7 @@ function itemMarkup(item) {
           <span class="amt">${fmtUSD(item.dupe.price)}</span>
         </div>
       </div>
+      <p class="item-diff"><span class="item-diff-range">Original ${fmtUSD(item.original.price)} <span aria-hidden="true">→</span> Dupe ${fmtUSD(item.dupe.price)}</span><span class="item-diff-save">SAVE ${itemSave}%</span></p>
       <div class="item-actions">
         <a class="item-buy is-orig" href="${origHref}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-shop="original" data-item="${item.original.brand} ${item.original.name}" data-query="${origQuery}" aria-label="Shop the original ${item.original.brand} ${item.original.name} on Amazon">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
         <a class="item-buy is-dupe" href="${dupeHref}"${affiliateLinkAttrs(retailer)} data-affiliate="${retailer}" data-shop="dupe" data-item="${item.dupe.brand} ${item.dupe.name}" data-query="${dupeQuery}" aria-label="Shop the dupe ${item.dupe.brand} ${item.dupe.name} on ${retailer === "amazon" ? "Amazon" : "YesStyle"}">SHOP DUPE <span aria-hidden="true">→</span></a>
@@ -1684,16 +2804,18 @@ function openLook(slug) {
         <span class="visual-tag">${look.credit}</span>
       </div>
       <div class="modal-body">
-        <p class="modal-eyebrow">Look ${String(index).padStart(2, "0")} · ${VERTICAL_LABELS[look.vertical]} · ${look.eyebrow}</p>
+        <p class="modal-eyebrow">Look ${String(index).padStart(2, "0")} · ${VERTICAL_LABELS[look.vertical]}${look.celebrity ? " · " + look.celebrity : ""} · ${look.show}</p>
         <h2 class="modal-title" id="modal-title">${look.title}</h2>
-        <p class="look-note">Skin ${look.skinTypes.map((s) => SKIN_SHORT[s]).join(" / ")} · ${look.undertones.map((u) => UNDERTONE_SHORT[u]).join(" / ")} undertone · ${look.items.length} pieces</p>
+        <p class="look-note">${look.episode} · Skin ${look.skinTypes.map((s) => SKIN_SHORT[s]).join(" / ")} · ${look.undertones.map((u) => UNDERTONE_SHORT[u]).join(" / ")} undertone · ${look.items.length} pieces</p>
         <p class="modal-blurb">${look.blurb}</p>
 
         <div class="price-compare">
-          <div class="pc-col original"><small>Original set</small><div class="pc-amount">${fmtUSD(t.orig)}</div></div>
-          <div class="pc-arrow" aria-hidden="true">→</div>
-          <div class="pc-col dupe"><small>Budget dupe set</small><div class="pc-amount">${fmtUSD(t.dupe)}</div></div>
-          <div class="pc-save"><span>You save ${fmtUSD(t.orig - t.dupe)}</span><span>${t.save}% less</span></div>
+          <p class="pc-headline"><s>${fmtUSD(t.orig)}</s><span class="pc-arrow" aria-hidden="true">→</span><b>${fmtUSD(t.dupe)}</b><span class="pc-dot" aria-hidden="true">·</span><em>SAVE ${t.save}%</em></p>
+          <div class="pc-cols">
+            <div class="pc-col original"><small>Original set</small><div class="pc-amount">${fmtUSD(t.orig)}</div></div>
+            <div class="pc-col dupe"><small>Dupe set</small><div class="pc-amount">${fmtUSD(t.dupe)}</div></div>
+          </div>
+          <div class="pc-save"><span>You save ${fmtUSD(t.orig - t.dupe)}</span><span>${t.save}% less than the original set</span></div>
         </div>
 
         ${referenceMarkup(look)}
@@ -1746,6 +2868,20 @@ document.querySelectorAll("[data-vertical]").forEach((tab) => {
   });
 });
 
+document.querySelectorAll("[data-celebrity]").forEach((chip) => {
+  chip.addEventListener("click", () => {
+    state.celebrity = chip.dataset.celebrity;
+    render();
+  });
+});
+
+document.querySelectorAll("[data-show]").forEach((chip) => {
+  chip.addEventListener("click", () => {
+    state.show = chip.dataset.show;
+    render();
+  });
+});
+
 document.querySelectorAll("[data-budget]").forEach((chip) => {
   chip.addEventListener("click", () => {
     state.budget = chip.dataset.budget;
@@ -1781,6 +2917,8 @@ searchInput.addEventListener("input", (event) => {
 
 clearFilters.addEventListener("click", () => {
   state.vertical = "all";
+  state.celebrity = "any";
+  state.show = "any";
   state.budget = "any";
   state.style = "any";
   state.skin = "any";

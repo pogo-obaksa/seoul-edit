@@ -6,6 +6,7 @@
 - 사이트 전체가 정적 파일입니다. 빌드 도구·서버 코드·외부 라이브러리 없음.
 - 외부로 배포하지 않았습니다(GitHub 푸시·도메인 연결 없음). 검토용 로컬 빌드입니다.
 - **2026-12-18 3차 개편**: 상단·필터 바에 **ALL / K-BEAUTY / K-FASHION** 수직축 탭 분리, 상세 모달 아이템마다 **SHOP ORIGINAL + SHOP DUPE** 버튼 나란히 배치(원본 Amazon 검색어 41개 전부 0건 없음 검증).
+- **2026-12-18 4차 업그레이드**: 룩 **10개 → 20개**(K-뷰티 5 · K-패션 5 추가, Song Hye-kyo·Go Youn-jung·Jennie·Wonyoung·Winter·Karina·Suzy·Kim Ji-won), **`/copyright.html`(Image Rights & Takedown)** 신설·전 페이지 푸터 `Image Rights` 링크, 카드·모달 상단 **`$954 → $154 · SAVE 84%`** 절약률 표시, 아이템 행 `Original → Dupe · SAVE %` + 버튼 강화, 시인성(대비 #111/#555·터치 44px), **CELEBRITY · SHOW / SCENE 필터 라인**과 `celebrity`·`show`·`episode` 검색, 캐시 버스팅 `20261218i`.
 - **2026-12-18 2차 고도화**: 피부타입·언더톤 필터, 듀프 비교표, 영문 가이드 4편, 실측 가격·공식 SNS 링크 반영.
 
 ## 로컬에서 보기
@@ -43,6 +44,35 @@ python3 -m http.server 8765
 - 메인 하단 `#guides` 섹션에 4장 카드, 헤더·푸터에서 `guides/` 진입.
 - `sitemap.xml`에 가이드 5개 URL 추가(총 9개 URL), `robots.txt`는 그대로.
 
+## 2026-12-18 4차 개편 — 20개 룩 · 저작권 · 절약률 · 인물/작품 필터
+
+### 1. DB 확장 (10 → 20개 룩)
+- **K-Beauty 5편**: `song-hye-kyo-ginseng-glow`(Sulwhasoo) · `go-youn-jung-clean-glow`(goodal) · `wonyoung-innisfree-glow`(Innisfree) · `winter-espoir-velvet`(espoir) · `karina-chanel-beauty-glow`(CHANEL Beauty, aespa 공식 비하인드).
+- **K-Fashion 5편**: `jennie-chanel-25-cashmere`(CHANEL) · `wonyoung-miu-miu-select`(Miu Miu) · `karina-prada-holiday`(Prada) · `suzy-longines-office`(Longines) · `kim-jiwon-queen-of-tears-glam`(Bvlgari).
+- 이미지 10장은 모두 해당 공식 YouTube 영상의 공식 썸네일(1280×720)을 받아 4:5(895×1120)로 크롭해 `assets/img/look-*.jpg`에 저장했습니다. 가짜 ID·깨진 이미지 없음.
+- 아이템 40개(룩당 4개) 추가. 원본 가격은 브랜드·리테일러 페이지 `src` 기록, 듀프는 Amazon/YesStyle 검색 가격대 `src` 기록.
+- **링크 검증**: 새 룩의 Amazon 검색어 71개 + 룩별 `shopQuery.amazon` 10개 = 81개 전부 결과 1건 이상(Playwright, amazon.com `tag=kim09f4-20`, Dec 2026). YesStyle 검색어는 `retailer: "yesstyle"` 듀프 9건 + `shopQuery.yesstyle` 10건 모두 US 로케일 1건 이상 확인. 기존 10개 룩에서 US 로케일 0건이던 YesStyle 검색어 5개(`wool coat`→`coat`, `wide leg pants`→`pants`, `turtleneck`→`knit`, `knit sweater`→`knit`, `trench coat`→`coat`)도 함께 교체했습니다.
+
+### 2. 저작권 방어선 (`/copyright.html`)
+- `copyright.html` — **Image Rights & Takedown**: 공식 브랜드·방송·매거진의 공개 영상 스틸을 참조·비평 목적으로 인용, 저작권은 각 권리자에게 귀속, 권리자 요청 시 **영업일 2일 이내 삭제**, `hello@unsegol.com`(제목 “Image Takedown”), `contact.html`·`affiliate-disclosure.html` 연결.
+- `index.html`·`affiliate-disclosure.html`·`privacy.html`·`contact.html`·`guides/*.html` 푸터에 `Image Rights`(`/copyright.html`) 링크, `sitemap.xml`에 `copyright.html` 추가.
+
+### 3. 가격 비교 표시
+- 카드: `$954 → $154` 옆에 `SAVE 84%`(accent #96382b, 대문자 자간, 둥근 알약 없음). 히어로 캡션도 `$954 $154 · SAVE 84%`.
+- 모달 상단: `$214 → $52.99 · SAVE 75%` 헤드라인 + Original/Dupe set 금액 + `You save …` 유지.
+- 아이템 행마다 `Original $40 → Dupe $19.50 · SAVE 51%` 한 줄과 `SHOP ORIGINAL`(검정 테두리) / `SHOP DUPE`(검정 채움) 버튼, 최소 높이 44px.
+
+### 4. 시인성 · 캐시 버스팅
+- 텍스트 색 `--ink #111110`, `--ink-2 #2c2a27`, `--muted #55524d`, `--muted-2 #6f6b64`; 카드 제목 23~28px, 가격 15/17.5px; 모바일 카드 제목 25px·가격 15.5/18.5px.
+- 모바일(≤780px) 터치 영역: 필터 칩·탭·검색창·버튼 모두 최소 44px 높이.
+- `ASSET_V`·모든 HTML `?v=` = `20261218i`, `web/kfit-magazine/` 동기화.
+- 1280×720 · 390×844 Playwright 검증: 카드 20장 이미지 전부 `complete && naturalWidth > 0`, 콘솔/페이지 오류 0건, 좌측 정렬선 x=48(데스크톱)·x=20(모바일) 유지, `copyright.html` 200 로드.
+
+### 5. 인물·작품 검색 라인 (추가 요청 반영)
+- `LOOKS` 20개 항목에 `celebrity`, `show`, `episode` 필드.
+- 검색창 플레이스홀더 `Search a look, celebrity, show, episode or dupe…` — `celebrity`·`show`·`episode`·`title`·`items` 전체 실시간 검색.
+- 툴바에 **CELEBRITY** 칩 15명(+All)과 **SHOW / SCENE** 칩 5개(+All: Airport Fashion · Queen of Tears · Dance Practice · Olive Young · Brand Campaign) 라인. 칩 값은 단어 경계 정규식으로 매칭해 `IVE`가 다른 이름에 걸리지 않게 처리. 좌측 `--gutter` 정렬선 유지.
+
 ## 폴더 구조
 
 ```
@@ -69,7 +99,9 @@ web/kfit-magazine/
 
 ```js
 {
-  slug, title, vertical: "beauty"|"fashion", eyebrow, cat, tags[], styles[],
+  slug, title, vertical: "beauty"|"fashion",
+  celebrity, show, episode,                          // 인물/작품·방송·장면 검색·필터용
+  eyebrow, cat, tags[], styles[],
   skinTypes: ["dry"|"oily"|"sensitive"],
   undertones: ["warm"|"cool"|"neutral"],
   image, alt, credit, blurb,
@@ -84,7 +116,7 @@ web/kfit-magazine/
 ```
 
 - 총액·절감률은 JS가 자동 계산합니다. 가격만 고치면 카드·모달·히어로 통계에 모두 반영됩니다.
-- 정적 자산 캐시 버스팅: HTML의 `style.css?v=20261218h` · `fonts.css?v=…` · `app.js?v=…`와 `app.js`의 `ASSET_V`(이미지 `?v=`)를 자산 변경 시 함께 올립니다.
+- 정적 자산 캐시 버스팅: HTML의 `style.css?v=20261218i` · `fonts.css?v=…` · `app.js?v=…`와 `app.js`의 `ASSET_V`(이미지 `?v=`)를 자산 변경 시 함께 올립니다.
 - 히어로 이미지는 **Look 01 (한소희 × MUSINSA STANDARD WOMAN)** 컷 — 2026-12-18 지시로 서양 모델(구 Look 09 트렌치)에서 교체.
 - 히어로 `save-card`(현재 `$954 → $154 · 84%`)와 `<noscript>` 목록은 정적 HTML이라 **가격을 바꾸면 함께 손으로 고쳐야 합니다.**
 
@@ -161,7 +193,7 @@ const AFFILIATE = {
 
 ## Reference look · Official SNS (상세 모달)
 
-10개 룩 모두 공식 YouTube 영상(임베드)과 **공식 Instagram 계정 링크**(`View on Instagram →`, 모달 헤더의 `@handle` 배지)를 함께 표시합니다. Instagram 계정 URL은 2026-12-18 `web_search`로 실존(공식·인증) 확인했습니다.
+20개 룩 모두 공식 YouTube 영상(임베드)을 표시합니다. 1~10번 룩은 **공식 Instagram 계정 링크**(`View on Instagram →`, 모달 헤더의 `@handle` 배지)도 함께 표시하며, Instagram 계정 URL은 2026-12-18 `web_search`로 실존(공식·인증) 확인했습니다. 11~20번 룩은 공식 YouTube 채널만 연결합니다(Instagram 핸들은 별도 확인 전이라 비워 둠).
 
 | 룩 | YouTube (임베드) | Instagram (공식 계정) |
 | --- | --- | --- |
@@ -175,6 +207,16 @@ const AFFILIATE = {
 | 08 Dance Practice | IVE (HEYA dance practice) | `@ivestarship` |
 | 09 Trench & Scarf | `@Burberry` | `@burberry` |
 | 10 Lip & Cheek Gradient | `@3ce_official` | `@3ce_official` |
+| 11 Song Hye-kyo Ginseng Glow | `@SulwhasooIndonesia` (First Care Activating Serum, `SAmnKmuEDpA`) | — |
+| 12 Go Youn-jung Clean Glow | `@goodal_official` (Houttuynia Cordata film, `zW50nJg-o6I`) | — |
+| 13 Wonyoung Innisfree Glow | `@innisfreeofficial` (Vita C 7-Day Tone-Up Serum, `B7Z7wOqfAwI`) | — |
+| 14 Winter Espoir Velvet | `@eSpoirstory` (Be Velvet foundation, `zZBRns8gjRs`) | — |
+| 15 Karina Chanel Beauty | `@aespa` (KARINA CHANEL BEAUTY Behind, `u97m7gNgBM0`) | — |
+| 16 Jennie Chanel 25 | `@CHANEL` (CHANEL 25 Handbag Campaign, `lXWJ6xY14x0`) | — |
+| 17 Wonyoung Miu Miu Select | `@miumiu` (Miu Miu Select, `yAmEoSgFi7k`) | — |
+| 18 Karina Prada Holiday | `@Prada` (Prada Holiday: Karina’s Gingerbread Cookies, `TFM9oZbCBvU`) | — |
+| 19 Suzy Longines Office | `@longineswatches` (LONGINES CONQUEST 2024 - SUZY, `_YD73BwkFWE`) | — |
+| 20 Kim Ji-won Queen of Tears Glam | `@bvlgariofficial` (Divas’ Dream holiday film, `AcWL4DSNzTE`) | — |
 
 - 모달이 열리면(룩 카드 클릭 시) 공식 YouTube iframe이 **자동으로 즉시 로드**됩니다 — `Load official post` 대기 버튼 없음. 인스타그램 `postUrl`이 있는 룩은 `blockquote`+공식 `embed.js` 후 실패 시 슬롯 카드로 복귀.
 - 모달 레이아웃: 패널 `min(1040px, 92vw)`, 좌 36%(4:5 비율·sticky·max-height 480px) : 우 64% 본문. 작은 노트북(1280~1366px)에서도 좌우 잘림 없음.
@@ -187,6 +229,11 @@ const AFFILIATE = {
 
 | 파일 | 내용 |
 | --- | --- |
+| `v2-desktop.png` · `v2-desktop-full.png` | 4차 개편 1280×720 첫 화면 / 전체(20개 룩) |
+| `v2-mobile.png` | 4차 개편 390×844 첫 화면 |
+| `v2-grid-desktop.png` · `v2-mobile-toolbar.png` · `v2-mobile-grid.png` | 20개 룩 그리드 · 모바일 필터(CELEBRITY/SHOW-SCENE 44px 칩) |
+| `v2-modal-desktop.png` · `v2-modal-mobile.png` · `v2-modal-items.png` | 신규 룩 모달 상단 절약률 · 아이템 `Original → Dupe · SAVE %` · 버튼 |
+| `v2-copyright.png` | `/copyright.html` |
 | `desktop.png` · `desktop-full.png` | 데스크톱 첫 화면 / 전체 페이지 |
 | `redesign-hero-1366.png` · `redesign-hero-1440.png` · `redesign-hero-1280.png` | 1366×768 · 1440×900 · 1280×720 첫 화면(히어로 + 필터 바 + 룩북 상단) |
 | `desktop-grid.png` | 룩북 그리드 |
@@ -224,6 +271,8 @@ const AFFILIATE = {
 - **시장별 가격·배송 조건**은 미국 기준입니다. 영국·호주·캐나다 타겟이면 통화·배송 문구를 바꿔야 합니다.
 - 듀프 비교표의 프레스티지 4건(Protini, Unseen, FCAS, Dior Lip Glow)은 브랜드·리테일러 페이지의 정가를 썼고, 캡처는 남기지 않았습니다.
 - 상세는 여전히 모달 방식입니다. 룩별 개별 URL이 필요하면 `look/{slug}/index.html` 정적 빌드 단계가 추가로 필요합니다(현재 `#look-슬러그` 해시 + 가이드에서 딥링크).
-- 레퍼런스 영상 10건은 모두 공식 채널 영상으로 연결했습니다(MUSINSA Japan·Laneige US·Matin Kim·JO YURI·COSRX·Terminal 27(Acne Studios)·CLIO·IVE·Burberry·3CE). 이미지는 각 영상의 공식 썸네일(영상 스틸)에서 4:5로 크롭했으므로, 원본 영상이 내려가면 이미지와 임베드가 함께 무효가 됩니다.
+- 레퍼런스 영상 20건은 모두 공식 채널 영상으로 연결했습니다(1~10: MUSINSA Japan·Laneige US·Matin Kim·JO YURI·COSRX·Terminal 27(Acne Studios)·CLIO·IVE·Burberry·3CE / 11~20: Sulwhasoo Indonesia·goodal·INNISFREE·espoir·aespa·CHANEL·Miu Miu·Prada·Longines·Bvlgari). 이미지는 각 영상의 공식 썸네일(영상 스틸)에서 4:5로 크롭했으므로, 원본 영상이 내려가면 이미지와 임베드가 함께 무효가 됩니다.
+- 11~20번 룩 이미지 일부(Jennie CHANEL 25·Karina Prada·Karina CHANEL Beauty 등)는 썸네일에서 400~560px 폭을 잘라 895×1120으로 확대했으므로 원본 576×720 크롭보다 약간 부드럽습니다.
+- YesStyle 검색 결과 수는 로케일(US/KR)에 따라 크게 달라집니다(예: `cardigan` KR 131건 vs US 2건). 4차 검증은 영어권 방문자 기준인 US 로케일로 했습니다.
 - 뉴스레터·댓글·계정 기능은 없습니다(제휴 심사에 필요한 최소 구성).
 - 표시 브랜드명은 **SEOUL EDIT**, 도메인·메일 주소는 `unsegol.com`·`hello@unsegol.com` 그대로입니다(브랜드와 도메인이 다르므로 나중에 도메인을 바꿀지 판단이 필요합니다). 이름을 또 바꾸려면 HTML 9개의 `<title>`·OG·JSON-LD·`.masthead`·푸터와 `favicon.svg`의 머리글자를 함께 고치세요.
