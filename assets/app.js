@@ -5007,7 +5007,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=WOzkBpE95EI"
     },
     blurb:
-      "Dr.Althea put Jang Wonyoung in front of a bare white wall and one white tube: the 345 Relief Cream that has been the Korean barrier pick on Amazon all year. The routine around it is four steps — barrier cream, PDRN night cream, vitamin C serum, cleansing balm — and swaps to about $55 from $99 with Amazon dupes.",
+      "Dr.Althea put Jang Wonyoung in front of a bare white wall and one white tube: the 345 Relief Cream that has been the Korean barrier pick on Amazon all year. The routine around it is four steps — barrier cream, PDRN night cream, vitamin C serum, cleansing balm — and swaps to about $67 from $99 with Amazon dupes.",
     items: [
       {
         role: "Barrier relief gel cream",
@@ -5073,13 +5073,13 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=F3h1k2AhNBg"
     },
     blurb:
-      "Torriden's DIVE IN line is the quiet Korean hydrator that went viral because five weights of hyaluronic acid at about $20 do the job of a $70 serum. The CORTIS film is a mini-drama about the last bottle; the routine is serum, cream, mask and toner pad, about $92 at full price and $54 with Amazon swaps.",
+      "Torriden's DIVE IN line is the quiet Korean hydrator that went viral because five weights of hyaluronic acid at about $20 do the job of a $70 serum. The CORTIS film is a mini-drama about the last bottle; the routine is serum, cream, mask and toner pad, about $92 at full price and $53 with Amazon swaps.",
     items: [
       {
         role: "Hyaluronic acid serum",
         original: { brand: "Torriden", name: "DIVE IN Low Molecular Hyaluronic Acid Serum 50 ml", query: "torriden dive in serum", price: 21, src: "torriden.com US$21" },
         dupe: { brand: "The Ordinary", name: "Hyaluronic Acid 2% + B5 30 ml", price: 8.9, retailer: "amazon", query: "the ordinary hyaluronic acid 2 b5", src: "theordinary.com US$8.90" },
-        note: "A watery layer on damp skin before anything else. Torriden uses five molecular weights of hyaluronic acid; the Ordinary pairs two with vitamin B5 for about a third of the price.",
+        note: "A watery layer on damp skin before anything else. Torriden uses five molecular weights of hyaluronic acid; the Ordinary pairs two with vitamin B5 for less than half the price.",
         matchScore: "86% Formula Match",
         compareNote: "Same: light, watery hyaluronic acid serum that plumps damp skin · Diff: Torriden has five HA weights, the Ordinary is a little tackier",
         checkedAt: "Checked Dec 2026"
@@ -5139,7 +5139,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=ToLYeMut2Ec"
     },
     blurb:
-      "Laneige's Glaze Craze Tinted Lip Serum is the gloss-balm hybrid that took over US drugstore shelves in 2025 and still leads the K-beauty lip wall. This four-piece set is the whole Laneige lip-and-sleep routine — tinted serum, glowy balm, sleeping mask and Cream Skin — about $101 full price and $55 with the Amazon swaps.",
+      "Laneige's Glaze Craze Tinted Lip Serum is the gloss-balm hybrid that took over US drugstore shelves in 2025 and still leads the K-beauty lip wall. This four-piece set is the whole Laneige lip-and-sleep routine — tinted serum, glowy balm, sleeping mask and Cream Skin — about $102 full price and $49 with the Amazon swaps.",
     items: [
       {
         role: "Tinted lip serum",
@@ -5209,7 +5209,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=YCffCzCIW7A"
     },
     blurb:
-      "COSRX has been the gateway K-beauty brand for a decade, and the RX Lab film is its glow-skin routine in 40 seconds: snail mucin essence, snail cream, the new six-peptide booster and the low pH cleanser. Full price is about $68; the Amazon swaps bring it to $50.",
+      "COSRX has been the gateway K-beauty brand for a decade, and the RX Lab film is its glow-skin routine in 40 seconds: snail mucin essence, snail cream, the new six-peptide booster and the low pH cleanser. Full price is about $68; the Amazon swaps bring it to $54.",
     items: [
       {
         role: "Snail mucin essence",
@@ -5275,7 +5275,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=u6AJw-JR1VE"
     },
     blurb:
-      "HERA is the Korean department-store cushion brand, and the Black Cushion Universe film is its most-watched campaign. The look is a full K-beauty base: cushion, nude gloss, cleansing foam and UV protector — about $128 at full price and $62 with Amazon swaps.",
+      "HERA is the Korean department-store cushion brand, and the Black Cushion Universe film is its most-watched campaign. The look is a full K-beauty base: cushion, nude gloss, cleansing foam and UV protector — about $128 at full price and $58 with Amazon swaps.",
     items: [
       {
         role: "Semi-matte cushion",
@@ -5343,7 +5343,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=Wh7tYME0XiM"
     },
     blurb:
-      "TIRTIR's Mask Fit Red Cushion is the Korean cushion Americans buy by the million, and the brand just followed it with the Tinted Skin Glow Cushion — a dewy, lower-coverage sister. The edit pairs both with the makeup fixer and pore serum: about $88 full price, $54 with swaps.",
+      "TIRTIR's Mask Fit Red Cushion is the Korean cushion Americans buy by the million, and the brand just followed it with the Tinted Skin Glow Cushion — a dewy, lower-coverage sister. The edit pairs both with the makeup fixer and pore serum: about $92 full price, $55 with swaps.",
     items: [
       {
         role: "Red cushion foundation",
@@ -5409,7 +5409,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=RvUuK72_BAc"
     },
     blurb:
-      "CLIO dressed ALLDAY PROJECT in white hanbok silhouettes for its Korea Heritage Service collection, and the makeup is the brand's core four: mesh glow cushion, crystal glam tint, pro eye palette and the kill lash mascara. Full price about $98, and under $45 with Amazon swaps.",
+      "CLIO dressed ALLDAY PROJECT in white hanbok silhouettes for its Korea Heritage Service collection, and the makeup is the brand's core four: mesh glow cushion, crystal glam tint, pro eye palette and the kill lash mascara. Full price about $98, and about $58 with Amazon swaps.",
     items: [
       {
         role: "Mesh glow cushion",
@@ -5477,7 +5477,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=UUw1zXjNCEE"
     },
     blurb:
-      "JUNGSAEMMOOL is the makeup artist brand Korean celebrities are dressed with, and the Essential Skin Nuder Cushion is its cult base — skin-like, low-coverage, expensive-looking. The edit includes the long-wear version, the artist concealer palette and the setting mist: $147 at full price, $77 with Amazon dupes.",
+      "JUNGSAEMMOOL is the makeup artist brand Korean celebrities are dressed with, and the Essential Skin Nuder Cushion is its cult base — skin-like, low-coverage, expensive-looking. The edit includes the long-wear version, the artist concealer palette and the setting mist: $147 at full price, $72 with Amazon dupes.",
     items: [
       {
         role: "Nuder cushion",
@@ -5544,7 +5544,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=MggxG3DW0w8"
     },
     blurb:
-      "INBORA is the Korean makeup artist whose bridal and wedding-guest tutorials US beauty TikTok keeps reposting. Her wedding-guest look is the neat, expensive kind of clean: glossy neutral lip, soft definition, lifted base — about $85 full price and $48 with the Amazon and drugstore swaps.",
+      "INBORA is the Korean makeup artist whose bridal and wedding-guest tutorials US beauty TikTok keeps reposting. Her wedding-guest look is the neat, expensive kind of clean: glossy neutral lip, soft definition, lifted base — about $85 full price and $46 with the Amazon and drugstore swaps.",
     items: [
       {
         role: "Neutral lip gloss",
@@ -5615,7 +5615,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=6FIxNjZu1CY"
     },
     blurb:
-      "ANDA's 10-minute morning makeup is the weekday routine her 1.7 million viewers copy: sunscreen instead of foundation, a light cushion on the T-zone, one coral lip and a cream blush. It is four products, about $92 at full price and $55 with the Amazon dupes.",
+      "ANDA's 10-minute morning makeup is the weekday routine her 1.7 million viewers copy: sunscreen instead of foundation, a light cushion on the T-zone, one coral lip and a cream blush. It is four products, about $89 at full price and $62 with the Amazon dupes.",
     items: [
       {
         role: "Tone-up sunscreen",
@@ -5685,7 +5685,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=xC0PpUaOf6U"
     },
     blurb:
-      "Anua's PDRN Hyaluronic Acid Capsule 100 line is the brand's answer to the salmon-DNA boom — a serum, cream, mist and mask built on the same watery glow as the Heartleaf toner. The four-piece set is about $94 at full price and $56 with Amazon swaps.",
+      "Anua's PDRN Hyaluronic Acid Capsule 100 line is the brand's answer to the salmon-DNA boom — a serum, cream, mist and mask built on the same watery glow as the Heartleaf toner. The four-piece set is about $94 at full price and $57 with Amazon swaps.",
     items: [
       {
         role: "PDRN capsule serum",
@@ -5751,7 +5751,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=YV2Uw59V9Qs"
     },
     blurb:
-      "dasique's Cottagecore Collection is the brand's softest palette yet — petal blush, beige knit shadow and a jelly lip. The edit is dasique's four core products, about $67 full price and under $44 with the Amazon swaps.",
+      "dasique's Cottagecore Collection is the brand's softest palette yet — petal blush, beige knit shadow and a jelly lip. The edit is dasique's four core products, about $67 full price and $44 with the Amazon swaps.",
     items: [
       {
         role: "Mood cheek blush",
@@ -5824,7 +5824,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=A0GqKTgSpuE"
     },
     blurb:
-      "In Netflix's Boyfriend on Demand, Jisoo plays burnt-out webtoon producer Seo Mi-rae, and this scene is her dressed for the dating service: an oversized black blazer, a sheer birdcage veil and a pearl earring. The look is a sharp, all-black office uniform — about $1,189 at designer prices and $143 with the dupes.",
+      "In Netflix's Boyfriend on Demand, Jisoo plays burnt-out webtoon producer Seo Mi-rae, and this scene is her dressed for the dating service: an oversized black blazer, a sheer birdcage veil and a pearl earring. The look is a sharp, all-black office uniform — about $621 at retail prices and $92 with the dupes.",
     items: [
       {
         role: "Black tailored blazer",
@@ -5891,7 +5891,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=55ATD_SJ_Xw"
     },
     blurb:
-      "Love in Disguise (나의 유죄인간) stars Seol In-ah as special-forces detective Kang Jae-hee, who goes undercover as a male secretary in a black suit, white shirt and oxfords. The outfit is deliberately plain and severe — $950 at retail and $130 with the Amazon swaps.",
+      "Love in Disguise (나의 유죄인간) stars Seol In-ah as special-forces detective Kang Jae-hee, who goes undercover as a male secretary in a black suit, white shirt and oxfords. The outfit is deliberately plain and severe — $1,013 at retail and $128 with the Amazon swaps.",
     items: [
       {
         role: "Black suit jacket",
@@ -6025,7 +6025,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=xLhmKJx7mE0"
     },
     blurb:
-      "Kim Seon-ho plays interpreter Joo Ho-jin in Netflix's Can This Love Be Translated?, and his winter look is the quiet-luxury menswear formula: camel overcoat, brown merino turtleneck, dark tailored trousers and leather derby shoes. It is about $908 at retail and $194 with the dupes.",
+      "Kim Seon-ho plays interpreter Joo Ho-jin in Netflix's Can This Love Be Translated?, and his winter look is the quiet-luxury menswear formula: camel overcoat, brown merino turtleneck, dark tailored trousers and leather derby shoes. It is about $867 at retail and $194 with the dupes.",
     items: [
       {
         role: "Camel wool overcoat",
@@ -6091,7 +6091,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=XE1x0CoI7tI"
     },
     blurb:
-      "Hearts2Hearts left Incheon for the 2026 Asia Artist Awards in the group's winter airport uniform: long camel and black coats, cream shearling and fur-trimmed jackets, mini boots and a beanie. The layered look is about $2,871 with the designer originals and $251 with the dupes.",
+      "Hearts2Hearts left Incheon for the 2026 Asia Artist Awards in the group's winter airport uniform: long camel and black coats, cream shearling and fur-trimmed jackets, mini boots and a beanie. The layered look is about $3,101 with the designer originals and $227 with the dupes.",
     items: [
       {
         role: "Long wool coat",
@@ -6289,7 +6289,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=eBSHbfo_Hu8"
     },
     blurb:
-      "IVE's departure for the 2026 MAMA Awards was a coordinated winter palette: camel and chocolate wool coats, cream fur and shearling jackets, tan UGG minis and quilted chain bags. Copy the formula with one coat, one shearling and a mini boot — about $3,241 in originals, $239 with dupes.",
+      "IVE's departure for the 2026 MAMA Awards was a coordinated winter palette: camel and chocolate wool coats, cream fur and shearling jackets, tan UGG minis and quilted chain bags. Copy the formula with one coat, one shearling and a mini boot — about $3,316 in originals, $239 with dupes.",
     items: [
       {
         role: "Camel tailored coat",
