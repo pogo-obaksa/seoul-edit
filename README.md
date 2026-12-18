@@ -59,9 +59,9 @@ web/kfit-magazine/
 └── assets/
     ├── app.js                 # 룩북 10개(41개 아이템) + 듀프 8쌍 + 필터/모달/비교표 렌더링
     ├── style.css              # 에디토리얼 매거진 스타일(반응형 · 표→카드 스택)
-    ├── fonts.css · fonts/     # Playfair Display + Inter (셀프 호스팅 woff2)
+    ├── fonts.css · fonts/     # Instrument Serif + DM Sans (셀프 호스팅 woff2)
     ├── favicon.svg
-    └── look-*.jpg             # AI 생성 에디토리얼 화보 10장 (895×1120, 4:5)
+    └── img/look-*.jpg         # 공식 브랜드 캠페인·공식 유튜브 영상 스틸 10장 (895×1120, 4:5)
 ```
 
 ## 데이터 구조 (`assets/app.js`)
@@ -200,13 +200,13 @@ const AFFILIATE = {
 2. **가격 재확인**: 위 표의 `src` 기준으로 한 번 더 확인 후 `PRICE_CHECKED`·각 페이지 날짜 갱신.
 3. **도메인 연결**: `unsegol.com`은 현재 Cloudflare 도메인 + Vercel에 직접 배포된 상태(운세골). 새 사이트를 GitHub Pages/Vercel에 올린 뒤 DNS만 교체하면 기존 사이트는 건드리지 않고 전환됩니다.
 4. **검색 등록**: `sitemap.xml`(9 URL)·`robots.txt` 그대로 사용. Google Search Console·Bing 제출, 가이드 4편 색인 요청.
-5. **이미지 고지**: 모든 화보는 AI 생성입니다. 광고 심사·저작권 이슈를 피하려고 실존 인물 사진을 쓰지 않았고, 페이지에도 그렇게 적혀 있습니다.
+5. **이미지 고지**: 화보는 모두 브랜드·채널의 공식 캠페인 영상 스틸에서 4:5로 크롭해 `assets/img/`에 로컬 저장했고, 카드마다 `Still: …` 크레딧과 원본 영상 링크(모달의 공식 임베드)를 붙였습니다. AI 생성 이미지는 쓰지 않습니다.
 
 ## 알려진 한계 / 판단이 필요한 부분
 
 - **시장별 가격·배송 조건**은 미국 기준입니다. 영국·호주·캐나다 타겟이면 통화·배송 문구를 바꿔야 합니다.
 - 듀프 비교표의 프레스티지 4건(Protini, Unseen, FCAS, Dior Lip Glow)은 브랜드·리테일러 페이지의 정가를 썼고, 캡처는 남기지 않았습니다.
 - 상세는 여전히 모달 방식입니다. 룩별 개별 URL이 필요하면 `look/{slug}/index.html` 정적 빌드 단계가 추가로 필요합니다(현재 `#look-슬러그` 해시 + 가이드에서 딥링크).
-- Instagram 레퍼런스 7건은 공식 게시물 코드를 확인하지 못해 슬롯으로 남겼습니다.
+- 레퍼런스 영상 10건은 모두 공식 채널 영상으로 연결했습니다(MUSINSA Japan·Laneige US·Matin Kim·JO YURI·COSRX·Terminal 27(Acne Studios)·CLIO·IVE·Burberry·3CE). 이미지는 각 영상의 공식 썸네일(영상 스틸)에서 4:5로 크롭했으므로, 원본 영상이 내려가면 이미지와 임베드가 함께 무효가 됩니다.
 - 뉴스레터·댓글·계정 기능은 없습니다(제휴 심사에 필요한 최소 구성).
 - 표시 브랜드명은 **SEOUL EDIT**, 도메인·메일 주소는 `unsegol.com`·`hello@unsegol.com` 그대로입니다(브랜드와 도메인이 다르므로 나중에 도메인을 바꿀지 판단이 필요합니다). 이름을 또 바꾸려면 HTML 9개의 `<title>`·OG·JSON-LD·`.masthead`·푸터와 `favicon.svg`의 머리글자를 함께 고치세요.

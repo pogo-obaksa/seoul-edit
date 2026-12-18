@@ -114,16 +114,16 @@ const LOOKS = [
     styles: ["seoul-street"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "neutral"],
-    image: "assets/look-airport.jpg",
-    alt: "Editorial photo of a woman in an oversized camel wool coat and cream muffler walking through a bright airport terminal",
-    credit: "Styled after the winter airport uniform",
+    image: "assets/img/look-airport.jpg",
+    alt: "Campaign still of Han So Hee in a long black coat, hands raised to her hair, for MUSINSA STANDARD WOMAN",
+    credit: "MUSINSA STANDARD WOMAN with Han So Hee",
     referenceLook: {
-      platform: "instagram",
-      handle: "@for_everyoung10",
+      platform: "youtube",
+      handle: "@musinsa_japan",
       caption:
-        "The departure-day post: one long coat that swallows the shoulders, a muffler thick enough to sleep in, and nothing else competing.",
-      embedUrl: "",
-      postUrl: ""
+        "MUSINSA STANDARD WOMAN's campaign film with Han So Hee — one long dark coat, hands in the hair, no styling noise around it.",
+      embedUrl: "https://www.youtube.com/embed/6sjCZUZNerw",
+      postUrl: "https://www.youtube.com/watch?v=6sjCZUZNerw"
     },
     blurb:
       "The uniform behind every January dispatch photo: a long coat that swallows the shoulders, a scarf thick enough to double as a pillow, and a bag small enough to disappear under the elbow. The Korean pieces here are the ones foreign shoppers actually hunt down — Stand Oil's Chubby Bag and a Low Classic coat — priced against what they cost in Seoul.",
@@ -211,16 +211,16 @@ const LOOKS = [
     styles: ["glass-skin"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["cool", "neutral"],
-    image: "assets/look-glass-skin.jpg",
-    alt: "Close-up beauty portrait of a Korean woman with luminous glass skin and a glossy peach lip",
-    credit: "The four-product dewy base",
+    image: "assets/img/look-glass-skin.jpg",
+    alt: "Beauty still of Jin of BTS for Laneige, skin lit from the front, one bare shoulder, no powder",
+    credit: "Laneige US — Cream Skin with Jin",
     referenceLook: {
       platform: "youtube",
-      handle: "@romand8164",
+      handle: "@LANEIGE_US",
       caption:
-        "rom&nd's own 22-second film for the Juicy Flash Lip Oil — oil coat, mirror shine, no powder anywhere. The finish this look is rebuilt from.",
-      embedUrl: "https://www.youtube.com/embed/c9U3sySZcL4",
-      postUrl: "https://www.youtube.com/watch?v=c9U3sySZcL4"
+        "Laneige's own Cream Skin film with Jin — wet highlight, no powder, the finish this look is rebuilt from.",
+      embedUrl: "https://www.youtube.com/embed/hItAOufK-Oo",
+      postUrl: "https://www.youtube.com/watch?v=hItAOufK-Oo"
     },
     blurb:
       "The stage-cam close-up skin everyone screenshots: wet-looking highlight, a lip that reads juicy rather than pigmented, and absolutely no powder. Laneige's Cream Skin does the first layer, a mesh cushion does the second, and the rest is drugstore.",
@@ -308,16 +308,16 @@ const LOOKS = [
     styles: ["seoul-street"],
     skinTypes: ["oily"],
     undertones: ["cool", "neutral"],
-    image: "assets/look-seoul-mono.jpg",
-    alt: "Street style photo of a woman in a black cropped bomber jacket and wide-leg light denim in a Seoul alley",
-    credit: "Black, blue, metal — nothing else",
+    image: "assets/img/look-seoul-mono.jpg",
+    alt: "Campaign still of Ningning in a brown tee and a Matin Kim cap, against a wall of black speaker cones",
+    credit: "Matin Kim × Ningning",
     referenceLook: {
-      platform: "instagram",
-      handle: "@newbalance",
+      platform: "youtube",
+      handle: "@MATINKIM-is2dm",
       caption:
-        "Seongsu street fit in the brand's own frame: cropped bomber on top, wide denim below, one grey sneaker.",
-      embedUrl: "",
-      postUrl: ""
+        "Matin Kim's own campaign with Ningning — cap worn low, brown tee, a jacket off the shoulder. The Seongsu frame.",
+      embedUrl: "https://www.youtube.com/embed/QGISa6I2kqQ",
+      postUrl: "https://www.youtube.com/watch?v=QGISa6I2kqQ"
     },
     blurb:
       "Seongsu-dong in one outfit: a cropped bomber that ends exactly at the waist, denim wide enough to hide the shoes, Gentle Monster frames on the face, and one grey sneaker doing all the talking. Keep the palette to black, indigo and metal and it works anywhere.",
@@ -423,16 +423,16 @@ const LOOKS = [
     styles: ["clean-girl"],
     skinTypes: ["dry"],
     undertones: ["warm", "neutral"],
-    image: "assets/look-drama-cardigan.jpg",
-    alt: "Woman in a cream cable-knit cardigan and pearl necklace sitting by a sunlit cafe window",
-    credit: "The second-lead-winning outfit",
+    image: "assets/img/look-drama-cardigan.jpg",
+    alt: "Still of Jo Yuri in a red and black Mardi Mercredi top with a pearl necklace, arms raised in her hair",
+    credit: "Mardi Mercredi — Jo Yuri short film",
     referenceLook: {
-      platform: "instagram",
-      handle: "@mardimercredi",
+      platform: "youtube",
+      handle: "@JOYURI_offcl",
       caption:
-        "Cream knit, satin slip, small pearls — the cardigan scene in the label's own styling.",
-      embedUrl: "",
-      postUrl: ""
+        "Jo Yuri's 'Mardi Mercredi' short film for the label — red knit, small pearls, hair pushed back. The cardigan-and-pearl styling in the brand's own frame.",
+      embedUrl: "https://www.youtube.com/embed/ipuXy59fW8s",
+      postUrl: "https://www.youtube.com/watch?v=ipuXy59fW8s"
     },
     blurb:
       "The cardigan scene: cable knit a size too big, a slip dress underneath, pearls small enough to look inherited. Mardi Mercredi's flower-intarsia knits are the ones being resold abroad at three times Korean retail — here is what they cost at home.",
@@ -520,16 +520,16 @@ const LOOKS = [
     styles: ["glass-skin"],
     skinTypes: ["oily", "sensitive"],
     undertones: ["neutral", "cool"],
-    image: "assets/look-oliveyoung-routine.jpg",
-    alt: "Flat lay of unbranded Korean skincare bottles, cream jar and cushion on cream linen with eucalyptus",
-    credit: "The four bottles everyone films",
+    image: "assets/img/look-oliveyoung-routine.jpg",
+    alt: "Still of a model holding the COSRX Ceramide Skin Barrier Moisturizer against a pale blue backdrop",
+    credit: "COSRX — Ceramide Skin Barrier Moisturizer",
     referenceLook: {
-      platform: "instagram",
-      handle: "@oliveyoung_global",
+      platform: "youtube",
+      handle: "@COSRXcosmetic",
       caption:
-        "Olive Young's own routine post: toner, serum, cream, sunscreen, in the order the shelf gets filmed.",
-      embedUrl: "",
-      postUrl: ""
+        "COSRX's own film for the Ceramide Skin Barrier Moisturizer — the cream that closes the four-step shelf routine this look is built on.",
+      embedUrl: "https://www.youtube.com/embed/Le6I3v6n9nU",
+      postUrl: "https://www.youtube.com/watch?v=Le6I3v6n9nU"
     },
     blurb:
       "Every haul video lands on the same four steps: heartleaf toner, an arbutin serum, a hyaluronic cream, and a sunscreen you will actually reapply. This is the shelf — Anua, Beauty of Joseon, Torriden, COSRX — and the drugstore version of the same shelf.",
@@ -617,16 +617,16 @@ const LOOKS = [
     styles: ["clean-girl"],
     skinTypes: ["dry"],
     undertones: ["warm"],
-    image: "assets/look-cafe-date.jpg",
-    alt: "Woman in a cream shearling jacket, pleated skirt and knee-high boots outside a snowy Seoul cafe",
-    credit: "Snow on the ground, coffee in hand",
+    image: "assets/img/look-cafe-date.jpg",
+    alt: "Still of a model in a black openwork knit with pearls at the neckline, from Acne Studios' Fluid Ensembles film",
+    credit: "Acne Studios — 'Fluid Ensembles'",
     referenceLook: {
-      platform: "instagram",
-      handle: "@matinkim_official",
+      platform: "youtube",
+      handle: "@terminal27",
       caption:
-        "Winter layers from the brand feed: cropped outer, knit underneath, pleated skirt and boots below.",
-      embedUrl: "",
-      postUrl: ""
+        "Acne Studios' 'Fluid Ensembles' film — an openwork knit over a sheer layer, pearls at the collarbone. Winter layering without a coat.",
+      embedUrl: "https://www.youtube.com/embed/A4lFFNYt5O0",
+      postUrl: "https://www.youtube.com/watch?v=A4lFFNYt5O0"
     },
     blurb:
       "The outfit that survives a Seoul December: cropped shearling for warmth without the bulk, a pleated skirt that keeps the silhouette short on top and long in the leg, and boots that can handle ice.",
@@ -714,14 +714,14 @@ const LOOKS = [
     styles: ["clean-girl"],
     skinTypes: ["oily", "sensitive"],
     undertones: ["neutral", "warm"],
-    image: "assets/look-clean-girl.jpg",
-    alt: "Flat lay of a cushion compact, brow pencil, peach lip tint and cream blush on ivory marble",
-    credit: "Four products, seven minutes",
+    image: "assets/img/look-clean-girl.jpg",
+    alt: "Close-up still of a model's cheek and lips with the CLIO Kill Cover cushion held beside her face",
+    credit: "CLIO — Kill Cover cushion with Choi So-ra",
     referenceLook: {
       platform: "youtube",
-      handle: "클리오 CLIO",
+      handle: "@CLIO_official",
       caption:
-        "CLIO's own 15-second film for the Kill Cover cushion line — one thin layer, nothing else on the skin.",
+        "CLIO's Kill Cover cushion film with Choi So-ra — one thin layer, the shine kept on the skin instead of pressed away.",
       embedUrl: "https://www.youtube.com/embed/qhmY5xGsbg0",
       postUrl: "https://www.youtube.com/watch?v=qhmY5xGsbg0"
     },
@@ -811,9 +811,9 @@ const LOOKS = [
     styles: ["seoul-street"],
     skinTypes: ["oily"],
     undertones: ["cool", "neutral"],
-    image: "assets/look-dance-practice.jpg",
-    alt: "Woman in an oversized grey sweatshirt and wide black track pants mid-dance in a mirrored studio",
-    credit: "The practice-room uniform",
+    image: "assets/img/look-dance-practice.jpg",
+    alt: "Still from IVE's 'HEYA' dance practice: six members in white tops and wide black trousers in a mirrored studio",
+    credit: "IVE — 'HEYA' dance practice",
     referenceLook: {
       platform: "youtube",
       handle: "IVE",
@@ -908,16 +908,16 @@ const LOOKS = [
     styles: ["office-chic"],
     skinTypes: ["dry"],
     undertones: ["warm"],
-    image: "assets/look-trench-scarf.jpg",
-    alt: "Woman in a beige trench coat, cream turtleneck and checked scarf walking under ginkgo trees",
-    credit: "Ginkgo season, one coat",
+    image: "assets/img/look-trench-scarf.jpg",
+    alt: "Black and white Burberry campaign still of a model in a belted trench coat seated on a stool",
+    credit: "Burberry — 'The Trench, Portraits of an Icon'",
     referenceLook: {
-      platform: "instagram",
-      handle: "@acnestudios",
+      platform: "youtube",
+      handle: "@Burberry",
       caption:
-        "The checked scarf this look is built around, styled by the label under ginkgo trees.",
-      embedUrl: "",
-      postUrl: ""
+        "Burberry's 'The Trench, Portraits of an Icon' — one belted trench, one stool, nothing else in the frame.",
+      embedUrl: "https://www.youtube.com/embed/Z9XfKGj6HPg",
+      postUrl: "https://www.youtube.com/watch?v=Z9XfKGj6HPg"
     },
     blurb:
       "The last two weeks of autumn, when the ginkgo turns and everyone in Seoul wears the same coat. Belt it, add a checked scarf and a black tote, and it works for an office, a gallery, and a 3 p.m. coffee.",
@@ -1005,16 +1005,16 @@ const LOOKS = [
     styles: ["glass-skin", "clean-girl"],
     skinTypes: ["sensitive", "dry"],
     undertones: ["cool", "warm"],
-    image: "assets/look-lip-gradient.jpg",
-    alt: "Beauty close-up of glossy gradient lips and a dewy flushed cheek against a pastel pink background",
-    credit: "One palette, four steps",
+    image: "assets/img/look-lip-gradient.jpg",
+    alt: "Still of a model in profile with a blurred red lip and matching cheek, from 3CE's LAZY POP lip stain film",
+    credit: "3CE — LAZY POP lip stain film",
     referenceLook: {
-      platform: "instagram",
-      handle: "@oliveyoung_global",
+      platform: "youtube",
+      handle: "@3ce_official",
       caption:
-        "Gradient lip and matching cheek, from the tutorial post the set is rebuilt from.",
-      embedUrl: "",
-      postUrl: ""
+        "3CE's LAZY POP main film — the blur at the lip line and the cheek that has to match it, both from the one tint.",
+      embedUrl: "https://www.youtube.com/embed/mLgE1ZjUVGU",
+      postUrl: "https://www.youtube.com/watch?v=mLgE1ZjUVGU"
     },
     blurb:
       "The gradient lip that launched a thousand tutorials, plus the cheek that has to match it. Four products, every dupe under $25, and the whole set costs less than one 3CE tint plus a laneige balm at retail.",
@@ -1183,6 +1183,14 @@ const CATEGORY_LABELS = {
   dupes: "Budget Dupes Under $25"
 };
 
+/* short forms for the card kicker line */
+const CATEGORY_SHORT = {
+  idol: "K-Idol",
+  drama: "K-Drama",
+  oliveyoung: "Olive Young",
+  dupes: "Dupes"
+};
+
 const STYLE_LABELS = {
   "glass-skin": "Glass Skin",
   "clean-girl": "Clean Girl",
@@ -1259,23 +1267,21 @@ function matches(look) {
 
 function cardMarkup(look, index) {
   const t = totals(look);
-  const meta = [
-    look.skinTypes.map((s) => SKIN_SHORT[s]).join("/"),
-    look.undertones.map((u) => UNDERTONE_SHORT[u]).join("/")
+  const kicker = [
+    "Look " + String(index + 1).padStart(2, "0"),
+    CATEGORY_SHORT[look.cat] || look.eyebrow,
+    look.items.length + " pieces"
   ].join(" · ");
   return `
-    <button class="card" type="button" data-slug="${look.slug}" aria-label="Open ${look.title}">
-      <div class="card-media">
+    <button class="card" type="button" data-slug="${look.slug}" aria-label="${look.title} — view breakdown">
+      <figure class="card-media">
         <img src="${look.image}" alt="${look.alt}" width="895" height="1120" ${index > 2 ? 'loading="lazy"' : ""} decoding="async">
-        <span class="card-cat">${look.eyebrow}</span>
-        <span class="card-save">Save ${t.save}%</span>
-        <span class="card-view">See the dupe breakdown</span>
-      </div>
+      </figure>
       <div class="card-body">
-        <p class="card-eyebrow">Look ${String(index + 1).padStart(2, "0")} · ${look.styles.map((s) => STYLE_LABELS[s]).join(" / ")}</p>
+        <p class="card-kicker">${kicker}</p>
         <h3 class="card-title">${look.title}</h3>
-        <p class="card-price"><s>${fmtUSD(t.orig)}</s><b>${fmtUSD(t.dupe)}</b><span class="pieces">${look.items.length} pieces</span></p>
-        <p class="card-meta">${meta}</p>
+        <p class="card-price"><s>${fmtUSD(t.orig)}</s><span class="to" aria-hidden="true">→</span><b>${fmtUSD(t.dupe)}</b></p>
+        <p class="card-credit">Still: ${look.credit}</p>
       </div>
     </button>`;
 }
@@ -1292,9 +1298,9 @@ function render() {
   const promo = `
     <aside class="promo-tile">
       <p class="card-eyebrow">Next drop · Friday</p>
-      <h3>Two new looks,<br>every week.</h3>
+      <h3>Two new looks, every week.</h3>
       <p>Airport dispatches, drama stills and the shelf from this month’s Olive Young haul — decoded the same way, original and dupe.</p>
-      <a class="btn btn-ghost" href="#how">How the edit is made</a>
+      <a class="link-arrow" href="#how">How the edit is made</a>
     </aside>`;
   grid.innerHTML = shown.length
     ? shown.map((look, i) => cardMarkup(look, i)).join("") + (unfiltered ? promo : "")
@@ -1435,7 +1441,7 @@ function referenceMarkup(look) {
         <p class="ref-caption">${ref.caption || ""}</p>
         ${open}
       </div>
-      <p class="ref-fine">Official account embeds only, never re-uploads. The styling photo above stays an AI editorial image.</p>
+      <p class="ref-fine">Only the brand's own channel is embedded here — never a re-upload. The still at the top of this panel is one frame of that film, credited on the card.</p>
     </section>`;
 }
 
@@ -1480,7 +1486,7 @@ function loadReference(button) {
   button.textContent = "Loading…";
 
   if (platform === "youtube") {
-    embed.innerHTML = `<iframe src="${ref.embedUrl}" title="${look.title} — official video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+    embed.innerHTML = `<iframe src="${ref.embedUrl}" title="${look.title} — official video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
     markEmbedLoaded(media);
     return;
   }
@@ -1557,10 +1563,7 @@ function openLook(slug) {
       <div class="modal-body">
         <p class="modal-eyebrow">Look ${String(index).padStart(2, "0")} · ${look.eyebrow}</p>
         <h2 class="modal-title" id="modal-title">${look.title}</h2>
-        <p class="look-meta">
-          <span>${look.skinTypes.map((s) => SKIN_SHORT[s]).join(" / ")}</span>
-          <span class="is-tone">${look.undertones.map((u) => UNDERTONE_SHORT[u]).join(" · ")} undertone</span>
-        </p>
+        <p class="look-note">Skin ${look.skinTypes.map((s) => SKIN_SHORT[s]).join(" / ")} · ${look.undertones.map((u) => UNDERTONE_SHORT[u]).join(" / ")} undertone · ${look.items.length} pieces</p>
         <p class="modal-blurb">${look.blurb}</p>
 
         <div class="price-compare">
@@ -1733,17 +1736,7 @@ function syncHeaderOffset() {
 }
 
 function fillStats() {
-  const pieces = LOOKS.reduce((sum, look) => sum + look.items.length, 0);
-  const avgSave = Math.round(
-    LOOKS.reduce((sum, look) => sum + totals(look).save, 0) / LOOKS.length
-  );
-  const set = (id, value) => {
-    const el = document.getElementById(id);
-    if (el) el.textContent = value;
-  };
-  set("stat-looks", LOOKS.length);
-  set("stat-items", pieces);
-  set("stat-save", avgSave + "%");
+  /* the numbers live in the cards themselves now — nothing to fill */
 }
 
 document.querySelectorAll("[data-cat-link]").forEach((link) => {
