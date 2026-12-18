@@ -71,7 +71,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261218n";
+const ASSET_V = "20261218o";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
