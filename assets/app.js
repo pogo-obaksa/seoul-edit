@@ -71,7 +71,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261218m";
+const ASSET_V = "20261218n";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -1689,7 +1689,7 @@ const LOOKS = [
     skinTypes: ["dry", "sensitive"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-karina-chanel.jpg",
-    alt: "Beauty still of Karina of aespa in a red openwork top against a scarlet backdrop, from her CHANEL Beauty behind-the-scenes film",
+    alt: "Beauty still of Karina of aespa in a red openwork top with a bob haircut, applying a pink lip tint, from her CHANEL Beauty behind-the-scenes film",
     credit: "CHANEL Beauty — behind-the-scenes film with Karina of aespa",
     referenceLook: {
       platform: "youtube",
@@ -1795,7 +1795,7 @@ const LOOKS = [
     skinTypes: ["dry"],
     undertones: ["warm", "neutral"],
     image: "assets/img/look-jennie-chanel.jpg",
-    alt: "Still of Jennie in a cream textured cardigan and black trousers on a city street, a white CHANEL 25 bag under her arm",
+    alt: "Still of Jennie in a cream textured jacket on a blue-sky New York street, from the CHANEL 25 handbag campaign",
     credit: "CHANEL — The CHANEL 25 Handbag campaign with Jennie",
     referenceLook: {
       platform: "youtube",
@@ -3396,7 +3396,7 @@ const LOOKS = [
     undertones: ["neutral"],
     image: "assets/img/look-v-celine.jpg",
     alt:
-      "Still of V of BTS in a grey and red argyle zip cardigan with gold buttons, standing in a doorway for Celine Printemps 2026",
+      "Close-up still of V of BTS in a grey and red argyle zip cardigan and a gold Celine necklace for Celine Printemps 2026",
     credit:
       "Celine — Printemps 2026 campaign with Taehyung (V of BTS)",
     referenceLook: {
