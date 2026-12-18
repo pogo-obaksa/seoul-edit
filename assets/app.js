@@ -5114,7 +5114,7 @@ function compareNoteMarkup(note) {
   const cells = parts.map((part, index) => {
     const isDiff = /^Diff:/i.test(part);
     const cls = isDiff ? "item-compare-diff" : "item-compare-same";
-    const sep = index ? '<span class="item-compare-sep" aria-hidden="true">·</span>' : "";
+    const sep = index ? '<span class="item-compare-sep" aria-hidden="true">·</span> ' : "";
     return `${sep}<span class="${cls}">${part}</span>`;
   });
   return `<p class="item-compare">${cells.join(" ")}</p>`;
