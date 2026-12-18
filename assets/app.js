@@ -49,6 +49,18 @@
    l10 3CE Blur Water Tint ...................... yesstyle.com US$17.10 (list)
    l10 Dasique Blending Mood Cheek .............. yesstyle.com US$22.00 (list)
    l10 Laneige Lip Glowy Balm ................... us.laneige.com US$19
+   l21 Haruharu Wonder Black Rice Hyaluronic Toner  amazon.com US$19.99 (10.1 fl oz)
+   l21 HUDA BEAUTY The Overachiever Concealer .... amazon.com US$39.99 (list)
+   l21 Peripera Ink Black Cara .................. yesstyle.com US$10.08 (list US$11.20)
+   l21 Benefit Dandelion Blush .................. amazon.com US$34.00 (0.21 oz)
+   l22 d'Alba Glow Fit Serum Cover Cushion ...... dalba.co.kr, KRW 48,000
+   l22 rom&nd Zero Matte Lipstick ............... yesstyle.com US$12.60 (list US$14.00)
+   l22 Espoir Nomudging Mascara Waterproof XP ... yesstyle.com US$19.55 (list US$23.00)
+   l22 Dior Rouge Blush 353 ..................... amazon.com US$49.00 (list)
+   l23 CHANEL Les Beiges Healthy Glow Foundation  macys.com US$69
+   l23 dasique Blending Mood Cheek .............. yesstyle.com US$22.00 (list)
+   l23 dasique Shadow Palette 15 Beige Knit ..... amazon.com US$19.40
+   l23 YSL The Slim Velvet Radical .............. yslbeautyus.com US$45
 
    Dupes sold on Amazon / YesStyle are typical listing prices for that exact
    product family; marketplace prices move daily, so they are labelled as
@@ -59,7 +71,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261218j";
+const ASSET_V = "20261218k";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -2297,6 +2309,333 @@ const LOOKS = [
         note: "Black patent, a slim ankle strap, a heel you can stand in for a two-hour dinner."
       }
     ]
+  },
+  {
+    slug: "pony-natural-goddess",
+    vertical: "beauty",
+    section: "creator",
+    title: "PONY’s Natural Goddess Everyday Makeup",
+    celebrity: "PONY Syndrome",
+    cardLabel: "PONY",
+    show: "Creator Video",
+    episode: "PONY Syndrome — Natural Goddess daily makeup (YouTube)",
+    shopQuery: { amazon: "korean skincare", yesstyle: "korean skincare" },
+    eyebrow: "Creator Picks",
+    cat: "creator",
+    tags: ["creator", "dupes", "oliveyoung"],
+    styles: ["clean-girl", "glass-skin"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "neutral"],
+    image: "assets/img/look-creator-pony.jpg",
+    alt: "Close-up still of PONY from her Natural Goddess makeup video, glossy rose lip and soft dewy skin, one hand in her hair",
+    credit: "PONY Syndrome — Natural Goddess daily makeup (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@PONYMakeup",
+      caption:
+        "PONY’s Natural Goddess video — the full product list sits in the description: Haruharu Wonder toner, Huda Beauty Overachiever, Peripera Ink Black Cara and Benefit Dandelion among them.",
+      embedUrl: "https://www.youtube.com/embed/VomFLbzlOKY",
+      postUrl: "https://www.youtube.com/watch?v=VomFLbzlOKY"
+    },
+    blurb:
+      "PONY builds the soft, expensive-looking daily face her channel is known for: a damp-layer toner, a bright under-eye, curled volume lashes and a baby-pink flush that never crosses into doll. Four of the products she uses in the video, each paired with the cheaper bottle that does the same step.",
+    items: [
+      {
+        role: "Hydrating toner",
+        original: {
+          brand: "Haruharu Wonder",
+          name: "Black Rice Hyaluronic Toner, 300 ml",
+          query: "haruharu wonder black rice hyaluronic toner",
+          price: 19.99,
+          src: "amazon.com US$19.99 (10.1 fl oz)"
+        },
+        dupe: {
+          brand: "CeraVe",
+          name: "Hydrating Face Toner",
+          price: 10.87,
+          retailer: "amazon",
+          query: "cerave hydrating toner",
+          src: "amazon.com US$10.87"
+        },
+        note: "Press in two thin layers before makeup instead of wiping with a pad. The toner is the first thing that goes on in the video; the CeraVe does the same prep step for about half."
+      },
+      {
+        role: "Under-eye concealer",
+        original: {
+          brand: "HUDA BEAUTY",
+          name: "The Overachiever Concealer",
+          query: "huda beauty the overachiever concealer",
+          price: 39.99,
+          src: "amazon.com US$39.99 (list)"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Hydrating Camo Concealer",
+          price: 8,
+          retailer: "amazon",
+          query: "elf hydrating camo concealer",
+          src: "amazon.com US$8.00"
+        },
+        note: "One dot under the eye, tap out with a fingertip, then pat the edge with the sponge. Full coverage both ways; the Huda is thicker, the e.l.f. is wetter and easier to blend."
+      },
+      {
+        role: "Volume mascara",
+        original: {
+          brand: "PERIPERA",
+          name: "Ink Black Cara 02 Volume Curling",
+          query: "peripera ink black cara mascara",
+          price: 10.08,
+          src: "yesstyle.com US$10.08 (list US$11.20)"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Lash ’N Roll Mascara",
+          price: 7,
+          retailer: "amazon",
+          query: "elf lash n roll mascara",
+          src: "amazon.com US$7.00"
+        },
+        note: "Wiggle the wand at the root and let it set for a second before the second coat. The Peripera curls straighter Asian lashes harder; the e.l.f. brush is the same idea at two-thirds of the price."
+      },
+      {
+        role: "Soft baby-pink blush",
+        original: {
+          brand: "BENEFIT Cosmetics",
+          name: "Dandelion Blush",
+          query: "benefit dandelion blush",
+          price: 34,
+          src: "amazon.com US$34.00 (0.21 oz)"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Primer-Infused Matte Blush",
+          price: 13.5,
+          retailer: "amazon",
+          query: "elf powder blush",
+          src: "amazon.com US$13.50"
+        },
+        note: "Dust it on the apple of the cheek and sweep upward, not down. The Benefit is the cooler baby pink; the e.l.f. reads a shade warmer and needs a lighter hand."
+      }
+    ]
+  },
+  {
+    slug: "risabae-year-end-glow",
+    vertical: "beauty",
+    section: "creator",
+    title: "RISABAE’s Year-End Spotlight Makeup",
+    celebrity: "RISABAE",
+    show: "Creator Video",
+    episode: "RISABAE — Year-end spotlight makeup (YouTube)",
+    shopQuery: { amazon: "korean makeup", yesstyle: "cushion" },
+    eyebrow: "Creator Picks",
+    cat: "creator",
+    tags: ["creator", "dupes"],
+    styles: ["glass-skin"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-creator-risabae.jpg",
+    alt: "Close-up still of RISABAE’s year-end makeup from her YouTube video, glossy rose lip and a shimmering inner corner, hands framing her chin",
+    credit: "RISABAE — Year-end spotlight makeup (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@RISABAE",
+      caption:
+        "RISABAE’s year-end spotlight makeup video — winter base, fake lashes, sparkling blush and a glossy lip, with the full product list in the description.",
+      embedUrl: "https://www.youtube.com/embed/G4XCwlSli5s",
+      postUrl: "https://www.youtube.com/watch?v=G4XCwlSli5s",
+      instagram: {
+        handle: "@risabae_art",
+        name: "RISABAE",
+        url: "https://www.instagram.com/risabae_art/"
+      }
+    },
+    blurb:
+      "RISABAE’s year-end look is the one people screenshot for Christmas parties: a wet-look cushion base, a mauve matte lip and a shimmer pressed into the inner corner. Four of the products from the video, with the budget swap for each.",
+    items: [
+      {
+        role: "Glow cushion",
+        original: {
+          brand: "d’Alba",
+          name: "Glow Fit Serum Cover Cushion 21",
+          query: "dalba glow fit serum cover cushion",
+          price: 33,
+          src: "dalba.co.kr, KRW 48,000"
+        },
+        dupe: {
+          brand: "TIRTIR",
+          name: "Mask Fit Red Cushion",
+          price: 22.5,
+          retailer: "amazon",
+          query: "tirtir mask fit red cushion",
+          src: "amazon.com US$22.50"
+        },
+        note: "Tap the puff flat over the centre of the face and roll out to the edges. The d’Alba is the wetter serum finish; TIRTIR is a touch more matte but holds longer on a long night."
+      },
+      {
+        role: "Spotlight matte lip",
+        original: {
+          brand: "rom&nd",
+          name: "Zero Matte Lipstick — 22 Mauve Beans",
+          query: "romand zero matte lipstick",
+          price: 12.6,
+          src: "yesstyle.com US$12.60 (list US$14.00)"
+        },
+        dupe: {
+          brand: "Maybelline",
+          name: "Super Stay Matte Ink Liquid Lipstick",
+          price: 9.82,
+          retailer: "amazon",
+          query: "maybelline super stay matte ink",
+          src: "amazon.com US$9.82"
+        },
+        note: "Blot once and reapply at the centre so the colour stays put through dinner. The rom&nd is a soft, weightless matte; the Maybelline is liquid and locks harder."
+      },
+      {
+        role: "Waterproof mascara",
+        original: {
+          brand: "ESPOIR",
+          name: "Nomudging Mascara Waterproof XP",
+          query: "espoir nomudging mascara",
+          price: 19.55,
+          src: "yesstyle.com US$19.55 (list US$23.00)"
+        },
+        dupe: {
+          brand: "Maybelline",
+          name: "Lash Sensational Washable Mascara",
+          price: 9.99,
+          retailer: "amazon",
+          query: "maybelline lash sensational mascara",
+          src: "amazon.com US$9.99"
+        },
+        note: "The Espoir is the waterproof one if you are crying at the ending; the Maybelline washes off with warm water and gives the same separated fan."
+      },
+      {
+        role: "Couture powder blush",
+        original: {
+          brand: "Dior",
+          name: "Rouge Blush — 353 Rose Frisson",
+          query: "dior rouge blush 353",
+          price: 49,
+          src: "amazon.com US$49.00 (list)"
+        },
+        dupe: {
+          brand: "Milani",
+          name: "Baked Blush",
+          price: 9.09,
+          retailer: "amazon",
+          query: "milani baked blush",
+          src: "amazon.com US$9.09"
+        },
+        note: "A cool rose on the high cheek, blended up toward the temple. The Dior is finely milled and barely there; the Milani has more shimmer, so pick a shade one step lighter."
+      }
+    ]
+  },
+  {
+    slug: "hyojin-cho-song-hye-kyo-glow",
+    vertical: "beauty",
+    section: "creator",
+    title: "Hyojin Cho’s Song Hye-kyo Glow Makeup",
+    celebrity: "Hyojin Cho",
+    show: "Creator Video",
+    episode: "Hyojin Cho — Song Hye-kyo’s makeup artist tutorial (YouTube)",
+    shopQuery: { amazon: "korean makeup", yesstyle: "lip tint" },
+    eyebrow: "Creator Picks",
+    cat: "creator",
+    tags: ["creator", "dupes"],
+    styles: ["glass-skin", "office-chic"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["neutral", "warm"],
+    image: "assets/img/look-creator-hyojin.jpg",
+    alt: "Still from Hyojin Cho’s Song Hye-kyo makeup video, a model with rosy cheeks and peach lips above a Korean title strip",
+    credit: "Hyojin Cho — Song Hye-kyo makeup tutorial (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@hyojin94517",
+      caption:
+        "Hyojin Cho’s Song Hye-kyo makeup video — the makeup artist to Song Hye-kyo breaks down the luminous, expensive-looking look, with products listed in the description.",
+      embedUrl: "https://www.youtube.com/embed/Qz7UoAOM7WU",
+      postUrl: "https://www.youtube.com/watch?v=Qz7UoAOM7WU"
+    },
+    blurb:
+      "Hyojin Cho, the makeup artist behind Song Hye-kyo’s screen face, breaks the look down step by step: a luminous base, soft violet-nude cheek, beige knit shadow and a slim beige-rose lip. It is the look K-drama fans search for after a finale, rebuilt here with four products from the video and a cheaper swap for each.",
+    items: [
+      {
+        role: "Second-skin glow foundation",
+        original: {
+          brand: "CHANEL",
+          name: "Les Beiges Healthy Glow Foundation",
+          query: "chanel les beiges foundation",
+          price: 69,
+          src: "macys.com US$69"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Halo Glow Liquid Filter",
+          price: 15,
+          retailer: "amazon",
+          query: "elf halo glow liquid filter",
+          src: "elfcosmetics.com US$15"
+        },
+        note: "Mix a drop of the glow filter into your foundation rather than layering it on top. The Chanel gives the second-skin sheen on its own; the e.l.f. needs a real foundation underneath."
+      },
+      {
+        role: "Violet-nude blush",
+        original: {
+          brand: "dasique",
+          name: "Blending Mood Cheek — 05 Violet Knit",
+          query: "dasique blending mood cheek",
+          price: 22,
+          src: "yesstyle.com US$22.00 (list)"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Putty Blush",
+          price: 8,
+          retailer: "amazon",
+          query: "elf putty blush",
+          src: "amazon.com US$8.00"
+        },
+        note: "A cool lilac-rose placed high on the cheek and under the eye. The dasique compact is a soft powder; the e.l.f. putty is cream, so use a tapping brush and less than you think."
+      },
+      {
+        role: "Beige knit eyeshadow",
+        original: {
+          brand: "dasique",
+          name: "Shadow Palette — 15 Beige Knit",
+          query: "dasique shadow palette beige knit",
+          price: 19.4,
+          src: "amazon.com US$19.40"
+        },
+        dupe: {
+          brand: "e.l.f.",
+          name: "Bite-Size Eyeshadow Palette",
+          price: 7.66,
+          retailer: "amazon",
+          query: "elf bite size eyeshadow palette",
+          src: "amazon.com US$7.66"
+        },
+        note: "Keep the shimmer on the lid centre only and smoke the matte brown along the lash line. The dasique blend is softer; build the e.l.f. in two thin passes."
+      },
+      {
+        role: "Beige-rose lip",
+        original: {
+          brand: "YSL",
+          name: "The Slim Velvet Radical — 304 Beige Instinct",
+          query: "ysl the slim velvet radical",
+          price: 45,
+          src: "yslbeautyus.com US$45"
+        },
+        dupe: {
+          brand: "rom&nd",
+          name: "Zero Velvet Tint",
+          price: 12.6,
+          retailer: "yesstyle",
+          query: "romand zero velvet tint",
+          src: "yesstyle.com US$12.60 (list US$14.00)"
+        },
+        note: "Line the outer edge, fill the centre and press your lips together once. The YSL is a firm satin-matte bullet; the rom&nd tint is a soft velvet and lasts through a meal."
+      }
+    ]
   }
 ];
 
@@ -2419,7 +2758,60 @@ const state = {
   style: "any",
   skin: "any",
   undertone: "any",
+  item: "any",
+  brand: "",
   q: ""
+};
+
+/* ------------------------------------------------------------ by-item finder
+   Each category reads the role and product name of every item, so a category
+   keeps working as new looks are added without touching this list.
+   ------------------------------------------------------------------------- */
+const ITEM_FILTERS = [
+  {
+    key: "outerwear",
+    label: "Coats & Outerwear",
+    match: (item) =>
+      /\b(coat|trench|bomber|shearling|cardigan|jacket|crewneck|blazer)\b/i.test(
+        item.role + " " + item.original.name
+      )
+  },
+  {
+    key: "bags",
+    label: "Bags",
+    match: (item) => /\b(bags?|tote|clutch)\b/i.test(item.role + " " + item.original.name)
+  },
+  {
+    key: "skincare",
+    label: "Skincare",
+    match: (item) =>
+      /(toner|serum|moisturi[sz]er|sunscreen|sun cream|cleansing|essence|ampoule|\bcream\b|\bfoam\b|\bpad\b|skincare)/i.test(
+        item.role + " " + item.original.name
+      ) && !/(blush|highlighter)/i.test(item.role)
+  },
+  {
+    key: "cushions",
+    label: "Cushions",
+    match: (item) => /cushion/i.test(item.role + " " + item.original.name)
+  },
+  {
+    key: "lips",
+    label: "Lip Tints",
+    match: (item) => /lip/i.test(item.role + " " + item.original.name)
+  },
+  {
+    key: "jewelry",
+    label: "Sunglasses & Jewelry",
+    match: (item) =>
+      /(sunglass|eyewear|glasses|earring|necklace|pearl|\bwatch\b|bracelet|jewel)/i.test(
+        item.role + " " + item.original.name
+      )
+  }
+];
+
+const itemCategoryMatches = (look, key) => {
+  const cat = ITEM_FILTERS.find((entry) => entry.key === key);
+  return cat ? look.items.some((item) => cat.match(item)) : true;
 };
 
 /* celebrity chips match whole words so "IVE" does not catch "Olivia" */
@@ -2449,6 +2841,12 @@ function matches(look) {
   if (state.style !== "any" && !look.styles.includes(state.style)) return false;
   if (state.skin !== "any" && !look.skinTypes.includes(state.skin)) return false;
   if (state.undertone !== "any" && !look.undertones.includes(state.undertone)) return false;
+  if (state.item !== "any" && !itemCategoryMatches(look, state.item)) return false;
+  if (
+    state.brand &&
+    !look.items.some((item) => item.original.brand === state.brand || item.dupe.brand === state.brand)
+  )
+    return false;
   if (state.q) {
     const haystack = [
       look.title,
@@ -2488,21 +2886,31 @@ const CARD_LABELS = {
 };
 
 const cardName = (look) =>
-  look.celebrity
+  look.cardLabel ||
+  (look.celebrity
     ? shortName(look.celebrity)
-    : CARD_LABELS[look.slug] || look.eyebrow || look.show;
+    : CARD_LABELS[look.slug] || look.eyebrow || look.show);
 
-/* default All view splits into two theworne-style sections */
+/* default All view splits into theworne-style sections: fashion, beauty and
+   the creator picks filed under beauty but shown in their own rail */
 const EDIT_SECTIONS = [
   {
     key: "fashion",
     title: "Fashion Edit",
-    sub: "Airport coats, drama stills, campaigns."
+    sub: "Airport coats, drama stills, campaigns.",
+    filter: (look) => look.section !== "creator" && look.vertical === "fashion"
   },
   {
     key: "beauty",
     title: "Beauty Edit",
-    sub: "The Olive Young shelf and the campaign glow."
+    sub: "The Olive Young shelf and the campaign glow.",
+    filter: (look) => look.section !== "creator" && look.vertical === "beauty"
+  },
+  {
+    key: "creator",
+    title: "Creator Picks",
+    sub: "K-beauty YouTubers and the products they actually reach for.",
+    filter: (look) => look.section === "creator"
   }
 ];
 
@@ -2554,6 +2962,8 @@ function render() {
     state.style === "any" &&
     state.skin === "any" &&
     state.undertone === "any" &&
+    state.item === "any" &&
+    !state.brand &&
     !state.q;
   const promo = `
     <aside class="promo-tile">
@@ -2566,7 +2976,7 @@ function render() {
     grid.classList.add("is-sectioned");
     grid.innerHTML =
       EDIT_SECTIONS.map((section) =>
-        editSectionMarkup(section, LOOKS.filter((look) => look.vertical === section.key))
+        editSectionMarkup(section, LOOKS.filter(section.filter))
       ).join("") + promo;
   } else {
     grid.classList.remove("is-sectioned");
@@ -2583,6 +2993,10 @@ function render() {
   if (state.style !== "any") bits.push(STYLE_LABELS[state.style]);
   if (state.skin !== "any") bits.push(SKIN_LABELS[state.skin]);
   if (state.undertone !== "any") bits.push(UNDERTONE_LABELS[state.undertone] + " undertone");
+  if (state.item !== "any") {
+    const cat = ITEM_FILTERS.find((entry) => entry.key === state.item);
+    if (cat) bits.push(cat.label);
+  }
   if (state.budget !== "any") bits.push(`every dupe under $${state.budget}`);
   if (state.q) bits.push(`“${state.q}”`);
   resultContext.textContent = bits.length ? bits.join(" · ") : "The full winter edit";
@@ -2593,6 +3007,8 @@ function render() {
     state.style !== "any" ||
     state.skin !== "any" ||
     state.undertone !== "any" ||
+    state.item !== "any" ||
+    state.brand ||
     state.budget !== "any" ||
     state.q
   );
@@ -2629,6 +3045,173 @@ function render() {
   });
   document.querySelectorAll("[data-undertone]").forEach((chip) => {
     chip.setAttribute("aria-pressed", chip.dataset.undertone === state.undertone ? "true" : "false");
+  });
+  document.querySelectorAll("[data-item-cat]").forEach((chip) => {
+    chip.setAttribute("aria-pressed", chip.dataset.itemCat === state.item ? "true" : "false");
+  });
+  document.querySelectorAll("[data-brand]").forEach((tile) => {
+    tile.setAttribute("aria-pressed", state.brand && tile.dataset.brandKey === state.brand ? "true" : "false");
+  });
+}
+
+/* ------------------------------------------------ discovery sections
+   STYLE FROM THE SHOWS, FIND BY ITEM and BROWSE BRANDS are all counted
+   straight from LOOKS, so every new look updates the cards and numbers.
+   ------------------------------------------------------------------------- */
+
+const htmlEsc = (value) =>
+  String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+
+const SHOW_ORDER = [
+  "Airport Fashion",
+  "Queen of Tears",
+  "Olive Young",
+  "Brand Campaign",
+  "Creator Video",
+  "Dance Practice"
+];
+const BRAND_EXCLUDE = new Set(["Amazon", "YesStyle", "Vintage"]);
+const BRAND_DISPLAY = { CHANEL: "Chanel", "LOW CLASSIC": "Low Classic" };
+
+const showGrid = document.getElementById("show-grid");
+const itemBar = document.getElementById("item-bar");
+const brandGrid = document.getElementById("brand-grid");
+
+function renderShowCards() {
+  if (!showGrid) return;
+  const groups = new Map();
+  for (const look of LOOKS) {
+    if (!groups.has(look.show)) {
+      groups.set(look.show, { count: 0, image: look.image, alt: look.alt });
+    }
+    groups.get(look.show).count += 1;
+  }
+  const names = [...groups.keys()].sort((a, b) => {
+    const ia = SHOW_ORDER.indexOf(a);
+    const ib = SHOW_ORDER.indexOf(b);
+    if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+    return groups.get(b).count - groups.get(a).count;
+  });
+  showGrid.innerHTML = names
+    .map((name) => {
+      const group = groups.get(name);
+      return `
+        <button class="show-card" type="button" data-show-card="${htmlEsc(name)}" aria-label="Show ${group.count} ${group.count === 1 ? "look" : "looks"} from ${htmlEsc(name)}">
+          <span class="show-card-media"><img src="${lookImageUrl(group.image)}" alt="${htmlEsc(group.alt)}" width="895" height="1120" loading="lazy" decoding="async"></span>
+          <span class="show-card-body">
+            <span class="show-card-name">${htmlEsc(name)}</span>
+            <span class="show-card-count">${group.count} ${group.count === 1 ? "look" : "looks"}</span>
+          </span>
+        </button>`;
+    })
+    .join("");
+}
+
+function renderItemBar() {
+  if (!itemBar) return;
+  itemBar.innerHTML = ITEM_FILTERS.map((cat) => {
+    const count = LOOKS.filter((look) => look.items.some(cat.match)).length;
+    return `
+      <button class="item-chip" type="button" data-item-cat="${cat.key}" aria-pressed="false">
+        <span class="item-chip-label">${htmlEsc(cat.label)}</span>
+        <span class="item-chip-count">${count}</span>
+      </button>`;
+  }).join("");
+}
+
+function renderBrandGrid() {
+  if (!brandGrid) return;
+  const counts = new Map();
+  for (const look of LOOKS) {
+    for (const item of look.items) {
+      for (const side of ["original", "dupe"]) {
+        const brand = item[side].brand;
+        if (!brand || BRAND_EXCLUDE.has(brand)) continue;
+        const entry = counts.get(brand) || { count: 0, original: 0 };
+        entry.count += 1;
+        if (side === "original") entry.original += 1;
+        counts.set(brand, entry);
+      }
+    }
+  }
+  const top = [...counts.entries()]
+    .sort((a, b) => b[1].count - a[1].count || b[1].original - a[1].original || a[0].localeCompare(b[0]))
+    .slice(0, 12);
+  brandGrid.innerHTML = top
+    .map(([brand, entry]) => {
+      const name = BRAND_DISPLAY[brand] || brand;
+      return `
+        <button class="brand-tile" type="button" data-brand="${htmlEsc(name)}" data-brand-key="${htmlEsc(brand)}" aria-pressed="false">
+          <span class="brand-name">${htmlEsc(name)}</span>
+          <span class="brand-count">${entry.count} ${entry.count === 1 ? "item" : "items"}</span>
+        </button>`;
+    })
+    .join("");
+}
+
+function renderDiscovery() {
+  renderShowCards();
+  renderItemBar();
+  renderBrandGrid();
+}
+
+function scrollToLooks() {
+  const looksSection = document.getElementById("looks");
+  if (looksSection) looksSection.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function resetDiscoveryFilters() {
+  state.vertical = "all";
+  state.celebrity = "any";
+  state.show = "any";
+  state.budget = "any";
+  state.style = "any";
+  state.skin = "any";
+  state.undertone = "any";
+  state.item = "any";
+  state.brand = "";
+  state.q = "";
+  searchInput.value = "";
+}
+
+if (showGrid) {
+  showGrid.addEventListener("click", (event) => {
+    const card = event.target.closest("[data-show-card]");
+    if (!card) return;
+    resetDiscoveryFilters();
+    state.show = card.dataset.showCard;
+    render();
+    scrollToLooks();
+  });
+}
+
+if (itemBar) {
+  itemBar.addEventListener("click", (event) => {
+    const chip = event.target.closest("[data-item-cat]");
+    if (!chip) return;
+    const chosen = chip.dataset.itemCat;
+    const wasActive = state.item === chosen;
+    resetDiscoveryFilters();
+    if (!wasActive) state.item = chosen;
+    render();
+    scrollToLooks();
+  });
+}
+
+if (brandGrid) {
+  brandGrid.addEventListener("click", (event) => {
+    const tile = event.target.closest("[data-brand]");
+    if (!tile) return;
+    resetDiscoveryFilters();
+    state.brand = tile.dataset.brandKey || tile.dataset.brand;
+    state.q = tile.dataset.brand;
+    searchInput.value = tile.dataset.brand;
+    render();
+    scrollToLooks();
   });
 }
 
@@ -2979,20 +3562,13 @@ document.querySelectorAll("[data-undertone]").forEach((chip) => {
 });
 
 searchInput.addEventListener("input", (event) => {
+  state.brand = "";
   state.q = event.target.value.trim();
   render();
 });
 
 clearFilters.addEventListener("click", () => {
-  state.vertical = "all";
-  state.celebrity = "any";
-  state.show = "any";
-  state.budget = "any";
-  state.style = "any";
-  state.skin = "any";
-  state.undertone = "any";
-  state.q = "";
-  searchInput.value = "";
+  resetDiscoveryFilters();
   render();
 });
 
@@ -3117,6 +3693,7 @@ if (window.ResizeObserver) {
 
 syncHeaderOffset();
 fillStats();
+renderDiscovery();
 render();
 renderComparisons();
 openFromHash();

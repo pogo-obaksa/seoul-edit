@@ -5,6 +5,7 @@
 
 - 사이트 전체가 정적 파일입니다. 빌드 도구·서버 코드·외부 라이브러리 없음.
 - 외부로 배포하지 않았습니다(GitHub 푸시·도메인 연결 없음). 검토용 로컬 빌드입니다.
+- **2026-12-18 6차 개편**: 룩 **20개 → 23개** — **`CREATOR PICKS`** 섹션과 실제 K-뷰티 유튜버 3편(**PONY Syndrome · RISABAE · Hyojin Cho**)의 공식 YouTube 메이크업 영상 기반 룩 3개 추가. 기본 ALL 화면 `BEAUTY EDIT` 아래 `CREATOR PICKS` 레일(모바일 2.15열 / 데스크톱 3열 / `VIEW ALL →`), 아래에 **`STYLE FROM THE SHOWS`**(장면 카드 6개, 클릭 시 SHOW/SCENE 필터) · **`FIND BY ITEM`**(품목 칩 6개) · **`BROWSE BRANDS`**(브랜드 3열 격자 12개) 추가. 캐시 버스팅 `20261218k`.
 - **2026-12-18 3차 개편**: 상단·필터 바에 **ALL / K-BEAUTY / K-FASHION** 수직축 탭 분리, 상세 모달 아이템마다 **SHOP ORIGINAL + SHOP DUPE** 버튼 나란히 배치(원본 Amazon 검색어 41개 전부 0건 없음 검증).
 - **2026-12-18 5차 개편 (모바일·theworne 스타일)**: 기본 ALL 화면을 **FASHION EDIT / BEAUTY EDIT** 두 섹션으로 분리, 모바일(≤780px)은 1열 대형 카드를 폐지하고 **2.15열 가로 스와이프 트랙 + `VIEW ALL →` 토글**(확장 시 2열 그리드), 탭·필터·검색 적용 시 2열 그리드로 바로 표시. 카드 캡션은 모바일·데스크톱 모두 **2줄**(`연예인 | from $듀프` / `작품·장면 | SAVE n%`). ≤900px 필터 6줄은 **`FILTERS ⌄` 토글**(활성 필터 수 표시) 뒤로 접고 검색창과 한 줄에 배치. 히어로의 한소희(Look 01) 중복 사진을 제거하고 데스크톱은 3분할 썸네일 스트립·모바일은 숨김으로 컴팩트화(첫 화면 390×844에 FASHION EDIT 카드 노출). 캐시 버스팅 `20261218j`.
 - **2026-12-18 4차 업그레이드**: 룩 **10개 → 20개**(K-뷰티 5 · K-패션 5 추가, Song Hye-kyo·Go Youn-jung·Jennie·Wonyoung·Winter·Karina·Suzy·Kim Ji-won), **`/copyright.html`(Image Rights & Takedown)** 신설·전 페이지 푸터 `Image Rights` 링크, 카드·모달 상단 **`$954 → $154 · SAVE 84%`** 절약률 표시, 아이템 행 `Original → Dupe · SAVE %` + 버튼 강화, 시인성(대비 #111/#555·터치 44px), **CELEBRITY · SHOW / SCENE 필터 라인**과 `celebrity`·`show`·`episode` 검색, 캐시 버스팅 `20261218i`.
@@ -82,6 +83,19 @@ python3 -m http.server 8765
 - **접는 필터(≤900px)**: `.toolbar-filters`는 기본 `display: none`, 검색창 옆 `#filters-toggle`(`FILTERS ⌄`, 활성 칩 수 `(1)` accent 표시, `aria-expanded`)을 누르면 `.toolbar.is-filters-open`으로 6줄(CELEBRITY·SHOW/SCENE·SKIN·UNDERTONE·BUDGET·STYLE)이 펼쳐집니다. 데스크톱(≥901px)은 토글 없이 기존처럼 항상 펼침.
 - **컴팩트 히어로**: `.hero-lead`(한소희 Look 01 대형 사진) 삭제 → 데스크톱은 `.hero-strip` 3분할 썸네일(Song Hye-kyo · Jennie · Kim Ji-won, 4:5), 모바일은 `display: none`. 모바일 h1 27~34px·리드 2줄 클램프·버튼 44px — 390×844 첫 화면에 FASHION EDIT 첫 카드 2장(본문 하단 y≈757)이 들어옵니다.
 - **검증**: 1280×720 데스크톱 x=48·`overflowX 0` / 390×844 모바일 x=20·`overflowX 0`·트랙 `scrollWidth 1982 > clientWidth 390`·잘린 캡션 0건·카드 이미지 20/20 로드·콘솔/페이지 오류 0건. 820×1180 태블릿에서도 필터 접힘·2열 트랙 확인.
+
+## 2026-12-18 6차 개편 — CREATOR PICKS · STYLE FROM THE SHOWS · FIND BY ITEM · BROWSE BRANDS
+
+- **룩 20 → 23개 · `CREATOR PICKS`**: `LOOKS`에 `section: "creator"`, `show: "Creator Video"`, `vertical: "beauty"` 룩 3개를 추가했습니다. 실제 공식 YouTube 영상과 설명란의 제품 리스트에서 제품 4개씩 선정(원본 + Amazon/YesStyle 듀프).
+  - `pony-natural-goddess` — PONY Syndrome, *Natural Goddess* (YouTube `VomFLbzlOKY`, `@PONYMakeup`), 썸네일 `assets/img/look-creator-pony.jpg`.
+  - `risabae-year-end-glow` — RISABAE, *Year-End Spotlight Makeup* (YouTube `G4XCwlSli5s`, `@RISABAE`), 썸네일 `assets/img/look-creator-risabae.jpg`.
+  - `hyojin-cho-song-hye-kyo-glow` — Hyojin Cho, *Song Hye-kyo Glow Makeup* (YouTube `Qz7UoAOM7WU`, `@hyojin94517`), 썸네일 `assets/img/look-creator-hyojin.jpg`.
+  - 썸네일 3장은 maxresdefault(1280×720)에서 4:5(895×1120) 크롭. 원본 12 · 듀프 12 · 룩별 `shopQuery` 6개 = 30개 검색어(Amazon 26 · YesStyle 4)를 모두 실검색해 결과 1건 이상 확인.
+- **`CREATOR PICKS` 섹션**: `EDIT_SECTIONS`에 `key: "creator"` 추가 — 기본 ALL 화면에서 `BEAUTY EDIT` 바로 아래에 3개 카드 트랙(`VIEW ALL →` 동작, 모바일 2.15열 스와이프 / 데스크톱 3열). creator 룩은 `section !== "creator"` 필터로 FASHION/BEAUTY EDIT에서 제외해 중복 표시 없음.
+- **`STYLE FROM THE SHOWS`**: `LOOKS.show`를 자동 집계해 카드 6개(Airport Fashion 2 · Queen of Tears 1 · Olive Young 3 · Brand Campaign 13 · Creator Video 3 · Dance Practice 1)를 장면 대표 이미지 + 룩 수로 표시. 클릭 시 다른 필터를 초기화하고 해당 SHOW/SCENE 필터를 적용한 뒤 `#looks`로 스크롤. 필터 칩에 `Creator Video` 추가.
+- **`FIND BY ITEM`**: `ITEM_FILTERS`(Coats & Outerwear 7 · Bags 6 · Skincare 8 · Cushions 4 · Lip Tints 8 · Sunglasses & Jewelry 6)가 각 룩 아이템의 `role`·`original.name`을 읽어 매칭. 데스크톱은 줄바꿈 그리드, 모바일은 가로 스크롤. 칩을 누르면 해당 품목 룩만 표시(다시 누르면 해제).
+- **`BROWSE BRANDS`**: `LOOKS` 정품/듀프 브랜드를 자동 집계(`Amazon`·`YesStyle`·`Vintage` 제외)해 상위 12개(`e.l.f. 14 · COS 8 · Chanel 6 · espoir · goodal · Innisfree · Miu Miu · Sulwhasoo · Maybelline …`)를 3열(모바일 2열) 보더 격자로 표시. 클릭 시 검색창에 브랜드명을 넣고 `state.brand` 정확 매칭(예: `COS`가 `cosmetics`를 잡지 않게)으로 해당 브랜드 룩만 표시.
+- **검증**: 1280×720 · 390×844 — 좌측 정렬 `x=48` / `x=20`(섹션 타이틀 6개·첫 카드 동일), `overflowX 0`, 카드 이미지 23/23 로드(전체 이미지 32개 데스크톱 32/32), 콘솔·페이지 오류 0건. 모바일 `item-bar` 가로 스크롤(`scrollWidth 795 > clientWidth 390`), show 2열·brand 2열.
 
 ## 폴더 구조
 
