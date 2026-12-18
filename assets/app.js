@@ -71,7 +71,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261218t";
+const ASSET_V = "20261219a";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -4977,6 +4977,1354 @@ const LOOKS = [
         note: "The winter trick: a hydrating toner pressed in three times before any makeup, then a hyaluronic layer on the cheeks while skin is still damp.",
         matchScore: "68% Formula Match",
         compareNote: "Same: hydrating prep pressed in damp before makeup · Diff: serum texture, no milky lipids — layer under moisturiser",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "dr-althea-345-relief-wonyoung",
+    vertical: "beauty",
+    title: "Wonyoung's Dr.Althea 345 Relief Cream Glow",
+    celebrity: "Wonyoung (IVE)",
+    cardLabel: "Wonyoung × Dr.Althea",
+    show: "Brand Campaign",
+    episode: "Dr.Althea — JANG WONYOUNG for Dr. Althea film",
+    shopQuery: { amazon: "dr althea 345 relief cream", yesstyle: "dr althea" },
+    eyebrow: "K-Beauty Barrier & PDRN",
+    cat: "icon",
+    tags: ["idol", "glass-skin", "pdrn"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-dr-althea-wonyoung.jpg",
+    alt: "Close-up of Jang Wonyoung holding a Dr.Althea 345 Relief Cream tube beside her face, from the brand's official film",
+    credit: "Dr.Althea — JANG WONYOUNG for Dr. Althea (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@Dr.Althea",
+      caption: "Dr.Althea's official film with Jang Wonyoung — the 345 Relief Cream tube held to a bare, glassy face.",
+      embedUrl: "https://www.youtube.com/embed/WOzkBpE95EI",
+      postUrl: "https://www.youtube.com/watch?v=WOzkBpE95EI"
+    },
+    blurb:
+      "Dr.Althea put Jang Wonyoung in front of a bare white wall and one white tube: the 345 Relief Cream that has been the Korean barrier pick on Amazon all year. The routine around it is four steps — barrier cream, PDRN night cream, vitamin C serum, cleansing balm — and swaps to about $55 from $99 with Amazon dupes.",
+    items: [
+      {
+        role: "Barrier relief gel cream",
+        original: { brand: "Dr.Althea", name: "345 Relief Cream 50 ml", query: "dr althea 345 relief cream", price: 26, src: "dr-althea.com US$26" },
+        dupe: { brand: "La Roche-Posay", name: "Cicaplast Baume B5+ 40 ml", price: 17.99, retailer: "amazon", query: "la roche posay cicaplast baume b5", src: "amazon.com US$17.99 (list)" },
+        note: "The tube Wonyoung holds. It is a light gel-cream with niacinamide and centella, so it layers under makeup without rolling; Cicaplast is the heavier pharmacy version for the same barrier job.",
+        matchScore: "86% Formula Match",
+        compareNote: "Same: niacinamide and centella barrier repair in a soothing cream · Diff: Dr.Althea is a lighter gel-cream for day, Cicaplast is a thicker balm for night",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "PDRN night cream",
+        original: { brand: "Dr.Althea", name: "Reju 5000 PDRN Cream 50 ml", query: "dr althea reju 5000 cream", price: 32, src: "dr-althea.com US$32" },
+        dupe: { brand: "Amazon", name: "PDRN Collagen Cream", price: 15, retailer: "amazon", query: "pdrn collagen cream", src: "Amazon search, Dec 2026 range" },
+        note: "The salmon-DNA step that gives the bouncy finish. Dr.Althea's Reju 5000 is the Korean original; the Amazon PDRN cream is plainer and thicker, so use it as the last step at night.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: PDRN and collagen cream for plumped, bouncy skin · Diff: dupe has no 5000 ppm PDRN label, heavier texture, less slip",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Vitamin C glow serum",
+        original: { brand: "Dr.Althea", name: "Vitamin C Boosting Serum 30 ml", query: "dr althea vitamin c boosting serum", price: 22, src: "dr-althea.com US$22" },
+        dupe: { brand: "goodal", name: "Green Tangerine Vita C Dark Spot Serum 30 ml", price: 16, retailer: "amazon", query: "goodal green tangerine vita c serum", src: "Amazon list price, Dec 2026" },
+        note: "The morning step that keeps the look bright. Both are gentle vitamin C serums with citrus extract; goodal is the cheaper Korean pick and runs a touch more watery.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: gentle vitamin C serum for a clear, glowing finish · Diff: goodal adds green tangerine extract and feels more watery",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Melting cleansing balm",
+        original: { brand: "Dr.Althea", name: "Pure Grinding Cleansing Balm 50 ml", query: "dr althea pure grinding cleansing balm", price: 19, src: "dr-althea.com US$19" },
+        dupe: { brand: "Banila Co", name: "Clean It Zero Cleansing Balm Original 100 ml", price: 18, retailer: "amazon", query: "banila co clean it zero cleansing balm", src: "Amazon list price, Dec 2026" },
+        note: "The first step of the night: a balm you grind down to oil to lift sunscreen. Banila Co is the drugstore-size version that does the same melt.",
+        matchScore: "88% Formula Match",
+        compareNote: "Same: sorbet balm that melts to oil and rinses clean · Diff: Banila Co is larger and a little more slippery, Dr.Althea grinds finer",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "torriden-cortis-dive-in-glow",
+    vertical: "beauty",
+    title: "Torriden × CORTIS DIVE IN Hyaluronic Glow",
+    celebrity: "CORTIS",
+    cardLabel: "CORTIS × Torriden",
+    show: "Brand Campaign",
+    episode: "torriden토리든 — Torriden with CORTIS: 컨ㅋㅋ롤 세럼이요? film",
+    shopQuery: { amazon: "torriden serum", yesstyle: "torriden" },
+    eyebrow: "K-Beauty Hydration",
+    cat: "icon",
+    tags: ["idol", "glass-skin", "dupes"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-torriden-cortis.jpg",
+    alt: "Green Torriden serum dropper splashing a drop of serum, from the official Torriden with CORTIS film",
+    credit: "torriden토리든 — Torriden with CORTIS : 컨ㅋㅋ롤 세럼이요? (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@torriden",
+      caption: "Torriden's official film with CORTIS — a mini-drama that ends on a single drop of the DIVE IN serum.",
+      embedUrl: "https://www.youtube.com/embed/F3h1k2AhNBg",
+      postUrl: "https://www.youtube.com/watch?v=F3h1k2AhNBg"
+    },
+    blurb:
+      "Torriden's DIVE IN line is the quiet Korean hydrator that went viral because five weights of hyaluronic acid at about $20 do the job of a $70 serum. The CORTIS film is a mini-drama about the last bottle; the routine is serum, cream, mask and toner pad, about $92 at full price and $54 with Amazon swaps.",
+    items: [
+      {
+        role: "Hyaluronic acid serum",
+        original: { brand: "Torriden", name: "DIVE IN Low Molecular Hyaluronic Acid Serum 50 ml", query: "torriden dive in serum", price: 21, src: "torriden.com US$21" },
+        dupe: { brand: "The Ordinary", name: "Hyaluronic Acid 2% + B5 30 ml", price: 8.9, retailer: "amazon", query: "the ordinary hyaluronic acid 2 b5", src: "theordinary.com US$8.90" },
+        note: "A watery layer on damp skin before anything else. Torriden uses five molecular weights of hyaluronic acid; the Ordinary pairs two with vitamin B5 for about a third of the price.",
+        matchScore: "86% Formula Match",
+        compareNote: "Same: light, watery hyaluronic acid serum that plumps damp skin · Diff: Torriden has five HA weights, the Ordinary is a little tackier",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Hydrating cream",
+        original: { brand: "Torriden", name: "DIVE IN Low Molecular Cream 80 ml", query: "torriden dive in low molecular cream", price: 25, src: "yesstyle.com US$25.00 (list)" },
+        dupe: { brand: "CeraVe", name: "Moisturizing Cream 16 oz", price: 17.99, retailer: "amazon", query: "cerave moisturizing cream", src: "amazon.com US$17.99" },
+        note: "The cream seals the serum in. Both are ceramide and hyaluronic acid creams with no fragrance; CeraVe is far larger for the money but sits heavier on oily skin.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: fragrance-free ceramide cream that locks in hydration · Diff: CeraVe is richer and larger, Torriden is a bouncy gel-cream",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Overnight gel mask",
+        original: { brand: "Torriden", name: "DIVE IN Low Molecular Hyaluronic Acid Mask, 10 sheets", query: "torriden dive in mask", price: 22, src: "yesstyle.com US$22.00 (list)" },
+        dupe: { brand: "Amazon", name: "Korean Hydrating Sheet Mask, 10 pack", price: 12, retailer: "amazon", query: "korean hydrating sheet mask", src: "Amazon search, Dec 2026 range" },
+        note: "The once-a-week step for the glass finish. Torriden's mask is soaked in the same serum; a plain Korean hyaluronic sheet mask from Amazon gets close for half the price.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: hyaluronic acid sheet mask for a plumped morning · Diff: dupe sheets are thinner and hold less essence",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Toner pad step",
+        original: { brand: "Torriden", name: "DIVE IN Low Molecular Hyaluronic Acid Multi Pad 80 pads", query: "torriden dive in multi pad", price: 24, src: "torriden.com US$24" },
+        dupe: { brand: "Amazon", name: "Hydrating Toner Pad, 60 pads", price: 14, retailer: "amazon", query: "hydrating toner pad", src: "Amazon search, Dec 2026 range" },
+        note: "Swap the serum step on lazy nights for a soaked pad pressed on the cheeks. Any hyaluronic toner pad does the same prep; the Torriden jar comes with tweezers and a refill-friendly lid.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: hyaluronic toner pad pressed on damp skin · Diff: dupe pads are smaller and drier, Torriden holds more essence",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "laneige-glaze-craze-lip-serum",
+    vertical: "beauty",
+    title: "Laneige Glaze Craze Tinted Lip Serum Glow",
+    celebrity: "",
+    cardLabel: "Glaze Craze",
+    show: "Brand Campaign",
+    episode: "LANEIGE US — NEW! Glaze Craze Tinted Lip Serum",
+    shopQuery: { amazon: "laneige lip serum", yesstyle: "laneige lip" },
+    eyebrow: "K-Beauty Lip Serum",
+    cat: "dupes",
+    tags: ["lip-combo", "glass-skin", "dupes"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-laneige-glaze-craze.jpg",
+    alt: "Close-up of a model swiping a Laneige Glaze Craze Tinted Lip Serum onto her lip, from the official Laneige US film",
+    credit: "LANEIGE US — NEW! Glaze Craze Tinted Lip Serum (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@laneige_us",
+      caption: "Laneige US's official Glaze Craze film — the tinted lip serum swiped on a bare lip for a glossy stain.",
+      embedUrl: "https://www.youtube.com/embed/ToLYeMut2Ec",
+      postUrl: "https://www.youtube.com/watch?v=ToLYeMut2Ec"
+    },
+    blurb:
+      "Laneige's Glaze Craze Tinted Lip Serum is the gloss-balm hybrid that took over US drugstore shelves in 2025 and still leads the K-beauty lip wall. This four-piece set is the whole Laneige lip-and-sleep routine — tinted serum, glowy balm, sleeping mask and Cream Skin — about $101 full price and $55 with the Amazon swaps.",
+    items: [
+      {
+        role: "Tinted lip serum",
+        original: { brand: "Laneige", name: "Glaze Craze Tinted Lip Serum 4.6 g", query: "laneige glaze craze lip serum", price: 24, src: "us.laneige.com US$24" },
+        dupe: { brand: "e.l.f.", name: "Glow Reviver Lip Oil 6 ml", price: 8, retailer: "amazon", query: "elf glow reviver lip oil", src: "amazon.com US$8.00 (list)" },
+        note: "The product in the film: a balm-serum that tints while it glosses. The e.l.f. lip oil gives the same wet shine with a peach-rose tint for a third of the price, but it wears off faster.",
+        matchScore: "88% Shade Match",
+        compareNote: "Same: glossy, cushiony tinted finish with a juicy shine · Diff: e.l.f. is an oil with less pigment and no ceramic-core hydration",
+        swatchOriginal: "#C96A6E",
+        swatchDupe: "#CB767B",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Glowy lip balm",
+        original: { brand: "Laneige", name: "Lip Glowy Balm 10 g", query: "laneige lip glowy balm", price: 19, src: "us.laneige.com US$19" },
+        dupe: { brand: "Vaseline", name: "Lip Therapy Rosy Lips 7 g", price: 4, retailer: "amazon", query: "vaseline lip therapy rosy lips", src: "amazon.com US$4.00" },
+        note: "The everyday balm layered over the serum for the rose crush finish. Vaseline's rosy tin does the same petroleum-seal job with a faint pink tint at a fifth of the price.",
+        matchScore: "84% Shade Match",
+        compareNote: "Same: sheer rosy balm that seals and shines · Diff: Vaseline has no shea or berry extract, a thinner film and a sweeter scent",
+        swatchOriginal: "#D98B90",
+        swatchDupe: "#DB9398",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Overnight gel sleeping mask",
+        original: { brand: "Laneige", name: "Water Sleeping Mask 70 ml", query: "laneige water sleeping mask", price: 25, src: "us.laneige.com US$25" },
+        dupe: { brand: "COSRX", name: "Overnight Rice Mask 60 ml", price: 15, retailer: "amazon", query: "cosrx overnight rice mask", src: "Amazon list price, Dec 2026" },
+        note: "The night step that keeps lips and cheeks soft for the next day. Both are gel sleeping masks; the COSRX rice mask is cheaper and a little less bouncy.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: overnight gel mask for soft, hydrated skin · Diff: COSRX has rice extract instead of squalane, lighter texture",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Milky skin refiner",
+        original: { brand: "Laneige", name: "Cream Skin Refiner 170 ml", query: "laneige cream skin refiner", price: 33.6, src: "stylekorean.com US$33.60" },
+        dupe: { brand: "I'm From", name: "Rice Toner 150 ml", price: 22, retailer: "amazon", query: "i'm from rice toner", src: "Amazon list price, Dec 2026" },
+        note: "The toner-moisturiser hybrid that preps the lip glow. I'm From Rice Toner is the milky dupe people pair with Laneige on Reddit — same two-layer toner step, lighter finish.",
+        matchScore: "85% Formula Match",
+        compareNote: "Same: milky toner you press in to prep dry skin · Diff: I'm From has rice extract and a lighter milk, Laneige is creamier",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "cosrx-rx-lab-glass-skin",
+    vertical: "beauty",
+    title: "COSRX RX Lab Peptide & Snail Glass Glow",
+    celebrity: "",
+    cardLabel: "RX Lab Glass",
+    show: "Brand Campaign",
+    episode: "COSRX 코스알엑스 — The Secret of Radiant, Bouncy Skin? film",
+    shopQuery: { amazon: "cosrx snail mucin", yesstyle: "cosrx" },
+    eyebrow: "K-Beauty Glass Skin",
+    cat: "dupes",
+    tags: ["glass-skin", "pdrn", "dupes"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-cosrx-rx-lab.jpg",
+    alt: "Close-up of a model with glowy glass skin touching her cheek, from the official COSRX RX Lab film",
+    credit: "COSRX 코스알엑스 — The Secret of Radiant, Bouncy Skin? (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@cosrx",
+      caption: "COSRX's official RX Lab film — the peptide and snail routine behind the radiant, bouncy skin finish.",
+      embedUrl: "https://www.youtube.com/embed/YCffCzCIW7A",
+      postUrl: "https://www.youtube.com/watch?v=YCffCzCIW7A"
+    },
+    blurb:
+      "COSRX has been the gateway K-beauty brand for a decade, and the RX Lab film is its glow-skin routine in 40 seconds: snail mucin essence, snail cream, the new six-peptide booster and the low pH cleanser. Full price is about $68; the Amazon swaps bring it to $50.",
+    items: [
+      {
+        role: "Snail mucin essence",
+        original: { brand: "COSRX", name: "Advanced Snail 96 Mucin Power Essence 100 ml", query: "cosrx snail mucin 96 essence", price: 17, src: "cosrx.com US$17" },
+        dupe: { brand: "Amazon", name: "Snail Mucin Essence 100 ml", price: 10, retailer: "amazon", query: "snail mucin essence", src: "Amazon search, Dec 2026 range" },
+        note: "The clear, stringy essence famous for the bouncy finish — pat it on damp skin after toner. Generic snail essences on Amazon have a lower mucin percentage and feel thinner.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: snail mucin essence for a bouncy, repaired skin barrier · Diff: dupe is thinner and lists lower snail filtrate content",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Snail all-in-one cream",
+        original: { brand: "COSRX", name: "Advanced Snail 92 All in One Cream 100 ml", query: "cosrx snail 92 all in one cream", price: 18, src: "cosrx.com US$18" },
+        dupe: { brand: "CeraVe", name: "Moisturizing Cream 16 oz", price: 17.99, retailer: "amazon", query: "cerave moisturizing cream", src: "amazon.com US$17.99" },
+        note: "The gel-cream that seals the essence without grease. CeraVe is not snail, but it is the same barrier-repair finish and you get five times the product.",
+        matchScore: "76% Formula Match",
+        compareNote: "Same: lightweight barrier cream that seals hydration · Diff: CeraVe has ceramides instead of snail filtrate, a thicker cream",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Six-peptide booster",
+        original: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum 150 ml", query: "cosrx 6 peptide skin booster serum", price: 22, src: "cosrx.com US$22" },
+        dupe: { brand: "Amazon", name: "Korean Peptide Serum 30 ml", price: 12, retailer: "amazon", query: "korean peptide serum", src: "Amazon search, Dec 2026 range" },
+        note: "The newer RX Lab step: a watery peptide serum layered before moisturiser. Any Korean peptide serum from Amazon does the same firming prep for the price of a coffee.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: watery peptide serum for firm, plump skin · Diff: dupe has fewer peptides and a smaller bottle",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Low pH gel cleanser",
+        original: { brand: "COSRX", name: "Low pH Good Morning Gel Cleanser 150 ml", query: "cosrx low ph good morning gel cleanser", price: 11, src: "cosrx.com US$11" },
+        dupe: { brand: "CeraVe", name: "Foaming Facial Cleanser 12 oz", price: 14, retailer: "amazon", query: "cerave foaming facial cleanser", src: "amazon.com US$14.00" },
+        note: "The morning cleanse that does not strip the glow. CeraVe Foaming is the pharmacy equivalent — a bit more foaming and less tea tree.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: gentle low-pH gel cleanser for daily use · Diff: CeraVe foams more and has ceramides, COSRX has tea tree and BHA",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "hera-black-cushion-universe",
+    vertical: "beauty",
+    title: "HERA Black Cushion Universe Glow",
+    celebrity: "",
+    cardLabel: "HERA Black",
+    show: "Brand Campaign",
+    episode: "헤라HERA — HERA Black Cushion Universe Full Film",
+    shopQuery: { amazon: "hera black cushion", yesstyle: "hera cushion" },
+    eyebrow: "K-Beauty Cushion",
+    cat: "dupes",
+    tags: ["cushion", "glass-skin", "dupes"],
+    styles: ["glass-skin", "office-chic"],
+    skinTypes: ["oily", "dry"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-hera-black-cushion.jpg",
+    alt: "Close-up of a model holding a HERA Black Cushion compact to her cheek, from the official HERA Black Cushion Universe film",
+    credit: "헤라HERA — HERA Black Cushion Universe Full Film (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@hera",
+      caption: "HERA's official Black Cushion Universe film — the compact held up beside a dewy, poreless base.",
+      embedUrl: "https://www.youtube.com/embed/u6AJw-JR1VE",
+      postUrl: "https://www.youtube.com/watch?v=u6AJw-JR1VE"
+    },
+    blurb:
+      "HERA is the Korean department-store cushion brand, and the Black Cushion Universe film is its most-watched campaign. The look is a full K-beauty base: cushion, nude gloss, cleansing foam and UV protector — about $128 at full price and $62 with Amazon swaps.",
+    items: [
+      {
+        role: "Semi-matte cushion",
+        original: { brand: "HERA", name: "Black Cushion SPF34 PA++ 15 g + Refill", query: "hera black cushion", price: 48, src: "hera.com US$48" },
+        dupe: { brand: "Amazon", name: "Korean Cushion Foundation", price: 18, retailer: "amazon", query: "korean cushion foundation", src: "Amazon search, Dec 2026 range" },
+        note: "The compact in the film: a semi-matte cushion with buildable coverage that stays on oily skin. Generic Korean cushions on Amazon are thinner and come in fewer shades.",
+        matchScore: "80% Shade Match",
+        compareNote: "Same: semi-matte Korean cushion with a natural finish · Diff: dupe has fewer shades and less oil control",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Nude lip gloss",
+        original: { brand: "HERA", name: "Sensual Nude Gloss 5 g", query: "hera sensual nude gloss", price: 28, src: "hera.com US$28" },
+        dupe: { brand: "Peripera", name: "Ink Mood Glowy Tint 4 g", price: 9.7, retailer: "amazon", query: "peripera ink mood glowy tint", src: "Amazon list price, Dec 2026" },
+        note: "The warm nude gloss in the film. Peripera's glowy tint is the cult budget version — slightly more colour and a thinner, more comfortable layer.",
+        matchScore: "87% Shade Match",
+        compareNote: "Same: warm nude glossy lip that melts into the base · Diff: Peripera stains the lip, HERA is a pure gloss",
+        swatchOriginal: "#C57F84",
+        swatchDupe: "#C98688",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Cleansing foam",
+        original: { brand: "HERA", name: "Refreshing Cleansing Foam 200 ml", query: "hera cleansing foam", price: 20, src: "hera.com US$20" },
+        dupe: { brand: "CeraVe", name: "Hydrating Facial Cleanser 12 oz", price: 14, retailer: "amazon", query: "cerave hydrating facial cleanser", src: "amazon.com US$14.00" },
+        note: "The step that takes the cushion off at night. Both are gentle foaming cleansers; CeraVe is a creamier lather and holds more product.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: gentle daily cleanser that leaves skin soft · Diff: CeraVe is creamier, HERA foams a little finer",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "UV protector",
+        original: { brand: "HERA", name: "UV Protector Multi-Defense SPF50+ PA++++ 50 ml", query: "hera uv protector", price: 32, src: "hera.com US$32" },
+        dupe: { brand: "Beauty of Joseon", name: "Relief Sun : Rice + Probiotics SPF50+ 50 ml", query: "beauty of joseon relief sun spf50", price: 16.2, retailer: "amazon", query: "beauty of joseon relief sun spf50", src: "amazon.com US$16.20" },
+        note: "The sunscreen that goes on before the cushion. Beauty of Joseon's Relief Sun is the K-beauty sunscreen everyone replaced their luxury one with — no white cast and half the price.",
+        matchScore: "85% Formula Match",
+        compareNote: "Same: SPF50+ Korean sunscreen that layers under makeup without cast · Diff: Beauty of Joseon is a lighter lotion, HERA is a richer cream",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "tirtir-tinted-skin-glow-cushion",
+    vertical: "beauty",
+    title: "TIRTIR Tinted Skin Glow Cushion Edit",
+    celebrity: "",
+    cardLabel: "TIRTIR Glow",
+    show: "Brand Campaign",
+    episode: "티르티르 — THE NEW TINTED SKIN GLOW CUSHION, ON-AIR — EDIT III",
+    shopQuery: { amazon: "tirtir cushion", yesstyle: "tirtir" },
+    eyebrow: "K-Beauty Cushion",
+    cat: "dupes",
+    tags: ["cushion", "glass-skin", "dupes"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "oily"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-tirtir-glow-cushion.jpg",
+    alt: "Close-up of a model holding a TIRTIR cushion compact beside his face, from the official TIRTIR Tinted Skin Glow Cushion film",
+    credit: "티르티르 — THE NEW TINTED SKIN GLOW CUSHION, ON-AIR — EDIT III (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@tirtir",
+      caption: "TIRTIR's official Tinted Skin Glow Cushion film — the new glow compact pressed on skin for a fresh, dewy finish.",
+      embedUrl: "https://www.youtube.com/embed/Wh7tYME0XiM",
+      postUrl: "https://www.youtube.com/watch?v=Wh7tYME0XiM"
+    },
+    blurb:
+      "TIRTIR's Mask Fit Red Cushion is the Korean cushion Americans buy by the million, and the brand just followed it with the Tinted Skin Glow Cushion — a dewy, lower-coverage sister. The edit pairs both with the makeup fixer and pore serum: about $88 full price, $54 with swaps.",
+    items: [
+      {
+        role: "Red cushion foundation",
+        original: { brand: "TIRTIR", name: "Mask Fit Red Cushion 18 g", query: "tirtir mask fit red cushion", price: 25, src: "amazon.com US$25.00 (list)" },
+        dupe: { brand: "Amazon", name: "Korean Cushion Foundation", price: 18, retailer: "amazon", query: "korean cushion foundation", src: "Amazon search, Dec 2026 range" },
+        note: "The viral red compact — high coverage, satin-matte, 40+ shades. A generic Amazon Korean cushion covers less and runs warmer, but the finish reads similar in photos.",
+        matchScore: "80% Shade Match",
+        compareNote: "Same: buildable Korean cushion with a satin finish · Diff: dupe has fewer shades and weaker oil control",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Glow cushion (new)",
+        original: { brand: "TIRTIR", name: "Tinted Skin Glow Cushion 18 g", query: "tirtir tinted skin glow cushion", price: 28, src: "tirtir.com US$28" },
+        dupe: { brand: "Amazon", name: "Glow Cushion Foundation", price: 16, retailer: "amazon", query: "glow cushion foundation", src: "Amazon search, Dec 2026 range" },
+        note: "The product in the film: a sheerer, dewy cushion for the clean-girl base. Any glow-finish cushion from Amazon gives the same wet highlight on the cheekbones.",
+        matchScore: "78% Shade Match",
+        compareNote: "Same: dewy, low-coverage cushion for a glassy base · Diff: dupe wears shorter and has fewer cool-toned shades",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Makeup fixer mist",
+        original: { brand: "TIRTIR", name: "Mask Fit Make Up Fixer 180 ml", query: "tirtir mask fit make up fixer", price: 17, src: "tirtir.com US$17" },
+        dupe: { brand: "e.l.f.", name: "Stay All Night Setting Mist 2.7 oz", price: 9, retailer: "amazon", query: "elf stay all night setting mist", src: "amazon.com US$9.00 (list)" },
+        note: "The last step that locks the cushion on the T-zone. Both are fine mists; e.l.f. has a lighter hold but doubles as a dewy-setting spray.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: setting mist that holds base and melts powder lines · Diff: e.l.f. has a lighter hold and a finer spray",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Pore tightening serum",
+        original: { brand: "TIRTIR", name: "Hydro Boost Rapid Pore Tightening Serum 30 ml", query: "tirtir hydro boost rapid pore tightening serum", price: 22, src: "tirtir.com US$22" },
+        dupe: { brand: "Amazon", name: "Pore Tightening Serum 30 ml", price: 12, retailer: "amazon", query: "pore tightening serum", src: "Amazon search, Dec 2026 range" },
+        note: "The watery prep layer that makes the cushion sit on pores instead of in them. Generic pore serums on Amazon are similar niacinamide gels.",
+        matchScore: "76% Formula Match",
+        compareNote: "Same: watery niacinamide serum for tighter-looking pores · Diff: dupe has fewer ingredients and a thinner texture",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "clio-heritage-hanbok-glow",
+    vertical: "beauty",
+    title: "CLIO × Korea Heritage Hanbok Glow",
+    celebrity: "ALLDAY PROJECT",
+    cardLabel: "ALLDAY PROJECT",
+    show: "Brand Campaign",
+    episode: "클리오 CLIO — 클리오 X 국가유산청 With ALLDAY PROJECT film",
+    shopQuery: { amazon: "clio kill cover cushion", yesstyle: "clio" },
+    eyebrow: "K-Beauty Heritage",
+    cat: "icon",
+    tags: ["idol", "lip-combo", "glass-skin"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-clio-heritage.jpg",
+    alt: "Close-up of an ALLDAY PROJECT member applying a CLIO lip tint, from the official CLIO × Korea Heritage Service film",
+    credit: "클리오 CLIO — 클리오 X 국가유산청 With ALLDAY PROJECT (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@clio",
+      caption: "CLIO's official film with ALLDAY PROJECT for the Korea Heritage Service collection — a hanbok-tinted glow.",
+      embedUrl: "https://www.youtube.com/embed/RvUuK72_BAc",
+      postUrl: "https://www.youtube.com/watch?v=RvUuK72_BAc"
+    },
+    blurb:
+      "CLIO dressed ALLDAY PROJECT in white hanbok silhouettes for its Korea Heritage Service collection, and the makeup is the brand's core four: mesh glow cushion, crystal glam tint, pro eye palette and the kill lash mascara. Full price about $98, and under $45 with Amazon swaps.",
+    items: [
+      {
+        role: "Mesh glow cushion",
+        original: { brand: "CLIO", name: "Kill Cover Mesh Glow Cushion Set", query: "clio kill cover mesh glow cushion", price: 27.7, src: "yesstyle.com US$27.70 (list)" },
+        dupe: { brand: "Amazon", name: "Korean Cushion Foundation", price: 18, retailer: "amazon", query: "korean cushion foundation", src: "Amazon search, Dec 2026 range" },
+        note: "The dewy, mesh-filtered cushion CLIO is known for. The Amazon Korean cushion is thinner coverage but reads just as glow in photos.",
+        matchScore: "80% Shade Match",
+        compareNote: "Same: dewy mesh cushion with a soft-focus finish · Diff: dupe has fewer shades and less lasting power",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Crystal glam lip tint",
+        original: { brand: "CLIO", name: "Crystal Glam Tint 3.5 g", query: "clio crystal glam tint", price: 19, src: "clio.com US$19" },
+        dupe: { brand: "Peripera", name: "Ink Mood Glowy Tint 4 g", price: 9.7, retailer: "amazon", query: "peripera ink mood glowy tint", src: "Amazon list price, Dec 2026" },
+        note: "The glassy, jelly-coloured tint on the model's lip. Peripera is the same type of watery-glossy stain with a weaker mint-tinted marker.",
+        matchScore: "88% Shade Match",
+        compareNote: "Same: glossy jelly lip tint with a watery shine · Diff: Peripera has less mirror shine and fewer crystal-filter shades",
+        swatchOriginal: "#C0616E",
+        swatchDupe: "#C26C77",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Eye palette",
+        original: { brand: "CLIO", name: "Pro Eye Palette Air 10 g", query: "clio pro eye palette air", price: 32, src: "clio.com US$32" },
+        dupe: { brand: "dasique", name: "Shadow Palette — 15 Beige Knit", query: "dasique shadow palette beige knit", price: 19.4, retailer: "amazon", query: "dasique shadow palette beige knit", src: "amazon.com US$19.40" },
+        note: "The neutral, buildable nine-grid palette. dasique's Beige Knit is the softer, cheaper Korean dupe with more shimmer than matte.",
+        matchScore: "84% Shade Match",
+        compareNote: "Same: soft neutral nine-pan eye palette for daily layers · Diff: dasique runs warmer and more shimmery, CLIO has more mattes",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Kill lash mascara",
+        original: { brand: "CLIO", name: "Kill Lash Superproof Mascara", query: "clio kill lash superproof mascara", price: 19, src: "clio.com US$19" },
+        dupe: { brand: "Maybelline", name: "Lash Sensational Sky High Mascara", price: 11, retailer: "amazon", query: "maybelline sky high mascara", src: "amazon.com US$11.00 (list)" },
+        note: "The Korean mascara that holds a lifted lash all day. Maybelline Sky High is the drugstore dupe for length and lift, though it smudges sooner on oily lids.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: length-and-lift mascara with a flexible brush · Diff: Maybelline smudges sooner and lacks CLIO's fibre base",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "jungsaemmool-nuder-cushion-glow",
+    vertical: "beauty",
+    title: "JUNGSAEMMOOL Essential Skin Nuder Cushion Glow",
+    celebrity: "",
+    cardLabel: "JSM Nuder",
+    show: "Brand Campaign",
+    episode: "JUNGSAEMMOOL — Essential Skin Nuder Cushion film",
+    shopQuery: { amazon: "jungsaemmool cushion", yesstyle: "jungsaemmool" },
+    eyebrow: "K-Beauty Cushion",
+    cat: "dupes",
+    tags: ["cushion", "glass-skin", "dupes"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-jungsaemmool-cushion.jpg",
+    alt: "Close-up of a model's dewy skin with the JUNGSAEMMOOL Essential Skin Nuder Cushion, from the official brand film",
+    credit: "JUNGSAEMMOOL — JUNGSAEMMOOL Essential Skin Nuder Cushion (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@jungsaemmool",
+      caption: "JUNGSAEMMOOL's official Essential Skin Nuder Cushion film — the artist-made cushion buffed to a skin-like finish.",
+      embedUrl: "https://www.youtube.com/embed/UUw1zXjNCEE",
+      postUrl: "https://www.youtube.com/watch?v=UUw1zXjNCEE"
+    },
+    blurb:
+      "JUNGSAEMMOOL is the makeup artist brand Korean celebrities are dressed with, and the Essential Skin Nuder Cushion is its cult base — skin-like, low-coverage, expensive-looking. The edit includes the long-wear version, the artist concealer palette and the setting mist: $147 at full price, $77 with Amazon dupes.",
+    items: [
+      {
+        role: "Nuder cushion",
+        original: { brand: "JUNGSAEMMOOL", name: "Essential Skin Nuder Cushion 14 g + Refill", query: "jungsaemmool essential skin nuder cushion", price: 42, src: "jungsaemmool.com US$42" },
+        dupe: { brand: "CLIO", name: "Kill Cover Mesh Glow Cushion Set", query: "clio kill cover mesh glow cushion", price: 27.7, retailer: "amazon", query: "clio kill cover mesh glow cushion", src: "yesstyle.com US$27.70 (list)" },
+        note: "The cushion in the film: satin, second-skin coverage that looks like bare skin. CLIO's mesh glow cushion is the cheaper Korean cushion closest to the finish, a touch more dewy.",
+        matchScore: "85% Shade Match",
+        compareNote: "Same: skin-like satin cushion with low visible coverage · Diff: CLIO is slightly glowier and wears a little shorter",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Long-wear cushion",
+        original: { brand: "JUNGSAEMMOOL", name: "Essential Skin Nuder Long Wear Cushion 14 g + Refill", query: "jungsaemmool essential skin nuder long wear cushion", price: 42, src: "jungsaemmool.com US$42" },
+        dupe: { brand: "TIRTIR", name: "Mask Fit Red Cushion 18 g", query: "tirtir mask fit red cushion", price: 25, retailer: "amazon", query: "tirtir mask fit red cushion", src: "amazon.com US$25.00 (list)" },
+        note: "The longer-wearing version for full days. TIRTIR's red cushion is the budget alternative with more coverage and a more matte set.",
+        matchScore: "80% Shade Match",
+        compareNote: "Same: long-wear Korean cushion that stays put · Diff: TIRTIR is higher coverage and more matte, JSM is more natural",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Artist concealer palette",
+        original: { brand: "JUNGSAEMMOOL", name: "Artist Concealer Palette — Skin", query: "jungsaemmool artist concealer palette", price: 35, src: "jungsaemmool.com US$35" },
+        dupe: { brand: "Maybelline", name: "Instant Age Rewind Concealer 6 ml", price: 10, retailer: "amazon", query: "maybelline instant age rewind concealer", src: "amazon.com US$10.00 (list)" },
+        note: "The pro palette with several skin tones to correct and conceal. A single drugstore concealer does the everyday job for a third of the price.",
+        matchScore: "76% Formula Match",
+        compareNote: "Same: buildable concealer for a natural under-eye · Diff: Maybelline is one shade, the palette has three mixing tones",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Setting mist",
+        original: { brand: "JUNGSAEMMOOL", name: "Essential Mool Micro Fitting Mist 120 ml", query: "jungsaemmool mool micro fitting mist", price: 28, src: "jungsaemmool.com US$28" },
+        dupe: { brand: "e.l.f.", name: "Stay All Night Setting Mist 2.7 oz", price: 9, retailer: "amazon", query: "elf stay all night setting mist", src: "amazon.com US$9.00 (list)" },
+        note: "The fine mist that melts the cushion into the skin. e.l.f.'s mist does the same setting job with a slightly coarser spray.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: fine setting mist that removes powderiness · Diff: e.l.f. has a coarser spray and a lighter hold",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "inbora-wedding-guest-glow",
+    vertical: "beauty",
+    section: "creator",
+    title: "INBORA's Wedding-Guest Clean Glow",
+    celebrity: "INBORA",
+    cardLabel: "INBORA",
+    show: "Creator Video",
+    episode: "INBORA — Wedding Guest Makeup GRWM (YouTube)",
+    shopQuery: { amazon: "korean makeup", yesstyle: "lip gloss" },
+    eyebrow: "Creator Picks",
+    cat: "creator",
+    tags: ["creator", "glass-skin"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "neutral"],
+    image: "assets/img/look-inbora-wedding-guest.jpg",
+    alt: "Close-up of INBORA with soft pink cheeks and a glossy neutral lip, from her wedding-guest makeup GRWM video",
+    credit: "INBORA인보라 — Wedding Guest Makeup GRWM (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@inbora",
+      caption: "INBORA's wedding-guest clean makeup GRWM — a soft, polished face built on a neutral lip gloss and barely-there blush.",
+      embedUrl: "https://www.youtube.com/embed/MggxG3DW0w8",
+      postUrl: "https://www.youtube.com/watch?v=MggxG3DW0w8"
+    },
+    blurb:
+      "INBORA is the Korean makeup artist whose bridal and wedding-guest tutorials US beauty TikTok keeps reposting. Her wedding-guest look is the neat, expensive kind of clean: glossy neutral lip, soft definition, lifted base — about $85 full price and $48 with the Amazon and drugstore swaps.",
+    items: [
+      {
+        role: "Neutral lip gloss",
+        original: { brand: "Laka", name: "Jelling Nude Gloss 3.8 g", query: "laka jelling nude gloss", price: 27, src: "dodoskin.com US$27.00" },
+        dupe: { brand: "Amazon", name: "Jelly Lip Gloss", price: 8, retailer: "amazon", query: "jelly lip gloss", src: "Amazon search, Dec 2026 range" },
+        note: "The glossy nude that finishes the look without looking wet. A plain jelly gloss from Amazon is the same kind of clear, cushiony shine.",
+        matchScore: "84% Shade Match",
+        compareNote: "Same: sheer jelly gloss with a plump, non-sticky finish · Diff: dupe has less tint and a lighter, shorter wear",
+        swatchOriginal: "#C6867E",
+        swatchDupe: "#C78D86",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Glaze lip tint",
+        original: { brand: "ESPOIR", name: "Couture Lip Tint Glaze 5.5 g", query: "espoir couture lip tint glaze", price: 21.99, src: "espoir.com US$21.99" },
+        dupe: { brand: "Peripera", name: "Ink Mood Glowy Tint 4 g", price: 9.7, retailer: "amazon", query: "peripera ink mood glowy tint", src: "Amazon list price, Dec 2026" },
+        note: "The soft glaze layered under the gloss. Peripera is the budget dupe: slightly more pigmented and thinner, but the same watery gleam.",
+        matchScore: "86% Shade Match",
+        compareNote: "Same: watery glaze tint that gives a juicy, even colour · Diff: Peripera stains more and feels thinner",
+        swatchOriginal: "#C9787E",
+        swatchDupe: "#CB7F85",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Contour shading",
+        original: { brand: "Too Cool for School", name: "Artclass by Rodin Shading", query: "too cool for school artclass by rodin shading", price: 11.89, src: "hwahae.com, KRW MSRP US$11.89" },
+        dupe: { brand: "Amazon", name: "Korean Contour Stick", price: 10, retailer: "amazon", query: "korean contour stick", src: "Amazon search, Dec 2026 range" },
+        note: "The three-tone contour compact she sweeps under the cheekbone and along the jaw. A single Korean contour stick is easier to carry and close enough for everyday.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: grey-brown K-beauty shading powder for a natural nose and jaw line · Diff: stick is creamier and only one shade",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Satin cushion base",
+        original: { brand: "Amuse", name: "Dew Jelly Vegan Cushion 15 g", query: "amuse dew jelly cushion", price: 24, src: "amuseseoulmakeup.com US$24" },
+        dupe: { brand: "Amazon", name: "Korean Cushion Foundation", price: 18, retailer: "amazon", query: "korean cushion foundation", src: "Amazon search, Dec 2026 range" },
+        note: "The dewy, skin-first base that lets the blush show through. Any Korean glow cushion from Amazon gets the same satin finish at a lower price.",
+        matchScore: "78% Shade Match",
+        compareNote: "Same: dewy Korean cushion with light coverage · Diff: dupe has fewer shades and a less bouncy wear",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "anda-10-minute-morning-makeup",
+    vertical: "beauty",
+    section: "creator",
+    title: "ANDA's 10-Minute Morning Makeup",
+    celebrity: "ANDA",
+    cardLabel: "ANDA",
+    show: "Creator Video",
+    episode: "안다 ANDA — 10-Minute Morning Makeup (YouTube)",
+    shopQuery: { amazon: "korean makeup", yesstyle: "korean makeup" },
+    eyebrow: "Creator Picks",
+    cat: "creator",
+    tags: ["creator", "clean-girl"],
+    styles: ["clean-girl", "glass-skin"],
+    skinTypes: ["oily", "dry"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-anda-morning-makeup.jpg",
+    alt: "Close-up of ANDA with a soft coral lip and clean base, from her 10-minute morning makeup video",
+    credit: "안다 ANDA — 10-Minute Morning Makeup (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@anda",
+      caption: "ANDA's 10-minute morning makeup — the sped-up routine she uses on busy weekdays, from sunscreen to lip tint.",
+      embedUrl: "https://www.youtube.com/embed/6FIxNjZu1CY",
+      postUrl: "https://www.youtube.com/watch?v=6FIxNjZu1CY"
+    },
+    blurb:
+      "ANDA's 10-minute morning makeup is the weekday routine her 1.7 million viewers copy: sunscreen instead of foundation, a light cushion on the T-zone, one coral lip and a cream blush. It is four products, about $92 at full price and $55 with the Amazon dupes.",
+    items: [
+      {
+        role: "Tone-up sunscreen",
+        original: { brand: "goodal", name: "Heartleaf Calming Mineral Filter Sun Cream SPF50+ 50 ml", query: "goodal heartleaf mineral filter sun cream", price: 19, src: "goodal.com US$19" },
+        dupe: { brand: "Beauty of Joseon", name: "Relief Sun : Rice + Probiotics SPF50+ 50 ml", query: "beauty of joseon relief sun spf50", price: 16.2, retailer: "amazon", query: "beauty of joseon relief sun spf50", src: "amazon.com US$16.20" },
+        note: "The first and only base step on a rushed morning. Both are Korean SPF50+ creams that double as a makeup-gripping primer; Beauty of Joseon is the lighter, cheaper crowd favourite.",
+        matchScore: "86% Formula Match",
+        compareNote: "Same: SPF50+ Korean cream that preps skin for makeup without white cast · Diff: goodal has heartleaf for calming, Beauty of Joseon is more lotion-like",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Glow base",
+        original: { brand: "ESPOIR", name: "Pro Tailor Be Glow Foundation New Class SPF27 30 g", query: "espoir pro tailor be glow foundation", price: 38, src: "espoir.com US$38" },
+        dupe: { brand: "CLIO", name: "Kill Cover Mesh Glow Cushion Set", query: "clio kill cover mesh glow cushion", price: 27.7, retailer: "amazon", query: "clio kill cover mesh glow cushion", src: "yesstyle.com US$27.70 (list)" },
+        note: "A light second layer only where it is needed. The CLIO mesh glow cushion is easier to tap on in 30 seconds and costs less than espoir's glass bottle.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: dewy Korean base with skin-like medium coverage · Diff: cushion is quicker to apply and a touch more glowy",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Coral lip tint",
+        original: { brand: "Peripera", name: "Ink Mood Glowy Tint 4 g", query: "peripera ink mood glowy tint", price: 9.7, src: "yesstyle.com US$9.70 (list)" },
+        dupe: { brand: "Amazon", name: "Jelly Lip Tint", price: 8, retailer: "amazon", query: "jelly lip tint", src: "Amazon search, Dec 2026 range" },
+        note: "The one colour product that makes the whole face. Peripera's glowy tint is already budget; the Amazon jelly tint is the same water-gloss stain with less pigment.",
+        matchScore: "85% Shade Match",
+        compareNote: "Same: watery jelly lip tint with a natural stain · Diff: dupe has a thinner formula and a shorter stain",
+        swatchOriginal: "#D4776C",
+        swatchDupe: "#D6847A",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Cream blush",
+        original: { brand: "dasique", name: "Blending Mood Cheek 5.5 g", query: "dasique blending mood cheek", price: 22, src: "yesstyle.com US$22.00 (list)" },
+        dupe: { brand: "Amazon", name: "Cream Blush", price: 10, retailer: "amazon", query: "cream blush", src: "Amazon search, Dec 2026 range" },
+        note: "Patted on the apple with fingers for the warm flush. Any drugstore cream blush from Amazon gives the same finger-painted finish.",
+        matchScore: "84% Shade Match",
+        compareNote: "Same: soft cream blush that melts into the base · Diff: dupe is creamier and less finely milled",
+        swatchOriginal: "#E39A8C",
+        swatchDupe: "#E4A091",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "anua-pdrn-capsule-glass-ritual",
+    vertical: "beauty",
+    title: "Anua PDRN Capsule 100 Glass Ritual",
+    celebrity: "",
+    cardLabel: "Anua PDRN",
+    show: "Brand Campaign",
+    episode: "아누아Anua — ANUA PDRN LINE film",
+    shopQuery: { amazon: "anua pdrn serum", yesstyle: "anua" },
+    eyebrow: "K-Beauty PDRN",
+    cat: "dupes",
+    tags: ["pdrn", "glass-skin", "dupes"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-anua-pdrn.jpg",
+    alt: "Close-up of a model with dewy skin holding an Anua PDRN Capsule 100 serum bottle, from the official Anua PDRN line film",
+    credit: "아누아Anua — ANUA PDRN LINE (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@anua",
+      caption: "Anua's official PDRN line film — the salmon-DNA capsule serum held to a glassy cheek.",
+      embedUrl: "https://www.youtube.com/embed/xC0PpUaOf6U",
+      postUrl: "https://www.youtube.com/watch?v=xC0PpUaOf6U"
+    },
+    blurb:
+      "Anua's PDRN Hyaluronic Acid Capsule 100 line is the brand's answer to the salmon-DNA boom — a serum, cream, mist and mask built on the same watery glow as the Heartleaf toner. The four-piece set is about $94 at full price and $56 with Amazon swaps.",
+    items: [
+      {
+        role: "PDRN capsule serum",
+        original: { brand: "Anua", name: "PDRN Hyaluronic Acid Capsule 100 Serum 30 ml", query: "anua pdrn capsule 100 serum", price: 23.28, src: "amazon.com US$23.28" },
+        dupe: { brand: "Amazon", name: "PDRN Serum 30 ml", price: 15, retailer: "amazon", query: "pdrn serum", src: "Amazon search, Dec 2026 range" },
+        note: "The milky-sheer serum with tiny salmon-pink capsules that burst on the face. Generic PDRN serums on Amazon are thinner and carry fewer peptides.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: PDRN and hyaluronic serum for a plumped, glassy finish · Diff: dupe has no capsules and a thinner texture",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "PDRN cream",
+        original: { brand: "Anua", name: "PDRN Hyaluronic Acid Capsule 100 Cream 50 ml", query: "anua pdrn cream", price: 24, src: "anua.com US$24" },
+        dupe: { brand: "Amazon", name: "PDRN Collagen Cream", price: 15, retailer: "amazon", query: "pdrn collagen cream", src: "Amazon search, Dec 2026 range" },
+        note: "The cream that seals in the serum and leaves the bouncy, dewy film. The Amazon PDRN cream is thicker and plainer, best used as a night step.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: PDRN and collagen cream for plump, bouncy skin · Diff: dupe is heavier and has no capsule pearls",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "PDRN mist",
+        original: { brand: "Anua", name: "PDRN Hyaluronic Acid Capsule 100 Mist 100 ml", query: "anua pdrn mist", price: 22, src: "anua.com US$22" },
+        dupe: { brand: "Amazon", name: "Korean Face Mist 100 ml", price: 14, retailer: "amazon", query: "korean face mist", src: "Amazon search, Dec 2026 range" },
+        note: "The over-makeup mist that keeps the glow through the day. Any Korean hydrating mist from Amazon does the same job at a lower price.",
+        matchScore: "76% Formula Match",
+        compareNote: "Same: fine hydrating mist for a dewy mid-day refresh · Diff: dupe has no PDRN and a coarser spray",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "PDRN gel mask",
+        original: { brand: "Anua", name: "PDRN Hyaluronic Acid Capsule 100 Mask, 5 sheets", query: "anua pdrn mask", price: 25, src: "anua.com US$25" },
+        dupe: { brand: "Amazon", name: "Collagen Face Mask, 10 pack", price: 13, retailer: "amazon", query: "collagen face mask", src: "Amazon search, Dec 2026 range" },
+        note: "The weekly sheet-mask step for the glass finish. Mass-market collagen masks from Amazon are thinner but hold plenty of essence for the same plumped morning.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: collagen sheet mask for a plumped, dewy morning · Diff: dupe sheets are thinner and hold less essence",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "dasique-cottagecore-blush-edit",
+    vertical: "beauty",
+    title: "dasique Cottagecore Blush & Shadow Edit",
+    celebrity: "",
+    cardLabel: "Cottagecore",
+    show: "Brand Campaign",
+    episode: "데이지크 dasique — dasique Cottagecore Collection film",
+    shopQuery: { amazon: "dasique", yesstyle: "dasique" },
+    eyebrow: "K-Beauty Blush",
+    cat: "dupes",
+    tags: ["aegyo-sal", "glass-skin", "dupes"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-dasique-cottagecore.jpg",
+    alt: "Close-up of a model with soft pink cottagecore blush and glossy lips, from the official dasique Cottagecore Collection film",
+    credit: "데이지크 dasique — dasique Cottagecore Collection (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@dasique",
+      caption: "dasique's Cottagecore Collection film — soft pink blush, beige shadow and a glossy lip on a garden-fresh face.",
+      embedUrl: "https://www.youtube.com/embed/YV2Uw59V9Qs",
+      postUrl: "https://www.youtube.com/watch?v=YV2Uw59V9Qs"
+    },
+    blurb:
+      "dasique's Cottagecore Collection is the brand's softest palette yet — petal blush, beige knit shadow and a jelly lip. The edit is dasique's four core products, about $67 full price and under $44 with the Amazon swaps.",
+    items: [
+      {
+        role: "Mood cheek blush",
+        original: { brand: "dasique", name: "Blending Mood Cheek — 08 Blueberry Sorbet 5.5 g", query: "dasique blending mood cheek", price: 22, src: "yesstyle.com US$22.00 (list)" },
+        dupe: { brand: "Amazon", name: "Korean Powder Blush", price: 10, retailer: "amazon", query: "korean powder blush", src: "Amazon search, Dec 2026 range" },
+        note: "The soft, cool-pink blush that gives the cottagecore flush. Drugstore Korean powder blushes on Amazon are closer to peach, so pick the lightest shade.",
+        matchScore: "84% Shade Match",
+        compareNote: "Same: soft-milled powder blush for a blurred flush · Diff: dupe is more peach-leaning and a little more powdery",
+        swatchOriginal: "#D98E96",
+        swatchDupe: "#DA969C",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Beige knit shadow palette",
+        original: { brand: "dasique", name: "Shadow Palette — 15 Beige Knit 10 g", query: "dasique shadow palette beige knit", price: 19.4, src: "amazon.com US$19.40" },
+        dupe: { brand: "ETUDE", name: "Play Color Eyes Palette", price: 18, retailer: "amazon", query: "etude play color eyes", src: "Amazon search, Dec 2026 range" },
+        note: "The nine-pan beige neutral palette in the film. ETUDE's Play Color Eyes is the same kind of soft neutral nine-grid at a similar cheap price.",
+        matchScore: "82% Shade Match",
+        compareNote: "Same: soft neutral nine-pan eye palette for daily layering · Diff: ETUDE has more matte shades and a cooler taupe",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Juicy dewy lip tint",
+        original: { brand: "dasique", name: "Juicy Dewy Tint 3.5 g", query: "dasique juicy dewy tint", price: 14, src: "dasique.com US$14" },
+        dupe: { brand: "Peripera", name: "Ink Mood Glowy Tint 4 g", price: 9.7, retailer: "amazon", query: "peripera ink mood glowy tint", src: "Amazon list price, Dec 2026" },
+        note: "The jelly-sheen lip in the film. Peripera's glowy tint is the same watery gloss stain with a touch more pigment.",
+        matchScore: "88% Shade Match",
+        compareNote: "Same: juicy, dewy lip tint with a wet shine · Diff: Peripera stains more and feels slightly thinner",
+        swatchOriginal: "#D07C86",
+        swatchDupe: "#D08590",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Lip liner pencil",
+        original: { brand: "dasique", name: "Lip Liner Pencil 0.8 g", query: "dasique lip liner", price: 12, src: "dasique.com US$12" },
+        dupe: { brand: "NYX", name: "Slim Lip Pencil 1 g", price: 6, retailer: "amazon", query: "nyx slim lip pencil", src: "amazon.com US$6.00 (list)" },
+        note: "The soft blur under the tint that keeps it from bleeding. NYX Slim Lip Pencil is the drugstore staple with the same creamy, blendable tip.",
+        matchScore: "86% Shade Match",
+        compareNote: "Same: creamy lip liner that defines and softens the lip line · Diff: NYX is slightly waxier and comes in more shades",
+        swatchOriginal: "#B9767A",
+        swatchDupe: "#BA7F84",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "boyfriend-on-demand-jisoo-seo-mirae",
+    vertical: "fashion",
+    title: "Jisoo's Boyfriend on Demand Seo Mi-rae Look",
+    celebrity: "Jisoo (BLACKPINK)",
+    character: "Seo Mi-rae",
+    cardLabel: "Jisoo",
+    show: "Boyfriend on Demand",
+    episode: "Boyfriend on Demand — Netflix official trailer (Seo Mi-rae)",
+    shopQuery: { amazon: "boyfriend on demand outfit", yesstyle: "blazer" },
+    eyebrow: "K-Drama Office Chic",
+    cat: "drama",
+    tags: ["drama", "office"],
+    styles: ["office-chic"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-boyfriend-on-demand.jpg",
+    alt: "Close-up of Jisoo as Seo Mi-rae in a black blazer and sheer birdcage veil, from the Netflix trailer for Boyfriend on Demand",
+    credit: "Netflix — Boyfriend on Demand official trailer with Jisoo (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@Netflix",
+      caption: "Netflix's official trailer for Boyfriend on Demand — Jisoo as webtoon producer Seo Mi-rae in a black blazer and birdcage veil.",
+      embedUrl: "https://www.youtube.com/embed/A0GqKTgSpuE",
+      postUrl: "https://www.youtube.com/watch?v=A0GqKTgSpuE"
+    },
+    blurb:
+      "In Netflix's Boyfriend on Demand, Jisoo plays burnt-out webtoon producer Seo Mi-rae, and this scene is her dressed for the dating service: an oversized black blazer, a sheer birdcage veil and a pearl earring. The look is a sharp, all-black office uniform — about $1,189 at designer prices and $143 with the dupes.",
+    items: [
+      {
+        role: "Black tailored blazer",
+        original: { brand: "COS", name: "Structured Wool-Blend Blazer", query: "cos structured wool blend blazer", price: 249, src: "cos.com US$249" },
+        dupe: { brand: "Amazon", name: "Oversized Blazer Women", price: 39, retailer: "amazon", query: "oversized blazer women", src: "Amazon search, Dec 2026 range" },
+        note: "The sharp shoulder line that carries the whole outfit. A black oversized blazer from Amazon reads the same in photos but uses a thinner polyester lining.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: structured, oversized black blazer with a long lapel · Diff: dupe is lighter and less structured at the shoulder",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Sheer birdcage veil",
+        original: { brand: "ASOS", name: "Birdcage Veil Fascinator", query: "birdcage veil fascinator", price: 28, src: "asos.com US$28" },
+        dupe: { brand: "Amazon", name: "Black Birdcage Veil Hair Clip", price: 9, retailer: "amazon", query: "birdcage veil", src: "Amazon search, Dec 2026 range" },
+        note: "The net veil dipped over one eye is the single detail that makes Mi-rae look unlike every other office blazer. It clips on and out in a second.",
+        matchScore: "90% Silhouette Match",
+        compareNote: "Same: sheer black net veil worn low over the eyes · Diff: dupe has a simpler clip base and less stiff netting",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Black wide-leg trousers",
+        original: { brand: "COS", name: "Tailored Wool Straight-Leg Pants", query: "cos tailored wool straight leg pants", price: 249, src: "cos.com US$249" },
+        dupe: { brand: "Amazon", name: "Wide Leg Trousers Women", price: 32, retailer: "amazon", query: "wide leg trousers women", src: "Amazon search, Dec 2026 range" },
+        note: "The trousers are high-waisted and cut straight to the floor, matching the blazer. Amazon's wide-leg trousers are thinner and need a hem.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: high-waisted black straight-leg trouser · Diff: dupe fabric is thinner and has a narrower waistband",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Pearl drop earrings",
+        original: { brand: "Mejuri", name: "Freshwater Pearl Drop Earrings", query: "pearl drop earrings", price: 95, src: "mejuri.com US$95" },
+        dupe: { brand: "Amazon", name: "Pearl Drop Earrings", price: 12, retailer: "amazon", query: "pearl drop earrings", src: "Amazon search, Dec 2026 range" },
+        note: "The small pearl that stays visible past the veil. Both are gold-tone hooks with a single freshwater-style pearl.",
+        matchScore: "88% Silhouette Match",
+        compareNote: "Same: single pearl drop earring on a gold-tone hook · Diff: dupe pearls are shell-based and slightly smaller",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "love-in-disguise-seol-inah-kang-jaehee",
+    vertical: "fashion",
+    title: "Seol In-ah's Love in Disguise Undercover Suit",
+    celebrity: "Seol In-ah",
+    character: "Kang Jae-hee",
+    cardLabel: "Seol In-ah",
+    show: "Love in Disguise",
+    episode: "Love in Disguise — tvN 종합 예고 (Kang Jae-hee undercover)",
+    shopQuery: { amazon: "black suit women", yesstyle: "blazer" },
+    eyebrow: "K-Drama Undercover Style",
+    cat: "drama",
+    tags: ["drama", "office"],
+    styles: ["office-chic"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-love-in-disguise.jpg",
+    alt: "Seol In-ah as detective Kang Jae-hee walking in a black suit in a parking garage, from the tvN teaser for Love in Disguise",
+    credit: "tvN DRAMA — 나의 유죄인간 (Love in Disguise) 종합 예고 with Seol In-ah (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@tvN",
+      caption: "tvN's official teaser for Love in Disguise — Seol In-ah as detective Kang Jae-hee, disguised as a male secretary in a black suit.",
+      embedUrl: "https://www.youtube.com/embed/55ATD_SJ_Xw",
+      postUrl: "https://www.youtube.com/watch?v=55ATD_SJ_Xw"
+    },
+    blurb:
+      "Love in Disguise (나의 유죄인간) stars Seol In-ah as special-forces detective Kang Jae-hee, who goes undercover as a male secretary in a black suit, white shirt and oxfords. The outfit is deliberately plain and severe — $950 at retail and $130 with the Amazon swaps.",
+    items: [
+      {
+        role: "Black suit jacket",
+        original: { brand: "Theory", name: "Cropped Slim Blazer", query: "theory cropped blazer", price: 495, src: "theory.com US$495" },
+        dupe: { brand: "Amazon", name: "Oversized Blazer Women", price: 39, retailer: "amazon", query: "oversized blazer women", src: "Amazon search, Dec 2026 range" },
+        note: "Slightly boxy through the shoulder so it reads as a borrowed men's suit. The Amazon blazer is thinner and shorter, but the straight cut is close.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: black single-breasted suit jacket with a straight shoulder · Diff: Theory's wool drapes structured, dupe is softer and lighter",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "White poplin shirt",
+        original: { brand: "COS", name: "Classic Cotton-Poplin Shirt", query: "cos classic cotton poplin shirt", price: 89, src: "cos.com US$89" },
+        dupe: { brand: "Amazon", name: "White Button-Down Shirt", price: 22, retailer: "amazon", query: "white button down shirt women", src: "Amazon search, Dec 2026 range" },
+        note: "Buttoned to the collar and tucked flat under the suit. A plain white button-down from Amazon does the job; iron it crisp.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: crisp white cotton poplin shirt with a classic collar · Diff: dupe fabric is thinner and less structured at the cuff",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Black straight trousers",
+        original: { brand: "COS", name: "Tailored Wool Straight-Leg Pants", query: "cos tailored wool straight leg pants", price: 249, src: "cos.com US$249" },
+        dupe: { brand: "Amazon", name: "Wide Leg Trousers Women", price: 32, retailer: "amazon", query: "wide leg trousers women", src: "Amazon search, Dec 2026 range" },
+        note: "The trousers break cleanly on the shoe and keep the line of the suit. The dupe sits a little looser, so size down.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: high-waisted black tailored trouser · Diff: dupe cut is wider at the hem and the fabric flags less",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Black leather oxfords",
+        original: { brand: "Dr. Martens", name: "1461 3-Eye Leather Shoes", query: "dr martens 1461", price: 180, src: "drmartens.com US$180" },
+        dupe: { brand: "Amazon", name: "Black Oxford Shoes Women", price: 35, retailer: "amazon", query: "black oxford shoes women", src: "Amazon search, Dec 2026 range" },
+        note: "The flat, lace-up shoe under the wide trouser leg. Both are black leather derby-style oxfords; the Dr. Martens sole is heavier and grips better.",
+        matchScore: "85% Silhouette Match",
+        compareNote: "Same: black leather lace-up oxford for a tailored trouser · Diff: dupe has a thinner sole and stiffer leather",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "queen-of-tears-ep2-hong-haein-sequin",
+    vertical: "fashion",
+    title: "Hong Hae-in's Queen of Tears Ep. 2 Sequin Dress",
+    celebrity: "Kim Ji-won",
+    character: "Hong Hae-in",
+    cardLabel: "Kim Ji-won",
+    show: "Queen of Tears",
+    episode: "Queen of Tears — tvN EP.2 clip (Baek Hyun-woo rushes to her)",
+    shopQuery: { amazon: "black sequin dress", yesstyle: "dress" },
+    eyebrow: "K-Drama Black Tie",
+    cat: "drama",
+    tags: ["drama", "glam"],
+    styles: ["office-chic"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-queen-of-tears-ep2.jpg",
+    alt: "Kim Ji-won as Hong Hae-in in a black sequin dress beside Kim Soo-hyun in a charcoal suit, from the tvN Queen of Tears EP.2 clip",
+    credit: "tvN DRAMA — 눈물의여왕 (Queen of Tears) EP.2 clip with Kim Ji-won and Kim Soo-hyun (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@tvN",
+      caption: "tvN's Queen of Tears EP.2 clip — Hong Hae-in's black sequin dress at the state dinner and Baek Hyun-woo's charcoal three-piece suit.",
+      embedUrl: "https://www.youtube.com/embed/xE2B4LPgkCU",
+      postUrl: "https://www.youtube.com/watch?v=xE2B4LPgkCU"
+    },
+    blurb:
+      "Queen of Tears is still the K-drama US streaming keeps returning to, and EP.2 is where Hong Hae-in (Kim Ji-won) walks into the state dinner in a black sequin sheath with pearl drops, Baek Hyun-woo (Kim Soo-hyun) in charcoal three-piece tailoring beside her. The queen-of-department-store look is about $2,585 at designer prices and $135 with the dupes.",
+    items: [
+      {
+        role: "Black sequin dress",
+        original: { brand: "Self-Portrait", name: "Sequin Knit Midi Dress", query: "self portrait sequin dress", price: 595, src: "self-portrait.com US$595" },
+        dupe: { brand: "Amazon", name: "Sequin Dress Women", price: 48, retailer: "amazon", query: "sequin dress women", src: "Amazon search, Dec 2026 range" },
+        note: "The all-over black sequin sheath that catches the banquet light. The Amazon dupe is a shorter, stretchier version, but from a camera it reads the same.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: black sequin body-skimming dress with a round neck · Diff: dupe is shorter and the sequins are larger",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Charcoal suit jacket",
+        original: { brand: "Theory", name: "Wool-Blend Suit Blazer", query: "theory wool blazer", price: 695, src: "theory.com US$695" },
+        dupe: { brand: "Amazon", name: "Oversized Blazer Women", price: 39, retailer: "amazon", query: "oversized blazer women", src: "Amazon search, Dec 2026 range" },
+        note: "Baek Hyun-woo's charcoal jacket is the quiet half of the couple look. A plain dark blazer from Amazon is a cheap stand-in for a suit.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: dark tailored suit jacket worn open · Diff: dupe is unlined and cut for women, with a softer shoulder",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Pearl earrings",
+        original: { brand: "Mikimoto", name: "Akoya Pearl Stud Earrings, 18K", query: "mikimoto akoya pearl stud earrings", price: 820, src: "mikimoto.com US$820" },
+        dupe: { brand: "Amazon", name: "Pearl Drop Earrings", price: 12, retailer: "amazon", query: "pearl drop earrings", src: "Amazon search, Dec 2026 range" },
+        note: "The pearls are the one bright spot in an all-black look. Swapping a single pearl drop for the Akoya studs keeps the same glow for $800 less.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: single white pearl earring with a polished metal setting · Diff: dupe is a drop, Mikimoto is a stud with real Akoya nacre",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Black leather handbag",
+        original: { brand: "COACH", name: "Tabby Shoulder Bag 26", query: "coach tabby shoulder bag 26", price: 475, src: "coach.com US$475" },
+        dupe: { brand: "Amazon", name: "Structured Vegan Leather Shoulder Bag", price: 36, retailer: "amazon", query: "structured vegan leather shoulder bag black", src: "Amazon search, Dec 2026 range" },
+        note: "A small, structured black bag carried by the short strap. The Amazon bag is vegan leather with a plainer turn-lock.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: small structured black shoulder bag with a flap and gold-tone lock · Diff: dupe leather is stiffer and the hardware is lighter",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "can-this-love-joohojin-turtleneck",
+    vertical: "fashion",
+    title: "Joo Ho-jin's Translator Turtleneck & Overcoat",
+    celebrity: "Kim Seon-ho",
+    character: "Joo Ho-jin",
+    cardLabel: "Kim Seon-ho",
+    show: "Can This Love Be Translated?",
+    episode: "Can This Love Be Translated? — Netflix official teaser (Joo Ho-jin)",
+    shopQuery: { amazon: "camel coat men", yesstyle: "coat" },
+    eyebrow: "K-Drama Leading Man",
+    cat: "drama",
+    tags: ["drama", "office"],
+    styles: ["office-chic"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-can-this-love-hojin.jpg",
+    alt: "Close-up of Kim Seon-ho as Joo Ho-jin in a brown turtleneck and camel overcoat, from the Netflix teaser for Can This Love Be Translated?",
+    credit: "Netflix Korea — 이 사랑 통역 되나요? (Can This Love Be Translated?) official teaser with Kim Seon-ho (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@Netflix Korea",
+      caption: "Netflix Korea's official teaser for Can This Love Be Translated? — Kim Seon-ho as interpreter Joo Ho-jin in a camel overcoat and brown turtleneck.",
+      embedUrl: "https://www.youtube.com/embed/xLhmKJx7mE0",
+      postUrl: "https://www.youtube.com/watch?v=xLhmKJx7mE0"
+    },
+    blurb:
+      "Kim Seon-ho plays interpreter Joo Ho-jin in Netflix's Can This Love Be Translated?, and his winter look is the quiet-luxury menswear formula: camel overcoat, brown merino turtleneck, dark tailored trousers and leather derby shoes. It is about $908 at retail and $194 with the dupes.",
+    items: [
+      {
+        role: "Camel wool overcoat",
+        original: { brand: "COS", name: "Wool-Blend Overcoat", query: "cos wool blend overcoat", price: 359.2, src: "cos.com US$359.20" },
+        dupe: { brand: "Amazon", name: "Wool Coat Women", price: 89, retailer: "amazon", query: "wool coat women", src: "Amazon search, Dec 2026 range" },
+        note: "The long camel coat is the piece that makes the look. COS blends wool at a mid price; the Amazon coat is mostly polyester and thinner, but the colour is right.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: long camel single-breasted overcoat · Diff: dupe fabric is thinner and pilling sooner",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Brown turtleneck",
+        original: { brand: "COS", name: "Merino Wool Turtleneck", query: "cos merino turtleneck", price: 79, src: "cos.com US$79" },
+        dupe: { brand: "Amazon", name: "Merino Turtleneck Women", price: 28, retailer: "amazon", query: "merino turtleneck women", src: "Amazon search, Dec 2026 range" },
+        note: "The dark brown roll-neck in the close-up. Both are fine-knit merino-blend turtlenecks; the dupe is a little thinner through the neck.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: fine merino-blend roll-neck sweater · Diff: dupe knit is thinner and the rib is looser",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Dark tailored trousers",
+        original: { brand: "COS", name: "Tailored Wool Straight-Leg Pants", query: "cos tailored wool straight leg pants", price: 249, src: "cos.com US$249" },
+        dupe: { brand: "Amazon", name: "Wide Leg Trousers Women", price: 32, retailer: "amazon", query: "wide leg trousers women", src: "Amazon search, Dec 2026 range" },
+        note: "The trousers are cut straight and dark to let the camel coat carry the colour. Same high-waisted straight cut, thinner fabric.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: dark straight-leg tailored trouser · Diff: dupe cut is wider and the fabric hangs lighter",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Leather derby shoes",
+        original: { brand: "Dr. Martens", name: "1461 3-Eye Leather Shoes", query: "dr martens 1461", price: 180, src: "drmartens.com US$180" },
+        dupe: { brand: "Amazon", name: "Leather Derby Shoes", price: 45, retailer: "amazon", query: "leather derby shoes", src: "Amazon search, Dec 2026 range" },
+        note: "Polished black derbies under the trouser hem. The Dr. Martens 1461 is the same shape with a thicker, air-cushioned sole.",
+        matchScore: "85% Silhouette Match",
+        compareNote: "Same: black leather three-eye derby shoe · Diff: dupe sole is thinner and the leather stiffer",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "hearts2hearts-airport-aaa-departure",
+    vertical: "fashion",
+    title: "Hearts2Hearts Winter Airport Layering",
+    celebrity: "Hearts2Hearts",
+    cardLabel: "Hearts2Hearts",
+    show: "Airport Fashion",
+    episode: "Dispatch — Hearts2Hearts, Departing for 2026 AAA (Incheon Airport)",
+    shopQuery: { amazon: "airport fashion", yesstyle: "coat" },
+    eyebrow: "K-Pop Airport",
+    cat: "idol",
+    tags: ["idol", "airport"],
+    styles: ["seoul-street", "clean-girl"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-hearts2hearts-airport.jpg",
+    alt: "Hearts2Hearts arriving at Incheon airport in long winter coats, shearling and fur-trimmed jackets, from Dispatch's departure video",
+    credit: "Dispatch — Hearts2Hearts, Departing for 2026 AAA (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@Dispatch",
+      caption: "Dispatch's airport video of Hearts2Hearts leaving for the 2026 Asia Artist Awards — long coats, shearling and fur-trimmed layers in neutral tones.",
+      embedUrl: "https://www.youtube.com/embed/XE1x0CoI7tI",
+      postUrl: "https://www.youtube.com/watch?v=XE1x0CoI7tI"
+    },
+    blurb:
+      "Hearts2Hearts left Incheon for the 2026 Asia Artist Awards in the group's winter airport uniform: long camel and black coats, cream shearling and fur-trimmed jackets, mini boots and a beanie. The layered look is about $2,871 with the designer originals and $251 with the dupes.",
+    items: [
+      {
+        role: "Long wool coat",
+        original: { brand: "COS", name: "Wool-Blend Overcoat", query: "cos wool blend overcoat", price: 359.2, src: "cos.com US$359.20" },
+        dupe: { brand: "Amazon", name: "Wool Coat Women", price: 89, retailer: "amazon", query: "wool coat women", src: "Amazon search, Dec 2026 range" },
+        note: "The floor-length coat that covers the whole outfit between the car and the terminal. The Amazon version is thinner and needs a lint roller.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: long single-breasted wool-look coat in a neutral tone · Diff: dupe fabric is lighter and less structured",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Cream shearling jacket",
+        original: { brand: "Maje", name: "Short Shearling Coat — Beige", query: "maje short shearling coat", price: 2279, src: "maje.com US$2,279" },
+        dupe: { brand: "Amazon", name: "Faux Shearling Jacket", price: 65, retailer: "amazon", query: "faux shearling jacket", src: "Amazon search, Dec 2026 range" },
+        note: "The cream teddy-shearling jacket is the softest piece in the lineup. A faux shearling jacket from Amazon gives the same fluffy volume for a fraction of the price.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: short cream shearling-effect jacket with a collar · Diff: dupe pile is shorter and sheds a little at first",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Suede mini boots",
+        original: { brand: "UGG", name: "Classic Mini Heritage Boot", query: "ugg classic mini heritage boot", price: 256, src: "ugg.com US$256" },
+        dupe: { brand: "Amazon", name: "Suede Mini Boots", price: 55, retailer: "amazon", query: "suede mini boots", src: "Amazon search, Dec 2026 range" },
+        note: "The tan suede mini boot that every member pairs with bare legs or tights. Amazon's suede mini boots share the shape but not the sheepskin lining.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: ankle-height suede boot with a rounded toe · Diff: dupe is unlined and has a thinner sole",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Fur-trimmed beanie",
+        original: { brand: "Acne Studios", name: "Face Logo Beanie", query: "acne studios face logo beanie", price: 207, src: "acnestudios.com US$207" },
+        dupe: { brand: "Amazon", name: "Fur Beanie", price: 18, retailer: "amazon", query: "fur beanie", src: "Amazon search, Dec 2026 range" },
+        note: "The beanie, cap and fur-trimmed hat in the group shot are the streetwear finish. A plain fur-styled beanie from Amazon is a cheap way to try it.",
+        matchScore: "78% Silhouette Match",
+        compareNote: "Same: soft knit beanie with a fur or faux-fur edge · Diff: dupe knit is acrylic and loses shape faster",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "le-sserafim-airport-zip-hoodie",
+    vertical: "fashion",
+    title: "LE SSERAFIM Airport Zip-Hoodie Look",
+    celebrity: "LE SSERAFIM",
+    cardLabel: "LE SSERAFIM",
+    show: "Airport Fashion",
+    episode: "Dispatch — LE SSERAFIM, Departing for Music Bank Global Festival (Gimpo Airport)",
+    shopQuery: { amazon: "black zip hoodie women", yesstyle: "jacket" },
+    eyebrow: "K-Pop Airport",
+    cat: "idol",
+    tags: ["idol", "airport"],
+    styles: ["seoul-street"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-le-sserafim-airport.jpg",
+    alt: "Close-up of a LE SSERAFIM member in a black zip-up hoodie over a white tank, from Dispatch's airport departure video",
+    credit: "Dispatch — LE SSERAFIM, Departing for MUSIC BANK GLOBAL FESTIVAL (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@Dispatch",
+      caption: "Dispatch's airport video of LE SSERAFIM leaving for the Music Bank Global Festival — black zip hoodies, white tanks and trainer sneakers.",
+      embedUrl: "https://www.youtube.com/embed/dbgmFGnv86I",
+      postUrl: "https://www.youtube.com/watch?v=dbgmFGnv86I"
+    },
+    blurb:
+      "LE SSERAFIM's airport formula this week is the anti-dress code: a black zip hoodie over a white ribbed tank, a small black shoulder bag and chunky trainers. It is the easiest K-pop airport look to copy — about $720 in original pieces and $121 with the Amazon dupes.",
+    items: [
+      {
+        role: "Black zip hoodie",
+        original: { brand: "Nike", name: "Solo Swoosh Full-Zip Hoodie", query: "nike solo swoosh zip hoodie", price: 110, src: "nike.com US$110" },
+        dupe: { brand: "Amazon", name: "Oversized Zip Up Hoodie", price: 35, retailer: "amazon", query: "oversized zip up hoodie", src: "Amazon search, Dec 2026 range" },
+        note: "The black zip hoodie worn open over a white tank. Both are relaxed cotton fleece; the dupe is lighter and the zipper is flimsier.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: relaxed black zip-up hoodie with a raw hem finish · Diff: dupe fleece is thinner and less boxy",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "White ribbed tank",
+        original: { brand: "COS", name: "Slim Ribbed Cotton Tank Top", query: "cos ribbed tank top", price: 25, src: "cos.com US$25" },
+        dupe: { brand: "Amazon", name: "White Ribbed Tank Top", price: 12, retailer: "amazon", query: "white ribbed tank top", src: "Amazon search, Dec 2026 range" },
+        note: "The white scoop-neck tank showing at the neckline is what keeps the hoodie from looking grey. Basic ribbed tanks are nearly identical across brands.",
+        matchScore: "88% Silhouette Match",
+        compareNote: "Same: fitted white ribbed scoop-neck tank · Diff: dupe cotton is thinner and stretches faster",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Black shoulder bag",
+        original: { brand: "COACH", name: "Tabby Shoulder Bag 26", query: "coach tabby shoulder bag 26", price: 475, src: "coach.com US$475" },
+        dupe: { brand: "Amazon", name: "Structured Vegan Leather Shoulder Bag", price: 36, retailer: "amazon", query: "structured vegan leather shoulder bag black", src: "Amazon search, Dec 2026 range" },
+        note: "The small structured black bag on the shoulder. The Amazon bag is the same shape and flap with lighter hardware.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: small structured black shoulder bag with a flap · Diff: dupe leather is stiffer and the hardware is lighter",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Chunky white trainers",
+        original: { brand: "New Balance", name: "530", query: "new balance 530", price: 109.95, src: "zappos.com US$109.95" },
+        dupe: { brand: "Amazon", name: "White Chunky Sneakers", price: 38, retailer: "amazon", query: "white chunky sneakers", src: "Amazon search, Dec 2026 range" },
+        note: "The white-and-silver chunky trainer that finishes the airport outfit. The dupe is a similar retro-runner shape with a heavier sole.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: white chunky retro running sneaker with mesh panels · Diff: dupe midsole is firmer and the mesh is coarser",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "rose-new-trick-plaid-skirt",
+    vertical: "fashion",
+    title: "Rosé's 'new trick' Plaid Skirt Uniform",
+    celebrity: "Rosé (BLACKPINK)",
+    cardLabel: "Rosé",
+    show: "Music Video",
+    episode: "ROSÉ — 'new trick' Official Music Video",
+    shopQuery: { amazon: "plaid pleated skirt", yesstyle: "skirt" },
+    eyebrow: "K-Pop MV Style",
+    cat: "idol",
+    tags: ["idol", "street"],
+    styles: ["seoul-street"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-rose-new-trick.jpg",
+    alt: "Top-down shot of Rosé in a blue ribbed crop top, striped necktie and blue plaid pleated mini skirt with a black backpack, from the new trick music video",
+    credit: "ROSÉ — 'new trick' Official Music Video (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@ROSÉ",
+      caption: "ROSÉ's 'new trick' official music video — the blue ribbed crop top, striped tie and plaid pleated skirt school-uniform shot.",
+      embedUrl: "https://www.youtube.com/embed/Lufa9QAFFeY",
+      postUrl: "https://www.youtube.com/watch?v=Lufa9QAFFeY"
+    },
+    blurb:
+      "Rosé's 'new trick' video is a 58-million-view styling reel: a blue ribbed crop top, a striped necktie, a blue plaid pleated mini skirt and a black backpack, shot from above on a sunny pavement. The full look is about $4,333 at designer prices and $72 with the Amazon dupes.",
+    items: [
+      {
+        role: "Blue ribbed crop top",
+        original: { brand: "Reformation", name: "Tori Knit Top", query: "reformation knit top", price: 98, src: "reformation.com US$98" },
+        dupe: { brand: "Amazon", name: "Ribbed Crop Top", price: 15, retailer: "amazon", query: "ribbed crop top", src: "Amazon search, Dec 2026 range" },
+        note: "The fitted blue ribbed tee is cropped at the waist. The Amazon crop top is thinner and more cropped, so size up for the same line.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: fitted ribbed short-sleeve crop top · Diff: dupe knit is thinner and shrinks more in the wash",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Plaid pleated mini skirt",
+        original: { brand: "Miu Miu", name: "Pleated Pinstripe Miniskirt", query: "miu miu pleated miniskirt", price: 2150, src: "miumiu.com US$2,150" },
+        dupe: { brand: "Amazon", name: "Plaid Pleated Skirt", price: 22, retailer: "amazon", query: "plaid pleated skirt", src: "Amazon search, Dec 2026 range" },
+        note: "The blue-and-tan plaid pleated mini is the centre of the look. The Miu Miu original is a pinstripe; the Amazon plaid skirt gets the exact school-uniform colour block.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: high-waisted pleated mini skirt with a knife pleat · Diff: dupe is a cheaper poly-plaid and the pleats press out",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Striped necktie",
+        original: { brand: "Ralph Lauren", name: "Striped Silk Tie", query: "ralph lauren striped silk tie", price: 195, src: "ralphlauren.com US$195" },
+        dupe: { brand: "Amazon", name: "Striped Necktie", price: 10, retailer: "amazon", query: "striped necktie", src: "Amazon search, Dec 2026 range" },
+        note: "Rosé's tie is slim and striped in burgundy and cream, worn loose on the cropped collar. Any slim striped tie from Amazon gives the same uniform joke.",
+        matchScore: "85% Silhouette Match",
+        compareNote: "Same: slim striped necktie knotted loose at the collar · Diff: dupe is polyester and the stripe is bolder",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Black backpack",
+        original: { brand: "Prada", name: "Nylon Backpack", query: "prada nylon backpack", price: 1890, src: "prada.com US$1,890" },
+        dupe: { brand: "Amazon", name: "Black Nylon Backpack", price: 25, retailer: "amazon", query: "black nylon backpack", src: "Amazon search, Dec 2026 range" },
+        note: "The black nylon backpack lying beside her in the shot. The Amazon backpack is the same nylon-and-leather-trim shape at a fraction of the price.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: black nylon backpack with front zip pockets · Diff: dupe has plainer hardware and lighter padding",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "ive-airport-mama-2026-winter-coats",
+    vertical: "fashion",
+    title: "IVE's Winter Airport Fur & Camel Coat Lineup",
+    celebrity: "IVE",
+    cardLabel: "IVE",
+    show: "Airport Fashion",
+    episode: "Dispatch — IVE, Departing for 2026 MAMA Awards (Incheon Airport)",
+    shopQuery: { amazon: "winter coat women", yesstyle: "coat" },
+    eyebrow: "K-Pop Airport",
+    cat: "idol",
+    tags: ["idol", "airport"],
+    styles: ["seoul-street", "office-chic"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-ive-airport.jpg",
+    alt: "IVE's six members at the airport in a line of camel coats, cream fur and shearling jackets, mini boots and quilted bags, from Dispatch's departure video",
+    credit: "Dispatch — IVE, Departing for 2026 MAMA Awards (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@Dispatch",
+      caption: "Dispatch's airport video of IVE leaving for the 2026 MAMA Awards — camel wool coats, cream shearling and fur jackets, UGG minis and quilted bags.",
+      embedUrl: "https://www.youtube.com/embed/eBSHbfo_Hu8",
+      postUrl: "https://www.youtube.com/watch?v=eBSHbfo_Hu8"
+    },
+    blurb:
+      "IVE's departure for the 2026 MAMA Awards was a coordinated winter palette: camel and chocolate wool coats, cream fur and shearling jackets, tan UGG minis and quilted chain bags. Copy the formula with one coat, one shearling and a mini boot — about $3,241 in originals, $239 with dupes.",
+    items: [
+      {
+        role: "Camel tailored coat",
+        original: { brand: "LOW CLASSIC", name: "Oversized Wool Tailored Coat", query: "low classic wool coat", price: 306, src: "lowclassic.com, KRW 429,000" },
+        dupe: { brand: "Amazon", name: "Wool Coat Women", price: 89, retailer: "amazon", query: "wool coat women", src: "Amazon search, Dec 2026 range" },
+        note: "The camel wrap coat at the centre of the line. LOW CLASSIC's wool holds a clean shoulder; the Amazon coat is thinner but the colour matches.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: long camel wool-look wrap coat · Diff: dupe fabric is lighter and the shoulder drops softer",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Cream shearling jacket",
+        original: { brand: "Maje", name: "Short Shearling Coat — Beige", query: "maje short shearling coat", price: 2279, src: "maje.com US$2,279" },
+        dupe: { brand: "Amazon", name: "Faux Shearling Jacket", price: 65, retailer: "amazon", query: "faux shearling jacket", src: "Amazon search, Dec 2026 range" },
+        note: "The fluffy cream jacket on the right of the lineup. A faux shearling jacket gives the same soft volume for about $65.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: short cream shearling-effect jacket · Diff: dupe pile is shorter and the lining is thinner",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Tan mini boots",
+        original: { brand: "UGG", name: "Classic Mini Heritage Boot", query: "ugg classic mini heritage boot", price: 256, src: "ugg.com US$256" },
+        dupe: { brand: "Amazon", name: "Suede Mini Boots", price: 55, retailer: "amazon", query: "suede mini boots", src: "Amazon search, Dec 2026 range" },
+        note: "The tan UGG minis worn with black tights and a hood. The Amazon suede mini boot matches the silhouette without the sheepskin.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: ankle suede boot with a rounded toe and low shaft · Diff: dupe is unlined and has a thinner sole",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Quilted chain bag",
+        original: { brand: "COACH", name: "Tabby Shoulder Bag 26", query: "coach tabby shoulder bag 26", price: 475, src: "coach.com US$475" },
+        dupe: { brand: "Amazon", name: "Quilted Shoulder Bag", price: 30, retailer: "amazon", query: "quilted shoulder bag", src: "Amazon search, Dec 2026 range" },
+        note: "The small quilted bag with a chain strap carried by several members. A quilted shoulder bag from Amazon is the cheap version of the same classic.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: small quilted flap bag with a chain shoulder strap · Diff: dupe quilting is flatter and the chain is lighter",
         checkedAt: "Checked Dec 2026"
       }
     ]
