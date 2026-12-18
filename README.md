@@ -5,6 +5,7 @@
 
 - 사이트 전체가 정적 파일입니다. 빌드 도구·서버 코드·외부 라이브러리 없음.
 - 외부로 배포하지 않았습니다(GitHub 푸시·도메인 연결 없음). 검토용 로컬 빌드입니다.
+- **2026-12-18 7차 개편**: 룩 **23개 → 43개** — 2026년 12월 최신 K-드라마 7편(**Doctor X: Mafia in White**·**Can This Love Be Translated?**·**100 Days of Deception**·**Good Partner 2**·**Tantara**·**GIFT**·**The Blue Road**), 미국 10~20대 K-팝·앰버서더 8편(**ILLIT**·**MEOVV**·**KiiiKiii**·**CORTIS**·**Wonyoung × UGG**·**Jisoo × ALO**·**V × Celine**·**Jennie × Ray-Ban**), K-뷰티·크리에이터 5편(**Medicube**·**Anua**·**Beauty of Joseon**·**Amuse**·**Minsco**) 추가. 전 항목 공식 YouTube 영상 oEmbed 실존 확인 + 해당 영상 프레임 4:5 크롭(895×1120), Amazon(`tag=kim09f4-20`)·YesStyle 검색 0건 없음 검증, 필터 칩·`STYLE FROM THE SHOWS`·`BROWSE BRANDS` 자동 반영, `build_seo.py`로 룩 페이지 43개·리포트·`sitemap.xml` 54 URL 재생성. 캐시 버스팅 `20261218m`.
 - **2026-12-18 6차 개편**: 룩 **20개 → 23개** — **`CREATOR PICKS`** 섹션과 실제 K-뷰티 유튜버 3편(**PONY Syndrome · RISABAE · Hyojin Cho**)의 공식 YouTube 메이크업 영상 기반 룩 3개 추가. 기본 ALL 화면 `BEAUTY EDIT` 아래 `CREATOR PICKS` 레일(모바일 2.15열 / 데스크톱 3열 / `VIEW ALL →`), 아래에 **`STYLE FROM THE SHOWS`**(장면 카드 6개, 클릭 시 SHOW/SCENE 필터) · **`FIND BY ITEM`**(품목 칩 6개) · **`BROWSE BRANDS`**(브랜드 3열 격자 12개) 추가. 캐시 버스팅 `20261218k`.
 - **2026-12-18 3차 개편**: 상단·필터 바에 **ALL / K-BEAUTY / K-FASHION** 수직축 탭 분리, 상세 모달 아이템마다 **SHOP ORIGINAL + SHOP DUPE** 버튼 나란히 배치(원본 Amazon 검색어 41개 전부 0건 없음 검증).
 - **2026-12-18 5차 개편 (모바일·theworne 스타일)**: 기본 ALL 화면을 **FASHION EDIT / BEAUTY EDIT** 두 섹션으로 분리, 모바일(≤780px)은 1열 대형 카드를 폐지하고 **2.15열 가로 스와이프 트랙 + `VIEW ALL →` 토글**(확장 시 2열 그리드), 탭·필터·검색 적용 시 2열 그리드로 바로 표시. 카드 캡션은 모바일·데스크톱 모두 **2줄**(`연예인 | from $듀프` / `작품·장면 | SAVE n%`). ≤900px 필터 6줄은 **`FILTERS ⌄` 토글**(활성 필터 수 표시) 뒤로 접고 검색창과 한 줄에 배치. 히어로의 한소희(Look 01) 중복 사진을 제거하고 데스크톱은 3분할 썸네일 스트립·모바일은 숨김으로 컴팩트화(첫 화면 390×844에 FASHION EDIT 카드 노출). 캐시 버스팅 `20261218j`.
@@ -100,9 +101,9 @@ python3 -m http.server 8765
 ## 2026-12-18 SEO 빌드 — 룩별 정적 페이지 · 2026 리포트 · 사이트맵
 
 - **`scripts/build_seo.py`**: `assets/app.js`의 `LOOKS`를 직접 읽어(노드 불필요) 다음을 자동 생성합니다. 멱등이라 룩이 추가될 때마다 다시 실행하면 됩니다.
-  - `looks/{slug}.html` — 룩 23개 전용 정적 페이지(SEO `<title>` `"{celebrity} {show} Outfit & Makeup Dupes — Save {savePct}% | SEOUL EDIT"`, meta/OG/Twitter, `Product` + `ItemList` + `BreadcrumbList` JSON-LD, 4:5 대표 이미지, 공식 YouTube 임베드, Original vs Dupe 비교표, `SHOP ORIGINAL`/`SHOP DUPE` 제휴 버튼(`tag=kim09f4-20`), 관련 룩 링크, `Open Interactive Archive` 버튼).
+  - `looks/{slug}.html` — 룩 43개 전용 정적 페이지(SEO `<title>` `"{celebrity} {show} Outfit & Makeup Dupes — Save {savePct}% | SEOUL EDIT"`, meta/OG/Twitter, `Product` + `ItemList` + `BreadcrumbList` JSON-LD, 4:5 대표 이미지, 공식 YouTube 임베드, Original vs Dupe 비교표, `SHOP ORIGINAL`/`SHOP DUPE` 제휴 버튼(`tag=kim09f4-20`), 관련 룩 링크, `Open Interactive Archive` 버튼).
   - `guides/most-worn-k-drama-beauty-brands.html` — 2026 브랜드 리포트(원본 브랜드 순위 · 듀프 브랜드 · 절약률 상위 · 인물/작품 집계 · 전체 룩 링크).
-  - `sitemap.xml` — 메인 + 가이드 5편 + 인덱스 + 법정 4개 + `/looks/*.html` 23개 = 34 URL.
+  - `sitemap.xml` — 메인 + 가이드 5편 + 인덱스 + 법정 4개 + `/looks/*.html` 43개 = 54 URL.
   - `index.html` `<noscript>` 목록(`SEO:LOOKS-NOSCRIPT` 마커 사이)을 룩 페이지 링크로 갱신.
 - **메인 강화**: `index.html` `<title>`·`<meta description>`·`og:description`·`WebSite` JSON-LD(`SearchAction` → `/?q=`)에 `K-drama outfit finder`·`K-beauty dupes`·`Korean celebrity fashion`·`Olive Young alternatives`·`Save up to 99%` 반영. 모달에 `Permalink / Share` 링크, 룩 카드 그리드 하단 가이드 섹션에 리포트 카드 05 추가.
 - **실행**: `python3 scripts/build_seo.py` (옵션 `--date YYYY-MM-DD`). 14:00 루틴에서 룩 추가 후 실행하도록 `scheduled-actions/✨-seoul-edit-화·금-업데이트-및-핀터레스트/action.md`에도 안내 추가.
@@ -113,7 +114,7 @@ python3 -m http.server 8765
 ```
 web/kfit-magazine/
 ├── index.html                 # 메인(컴팩트 히어로 · ALL/K-BEAUTY/K-FASHION 탭 · 접는 필터 6종 · FASHION/BEAUTY EDIT 섹션 · 듀프 비교표 · 가이드 섹션)
-├── looks/{slug}.html          # 룩별 정적 SEO 페이지 23개 (scripts/build_seo.py가 자동 생성)
+├── looks/{slug}.html          # 룩별 정적 SEO 페이지 43개 (scripts/build_seo.py가 자동 생성)
 ├── guides/                    # 영문 가이드 5편 + 인덱스
 │   ├── index.html
 │   ├── korean-glass-skin-routine-under-50.html

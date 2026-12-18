@@ -71,7 +71,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261218k";
+const ASSET_V = "20261218m";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -2636,6 +2636,1148 @@ const LOOKS = [
         note: "Line the outer edge, fill the centre and press your lips together once. The YSL is a firm satin-matte bullet; the rom&nd tint is a soft velvet and lasts through a meal."
       }
     ]
+  },
+  {
+    slug: "doctor-x-kimjiwon-leather",
+    vertical: "fashion",
+    title:
+      "Kim Ji-won's Doctor X Black Leather Look",
+    celebrity: "Kim Ji-won",
+    show: "Doctor X: Mafia in White",
+    episode:
+      "Dr. Seo's black leather jacket teaser look",
+    shopQuery: { amazon: "black leather jacket women", yesstyle: "jacket" },
+    eyebrow: "K-Drama Leading Lady",
+    cat: "drama",
+    tags: ["drama", "glam"],
+    styles: ["seoul-street", "office-chic"],
+    skinTypes: ["dry"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-doctor-x-kimjiwon.jpg",
+    alt:
+      "Still of Kim Ji-won in a black leather jacket over a black top, from the Doctor X: Mafia in White official teaser",
+    credit:
+      "Netflix — Doctor X: Mafia in White official teaser with Kim Ji-won",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@NetflixKContent",
+      caption: "Netflix's own teaser for Doctor X — Kim Ji-won in the black leather jacket Dr. Seo wears after dark.",
+      embedUrl: "https://www.youtube.com/embed/p8w-mvmIykc",
+      postUrl: "https://www.youtube.com/watch?v=p8w-mvmIykc"
+    },
+    blurb:
+      "Kim Ji-won plays Doctor X's brilliant, rule-breaking surgeon, and the teaser gives her the coolest hospital uniform on Netflix this month: a black leather jacket thrown over a black top, dark wide trousers and heavy lace-up boots. The look is built on the jacket — everything under it stays black so the leather does the talking.",
+    items: [
+      {
+        role: "Black leather jacket",
+        original: { brand: "AllSaints", name: "Balfern Leather Biker Jacket", query: "allsaints balfern leather biker jacket", price: 479.2, src: "allsaints.com US$479.20 (sale)" },
+        dupe: { brand: "YesStyle", name: "Faux-Leather Biker Jacket", price: 52, retailer: "yesstyle", query: "jacket", src: "YesStyle search, Dec 2026 range" },
+        note: "Pick a regular-fit biker with an asymmetric zip and a snap collar. Real sheep leather breaks in after a season; the faux version keeps the shoulder shape straight out of the box."
+      },
+      {
+        role: "Black turtleneck",
+        original: { brand: "COS", name: "Merino Wool Turtleneck", query: "cos merino turtleneck", price: 79, src: "cos.com US$79" },
+        dupe: { brand: "YesStyle", name: "Merino-Blend Turtleneck", price: 22, retailer: "yesstyle", query: "knit", src: "YesStyle search, Dec 2026 range" },
+        note: "A thin merino turtleneck sits flat under leather without bunching at the neck. Put the leather sleeve over the knit cuff so no collar shows."
+      },
+      {
+        role: "Wide black trousers",
+        original: { brand: "COS", name: "Pleated Wide-Leg Pants", query: "cos pleated wide leg pants", price: 189, src: "cos.com US$189" },
+        dupe: { brand: "YesStyle", name: "High-Waist Tailored Wide Pants", price: 32, retailer: "yesstyle", query: "pants", src: "YesStyle search, Dec 2026 range" },
+        note: "High waist and a full leg, so the jacket can stay cropped. Black on black needs a crease to keep the two pieces from blending."
+      },
+      {
+        role: "Leather lace-up boots",
+        original: { brand: "Dr. Martens", name: "1460 Smooth Leather Lace-Up Boots", query: "dr martens 1460 smooth leather lace up boots", price: 180, src: "drmartens.com US$180" },
+        dupe: { brand: "Amazon", name: "Black Combat Ankle Boots", price: 39, retailer: "amazon", query: "black combat boots women", src: "Amazon search, Dec 2026 range" },
+        note: "The chunky welted sole is what gives the look its weight. Lace them snug over the trouser hem instead of tucking the trousers in."
+      }
+    ]
+  },
+  {
+    slug: "can-this-love-goyounjung-glow",
+    vertical: "beauty",
+    title:
+      "Go Youn-jung's Winter Translator Glow",
+    celebrity: "Go Youn-jung",
+    show: "Can This Love Be Translated?",
+    episode:
+      "Cha Mu-hee's winter promise look",
+    shopQuery: { amazon: "korean makeup", yesstyle: "lip gloss" },
+    eyebrow: "K-Beauty It Girl",
+    cat: "icon",
+    tags: ["icon", "glass-skin"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-can-this-love-goyounjung.jpg",
+    alt:
+      "Still of Go Youn-jung in a denim jacket and blue shirt with a braid over one shoulder, smiling, from the Can This Love Be Translated? trailer",
+    credit:
+      "Netflix — Can This Love Be Translated? official trailer with Go Youn-jung",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@Netflix",
+      caption: "Netflix's official trailer with Go Youn-jung as interpreter Cha Mu-hee — bare winter skin, a rosy lip and nothing heavy.",
+      embedUrl: "https://www.youtube.com/embed/tNZG1aLBATY",
+      postUrl: "https://www.youtube.com/watch?v=tNZG1aLBATY"
+    },
+    blurb:
+      "Go Youn-jung's interpreter Cha Mu-hee lives in denim and blue, but the face is the look: a rosy, jelly-finish lip, a sheer glow base and a flush that reads like cold air rather than blush. It is the soft, outdoor version of her clean glow — four products you can put on in a parked car.",
+    items: [
+      {
+        role: "Glossy jelly lip",
+        original: { brand: "YSL", name: "Candy Glaze Lip Gloss Stick", query: "ysl candy glaze lip gloss stick", price: 45, src: "yslbeautyus.com US$45" },
+        dupe: { brand: "Rom&nd", name: "Glasting Melting Balm", price: 14, retailer: "amazon", query: "romand glasting melting balm", src: "yesstyle.com US$14.00 (list)" },
+        note: "Swipe twice on the centre of the lip and press out with a finger for the blurred edge. The balm version is a touch warmer; the YSL stick is glossier in daylight."
+      },
+      {
+        role: "Glow cushion base",
+        original: { brand: "CLIO", name: "Kill Cover Mesh Glow Cushion Set", query: "clio kill cover mesh glow cushion", price: 27.7, src: "yesstyle.com US$27.70 (list)" },
+        dupe: { brand: "Maybelline", name: "Fit Me Matte + Poreless Foundation", price: 8.99, retailer: "amazon", query: "maybelline fit me foundation", src: "Amazon list price, Dec 2026" },
+        note: "Tap the cushion on the high points of the face only — the rest gets a sheer veil. The set ships with a refill, so the CLIO is cheaper per month than it looks."
+      },
+      {
+        role: "Cold-air blush",
+        original: { brand: "NARS", name: "Afterglow Liquid Blush", query: "nars afterglow liquid blush", price: 32, src: "narscosmetics.com US$32" },
+        dupe: { brand: "e.l.f.", name: "Camo Liquid Blush", price: 7, retailer: "amazon", query: "elf camo liquid blush", src: "Amazon search, Dec 2026 range" },
+        note: "One dot high on the cheek, blended up toward the temple. Liquid formulas leave the watery flush this look wants; powder sits heavier."
+      },
+      {
+        role: "Barrier moisturiser",
+        original: { brand: "Torriden", name: "Dive-In Low Molecular Cream 80 ml", query: "torriden dive in low molecular cream", price: 25, src: "yesstyle.com US$25.00 (list)" },
+        dupe: { brand: "CeraVe", name: "Moisturizing Cream 16 oz", price: 17.99, retailer: "amazon", query: "cerave moisturizing cream", src: "amazon.com US$17.99" },
+        note: "Press it on while skin is damp so the cushion grips. On cold days, this one step decides whether the base looks dewy or flaky."
+      }
+    ]
+  },
+  {
+    slug: "100-days-deception-kimyoojung",
+    vertical: "beauty",
+    title:
+      "Kim Yoo-jung's 100 Days of Deception Beauty",
+    celebrity: "Kim Yoo-jung",
+    show: "100 Days of Deception",
+    episode:
+      "Jung Sae-bom's white-collar crimson lip",
+    shopQuery: { amazon: "red lipstick", yesstyle: "velvet lip tint" },
+    eyebrow: "K-Drama Glow",
+    cat: "drama",
+    tags: ["drama", "glam"],
+    styles: ["clean-girl", "office-chic"],
+    skinTypes: ["dry"],
+    undertones: ["warm", "neutral"],
+    image: "assets/img/look-100-days-kimyoojung.jpg",
+    alt:
+      "Still of Kim Yoo-jung in a cream headband and white collar, smiling, from the 100 Days of Deception trailer",
+    credit:
+      "Netflix — 100 Days of Deception official trailer with Kim Yoo-jung",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@NetflixKContent",
+      caption: "Netflix's 100 Days of Deception trailer — Kim Yoo-jung in a cream headband and white collar, porcelain skin and a crimson lip.",
+      embedUrl: "https://www.youtube.com/embed/P0ElxnFyfXY",
+      postUrl: "https://www.youtube.com/watch?v=P0ElxnFyfXY"
+    },
+    blurb:
+      "Kim Yoo-jung's 1930s Gyeongseong pickpocket is styled in creams and whites, so the face carries the colour: porcelain skin, groomed brows and one deep crimson lip. The base is matte enough to read as period, the lip soft at the edges so it never looks like a costume.",
+    items: [
+      {
+        role: "Crimson velvet lip",
+        original: { brand: "YSL", name: "The Slim Velvet Radical", query: "ysl the slim velvet radical", price: 45, src: "yslbeautyus.com US$45" },
+        dupe: { brand: "Rom&nd", name: "Zero Velvet Tint", price: 12.6, retailer: "yesstyle", query: "romand zero velvet tint", src: "yesstyle.com US$12.60 (list)" },
+        note: "Blot the first layer, then build the colour in the centre. A pointed bullet lets you draw the small, rounded shape the era asks for."
+      },
+      {
+        role: "Porcelain matte base",
+        original: { brand: "CHANEL", name: "Les Beiges Healthy Glow Foundation", query: "chanel les beiges healthy glow foundation", price: 69, src: "macys.com US$69" },
+        dupe: { brand: "Maybelline", name: "Fit Me Matte + Poreless Foundation", price: 8.99, retailer: "amazon", query: "maybelline fit me foundation", src: "Amazon list price, Dec 2026" },
+        note: "Set only the T-zone so the skin keeps a little life. The CHANEL has the finer pigment; the Maybelline needs a lighter hand at the nose."
+      },
+      {
+        role: "Rose blush",
+        original: { brand: "Dior", name: "Rouge Blush — 353 Rose Frisson", query: "dior rouge blush rose frisson", price: 49, src: "amazon.com US$49.00 (list)" },
+        dupe: { brand: "Milani", name: "Baked Blush", price: 9.09, retailer: "amazon", query: "milani baked blush", src: "amazon.com US$9.09" },
+        note: "Dust it under the cheekbone, not on the apple — period makeup reads better low on the face. Both are baked, both need a light brush."
+      },
+      {
+        role: "Groomed brow",
+        original: { brand: "Anastasia Beverly Hills", name: "Brow Wiz", query: "anastasia beverly hills brow wiz", price: 25, src: "brand retail US$25" },
+        dupe: { brand: "e.l.f.", name: "Instant Lift Brow Pencil", price: 3, retailer: "amazon", query: "elf instant lift brow pencil", src: "Amazon list price, Dec 2026" },
+        note: "Draw the tail first, then fill toward the front with short strokes. A hair-thin pencil keeps the brow from looking stamped on."
+      }
+    ]
+  },
+  {
+    slug: "good-partner2-kimhyeyoon-suit",
+    vertical: "fashion",
+    title:
+      "Kim Hye-yoon's Good Partner 2 Office Suit",
+    celebrity: "Kim Hye-yoon",
+    show: "Good Partner 2",
+    episode:
+      "Attorney Hwang's charcoal-blazer court look",
+    shopQuery: { amazon: "womens work blazer", yesstyle: "blazer" },
+    eyebrow: "K-Actress Office Chic",
+    cat: "drama",
+    tags: ["drama", "office"],
+    styles: ["office-chic", "clean-girl"],
+    skinTypes: ["dry"],
+    undertones: ["cool"],
+    image: "assets/img/look-good-partner2-kimhyeyoon.jpg",
+    alt:
+      "Still of Kim Hye-yoon in a charcoal blazer and white shirt, smiling, from the Good Partner 2 SBS teaser",
+    credit:
+      "SBS — Good Partner 2 special teaser with Kim Hye-yoon",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@SBSnow",
+      caption: "SBS's Good Partner 2 teaser with Kim Hye-yoon — charcoal blazer, white shirt, the weekday uniform of a rookie divorce lawyer.",
+      embedUrl: "https://www.youtube.com/embed/jm1DFFAJixc",
+      postUrl: "https://www.youtube.com/watch?v=jm1DFFAJixc"
+    },
+    blurb:
+      "Good Partner 2 puts Kim Hye-yoon back in the courtroom uniform that made the first season a search hit: an oversized charcoal blazer, a crisp white shirt buttoned high and wide trousers that break over the shoe. It is the office look Seoul wears to work, and the four pieces below match it to the letter.",
+    items: [
+      {
+        role: "Charcoal wool blazer",
+        original: { brand: "COS", name: "Structured Wool-Blend Blazer", query: "cos structured wool blend blazer", price: 249, src: "cos.com US$249" },
+        dupe: { brand: "YesStyle", name: "Oversized Tailored Blazer", price: 49, retailer: "yesstyle", query: "blazer", src: "YesStyle search, Dec 2026 range" },
+        note: "Go up one size for the dropped shoulder. The blazer should stop at the hip bone so the wide trousers still show a long line."
+      },
+      {
+        role: "White poplin shirt",
+        original: { brand: "COS", name: "Classic Cotton-Poplin Shirt", query: "cos classic cotton poplin shirt", price: 89, src: "cos.com US$89" },
+        dupe: { brand: "Amazon", name: "White Button-Down Shirt", price: 22, retailer: "amazon", query: "white button down shirt women", src: "Amazon search, Dec 2026 range" },
+        note: "Button it to the collar and leave the cuffs just showing under the blazer sleeve. Poplin holds a crease; anything softer collapses."
+      },
+      {
+        role: "Tailored wide trousers",
+        original: { brand: "COS", name: "Tailored Wool Straight-Leg Pants", query: "cos tailored wool straight leg pants", price: 249, src: "cos.com US$249" },
+        dupe: { brand: "YesStyle", name: "High-Waist Tailored Wide Pants", price: 32, retailer: "yesstyle", query: "pants", src: "YesStyle search, Dec 2026 range" },
+        note: "Hem them to the shoe so the trouser breaks once, not puddles. Charcoal and mid-grey both read as court-ready."
+      },
+      {
+        role: "Structured shoulder bag",
+        original: { brand: "COACH", name: "Tabby Shoulder Bag 26", query: "coach tabby shoulder bag 26", price: 475, src: "coach.com US$475" },
+        dupe: { brand: "Amazon", name: "Structured Vegan Leather Shoulder Bag", price: 36, retailer: "amazon", query: "structured vegan leather shoulder bag black", src: "Amazon search, Dec 2026 range" },
+        note: "One clean leather shape, no logos loud enough to be read across a courtroom. Black works with every suit in the rotation."
+      }
+    ]
+  },
+  {
+    slug: "tantara-songhyekyo-shearling",
+    vertical: "fashion",
+    title:
+      "Song Hye-kyo's Tantara Shearling Denim Look",
+    celebrity: "Song Hye-kyo",
+    show: "Tantara",
+    episode:
+      "Min-ja's winter street look",
+    shopQuery: { amazon: "sherpa denim jacket women", yesstyle: "denim" },
+    eyebrow: "K-Drama Leading Lady",
+    cat: "drama",
+    tags: ["drama", "street"],
+    styles: ["seoul-street", "clean-girl"],
+    skinTypes: ["dry"],
+    undertones: ["neutral", "warm"],
+    image: "assets/img/look-tantara-songhyekyo.jpg",
+    alt:
+      "Still of Song Hye-kyo in a denim jacket with a cream sherpa collar and a dark turtleneck, standing on a city street in the Tantara trailer",
+    credit:
+      "Netflix — Tantara official trailer with Song Hye-kyo",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@NetflixKContent",
+      caption: "Netflix's Tantara trailer — Song Hye-kyo in a shearling-collar denim jacket over a dark turtleneck, the winter street look of the drama.",
+      embedUrl: "https://www.youtube.com/embed/jotnnMcKTBU",
+      postUrl: "https://www.youtube.com/watch?v=jotnnMcKTBU"
+    },
+    blurb:
+      "Tantara is Song Hye-kyo's cold-weather drama, and the trailer's street look is the most copyable thing in it: a denim trucker jacket with a cream sherpa collar, a dark turtleneck underneath and boots for the walk home. Swap the denim for a floral dress in the stage scenes and the same boots still work.",
+    items: [
+      {
+        role: "Sherpa-collar denim jacket",
+        original: { brand: "Levi's", name: "Original Sherpa Trucker Jacket", query: "levis original sherpa trucker jacket", price: 119, src: "levi.co.kr, KRW 169,000" },
+        dupe: { brand: "Amazon", name: "Sherpa-Lined Denim Jacket", price: 45, retailer: "amazon", query: "sherpa lined denim jacket women", src: "Amazon search, Dec 2026 range" },
+        note: "Size up so a turtleneck fits underneath without pulling the shoulder seam. The cream collar is the part that reads from across the street."
+      },
+      {
+        role: "Floral midi dress",
+        original: { brand: "Reformation", name: "Camira Floral-Print Crepe Midi Dress", query: "reformation floral midi dress", price: 226, src: "theoutnet.com, KRW 316,720" },
+        dupe: { brand: "YesStyle", name: "Floral Midi Dress", price: 32, retailer: "yesstyle", query: "dress", src: "YesStyle search, Dec 2026 range" },
+        note: "A dark ground with small flowers is the quieter choice under the denim. Bias-cut crepe moves like the dress in the stage scene."
+      },
+      {
+        role: "Dark turtleneck",
+        original: { brand: "COS", name: "Merino Wool Turtleneck", query: "cos merino turtleneck", price: 79, src: "cos.com US$79" },
+        dupe: { brand: "YesStyle", name: "Merino-Blend Turtleneck", price: 22, retailer: "yesstyle", query: "knit", src: "YesStyle search, Dec 2026 range" },
+        note: "Charcoal or navy, never black-black with the denim. Tuck it in so the waist stays high under the cropped jacket."
+      },
+      {
+        role: "Lace-up boots",
+        original: { brand: "Dr. Martens", name: "1460 Smooth Leather Lace-Up Boots", query: "dr martens 1460 smooth leather lace up boots", price: 180, src: "drmartens.com US$180" },
+        dupe: { brand: "Amazon", name: "Black Combat Ankle Boots", price: 39, retailer: "amazon", query: "black combat boots women", src: "Amazon search, Dec 2026 range" },
+        note: "The boots should show under a midi hem. Lace them tight and let the dress hem fall just above the ankle."
+      }
+    ]
+  },
+  {
+    slug: "gift-kimoobin-dugout",
+    vertical: "fashion",
+    title:
+      "Kim Woo-bin's Gift Dugout Uniform",
+    celebrity: "Kim Woo-bin",
+    show: "GIFT",
+    episode:
+      "Coach Min-yong's dugout cap & track jacket",
+    shopQuery: { amazon: "baseball cap", yesstyle: "jacket" },
+    eyebrow: "K-Drama Leading Man",
+    cat: "drama",
+    tags: ["drama", "street"],
+    styles: ["seoul-street"],
+    skinTypes: ["oily"],
+    undertones: ["cool"],
+    image: "assets/img/look-gift-kimoobin.jpg",
+    alt:
+      "Still of Kim Woo-bin in a blue baseball cap and white baseball uniform, pointing, from the Gift official trailer",
+    credit:
+      "Netflix — Gift official trailer with Kim Woo-bin",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@NetflixKContent",
+      caption: "Netflix's Gift trailer with Kim Woo-bin as the baseball coach — blue cap pulled low, white jersey, one finger up to call the play.",
+      embedUrl: "https://www.youtube.com/embed/pBKCq3m-f8s",
+      postUrl: "https://www.youtube.com/watch?v=pBKCq3m-f8s"
+    },
+    blurb:
+      "Kim Woo-bin's baseball coach in Gift dresses like a Dugout dad in the best way: a blue cap pulled low, a retro track jacket over a grey crewneck and trainers that have already seen a season. It is the easy weekend uniform for anyone who watched the trailer and wanted the cap first.",
+    items: [
+      {
+        role: "Baseball cap",
+        original: { brand: "New Era", name: "9FORTY Unstructured Cap", query: "new era 9forty cap", price: 31, src: "hats24.com US$30.99" },
+        dupe: { brand: "Amazon", name: "Plain Cotton Baseball Cap", price: 12, retailer: "amazon", query: "plain baseball cap", src: "Amazon search, Dec 2026 range" },
+        note: "Curved brim, no logo on the front. Pull it low and let the hair sit flat at the sides."
+      },
+      {
+        role: "Retro track jacket",
+        original: { brand: "adidas Originals", name: "Firebird Loose Track Jacket", query: "adidas originals firebird track jacket", price: 85, src: "tillys.com US$84.99" },
+        dupe: { brand: "Amazon", name: "Retro Track Jacket", price: 28, retailer: "amazon", query: "track jacket men", src: "Amazon search, Dec 2026 range" },
+        note: "Stand collar zipped to the chin, cuffs pushed up once. The shiny tricot is the whole point of a track jacket."
+      },
+      {
+        role: "Grey crewneck",
+        original: { brand: "Fear of God ESSENTIALS", name: "Classic Crewneck Sweatshirt", query: "fear of god essentials classic crewneck", price: 185, src: "ssense.com US$185" },
+        dupe: { brand: "Amazon", name: "Grey Crewneck Sweatshirt", price: 28, retailer: "amazon", query: "grey crewneck sweatshirt", src: "Amazon search, Dec 2026 range" },
+        note: "A heavy grey crewneck under the jacket gives the collar something to sit on. Keep the neckline ribbed and plain."
+      },
+      {
+        role: "Retro runner sneakers",
+        original: { brand: "New Balance", name: "530", query: "new balance 530", price: 109.95, src: "zappos.com US$109.95" },
+        dupe: { brand: "Amazon", name: "Retro Runner Sneakers", price: 35, retailer: "amazon", query: "retro running shoes women", src: "Amazon search, Dec 2026 range" },
+        note: "White and silver, mesh and suede. Worn is better than new for the dugout — the coach has been on his feet all day."
+      }
+    ]
+  },
+  {
+    slug: "blue-road-sonsukku-overcoat",
+    vertical: "fashion",
+    title:
+      "Son Suk-ku's The Blue Road Overcoat",
+    celebrity: "Son Suk-ku",
+    show: "The Blue Road",
+    episode:
+      "Detective's long-coat night look",
+    shopQuery: { amazon: "wool overcoat men", yesstyle: "coat" },
+    eyebrow: "K-Drama Leading Man",
+    cat: "drama",
+    tags: ["drama", "office"],
+    styles: ["office-chic", "seoul-street"],
+    skinTypes: ["dry"],
+    undertones: ["neutral"],
+    image: "assets/img/look-blue-road-sonsukku.jpg",
+    alt:
+      "Still of Son Suk-ku in a dark coat in teal night light, from The Blue Road official trailer",
+    credit:
+      "Netflix Korea — The Blue Road official trailer with Son Suk-ku",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@NetflixKR",
+      caption: "Netflix Korea's trailer for The Blue Road — Son Suk-ku in a dark wool coat, teal night light, the cross-border detective's winter uniform.",
+      embedUrl: "https://www.youtube.com/embed/KR4FSCGPtLM",
+      postUrl: "https://www.youtube.com/watch?v=KR4FSCGPtLM"
+    },
+    blurb:
+      "The Blue Road sends Son Suk-ku across Korea and Japan in the middle of winter, and his detective wears the one coat that works in every frame: a dark wool-blend overcoat over a turtleneck, wide trousers and heavy boots. It is the quiet, two-piece uniform that makes a cable knit and a long coat look expensive together.",
+    items: [
+      {
+        role: "Wool-blend overcoat",
+        original: { brand: "COS", name: "Wool-Blend Overcoat", query: "cos wool blend overcoat", price: 359.2, src: "cos.com US$359.20" },
+        dupe: { brand: "YesStyle", name: "Oversized Wool-Blend Long Coat", price: 79, retailer: "yesstyle", query: "coat", src: "YesStyle search, Dec 2026 range" },
+        note: "Charcoal or navy, cut long enough to cover the knee and relaxed enough to layer a turtleneck. The lapel should stay flat, not flop."
+      },
+      {
+        role: "Dark turtleneck",
+        original: { brand: "COS", name: "Merino Wool Turtleneck", query: "cos merino turtleneck", price: 79, src: "cos.com US$79" },
+        dupe: { brand: "Amazon", name: "Men's Turtleneck Sweater", price: 25, retailer: "amazon", query: "mens turtleneck sweater", src: "Amazon search, Dec 2026 range" },
+        note: "Ribbed merino in black or graphite, tucked in. The collar is the one piece of skin-adjacent detail the coat leaves showing."
+      },
+      {
+        role: "Wide tailored trousers",
+        original: { brand: "Theory", name: "Wool-Blend Wide-Leg Trousers", query: "theory wide leg trousers", price: 320, src: "theoutnet.com, KRW 449,920" },
+        dupe: { brand: "YesStyle", name: "Wide-Leg Suit Pants", price: 32, retailer: "yesstyle", query: "pants", src: "YesStyle search, Dec 2026 range" },
+        note: "Grey wool with a single break. Wide enough to balance the coat's shoulders, never so wide that it hides the boot."
+      },
+      {
+        role: "Lace-up boots",
+        original: { brand: "Dr. Martens", name: "1460 Smooth Leather Lace-Up Boots", query: "dr martens 1460 smooth leather lace up boots", price: 180, src: "drmartens.com US$180" },
+        dupe: { brand: "Amazon", name: "Black Leather Boots", price: 42, retailer: "amazon", query: "black leather boots men", src: "Amazon search, Dec 2026 range" },
+        note: "Black smooth leather with the thick treaded sole. A detective walks in them for twelve hours; comfort matters more than shine."
+      }
+    ]
+  },
+  {
+    slug: "illit-its-me-doll-glow",
+    vertical: "beauty",
+    title:
+      "ILLIT's 'It's Me' Lace-Headdress Makeup",
+    celebrity: "ILLIT",
+    show: "Music Video",
+    episode:
+      "ILLIT — 'It's Me' Campaign Film (YouTube)",
+    shopQuery: { amazon: "korean lip gloss", yesstyle: "lip gloss" },
+    eyebrow: "K-Idol Stage Makeup",
+    cat: "idol",
+    tags: ["idol", "glass-skin"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["cool"],
+    image: "assets/img/look-illit-its-me.jpg",
+    alt:
+      "Close-up still of an ILLIT member in a white lace headdress with glossy lips and pale blush, from the 'It's Me' Campaign Film",
+    credit:
+      "HYBE LABELS — ILLIT 'It's Me' Campaign Film",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@HYBELABELS",
+      caption: "HYBE LABELS' 'It's Me' Campaign Film — a white lace headdress, glass lips and the palest flush of blush on an ILLIT member.",
+      embedUrl: "https://www.youtube.com/embed/MZpsjCXKAL4",
+      postUrl: "https://www.youtube.com/watch?v=MZpsjCXKAL4"
+    },
+    blurb:
+      "ILLIT's 'It's Me' campaign film is the soft-doll makeup the group is known for: glossy jelly lips, a cushion base that still shows skin, blush so pale it looks like cold air, and one sparkling hair clip. It is also the easiest of the idol looks to wear out — nothing here is heavier than a school run.",
+    items: [
+      {
+        role: "Glossy lip serum",
+        original: { brand: "Laneige", name: "Glaze Craze Tinted Lip Serum", query: "laneige glaze craze lip serum", price: 24, src: "us.laneige.com US$24" },
+        dupe: { brand: "e.l.f.", name: "Glow Reviver Lip Oil", price: 9, retailer: "amazon", query: "elf glow reviver lip oil", src: "elfcosmetics.com US$9" },
+        note: "One coat on bare lips, then a second on the centre. The serum tints a little harder; the oil wins on shine."
+      },
+      {
+        role: "Glow cushion",
+        original: { brand: "CLIO", name: "Kill Cover Mesh Glow Cushion Set", query: "clio kill cover mesh glow cushion", price: 27.7, src: "yesstyle.com US$27.70 (list)" },
+        dupe: { brand: "e.l.f.", name: "Halo Glow Liquid Filter", price: 15, retailer: "amazon", query: "elf halo glow liquid filter", src: "elfcosmetics.com US$15" },
+        note: "Mix the halo filter into a thin base rather than wearing it alone. The mesh cushion keeps the finish wet-looking, not sticky."
+      },
+      {
+        role: "Soft pink blush",
+        original: { brand: "dasique", name: "Blending Mood Cheek", query: "dasique blending mood cheek", price: 22, src: "yesstyle.com US$22.00 (list)" },
+        dupe: { brand: "e.l.f.", name: "Putty Blush", price: 8, retailer: "amazon", query: "elf putty blush", src: "amazon.com US$8.00" },
+        note: "Swipe it across the cheekbones and the tip of the nose with the same brush. A cream or putty formula melts in instead of sitting on top."
+      },
+      {
+        role: "Crystal hair clip",
+        original: { brand: "Miu Miu", name: "Crystal Hair Clip", query: "miu miu crystal hair clip", price: 479, src: "wconcept.co.kr, KRW 671,000" },
+        dupe: { brand: "Amazon", name: "Crystal Hair Clip", price: 9, retailer: "amazon", query: "crystal hair clip", src: "Amazon search, Dec 2026 range" },
+        note: "Pin everything back on one side so one ear and one earring show. The rhinestones read from the stage and from a phone screen."
+      }
+    ]
+  },
+  {
+    slug: "meovv-go-hard-cat-eye",
+    vertical: "beauty",
+    title:
+      "MEOVV's 'GO HARD' Cat-Eye & Glass Lip",
+    celebrity: "MEOVV",
+    show: "Music Video",
+    episode:
+      "MEOVV — 'GO HARD' M/V (YouTube)",
+    shopQuery: { amazon: "korean eyeliner", yesstyle: "eyeliner" },
+    eyebrow: "K-Idol Stage Makeup",
+    cat: "idol",
+    tags: ["idol", "glam"],
+    styles: ["seoul-street", "glass-skin"],
+    skinTypes: ["oily"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-meovv-go-hard.jpg",
+    alt:
+      "Close-up still of a MEOVV member with winged cat-eye liner and a glossy red lip, from the 'GO HARD' music video",
+    credit:
+      "THEBLACKLABEL — MEOVV 'GO HARD' M/V",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@THEBLACKLABEL",
+      caption: "THEBLACKLABEL's 'GO HARD' M/V — a lifted cat-eye, glass gloss and the sharpest brow in the room on MEOVV.",
+      embedUrl: "https://www.youtube.com/embed/8aKR2Ho--5k",
+      postUrl: "https://www.youtube.com/watch?v=8aKR2Ho--5k"
+    },
+    blurb:
+      "MEOVV's 'GO HARD' is the hardest makeup in the current girl-group wave: a lifted cat-eye, a glassy red lip, highlighter sharp enough to cut and a brow that frames it all. Every piece is a single-product job — the look is won on the eyeliner wing.",
+    items: [
+      {
+        role: "Gel eyeliner",
+        original: { brand: "Bobbi Brown", name: "Long-Wear Gel Eyeliner", query: "bobbi brown long wear gel eyeliner", price: 40, src: "bobbibrown.co.kr, KRW 56,000" },
+        dupe: { brand: "e.l.f.", name: "No Budge Retractable Eyeliner", price: 5, retailer: "amazon", query: "elf no budge eyeliner", src: "Amazon list price, Dec 2026" },
+        note: "Draw the wing first with your eye open, then fill along the lash line. A gel pot stays put on the outer corner where a pencil slides."
+      },
+      {
+        role: "Glass lip gloss",
+        original: { brand: "MAC", name: "Lipglass", query: "mac lipglass", price: 24, src: "maccosmetics.com US$24" },
+        dupe: { brand: "NYX", name: "Butter Gloss", price: 5.99, retailer: "amazon", query: "nyx butter gloss", src: "Amazon list price, Dec 2026" },
+        note: "Line the lip in a deeper red first, then gloss the centre. Clear gloss over a stain gives the glass finish without the weight."
+      },
+      {
+        role: "Liquid highlighter",
+        original: { brand: "Rare Beauty", name: "Positive Light Silky Touch Highlighter", query: "rare beauty positive light highlighter", price: 35, src: "jelly-pop.com, KRW 49,300" },
+        dupe: { brand: "e.l.f.", name: "Halo Glow Beauty Wand", price: 10, retailer: "amazon", query: "elf halo glow beauty wand", src: "elfcosmetics.com US$10" },
+        note: "One line on the cheekbone, one on the nose bridge, blended upward. Powder highlight photographs flatter; liquid catches stage light."
+      },
+      {
+        role: "Second-skin foundation",
+        original: { brand: "NARS", name: "Light Reflecting Foundation", query: "nars light reflecting foundation", price: 52, src: "narscosmetics.com US$52" },
+        dupe: { brand: "Maybelline", name: "Fit Me Matte + Poreless Foundation", price: 8.99, retailer: "amazon", query: "maybelline fit me foundation", src: "Amazon list price, Dec 2026" },
+        note: "Keep it sheer and let the liner and lip carry the look. The NARS leaves a soft glow; the Maybelline is the matte version of the same coverage."
+      }
+    ]
+  },
+  {
+    slug: "kiiikiii-core-beanie",
+    vertical: "fashion",
+    title:
+      "KiiiKiii-Core: Fur-Flower Beanie & Knit Layer",
+    celebrity: "KiiiKiii",
+    show: "Brand Campaign",
+    episode:
+      "KiiiKiii — 'Sound of Trip' film with Trip.com",
+    shopQuery: { amazon: "knit beanie women", yesstyle: "beanie" },
+    eyebrow: "K-Idol Airport & Street",
+    cat: "idol",
+    tags: ["idol", "street"],
+    styles: ["seoul-street", "clean-girl"],
+    skinTypes: ["dry"],
+    undertones: ["warm", "neutral"],
+    image: "assets/img/look-kiiikiii-core.jpg",
+    alt:
+      "Close-up of a KiiiKiii member in a grey knit beanie with a fur flower and an olive coat, from the Sound of Trip film",
+    credit:
+      "KiiiKiii — 'SWEET SOUR Special Film' for Trip.com",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@KiiiKiii",
+      caption: "KiiiKiii's 'Sound of Trip' film with Trip.com — a grey knit beanie with a fur flower, auburn hair and a fluffy coat collar.",
+      embedUrl: "https://www.youtube.com/embed/bA9mbLdjBqY",
+      postUrl: "https://www.youtube.com/watch?v=bA9mbLdjBqY"
+    },
+    blurb:
+      "The 'KiiiKiii-core' aesthetic is the Starship rookies' winter uniform: a knit beanie pulled low over auburn hair, a soft cardigan with a fluffy collar, a pleated mini skirt and chunky trainers. It is playful and a little retro, which is exactly why it is spreading through the US 10–20 feeds this month.",
+    items: [
+      {
+        role: "Knit beanie",
+        original: { brand: "Acne Studios", name: "Face Logo Beanie", query: "acne studios face logo beanie", price: 207, src: "acnestudios.com, KRW 290,000" },
+        dupe: { brand: "Amazon", name: "Cable Knit Beanie", price: 14, retailer: "amazon", query: "cable knit beanie women", src: "Amazon search, Dec 2026 range" },
+        note: "Pull the cuff to the eyebrow line and let the back of the hair stay loose. The version in the film adds a fur flower clip to a plain grey knit."
+      },
+      {
+        role: "Fluffy-collar cardigan",
+        original: { brand: "COS", name: "Brushed Pure Cashmere Crew-Neck Cardigan", query: "cos brushed cashmere cardigan", price: 299, src: "cos.com US$299" },
+        dupe: { brand: "YesStyle", name: "Cable-Knit Cropped Sweater", price: 32, retailer: "yesstyle", query: "knit", src: "YesStyle search, Dec 2026 range" },
+        note: "Cropped and roomy, with the top buttons done. The fluffy collar should be visible outside the beanie, never underneath."
+      },
+      {
+        role: "Pleated mini skirt",
+        original: { brand: "Maje", name: "Pleated Wool Mini Skirt", query: "maje pleated wool mini skirt", price: 271, src: "theoutnet.com, KRW 377,400" },
+        dupe: { brand: "YesStyle", name: "Pleated Mini A-Line Skirt", price: 29, retailer: "yesstyle", query: "skirt", src: "YesStyle search, Dec 2026 range" },
+        note: "Knife pleats in grey or black, high on the waist. A little shorter than you would wear to work — that is the point."
+      },
+      {
+        role: "Chunky sneakers",
+        original: { brand: "New Balance", name: "530", query: "new balance 530", price: 109.95, src: "zappos.com US$109.95" },
+        dupe: { brand: "Amazon", name: "Chunky Retro Sneakers", price: 35, retailer: "amazon", query: "chunky sneakers women", src: "Amazon search, Dec 2026 range" },
+        note: "White and silver mesh, worn with a ruffle sock just tall enough to show between hem and shoe."
+      }
+    ]
+  },
+  {
+    slug: "cortis-vans-street",
+    vertical: "fashion",
+    title:
+      "CORTIS's Vans Off-the-Wall Street Look",
+    celebrity: "CORTIS",
+    show: "Brand Campaign",
+    episode:
+      "Vans — 'CORTIS IS OFF THE WALL' film",
+    shopQuery: { amazon: "varsity jacket", yesstyle: "jacket" },
+    eyebrow: "K-Idol Airport & Street",
+    cat: "idol",
+    tags: ["idol", "street"],
+    styles: ["seoul-street"],
+    skinTypes: ["oily"],
+    undertones: ["cool"],
+    image: "assets/img/look-cortis-vans.jpg",
+    alt:
+      "Still of CORTIS members laughing in a red varsity jacket and a white zip top in a laundromat, from the CORTIS IS OFF THE WALL film",
+    credit:
+      "Vans — 'CORTIS IS OFF THE WALL' film",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@VANS",
+      caption: "Vans' 'CORTIS IS OFF THE WALL' film — a red varsity-style jacket, a white zip top and the loosest baggy jeans in the laundry room.",
+      embedUrl: "https://www.youtube.com/embed/Rza3AssS1Tw",
+      postUrl: "https://www.youtube.com/watch?v=Rza3AssS1Tw"
+    },
+    blurb:
+      "CORTIS' Vans film is shot in a laundromat and dressed exactly like it: a red varsity jacket over a white zip hoodie, baggy jeans pooling on skate shoes and beanies on the back of the head. It is the closest Korean streetwear gets to a US campus wardrobe this winter, and it is built from five easy pieces.",
+    items: [
+      {
+        role: "Zip-up hoodie",
+        original: { brand: "Vans", name: "Premium Zip-Up Hoodie", query: "vans premium zip up hoodie", price: 114, src: "shop.vans.co.kr, KRW 159,000" },
+        dupe: { brand: "Amazon", name: "Retro Zip-Up Hoodie", price: 28, retailer: "amazon", query: "zip up hoodie men", src: "Amazon search, Dec 2026 range" },
+        note: "White or cream with a red stripe, zipped half way and worn under the jacket. Heavyweight fleece holds the boxy shape."
+      },
+      {
+        role: "Baggy jeans",
+        original: { brand: "AGOLDE", name: "Low Slung Baggy Jeans", query: "agolde low slung baggy jeans", price: 292, src: "wconcept.co.kr, KRW 409,500" },
+        dupe: { brand: "Amazon", name: "Baggy Jeans Men", price: 42, retailer: "amazon", query: "baggy jeans men", src: "Amazon search, Dec 2026 range" },
+        note: "Buy them long enough to stack on the shoe. Light and mid wash both work; avoid anything skinny at the ankle."
+      },
+      {
+        role: "Skate sneakers",
+        original: { brand: "Vans", name: "Knu Skool Shoe", query: "vans knu skool shoe", price: 80, src: "vans.com US$80" },
+        dupe: { brand: "Amazon", name: "Puffy Skate Sneakers", price: 38, retailer: "amazon", query: "skate shoes men", src: "Amazon search, Dec 2026 range" },
+        note: "The fat tongue and puffy side stripe are the Knu Skool's signature. Black and white is the pair in the film."
+      },
+      {
+        role: "Cashmere beanie",
+        original: { brand: "COS", name: "Pure Cashmere Beanie", query: "cos pure cashmere beanie", price: 110, src: "cos.com US$110" },
+        dupe: { brand: "Amazon", name: "Knit Beanie", price: 12, retailer: "amazon", query: "knit beanie men", src: "Amazon search, Dec 2026 range" },
+        note: "Worn back off the forehead so the fringe stays out. Grey or navy keeps it quiet next to the red jacket."
+      }
+    ]
+  },
+  {
+    slug: "wonyoung-ugg-winter",
+    vertical: "fashion",
+    title:
+      "Wonyoung's UGG Classic Mini Heritage Look",
+    celebrity: "Wonyoung (IVE)",
+    show: "Brand Campaign",
+    episode:
+      "MUSINSA — UGG Classic Mini Heritage FW 26 with WONYOUNG",
+    shopQuery: { amazon: "ugg classic mini", yesstyle: "fleece" },
+    eyebrow: "K-Idol Holiday Edit",
+    cat: "idol",
+    tags: ["idol", "airport"],
+    styles: ["clean-girl", "seoul-street"],
+    skinTypes: ["dry"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-wonyoung-ugg.jpg",
+    alt:
+      "Still of Wonyoung in a cream zip jacket and white shirt in a dressing room, from the UGG Classic Mini Heritage FW 26 film",
+    credit:
+      "MUSINSA — UGG Classic Mini Heritage FW 26 with Wonyoung",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@MUSINSA",
+      caption: "MUSINSA's UGG Classic Mini Heritage FW 26 film with Wonyoung — a cream fleece zip jacket over a white shirt, the softest winter uniform in Seoul.",
+      embedUrl: "https://www.youtube.com/embed/C9mzTfiE1pk",
+      postUrl: "https://www.youtube.com/watch?v=C9mzTfiE1pk"
+    },
+    blurb:
+      "Wonyoung fronted UGG's Classic Mini Heritage for FW 26, and the film gives the boot its Seoul outfit: a cream shearling zip jacket, a white collared shirt, something short and wool underneath and the boot at the bottom. Sheer tights or a chunky sock over the cuff finishes it.",
+    items: [
+      {
+        role: "Shearling zip jacket",
+        original: { brand: "Maje", name: "Short Shearling Coat — Beige", query: "maje short shearling coat", price: 2279, src: "ssfshop.com, KRW 3,190,000" },
+        dupe: { brand: "YesStyle", name: "Sherpa Fleece Zip Jacket", price: 45, retailer: "yesstyle", query: "fleece", src: "YesStyle search, Dec 2026 range" },
+        note: "Cream or beige, cut short so the skirt still shows. A fluffy collar over a plain shirt is the whole proportion."
+      },
+      {
+        role: "White collared shirt",
+        original: { brand: "COS", name: "Classic Cotton-Poplin Shirt", query: "cos classic cotton poplin shirt", price: 89, src: "cos.com US$89" },
+        dupe: { brand: "Amazon", name: "White Button-Down Shirt", price: 22, retailer: "amazon", query: "white button down shirt women", src: "Amazon search, Dec 2026 range" },
+        note: "Button it to the top and leave the collar turned out over the jacket. The crisp white is what keeps the beige from going flat."
+      },
+      {
+        role: "UGG Classic Mini Heritage boot",
+        original: { brand: "UGG", name: "Classic Mini Heritage Boot", query: "ugg classic mini heritage boot", price: 256, src: "wconcept.co.kr, KRW 358,000" },
+        dupe: { brand: "Amazon", name: "Shearling Mini Boots", price: 48, retailer: "amazon", query: "shearling mini boots women", src: "Amazon search, Dec 2026 range" },
+        note: "The heritage version adds a corduroy mudguard and a fur trim to the Classic Mini. Wear it with a short skirt or a wide trouser that stops above the shaft."
+      },
+      {
+        role: "Fringe wool scarf",
+        original: { brand: "Acne Studios", name: "Fringe Wool Scarf — Skinny", query: "acne studios wool scarf", price: 243, src: "acnestudios.com, KRW 340,000" },
+        dupe: { brand: "Amazon", name: "Chunky Knit Scarf", price: 18, retailer: "amazon", query: "chunky knit scarf", src: "Amazon search, Dec 2026 range" },
+        note: "A long, narrow scarf looped once around the neck keeps the collar visible. Oatmeal sits best next to a beige shearling."
+      }
+    ]
+  },
+  {
+    slug: "jisoo-alo-fall26",
+    vertical: "fashion",
+    title:
+      "Jisoo's ALO Fall '26 City Athleisure",
+    celebrity: "Jisoo (BLACKPINK)",
+    show: "Brand Campaign",
+    episode:
+      "ALO — JISOO x ALO Fall '26",
+    shopQuery: { amazon: "alo yoga", yesstyle: "leggings" },
+    eyebrow: "K-Idol Paris Front Row",
+    cat: "idol",
+    tags: ["idol", "street"],
+    styles: ["seoul-street", "office-chic"],
+    skinTypes: ["dry"],
+    undertones: ["cool"],
+    image: "assets/img/look-jisoo-alo.jpg",
+    alt:
+      "Still of Jisoo in a black pinstripe zip jacket and white tank on a rooftop at night, from the JISOO x ALO Fall '26 film",
+    credit:
+      "ALO — JISOO x ALO Fall '26 film",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@ALO",
+      caption: "ALO's Fall '26 campaign with Jisoo — a black pinstripe zip jacket over a white tank on a rooftop at dusk.",
+      embedUrl: "https://www.youtube.com/embed/RWVNfaaoVsI",
+      postUrl: "https://www.youtube.com/watch?v=RWVNfaaoVsI"
+    },
+    blurb:
+      "Jisoo's ALO Fall '26 film turns the Los Angeles yoga uniform into a Seoul night look: a black pinstripe zip jacket open over a white tank, black leggings that flare at the ankle, a cap and a suede sneaker. It is the most comfortable way to look put-together on a late flight or an early errand.",
+    items: [
+      {
+        role: "Accolade hoodie",
+        original: { brand: "Alo Yoga", name: "Accolade Hoodie", query: "alo yoga accolade hoodie", price: 145, src: "KREAM, US$145 release price" },
+        dupe: { brand: "Amazon", name: "Oversized Zip Hoodie", price: 32, retailer: "amazon", query: "oversized zip hoodie women", src: "Amazon search, Dec 2026 range" },
+        note: "Size up for the dropped shoulder the film shows. Black hides the logo, which is how Jisoo wears it open."
+      },
+      {
+        role: "Bootcut legging",
+        original: { brand: "Alo Yoga", name: "Airbrush High-Waist 7/8 Bootcut Legging", query: "alo airbrush bootcut legging", price: 128, src: "aloyoga.com US$128" },
+        dupe: { brand: "Amazon", name: "High Waist Bootcut Leggings", price: 25, retailer: "amazon", query: "bootcut leggings", src: "Amazon search, Dec 2026 range" },
+        note: "The bootcut hem is what makes it an outfit rather than gym kit. With a platform sneaker, the leg stacks at the ankle."
+      },
+      {
+        role: "Off Duty cap",
+        original: { brand: "Alo Yoga", name: "Off Duty Cap", query: "alo yoga off duty cap", price: 82, src: "wconcept.co.kr, KRW 115,000" },
+        dupe: { brand: "Amazon", name: "Cotton Baseball Cap", price: 14, retailer: "amazon", query: "cotton baseball cap", src: "Amazon search, Dec 2026 range" },
+        note: "Plain black cotton, curved brim. Worn low with the hair straight down — no ponytail bump under it."
+      },
+      {
+        role: "Suede sneaker",
+        original: { brand: "Alo Yoga", name: "Sunset Sneaker", query: "alo yoga sunset sneaker", price: 250, src: "wconcept.co.kr, KRW 350,000" },
+        dupe: { brand: "Amazon", name: "Suede Court Sneakers", price: 45, retailer: "amazon", query: "suede sneakers women", src: "Amazon search, Dec 2026 range" },
+        note: "A low suede court shoe in sand or black. Swap it for a running shoe only if you are actually running."
+      }
+    ]
+  },
+  {
+    slug: "v-bts-celine-printemps",
+    vertical: "fashion",
+    title:
+      "V's Celine Printemps 2026 Argyle Cardigan",
+    celebrity: "V (BTS)",
+    show: "Brand Campaign",
+    episode:
+      "Celine Printemps 2026 with Taehyung",
+    shopQuery: { amazon: "argyle cardigan", yesstyle: "cardigan" },
+    eyebrow: "K-Idol Paris Front Row",
+    cat: "idol",
+    tags: ["idol", "glam"],
+    styles: ["office-chic", "clean-girl"],
+    skinTypes: ["dry"],
+    undertones: ["neutral"],
+    image: "assets/img/look-v-celine.jpg",
+    alt:
+      "Still of V of BTS in a grey and red argyle zip cardigan with gold buttons, standing in a doorway for Celine Printemps 2026",
+    credit:
+      "Celine — Printemps 2026 campaign with Taehyung (V of BTS)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@CELINE",
+      caption: "Celine's Printemps 2026 film with Taehyung — a grey wool zip cardigan with red argyle panels and gold buttons, worn with black trousers.",
+      embedUrl: "https://www.youtube.com/embed/0CdsR1_wRQo",
+      postUrl: "https://www.youtube.com/watch?v=0CdsR1_wRQo"
+    },
+    blurb:
+      "V's Celine Printemps 2026 film is a masterclass in one loud knit: a grey zip cardigan with red argyle panels and gold buttons, worn with black trousers and nothing else competing. Add the Triomphe sunglasses and a white shirt underneath and it becomes the front-row look the whole of Paris photographed.",
+    items: [
+      {
+        role: "Argyle zip cardigan",
+        original: { brand: "Celine", name: "Striped Wool-Blend Zip Cardigan", query: "celine striped wool blend zip cardigan", price: 3340, src: "wconcept.co.kr, KRW 4,676,520" },
+        dupe: { brand: "YesStyle", name: "Argyle Knit Cardigan", price: 36, retailer: "yesstyle", query: "knit", src: "YesStyle search, Dec 2026 range" },
+        note: "The pattern is the point: red and grey diamonds, a high ribbed collar and a full zip. Keep everything else black so the knit reads."
+      },
+      {
+        role: "Black tailored trousers",
+        original: { brand: "COS", name: "Pleated Wide-Leg Pants", query: "cos pleated wide leg pants", price: 189, src: "cos.com US$189" },
+        dupe: { brand: "YesStyle", name: "Wide-Leg Suit Pants", price: 32, retailer: "yesstyle", query: "pants", src: "YesStyle search, Dec 2026 range" },
+        note: "Straight through the thigh, roomy at the hem. Celine shows them cropped just above the shoe, with a plain leather loafer or boot."
+      },
+      {
+        role: "Triomphe sunglasses",
+        original: { brand: "Celine", name: "Triomphe 01 Sunglasses", query: "celine triomphe sunglasses", price: 809, src: "wconcept.co.kr, KRW 1,133,160" },
+        dupe: { brand: "Amazon", name: "Oval Metal Sunglasses", price: 26, retailer: "amazon", query: "oval sunglasses gold", src: "Amazon search, Dec 2026 range" },
+        note: "Gold metal frame, oval lens, black glass. The small oval is what separates this from a regular square pair."
+      },
+      {
+        role: "White dress shirt",
+        original: { brand: "COS", name: "Classic Cotton-Poplin Shirt", query: "cos classic cotton poplin shirt", price: 89, src: "cos.com US$89" },
+        dupe: { brand: "Amazon", name: "White Dress Shirt Men", price: 24, retailer: "amazon", query: "white dress shirt men", src: "Amazon search, Dec 2026 range" },
+        note: "Wear it under the zip cardigan with the collar left out. The white collar is the only light thing the outfit needs."
+      }
+    ]
+  },
+  {
+    slug: "jennie-rayban-2026",
+    vertical: "fashion",
+    title:
+      "Jennie's Ray-Ban 2026 Black Leather Look",
+    celebrity: "Jennie (BLACKPINK)",
+    show: "Brand Campaign",
+    episode:
+      "Ray-Ban — Jennie joins the Ray-Ban family (2026)",
+    shopQuery: { amazon: "ray-ban sunglasses", yesstyle: "sunglasses" },
+    eyebrow: "K-Idol Red Carpet",
+    cat: "idol",
+    tags: ["idol", "glam"],
+    styles: ["seoul-street", "office-chic"],
+    skinTypes: ["dry"],
+    undertones: ["cool"],
+    image: "assets/img/look-jennie-rayban.jpg",
+    alt:
+      "Still of Jennie in black rectangular Ray-Ban glasses and a black leather jacket against a red backdrop, from the 2026 Ray-Ban campaign",
+    credit:
+      "Ray-Ban Films — Jennie x Ray-Ban 2026",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@RayBan",
+      caption: "Ray-Ban Films' 2026 campaign with Jennie — black rectangular frames, slicked hair, a leather jacket and a single silver hoop.",
+      embedUrl: "https://www.youtube.com/embed/Nlgku7Nr-OM",
+      postUrl: "https://www.youtube.com/watch?v=Nlgku7Nr-OM"
+    },
+    blurb:
+      "Jennie joined Ray-Ban in 2026, and the campaign has given the brand its sharpest face in years: black rectangular frames over a bare face, slicked hair, a black leather jacket and nothing else but a silver hoop. The Ray-Ban Meta Wayfarer is the smart pair a US Gen-Z shopper is actually comparing in December.",
+    items: [
+      {
+        role: "Ray-Ban Meta Wayfarer",
+        original: { brand: "Ray-Ban", name: "Ray-Ban Meta Wayfarer (Gen 3)", query: "ray-ban meta wayfarer gen 3", price: 449, src: "meta.com US$449" },
+        dupe: { brand: "Amazon", name: "Retro Square Sunglasses", price: 22, retailer: "amazon", query: "retro square sunglasses", src: "Amazon search, Dec 2026 range" },
+        note: "The Gen 3 adds a sharper camera and longer battery in the same Wayfarer frame. If you only want the shape, the plain Wayfarer is a third of the price."
+      },
+      {
+        role: "Black leather moto jacket",
+        original: { brand: "Acne Studios", name: "Leather Biker Jacket", query: "acne studios leather biker jacket", price: 3643, src: "acnestudios.com, KRW 5,100,000" },
+        dupe: { brand: "Amazon", name: "Faux Leather Moto Jacket", price: 45, retailer: "amazon", query: "faux leather moto jacket women", src: "Amazon search, Dec 2026 range" },
+        note: "Boxy shoulders, zipped sleeves, worn open. The leather is the body of the look; keep the top underneath plain."
+      },
+      {
+        role: "Silver hoop earrings",
+        original: { brand: "Mejuri", name: "Bold Huggie Hoops", query: "mejuri bold huggie hoops", price: 270, src: "mejuri.com, KRW 377,800" },
+        dupe: { brand: "Amazon", name: "Sterling Silver Hoop Earrings", price: 16, retailer: "amazon", query: "sterling silver hoop earrings", src: "Amazon search, Dec 2026 range" },
+        note: "One pair, medium thickness, both ears. A huggie sits close enough to keep the sunglasses frame line uninterrupted."
+      },
+      {
+        role: "Black tailored trousers",
+        original: { brand: "COS", name: "Tailored Wool Straight-Leg Pants", query: "cos tailored wool straight leg pants", price: 249, src: "cos.com US$249" },
+        dupe: { brand: "YesStyle", name: "High-Waist Tailored Wide Pants", price: 32, retailer: "yesstyle", query: "pants", src: "YesStyle search, Dec 2026 range" },
+        note: "A straight leg keeps the leather jacket from looking like a biker costume. Black on black, with a pointed boot at the hem."
+      }
+    ]
+  },
+  {
+    slug: "medicube-wonyoung-booster-pro",
+    vertical: "beauty",
+    title:
+      "Wonyoung's Medicube AGE-R Booster Pro X2 Routine",
+    celebrity: "Wonyoung (IVE)",
+    show: "Brand Campaign",
+    episode:
+      "Medicube — AGE-R Booster Pro X2 with Jang Won-young",
+    shopQuery: { amazon: "medicube", yesstyle: "medicube" },
+    eyebrow: "K-Beauty Idol Glow",
+    cat: "idol",
+    tags: ["idol", "glass-skin"],
+    styles: ["glass-skin"],
+    skinTypes: ["dry", "oily"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-medicube-wonyoung.jpg",
+    alt:
+      "Still of Wonyoung in a pink dress holding the Medicube AGE-R Booster Pro X2 against a pink backdrop",
+    credit:
+      "Medicube — AGE-R Booster Pro X2 campaign with Jang Won-young",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@medicube_official",
+      caption: "Medicube's AGE-R Booster Pro X2 film with Jang Won-young — the pink device in her hand, glass skin on the face.",
+      embedUrl: "https://www.youtube.com/embed/6nIgQKuTzVI",
+      postUrl: "https://www.youtube.com/watch?v=6nIgQKuTzVI"
+    },
+    blurb:
+      "Wonyoung has been the face of Medicube's AGE-R devices for two years, and the Booster Pro X2 film is the one US shoppers keep seeing on TikTok: a pink home device held to the cheek, then the PDRN and collagen step that follows. The device is the splurge; the jar and pad below it are where the routine becomes affordable.",
+    items: [
+      {
+        role: "AGE-R Booster Pro X2",
+        original: { brand: "Medicube", name: "AGE-R Booster Pro X2", query: "medicube age r booster pro x2", price: 299, src: "kmarket365.com US$299" },
+        dupe: { brand: "Amazon", name: "At-Home Microcurrent Beauty Device", price: 59, retailer: "amazon", query: "microcurrent face device", src: "Amazon search, Dec 2026 range" },
+        note: "Use it on clean, damp skin with the booster gel, three minutes a side. The X2 is six modes; the glow mode alone is what the campaign shows."
+      },
+      {
+        role: "PDRN Pink Collagen Capsule Cream",
+        original: { brand: "Medicube", name: "PDRN Pink Collagen Capsule Cream 55 g", query: "medicube pdrn pink collagen capsule cream", price: 26, src: "medicube.us US$26" },
+        dupe: { brand: "Amazon", name: "PDRN Collagen Cream", price: 15, retailer: "amazon", query: "pdrn collagen cream", src: "Amazon search, Dec 2026 range" },
+        note: "Mix the capsule into the gel in your palm and press it on after the device. Pink, bouncy and the step that gives the glass finish."
+      },
+      {
+        role: "Zero Pore Pad 2.0",
+        original: { brand: "Medicube", name: "Zero Pore Pad 2.0, 70 pads", query: "medicube zero pore pad 2.0", price: 31, src: "yesstyle.com US$31.00 (list)" },
+        dupe: { brand: "Amazon", name: "AHA BHA Pore Toner Pad", price: 14, retailer: "amazon", query: "aha bha toner pad", src: "Amazon search, Dec 2026 range" },
+        note: "Swipe the embossed side over the T-zone first, then the smooth side. Keep it to three nights a week if your skin is dry."
+      },
+      {
+        role: "Collagen Night Wrapping Mask",
+        original: { brand: "Medicube", name: "Collagen Night Wrapping Mask 75 ml", query: "medicube collagen night wrapping mask", price: 38, src: "shoporielbeauty.com US$38.50" },
+        dupe: { brand: "Amazon", name: "Overnight Collagen Mask", price: 18, retailer: "amazon", query: "overnight collagen mask", src: "Amazon search, Dec 2026 range" },
+        note: "A peel-off film you sleep in — the next morning is when the bounce shows. Use it the night before the device, not the same night."
+      }
+    ]
+  },
+  {
+    slug: "anua-suzy-glass-glow",
+    vertical: "beauty",
+    title:
+      "Suzy's Anua Glass-Glow Routine",
+    celebrity: "Suzy",
+    show: "Brand Campaign",
+    episode:
+      "Anua — '새로운 장르의 수지' film with Suzy",
+    shopQuery: { amazon: "anua skincare", yesstyle: "anua" },
+    eyebrow: "K-Beauty Icon",
+    cat: "icon",
+    tags: ["icon", "glass-skin"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "oily"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-anua-suzy.jpg",
+    alt:
+      "Close-up still of Suzy with dewy bare skin and a glossy pink lip for Anua's 'A New Genre of Suzy' film",
+    credit:
+      "Anua — 'A New Genre of Suzy' film with Suzy",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@anua_official",
+      caption: "Anua's 'A New Genre of Suzy' film — wet hair, bare glass skin and a single pink gloss on Suzy.",
+      embedUrl: "https://www.youtube.com/embed/q5TlVq7FyJw",
+      postUrl: "https://www.youtube.com/watch?v=q5TlVq7FyJw"
+    },
+    blurb:
+      "Anua's film with Suzy is the brand's US breakout moment: the Heartleaf toner, the niacinamide-and-TXA serum and the rice milky toner that have been selling out at Amazon and YesStyle all year. The routine is four layers of water, each one thin, and the skin in the film looks like it after a week.",
+    items: [
+      {
+        role: "Heartleaf 77% Soothing Toner",
+        original: { brand: "Anua", name: "Heartleaf 77% Soothing Toner 250 ml", query: "anua heartleaf 77 soothing toner", price: 23, src: "anua.com US$23.00" },
+        dupe: { brand: "Amazon", name: "Heartleaf Soothing Toner", price: 16, retailer: "amazon", query: "heartleaf toner", src: "Amazon search, Dec 2026 range" },
+        note: "Pour a few drops into the palm and press in twice. It is the calming layer that makes the actives after it sting less."
+      },
+      {
+        role: "Niacinamide 10 + TXA 4 Serum",
+        original: { brand: "Anua", name: "Niacinamide 10 + TXA 4 Serum 30 ml", query: "anua niacinamide 10 txa 4 serum", price: 28, src: "anua.com US$28.00" },
+        dupe: { brand: "Amazon", name: "Niacinamide Tranexamic Acid Serum", price: 15, retailer: "amazon", query: "niacinamide txa serum", src: "Amazon search, Dec 2026 range" },
+        note: "The dark-spot serum. Two drops after the toner at night; layer sunscreen on top in the morning."
+      },
+      {
+        role: "Rice 70 Glow Milky Toner",
+        original: { brand: "Anua", name: "Rice 70 Glow Milky Toner 250 ml", query: "anua rice 70 glow milky toner", price: 23, src: "anua.com US$23.00" },
+        dupe: { brand: "Amazon", name: "Rice Milky Toner", price: 14, retailer: "amazon", query: "rice toner korean", src: "Amazon search, Dec 2026 range" },
+        note: "Thicker and milkier than the heartleaf toner — use it in the morning for the dewy base, or layer the two for a glass finish."
+      },
+      {
+        role: "Heartleaf Quercetinol Cleansing Foam",
+        original: { brand: "Anua", name: "Heartleaf Quercetinol Pore Deep Cleansing Foam 150 ml", query: "anua heartleaf quercetinol cleansing foam", price: 20, src: "anua.com US$20.00" },
+        dupe: { brand: "Amazon", name: "Salicylic Acid Cleanser", price: 11, retailer: "amazon", query: "salicylic acid cleanser", src: "Amazon search, Dec 2026 range" },
+        note: "Massage it on dry skin with a little water for 30 seconds, then rinse. The heartleaf cuts the tight feeling salicylic cleansers leave."
+      }
+    ]
+  },
+  {
+    slug: "beauty-of-joseon-tiffany-hanbang",
+    vertical: "beauty",
+    title:
+      "Tiffany Young's Beauty of Joseon Hanbang Glow",
+    celebrity: "Tiffany Young",
+    show: "Brand Campaign",
+    episode:
+      "Beauty of Joseon — 'Finest Hanbang' film with Tiffany Young",
+    shopQuery: { amazon: "beauty of joseon", yesstyle: "beauty of joseon" },
+    eyebrow: "K-Beauty Icon",
+    cat: "icon",
+    tags: ["icon", "glass-skin"],
+    styles: ["glass-skin"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "neutral"],
+    image: "assets/img/look-beauty-of-joseon-tiffany.jpg",
+    alt:
+      "Still of Tiffany Young in a pale pink hanbok with a deep red lip in an autumn courtyard, from Beauty of Joseon's Hanbang film",
+    credit:
+      "Beauty of Joseon — 'A Journey to Finding Your Finest Hanbang' with Tiffany Young",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@beautyofjoseon_official",
+      caption: "Beauty of Joseon's Hanbang film with Tiffany Young — pale pink hanbok, a deep red lip and the rice-and-ginseng shelf behind it.",
+      embedUrl: "https://www.youtube.com/embed/IvbWYGHAylI",
+      postUrl: "https://www.youtube.com/watch?v=IvbWYGHAylI"
+    },
+    blurb:
+      "Beauty of Joseon put Tiffany Young in a pale pink hanbok to sell its rice-and-ginseng line, and the film is a reminder that the brand's best sellers are still the four cheapest bottles in K-beauty: Relief Sun, Glow Deep Serum, Dynasty Cream and the Revive Eye Serum. The whole routine is under $70 at brand prices.",
+    items: [
+      {
+        role: "Relief Sun SPF 50+",
+        original: { brand: "Beauty of Joseon", name: "Relief Sun : Rice + Probiotics SPF50+ 50 ml", query: "beauty of joseon relief sun spf50", price: 16.2, src: "beautyofjoseon.com US$16.20" },
+        dupe: { brand: "Amazon", name: "Korean Rice Sunscreen SPF 50", price: 12, retailer: "amazon", query: "korean sunscreen spf 50", src: "Amazon search, Dec 2026 range" },
+        note: "No white cast, no pilling. Two fingers every morning, and again before the walk home if you are near a window all day."
+      },
+      {
+        role: "Glow Deep Serum",
+        original: { brand: "Beauty of Joseon", name: "Glow Deep Serum : Rice + Alpha-Arbutin 30 ml", query: "beauty of joseon glow deep serum", price: 17, src: "beautyofjoseon.com US$17.00" },
+        dupe: { brand: "Amazon", name: "Rice Serum", price: 12, retailer: "amazon", query: "rice serum", src: "Amazon search, Dec 2026 range" },
+        note: "Rice water and arbutin for uneven tone. The watery texture layers straight after the toner."
+      },
+      {
+        role: "Dynasty Cream",
+        original: { brand: "Beauty of Joseon", name: "Dynasty Cream 50 ml", query: "beauty of joseon dynasty cream", price: 15, src: "beautyofjoseon.com US$15.00" },
+        dupe: { brand: "Amazon", name: "Ginseng Face Cream", price: 11, retailer: "amazon", query: "ginseng face cream", src: "Amazon search, Dec 2026 range" },
+        note: "Ginseng and rice bran in a balm-cream that melts into skin. Warm it between the palms and press — never rub."
+      },
+      {
+        role: "Revive Eye Serum",
+        original: { brand: "Beauty of Joseon", name: "Revive Eye Serum : Ginseng + Retinal 30 ml", query: "beauty of joseon revive eye serum", price: 17, src: "beautyofjoseon.com US$17.00" },
+        dupe: { brand: "Amazon", name: "Retinal Eye Serum", price: 12, retailer: "amazon", query: "retinal eye serum", src: "Amazon search, Dec 2026 range" },
+        note: "Retinal in a gentle gel-serum, so it needs a little patience at first. Alternate nights for two weeks, then use it nightly."
+      }
+    ]
+  },
+  {
+    slug: "amuse-wonyoung-ring-balm",
+    vertical: "beauty",
+    title:
+      "Wonyoung's Amuse Ring Lip Balm Pink Look",
+    celebrity: "Wonyoung (IVE)",
+    show: "Brand Campaign",
+    episode:
+      "Amuse — Ring Lip Balm with Jang Won-young",
+    shopQuery: { amazon: "amuse lip tint", yesstyle: "amuse" },
+    eyebrow: "K-Beauty Idol Glow",
+    cat: "idol",
+    tags: ["idol", "glass-skin"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry"],
+    undertones: ["cool", "neutral"],
+    image: "assets/img/look-amuse-wonyoung.jpg",
+    alt:
+      "Still of Wonyoung in a red strapless top with silver hair clips, holding an Amuse ring lip balm, against a pale grey backdrop",
+    credit:
+      "Amuse — Ring Lip Balm film with Jang Won-young",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@amuse_official",
+      caption: "Amuse's ring lip balm film with Jang Won-young — a red strapless top, silver hair pins and one pink ring balm held to the lip.",
+      embedUrl: "https://www.youtube.com/embed/7NO9Fs9fDXA",
+      postUrl: "https://www.youtube.com/watch?v=7NO9Fs9fDXA"
+    },
+    blurb:
+      "Amuse is the Korean makeup brand US Gen-Z shoppers met on TikTok, and Wonyoung is its face: dewy pink lips, a soft cream blush and the ring lip balm that clips to a finger so you can reapply anywhere. Every product in the line is under $20 at brand prices, which is the other half of the appeal.",
+    items: [
+      {
+        role: "Care & Tint Balm Keyring",
+        original: { brand: "Amuse", name: "Care & Tint Balm Keyring", query: "amuse care and tint balm keyring", price: 14, src: "amuseseoulmakeup.com US$14.00" },
+        dupe: { brand: "Amazon", name: "Tinted Lip Balm", price: 6, retailer: "amazon", query: "tinted lip balm", src: "Amazon search, Dec 2026 range" },
+        note: "The version Wonyoung is holding. A ring clip puts it on one finger, which is the whole reason it went viral."
+      },
+      {
+        role: "Dew Tint",
+        original: { brand: "Amuse", name: "Dew Tint", query: "amuse dew tint", price: 19, src: "amuseseoulmakeup.com US$19.00" },
+        dupe: { brand: "YesStyle", name: "Watery Lip Tint", price: 8, retailer: "yesstyle", query: "lip tint", src: "YesStyle search, Dec 2026 range" },
+        note: "Watery, glossy and buildable. The Dew Tint is the formula the brand built its US reputation on — one coat is a stain, three is the film."
+      },
+      {
+        role: "Powder Velvet Tint",
+        original: { brand: "Amuse", name: "Powder Velvet Tint", query: "amuse powder velvet tint", price: 18, src: "amuseseoulmakeup.com US$18.00" },
+        dupe: { brand: "Amazon", name: "Velvet Lip Tint", price: 9, retailer: "amazon", query: "velvet lip tint", src: "Amazon search, Dec 2026 range" },
+        note: "The matte twin of the Dew Tint, with a blurred lip line. Blot your lips before applying so it does not clump."
+      },
+      {
+        role: "Lip and Cheek Healthy Balm",
+        original: { brand: "Amuse", name: "Lip And Cheek Healthy Balm", query: "amuse lip and cheek healthy balm", price: 20, src: "amuseseoulmakeup.com US$20.00" },
+        dupe: { brand: "Amazon", name: "Cream Blush Stick", price: 9, retailer: "amazon", query: "cream blush stick", src: "Amazon search, Dec 2026 range" },
+        note: "One balm for the cheek and lip keeps the flush the same colour across the face. The pink in the film is the cool-toned shade."
+      }
+    ]
+  },
+  {
+    slug: "minsco-amuse-winter-grwm",
+    vertical: "beauty",
+    section: "creator",
+    title:
+      "Minsco's Winter Dewy GRWM with Amuse",
+    celebrity: "Minsco",
+    cardLabel: "Minsco",
+    show: "Creator Video",
+    episode:
+      "Minsco — Winter GRWM with Amuse (YouTube)",
+    shopQuery: { amazon: "korean makeup", yesstyle: "lip gloss" },
+    eyebrow: "Creator Picks",
+    cat: "creator",
+    tags: ["creator", "glass-skin"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "neutral"],
+    image: "assets/img/look-minsco-amuse.jpg",
+    alt:
+      "Close-up of Minsco smiling with dewy pink blush and a glossy rose lip, from her winter GRWM video",
+    credit:
+      "Minsco — Winter Quick Makeup GRWM (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@minsco_",
+      caption: "Minsco's winter quick-makeup GRWM — Amuse Oat Rose, a Laka gloss and the shading tip she uses on every quick look.",
+      embedUrl: "https://www.youtube.com/embed/Ay0_3Hawm8E",
+      postUrl: "https://www.youtube.com/watch?v=Ay0_3Hawm8E"
+    },
+    blurb:
+      "Minsco is the Korean makeup artist whose GRWM videos US beauty TikTok keeps reposting, and her winter quick-makeup video is the one to copy this month: Amuse Oat Rose on the lips, a Laka jelly gloss over it, a cream shading stick and skin prepped until it shines. It takes ten minutes and looks like a full appointment.",
+    items: [
+      {
+        role: "Oat-rose lip tint",
+        original: { brand: "Amuse", name: "Jel-Fit Tint — Oat Rose", query: "amuse jel fit tint oat rose", price: 19, src: "amuseseoulmakeup.com US$19.00" },
+        dupe: { brand: "YesStyle", name: "Jelly Lip Tint", price: 9, retailer: "yesstyle", query: "jelly lip tint", src: "YesStyle search, Dec 2026 range" },
+        note: "The shade Minsco runs through the whole video. One coat for a blurred lip, two for the glass finish."
+      },
+      {
+        role: "Jelly lip gloss",
+        original: { brand: "Laka", name: "Jelling Nude Gloss", query: "laka jelling nude gloss", price: 27, src: "dodoskin.com US$27.00" },
+        dupe: { brand: "Amazon", name: "Jelly Lip Gloss", price: 8, retailer: "amazon", query: "jelly lip gloss", src: "Amazon search, Dec 2026 range" },
+        note: "She layers it over the tint on the centre of the lip. It is the shine, not the colour, so a cheaper gloss does the same job."
+      },
+      {
+        role: "Shading stick",
+        original: { brand: "Too Cool for School", name: "Artclass by Rodin Shading", query: "too cool for school artclass by rodin shading", price: 11.89, src: "hwahae.com, KRW MSRP US$11.89" },
+        dupe: { brand: "Amazon", name: "Cream Contour Stick", price: 10, retailer: "amazon", query: "contour stick", src: "Amazon search, Dec 2026 range" },
+        note: "Sweep it along the jawline and the side of the nose before foundation. The grey-brown shade is the one that reads as shadow."
+      },
+      {
+        role: "Dewy skin prep",
+        original: { brand: "Laneige", name: "Cream Skin Refiner 170 ml", query: "laneige cream skin refiner", price: 33.6, src: "stylekorean.com US$33.60" },
+        dupe: { brand: "The Ordinary", name: "Hyaluronic Acid 2% + B5", price: 8.9, retailer: "amazon", query: "the ordinary hyaluronic acid 2 b5", src: "theordinary.com US$8.90" },
+        note: "The winter trick: a hydrating toner pressed in three times before any makeup, then a hyaluronic layer on the cheeks while skin is still damp."
+      }
+    ]
   }
 ];
 
@@ -3067,12 +4209,20 @@ const htmlEsc = (value) =>
     .replace(/"/g, "&quot;");
 
 const SHOW_ORDER = [
+  "Doctor X: Mafia in White",
+  "Can This Love Be Translated?",
+  "100 Days of Deception",
+  "Good Partner 2",
+  "Tantara",
+  "GIFT",
+  "The Blue Road",
   "Airport Fashion",
   "Queen of Tears",
   "Olive Young",
   "Brand Campaign",
-  "Creator Video",
-  "Dance Practice"
+  "Music Video",
+  "Dance Practice",
+  "Creator Video"
 ];
 const BRAND_EXCLUDE = new Set(["Amazon", "YesStyle", "Vintage"]);
 const BRAND_DISPLAY = { CHANEL: "Chanel", "LOW CLASSIC": "Low Classic" };
