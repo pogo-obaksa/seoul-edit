@@ -1215,8 +1215,19 @@ def build_sitemap(site: Site, today: str) -> str:
 
 
 def noscript_block(site: Site) -> str:
+    # match the interactive ALL view order: BEAUTY EDIT -> CREATOR PICKS -> FASHION EDIT
+    def _section_rank(look):
+        if look.get("section") == "creator":
+            return 1
+        if look.get("vertical") == "beauty":
+            return 0
+        if look.get("vertical") == "fashion":
+            return 2
+        return 3
+
+    ordered = sorted(site.looks, key=_section_rank)
     lines = []
-    for look in site.looks:
+    for look in ordered:
         t = totals(look)
         summary = ", ".join(it["original"]["name"] for it in look["items"])
         lines.append(
@@ -1231,7 +1242,7 @@ def noscript_block(site: Site) -> str:
         + "\n".join(lines) + "\n"
         "    </ul>\n"
         '    <p>Enable JavaScript to open the full item-by-item breakdown, the skin-type filters and the dupe comparison '
-        'table — or open a look page directly: <a href="looks/' + site.looks[0]["slug"] + '.html">' + esc(site.looks[0]["title"]) + '</a>, '
+        'table — or open a look page directly: <a href="looks/' + ordered[0]["slug"] + '.html">' + esc(ordered[0]["title"]) + '</a>, '
         'or read the <a href="guides/' + REPORT_SLUG + '.html">Most-Worn Luxury &amp; K-Beauty Brands 2026 Report</a>.</p>\n'
         "  </div>\n"
         "  <!-- SEO:LOOKS-NOSCRIPT:END -->"

@@ -71,7 +71,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261218o";
+const ASSET_V = "20261218p";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -4033,15 +4033,9 @@ const cardName = (look) =>
     ? shortName(look.celebrity)
     : CARD_LABELS[look.slug] || look.eyebrow || look.show);
 
-/* default All view splits into theworne-style sections: fashion, beauty and
-   the creator picks filed under beauty but shown in their own rail */
+/* default All view splits into theworne-style sections: beauty first, then
+   the creator picks, then fashion — the order the beauty-first edit reads in */
 const EDIT_SECTIONS = [
-  {
-    key: "fashion",
-    title: "Fashion Edit",
-    sub: "Airport coats, drama stills, campaigns.",
-    filter: (look) => look.section !== "creator" && look.vertical === "fashion"
-  },
   {
     key: "beauty",
     title: "Beauty Edit",
@@ -4053,6 +4047,12 @@ const EDIT_SECTIONS = [
     title: "Creator Picks",
     sub: "K-beauty YouTubers and the products they actually reach for.",
     filter: (look) => look.section === "creator"
+  },
+  {
+    key: "fashion",
+    title: "Fashion Edit",
+    sub: "Airport coats, drama stills, campaigns.",
+    filter: (look) => look.section !== "creator" && look.vertical === "fashion"
   }
 ];
 

@@ -5,6 +5,7 @@
 
 - 사이트 전체가 정적 파일입니다. 빌드 도구·서버 코드·외부 라이브러리 없음.
 - 외부로 배포하지 않았습니다(GitHub 푸시·도메인 연결 없음). 검토용 로컬 빌드입니다.
+- **2026-12-18 8차 개편**: 기본 ALL 화면 섹션 순서를 **`BEAUTY EDIT` → `CREATOR PICKS` → `FASHION EDIT`** 로 변경(뷰티 우선 진열). `EDIT_SECTIONS` 순서 교체, 히어로 리드 문구를 뷰티 우선으로 정리, 필터 바에서 `SKIN`·`UNDERTONE` 뷰티 필터를 `CELEBRITY` 바로 아래로 배치. 캐시 버스팅 `20261218p`.
 - **2026-12-18 7차 개편**: 룩 **23개 → 43개** — 2026년 12월 최신 K-드라마 7편(**Doctor X: Mafia in White**·**Can This Love Be Translated?**·**100 Days of Deception**·**Good Partner 2**·**Tantara**·**GIFT**·**The Blue Road**), 미국 10~20대 K-팝·앰버서더 8편(**ILLIT**·**MEOVV**·**KiiiKiii**·**CORTIS**·**Wonyoung × UGG**·**Jisoo × ALO**·**V × Celine**·**Jennie × Ray-Ban**), K-뷰티·크리에이터 5편(**Medicube**·**Anua**·**Beauty of Joseon**·**Amuse**·**Minsco**) 추가. 전 항목 공식 YouTube 영상 oEmbed 실존 확인 + 해당 영상 프레임 4:5 크롭(895×1120), Amazon(`tag=kim09f4-20`)·YesStyle 검색 0건 없음 검증, 필터 칩·`STYLE FROM THE SHOWS`·`BROWSE BRANDS` 자동 반영, `build_seo.py`로 룩 페이지 43개·리포트·`sitemap.xml` 54 URL 재생성. 캐시 버스팅 `20261218m`.
 - **2026-12-18 6차 개편**: 룩 **20개 → 23개** — **`CREATOR PICKS`** 섹션과 실제 K-뷰티 유튜버 3편(**PONY Syndrome · RISABAE · Hyojin Cho**)의 공식 YouTube 메이크업 영상 기반 룩 3개 추가. 기본 ALL 화면 `BEAUTY EDIT` 아래 `CREATOR PICKS` 레일(모바일 2.15열 / 데스크톱 3열 / `VIEW ALL →`), 아래에 **`STYLE FROM THE SHOWS`**(장면 카드 6개, 클릭 시 SHOW/SCENE 필터) · **`FIND BY ITEM`**(품목 칩 6개) · **`BROWSE BRANDS`**(브랜드 3열 격자 12개) 추가. 캐시 버스팅 `20261218k`.
 - **2026-12-18 3차 개편**: 상단·필터 바에 **ALL / K-BEAUTY / K-FASHION** 수직축 탭 분리, 상세 모달 아이템마다 **SHOP ORIGINAL + SHOP DUPE** 버튼 나란히 배치(원본 Amazon 검색어 41개 전부 0건 없음 검증).
@@ -113,7 +114,7 @@ python3 -m http.server 8765
 
 ```
 web/kfit-magazine/
-├── index.html                 # 메인(컴팩트 히어로 · ALL/K-BEAUTY/K-FASHION 탭 · 접는 필터 6종 · FASHION/BEAUTY EDIT 섹션 · 듀프 비교표 · 가이드 섹션)
+├── index.html                 # 메인(컴팩트 히어로 · ALL/K-BEAUTY/K-FASHION 탭 · 접는 필터 6종 · BEAUTY EDIT → CREATOR PICKS → FASHION EDIT 섹션 · 듀프 비교표 · 가이드 섹션)
 ├── looks/{slug}.html          # 룩별 정적 SEO 페이지 43개 (scripts/build_seo.py가 자동 생성)
 ├── guides/                    # 영문 가이드 5편 + 인덱스
 │   ├── index.html

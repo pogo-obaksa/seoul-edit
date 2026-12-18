@@ -2143,7 +2143,7 @@ button { font: inherit; color: inherit; }
   .tabs { justify-content: flex-start; gap: 24px; }
   .tab { padding: 12px 0 11px; font-size: 9.5px; letter-spacing: 0.14em; }
 
-  /* compact hero: no duplicate photo, copy cut to two lines so FASHION EDIT is in the first scroll */
+  /* compact hero: no duplicate photo, copy cut to two lines so BEAUTY EDIT is in the first scroll */
   .hero-inner { gap: 0; padding-top: 14px; padding-bottom: 14px; }
   .hero .eyebrow { margin-bottom: 8px; }
   .hero h1 { font-size: clamp(27px, 7.6vw, 34px); line-height: 1.13; letter-spacing: -0.005em; max-width: none; }
