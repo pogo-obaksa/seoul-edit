@@ -178,6 +178,7 @@ const AFFILIATE = {
 
 - 모달이 열리면(룩 카드 클릭 시) 공식 YouTube iframe이 **자동으로 즉시 로드**됩니다 — `Load official post` 대기 버튼 없음. 인스타그램 `postUrl`이 있는 룩은 `blockquote`+공식 `embed.js` 후 실패 시 슬롯 카드로 복귀.
 - 모달 레이아웃: 패널 `min(1040px, 92vw)`, 좌 36%(4:5 비율·sticky·max-height 480px) : 우 64% 본문. 작은 노트북(1280~1366px)에서도 좌우 잘림 없음.
+- 모바일 필터 바(`max-width: 900px` 이하): `.toolbar`는 `position: static`으로 페이지와 함께 스크롤되어 사라지고, 상단 헤더의 `ALL / K-BEAUTY / K-FASHION` 탭 1벌만 남깁니다(필터 바 안 `.v-switch`는 `display: none`). `.toolbar-inner`는 `padding-inline: var(--gutter)`(780px 이하 20px)로 검색창 돋보기·필터 라벨이 룩북 카드와 같은 좌우 여백선에 맞습니다. 데스크톱(901px 이상)은 기존 sticky 필터 바 + `.v-switch` 그대로입니다.
 - Instagram은 게시물 코드가 아니라 **브랜드 공식 계정** 링크로 연결합니다(`referenceLook.instagram.url`). 실제 공식 게시물 URL을 확인하면 `postUrl`·`embedUrl`을 채워 임베드로 바꿀 수 있습니다.
 
 ## 검수 스크린샷 (Playwright Chromium, 2026-12-18)
@@ -201,6 +202,8 @@ const AFFILIATE = {
 | `detail-reference-live.png` · `detail-reference-embed.png` | 연결된 룩의 로드 버튼 / 실제 YouTube 임베드 |
 | `affiliate-preview.png` | 제휴 링크 클릭 시 검색어 프리뷰 토스트(자리표시자 시절 캡처) |
 | `mobile.png` · `mobile-full.png` · `mobile-filters.png` | 모바일 메인 / 전체 / 필터 바 |
+| `mobile-toolbar-scroll.png` · `mobile-scrolled-clean.png` | 390×844 히어로 끝 지점(필터 바 1벌 + 20px 여백) / 더 스크롤해 필터 바가 지나간 상태 |
+| `tablet-toolbar.png` | 850×1000(900px 이하) 필터 바 static + 중복 탭 숨김 |
 | `mobile-detail.png` · `mobile-detail-items.png` · `mobile-detail-reference.png` | 모바일 모달 |
 | `mobile-guide.png` | 모바일 가이드 페이지 |
 | `affiliate-disclosure.png` · `privacy.png` · `contact.png` | 정책 페이지(이전 캡처) |
