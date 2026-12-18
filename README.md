@@ -83,7 +83,7 @@ web/kfit-magazine/
 ```
 
 - 총액·절감률은 JS가 자동 계산합니다. 가격만 고치면 카드·모달·히어로 통계에 모두 반영됩니다.
-- 정적 자산 캐시 버스팅: HTML의 `style.css?v=20261218c` · `fonts.css?v=…` · `app.js?v=…`와 `app.js`의 `ASSET_V`(이미지 `?v=`)를 자산 변경 시 함께 올립니다.
+- 정적 자산 캐시 버스팅: HTML의 `style.css?v=20261218d` · `fonts.css?v=…` · `app.js?v=…`와 `app.js`의 `ASSET_V`(이미지 `?v=`)를 자산 변경 시 함께 올립니다.
 - 히어로 이미지는 **Look 01 (한소희 × MUSINSA STANDARD WOMAN)** 컷 — 2026-12-18 지시로 서양 모델(구 Look 09 트렌치)에서 교체.
 - 히어로 `save-card`(현재 `$954 → $154 · 84%`)와 `<noscript>` 목록은 정적 HTML이라 **가격을 바꾸면 함께 손으로 고쳐야 합니다.**
 
@@ -174,7 +174,8 @@ const AFFILIATE = {
 | 09 Trench & Scarf | `@Burberry` | `@burberry` |
 | 10 Lip & Cheek Gradient | `@3ce_official` | `@3ce_official` |
 
-- 임베드는 `Load official post` 버튼을 눌러야만 외부 요청이 나갑니다(클릭 전 0건). YouTube는 iframe, Instagram `postUrl`이 있으면 `blockquote`+공식 `embed.js` 후 실패 시 슬롯 카드로 복귀.
+- 모달이 열리면(룩 카드 클릭 시) 공식 YouTube iframe이 **자동으로 즉시 로드**됩니다 — `Load official post` 대기 버튼 없음. 인스타그램 `postUrl`이 있는 룩은 `blockquote`+공식 `embed.js` 후 실패 시 슬롯 카드로 복귀.
+- 모달 레이아웃: 패널 `min(1040px, 92vw)`, 좌 36%(4:5 비율·sticky·max-height 480px) : 우 64% 본문. 작은 노트북(1280~1366px)에서도 좌우 잘림 없음.
 - Instagram은 게시물 코드가 아니라 **브랜드 공식 계정** 링크로 연결합니다(`referenceLook.instagram.url`). 실제 공식 게시물 URL을 확인하면 `postUrl`·`embedUrl`을 채워 임베드로 바꿀 수 있습니다.
 
 ## 검수 스크린샷 (Playwright Chromium, 2026-12-18)

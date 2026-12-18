@@ -59,7 +59,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261218c";
+const ASSET_V = "20261218d";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -1463,6 +1463,12 @@ function referenceMarkup(look) {
   const handle = ref.handle || "official account";
   const titleId = "ref-" + look.slug;
 
+  /* the modal only opens on a deliberate look click, so the official film
+     loads straight away — no "Load official post" step in between */
+  const autoEmbed = live && platform === "youtube"
+    ? `<iframe src="${ref.embedUrl}" title="${look.title} — official video" loading="eager" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`
+    : "";
+
   const slot = live
     ? `<div class="ref-slot">
          ${meta.icon}
@@ -1497,9 +1503,9 @@ function referenceMarkup(look) {
           ${igBadge}
         </span>
       </div>
-      <div class="ref-media" data-platform="${platform}"${live ? "" : ' data-state="slot"'}>
+      <div class="ref-media${autoEmbed ? " is-loaded" : ""}" data-platform="${platform}"${live ? "" : ' data-state="slot"'}>
         ${slot}
-        <div class="ref-embed"></div>
+        <div class="ref-embed">${autoEmbed}</div>
       </div>
       <div class="ref-foot">
         <span class="ref-handle">${handle}</span>

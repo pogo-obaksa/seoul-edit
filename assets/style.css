@@ -985,7 +985,7 @@ button { font: inherit; color: inherit; }
   inset: 0;
   margin: auto;
   background: var(--paper);
-  width: min(1180px, 94vw);
+  width: min(1040px, 92vw);
   max-height: 92vh;
   border: 1px solid var(--rule);
   overflow: hidden;
@@ -1016,19 +1016,21 @@ button { font: inherit; color: inherit; }
 
 .modal-grid {
   display: grid;
-  grid-template-columns: 0.92fr 1.08fr;
+  grid-template-columns: 36% minmax(0, 1fr);
   min-height: 100%;
+  background: linear-gradient(to right, #f1efeb 0, #f1efeb 36%, var(--paper) 36%, var(--paper) 100%);
 }
 
 .modal-visual {
   position: sticky;
   top: 0;
   align-self: start;
-  height: 100%;
-  min-height: 520px;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  max-height: 480px;
   background: #f1efeb;
 }
-.modal-visual img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; position: absolute; inset: 0; }
+.modal-visual img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; position: absolute; inset: 0; }
 .modal-visual .visual-tag {
   position: absolute;
   left: 0;
@@ -1721,9 +1723,9 @@ button { font: inherit; color: inherit; }
   .footer-top { grid-template-columns: 1fr 1fr; }
   .guide-body { grid-template-columns: 1fr; }
   .guide-aside { position: static; border-top: 1px solid var(--rule); }
-  .modal-grid { grid-template-columns: 1fr; }
-  .modal-visual { position: relative; min-height: 0; height: 380px; }
-  .modal-panel { width: 96vw; max-height: 94vh; }
+  .modal-grid { grid-template-columns: 1fr; background: none; }
+  .modal-visual { position: relative; aspect-ratio: 4 / 5; height: auto; max-height: none; width: 100%; max-width: 368px; margin-inline: auto; min-height: 0; }
+  .modal-panel { max-height: 94vh; }
 }
 
 @media (max-width: 780px) {
@@ -1807,7 +1809,6 @@ button { font: inherit; color: inherit; }
   .cmp-diff { max-width: none; }
   .cmp-links { flex-direction: row; flex-wrap: wrap; gap: 8px 16px; }
 
-  .modal-visual { height: 300px; }
   .modal-body { padding: 24px 20px 32px; }
   .modal-close { width: 44px; height: 44px; }
   .price-compare { gap: 10px; }
