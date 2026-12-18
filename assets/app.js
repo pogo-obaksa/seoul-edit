@@ -59,7 +59,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261218d";
+const ASSET_V = "20261218e";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -112,6 +112,7 @@ const LOOKS = [
   {
     slug: "k-idol-airport",
     title: "K-Idol Airport Cozy Winter Look",
+    shopQuery: { amazon: "oversized wool coat women", yesstyle: "wool coat" },
     eyebrow: "K-Idol Airport & Stage",
     cat: "idol",
     tags: ["idol", "airport"],
@@ -150,7 +151,7 @@ const LOOKS = [
           name: "Oversized Wool-Blend Long Coat",
           price: 79,
           retailer: "yesstyle",
-          query: "oversized wool blend long coat",
+          query: "wool coat",
           src: "YesStyle search, Dec 2026 range"
         },
         note: "Look for a dropped shoulder and a hem that hits mid-calf. The blend is lighter than real wool, so size up one for the same slouch."
@@ -168,7 +169,7 @@ const LOOKS = [
           name: "Lambswool-Blend Long Muffler",
           price: 19,
           retailer: "yesstyle",
-          query: "lambswool blend long muffler",
+          query: "scarf",
           src: "YesStyle search, Dec 2026 range"
         },
         note: "A long, narrow muffler wraps twice without bulk. Anything over 200 cm gives you the looped, undone finish."
@@ -204,7 +205,7 @@ const LOOKS = [
           name: "High-Waist Tailored Wide Pants",
           price: 32,
           retailer: "yesstyle",
-          query: "high waist tailored wide pants",
+          query: "wide leg pants",
           src: "YesStyle search, Dec 2026 range"
         },
         note: "Cream or oatmeal, with a crease. They read expensive even when they are not."
@@ -214,6 +215,7 @@ const LOOKS = [
   {
     slug: "wonyoung-glass-skin",
     title: "Glass Skin & Dewy Lip, Idol Edition",
+    shopQuery: { amazon: "korean skincare glass skin", yesstyle: "lip tint" },
     eyebrow: "K-Idol Airport & Stage",
     cat: "idol",
     tags: ["idol", "dupes"],
@@ -316,6 +318,7 @@ const LOOKS = [
   {
     slug: "seoul-mono",
     title: "Seoul Street Minimalist Monochrome",
+    shopQuery: { amazon: "wide leg jeans women", yesstyle: "wide leg pants" },
     eyebrow: "K-Idol Airport & Stage",
     cat: "idol",
     tags: ["idol", "street"],
@@ -372,7 +375,7 @@ const LOOKS = [
           name: "Ribbed Knit Tee",
           price: 18,
           retailer: "yesstyle",
-          query: "ribbed knit tee",
+          query: "ribbed top",
           src: "YesStyle search, Dec 2026 range"
         },
         note: "White or cream, high neck, thin strap. It should look like an afterthought."
@@ -436,6 +439,7 @@ const LOOKS = [
   {
     slug: "drama-cardigan-pearl",
     title: "K-Drama Lead Romantic Cardigan & Pearl",
+    shopQuery: { amazon: "cable knit cardigan women", yesstyle: "cardigan" },
     eyebrow: "K-Drama Glow",
     cat: "drama",
     tags: ["drama"],
@@ -474,7 +478,7 @@ const LOOKS = [
           name: "Oversized Cable-Knit Cardigan",
           price: 48,
           retailer: "yesstyle",
-          query: "oversized cable knit cardigan cream",
+          query: "cardigan",
           src: "YesStyle search, Dec 2026 range"
         },
         note: "Cream, not white. The yellow undertone is what makes it feel warm on camera."
@@ -538,6 +542,7 @@ const LOOKS = [
   {
     slug: "olive-young-routine",
     title: "Olive Young Top 4 Glass Skin Routine",
+    shopQuery: { amazon: "korean skincare routine", yesstyle: "korean skincare" },
     eyebrow: "Olive Young Must-Haves",
     cat: "oliveyoung",
     tags: ["oliveyoung", "dupes"],
@@ -640,6 +645,7 @@ const LOOKS = [
   {
     slug: "winter-cafe-date",
     title: "Winter Seoul Cafe Date Outfit",
+    shopQuery: { amazon: "faux shearling jacket women", yesstyle: "knit sweater" },
     eyebrow: "K-Drama Glow",
     cat: "drama",
     tags: ["drama"],
@@ -696,7 +702,7 @@ const LOOKS = [
           name: "Fuzzy Knit Sweater",
           price: 26,
           retailer: "yesstyle",
-          query: "fuzzy knit sweater grey",
+          query: "knit sweater",
           src: "YesStyle search, Dec 2026 range"
         },
         note: "Grey, crew neck, slightly cropped so it tucks without bulking at the waist."
@@ -742,6 +748,7 @@ const LOOKS = [
   {
     slug: "clean-girl-makeup",
     title: "Clean Girl Everyday Makeup Set",
+    shopQuery: { amazon: "clean girl makeup", yesstyle: "makeup" },
     eyebrow: "Olive Young Must-Haves",
     cat: "oliveyoung",
     tags: ["oliveyoung", "dupes"],
@@ -844,6 +851,7 @@ const LOOKS = [
   {
     slug: "dance-practice",
     title: "K-Pop Dance Practice Athleisure Look",
+    shopQuery: { amazon: "wide leg track pants", yesstyle: "wide leg pants" },
     eyebrow: "K-Idol Airport & Stage",
     cat: "idol",
     tags: ["idol", "street"],
@@ -900,7 +908,7 @@ const LOOKS = [
           name: "Wide-Leg Track Pants",
           price: 28,
           retailer: "yesstyle",
-          query: "wide leg track pants black",
+          query: "wide leg pants",
           src: "YesStyle search, Dec 2026 range"
         },
         note: "Black, elastic waist, a full leg that breaks over the shoe. Check the length if you are under 165 cm."
@@ -946,6 +954,7 @@ const LOOKS = [
   {
     slug: "trench-scarf",
     title: "Classic Trench & Scarf, Seoul Autumn",
+    shopQuery: { amazon: "double breasted trench coat women", yesstyle: "trench coat" },
     eyebrow: "K-Drama Glow",
     cat: "drama",
     tags: ["drama"],
@@ -1002,7 +1011,7 @@ const LOOKS = [
           name: "Merino-Blend Turtleneck",
           price: 22,
           retailer: "yesstyle",
-          query: "merino blend turtleneck cream",
+          query: "turtleneck",
           src: "YesStyle search, Dec 2026 range"
         },
         note: "Cream, thin enough to layer. A chunky knit under a trench adds bulk at the collar."
@@ -1048,6 +1057,7 @@ const LOOKS = [
   {
     slug: "lip-cheek-gradient",
     title: "Viral Lip & Cheek Gradient Set",
+    shopQuery: { amazon: "lip tint blush", yesstyle: "lip tint" },
     eyebrow: "Budget Dupes Under $25",
     cat: "dupes",
     tags: ["dupes", "oliveyoung"],
@@ -1187,7 +1197,7 @@ const COMPARISONS = [
   {
     category: "Suncare",
     highEnd: { brand: "Supergoop", name: "Unseen Sunscreen SPF40", price: 38, src: "US retail, Dec 2026" },
-    dupe: { brand: "COSRX", name: "Aloe Soothing Sun Cream SPF50+", price: 16, retailer: "yesstyle", query: "cosrx aloe soothing sun cream" },
+    dupe: { brand: "COSRX", name: "Aloe Soothing Sun Cream SPF50+", price: 16, retailer: "yesstyle", query: "cosrx sun cream" },
     difference: "Silicone primer feel versus a hybrid cream. No white cast in either; the Korean one is more moisturising and less blurring, so skip it if you rely on the primer grip.",
     look: "olive-young-routine"
   },
@@ -1201,7 +1211,7 @@ const COMPARISONS = [
   {
     category: "K-fashion",
     highEnd: { brand: "Acne Studios", name: "Fringe Wool Scarf", price: 250, src: "acnestudios.com, KRW 340,000" },
-    dupe: { brand: "YesStyle", name: "Lambswool-Blend Muffler", price: 19, retailer: "yesstyle", query: "lambswool blend long muffler" },
+    dupe: { brand: "YesStyle", name: "Lambswool-Blend Muffler", price: 19, retailer: "yesstyle", query: "scarf" },
     difference: "100% wool, 190 cm, Italian mill versus a lambswool blend. The dupe pills by the second winter and is shorter; the width and fringe are close enough to pass in a photo.",
     look: "k-idol-airport"
   },
@@ -1650,8 +1660,8 @@ function openLook(slug) {
         ${look.items.map(itemMarkup).join("")}
 
         <div class="modal-cta">
-          <a class="btn btn-primary" href="${amazonSearchUrl(look.title)}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-item="${look.title}">Shop the dupe set on Amazon</a>
-          <a class="btn btn-ghost" href="${affiliateUrl("yesstyle", look.title)}"${affiliateLinkAttrs("yesstyle")} data-affiliate="yesstyle" data-item="${look.title}">Shop on YesStyle</a>
+          <a class="btn btn-primary" href="${amazonSearchUrl(look.shopQuery ? look.shopQuery.amazon : look.title)}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-item="${look.title}">Shop the dupe set on Amazon</a>
+          <a class="btn btn-ghost" href="${affiliateUrl("yesstyle", look.shopQuery ? look.shopQuery.yesstyle : look.title)}"${affiliateLinkAttrs("yesstyle")} data-affiliate="yesstyle" data-item="${look.title}">Shop on YesStyle</a>
           <p class="fine">Prices checked ${PRICE_CHECKED}, in USD, and they are comparison estimates rather than live quotes — confirm on the retailer’s page. As an Amazon Associate we earn from qualifying purchases.</p>
         </div>
       </div>

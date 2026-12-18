@@ -83,7 +83,7 @@ web/kfit-magazine/
 ```
 
 - 총액·절감률은 JS가 자동 계산합니다. 가격만 고치면 카드·모달·히어로 통계에 모두 반영됩니다.
-- 정적 자산 캐시 버스팅: HTML의 `style.css?v=20261218d` · `fonts.css?v=…` · `app.js?v=…`와 `app.js`의 `ASSET_V`(이미지 `?v=`)를 자산 변경 시 함께 올립니다.
+- 정적 자산 캐시 버스팅: HTML의 `style.css?v=20261218e` · `fonts.css?v=…` · `app.js?v=…`와 `app.js`의 `ASSET_V`(이미지 `?v=`)를 자산 변경 시 함께 올립니다.
 - 히어로 이미지는 **Look 01 (한소희 × MUSINSA STANDARD WOMAN)** 컷 — 2026-12-18 지시로 서양 모델(구 Look 09 트렌치)에서 교체.
 - 히어로 `save-card`(현재 `$954 → $154 · 84%`)와 `<noscript>` 목록은 정적 HTML이라 **가격을 바꾸면 함께 손으로 고쳐야 합니다.**
 
@@ -152,7 +152,8 @@ const AFFILIATE = {
 
 - **Amazon(적용됨)**: `https://www.amazon.com/s?k=<검색어>&tag=kim09f4-20` — 새 탭(`target="_blank" rel="noopener noreferrer sponsored"`)으로 열립니다.
 - **YesStyle(대기)**: `yesstyleLive: false`인 동안에는 `https://www.yesstyle.com/en/list.html?q=<검색어>` 일반 검색으로 열립니다. 가짜 `awinmid=YOUR_AWIN_MID`가 붙은 `awin1.com/cread.php` 링크로는 나가지 않습니다. AWIN mid/affid를 발급받으면 두 값을 채우고 `yesstyleLive: true`로 바꾸면 그때부터 `cread.php` 딥링크로 전환됩니다.
-- 검색어는 아이템별 `dupe.query`(없으면 `브랜드 + 제품명`)로 만들어집니다.
+- 검색어는 아이템별 `dupe.query`(없으면 `브랜드 + 제품명`)로 만들어지고, 룩 상세 모달 하단의 세트 버튼은 룩별 `shopQuery: { amazon, yesstyle }`를 씁니다(없으면 `look.title`).
+- **YesStyle 검색은 상품명 단어를 매우 문자 그대로 매칭**합니다(예: `oversized wool blend long coat` → 0건, `wool coat` → 6건). 2026-12-18 KR 기준으로 모든 YesStyle `query`/`shopQuery.yesstyle`을 실제 결과 1건 이상(대부분 5건 이상) 나오는 짧은 키워드로 검증해 교체했습니다. 검색어를 수정할 때는 반드시 YesStyle에서 직접 검색해 결과 수를 확인하세요.
 - `sponsored` 속성은 실제 추적 ID가 붙은 링크에만 들어갑니다(Amazon만 해당).
 - 아마존 어소시에이트 필수 문구는 푸터·`affiliate-disclosure.html`·모달 하단에 들어 있습니다.
 - `preview/affiliate-preview.png`(검색어 프리뷰 토스트)는 자리표시자 시절 캡처입니다. 지금은 Amazon 버튼이 실제로 아마존으로 이동하고, YesStyle 버튼은 안내 토스트 없이 일반 검색으로 바로 열립니다.
