@@ -84,7 +84,7 @@ web/kfit-magazine/
 ```
 
 - 총액·절감률은 JS가 자동 계산합니다. 가격만 고치면 카드·모달·히어로 통계에 모두 반영됩니다.
-- 정적 자산 캐시 버스팅: HTML의 `style.css?v=20261218g` · `fonts.css?v=…` · `app.js?v=…`와 `app.js`의 `ASSET_V`(이미지 `?v=`)를 자산 변경 시 함께 올립니다.
+- 정적 자산 캐시 버스팅: HTML의 `style.css?v=20261218h` · `fonts.css?v=…` · `app.js?v=…`와 `app.js`의 `ASSET_V`(이미지 `?v=`)를 자산 변경 시 함께 올립니다.
 - 히어로 이미지는 **Look 01 (한소희 × MUSINSA STANDARD WOMAN)** 컷 — 2026-12-18 지시로 서양 모델(구 Look 09 트렌치)에서 교체.
 - 히어로 `save-card`(현재 `$954 → $154 · 84%`)와 `<noscript>` 목록은 정적 HTML이라 **가격을 바꾸면 함께 손으로 고쳐야 합니다.**
 

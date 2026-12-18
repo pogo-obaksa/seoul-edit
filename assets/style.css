@@ -355,7 +355,12 @@ button { font: inherit; color: inherit; }
   flex-wrap: wrap;
   align-items: center;
   gap: 10px 24px;
-  padding: 10px 0;
+  width: 100%;
+  max-width: var(--wrap);
+  margin-inline: auto;
+  padding-block: 10px;
+  padding-inline: var(--gutter);
+  box-sizing: border-box;
 }
 
 /* K-Beauty / K-Fashion switch — first row of the filter bar */
