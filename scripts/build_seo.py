@@ -584,8 +584,8 @@ def item_markup(site: Site, item) -> str:
     retailer = item["dupe"].get("retailer", "amazon")
     dupe_query = item["dupe"].get("query") or f"{item['dupe']['brand']} {item['dupe']['name']}"
     orig_query = item["original"].get("query") or f"{item['original']['brand']} {item['original']['name']}"
-    dupe_href = site.affiliate_url(retailer, dupe_query)
-    orig_href = site.amazon_search_url(orig_query)
+    dupe_href = item["dupe"].get("url") or site.affiliate_url(retailer, dupe_query)
+    orig_href = item["original"].get("url") or site.amazon_search_url(orig_query)
     save = item_save_pct(item)
     orig_name = f"{item['original']['brand']} {item['original']['name']}"
     dupe_name = f"{item['dupe']['brand']} {item['dupe']['name']}"
@@ -768,7 +768,7 @@ def look_jsonld(site: Site, look, t, canonical, desc) -> str:
                         "name": "Original",
                         "price": f"{item['original']['price']:.2f}",
                         "priceCurrency": "USD",
-                        "url": site.amazon_search_url(orig_query),
+                        "url": item["original"].get("url") or site.amazon_search_url(orig_query),
                         "availability": "https://schema.org/InStock",
                     },
                     {
@@ -776,7 +776,7 @@ def look_jsonld(site: Site, look, t, canonical, desc) -> str:
                         "name": f"Dupe — {item['dupe']['brand']} {item['dupe']['name']}",
                         "price": f"{item['dupe']['price']:.2f}",
                         "priceCurrency": "USD",
-                        "url": site.affiliate_url(retailer, dupe_query),
+                        "url": item["dupe"].get("url") or site.affiliate_url(retailer, dupe_query),
                         "availability": "https://schema.org/InStock",
                     },
                 ],

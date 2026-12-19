@@ -61,6 +61,10 @@
    l23 dasique Blending Mood Cheek .............. yesstyle.com US$22.00 (list)
    l23 dasique Shadow Palette 15 Beige Knit ..... amazon.com US$19.40
    l23 YSL The Slim Velvet Radical .............. yslbeautyus.com US$45
+   l69 Luxe Cosmetics Korean Under Eye Balm Stick  amazon.com US$21.99 (campaign listing, buy box US$27.99)
+   l69 Luxe Cosmetics Korean Multi Balm Stick .... amazon.com US$39.00
+   l69 Dr.Melaxin Calcium Collagen Multi Balm Stick  amazon.com US$11.40 (list US$19.00)
+   l69 KAHI Balm Series Multi Balm Stick ........ amazon.com US$16.63 (list US$24.99)
 
    Dupes sold on Amazon / YesStyle are typical listing prices for that exact
    product family; marketplace prices move daily, so they are labelled as
@@ -71,7 +75,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261219d";
+const ASSET_V = "20261219e";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -6328,6 +6332,75 @@ const LOOKS = [
         checkedAt: "Checked Dec 2026"
       }
     ]
+  },
+  {
+    slug: "luxe-cosmetics-pdrn-balm-sticks",
+    vertical: "beauty",
+    title: "Luxe Cosmetics PDRN Balm Sticks: Under-Eye Balm & Multi Balm",
+    celebrity: "",
+    cardLabel: "Luxe PDRN",
+    show: "Brand Campaign",
+    episode: "Luxe Cosmetics — Korean PDRN Under Eye Balm & Multi Balm Stick (Amazon)",
+    shopQuery: { amazon: "luxe korean balm stick", yesstyle: "korean eye balm" },
+    eyebrow: "K-Beauty Balm Sticks",
+    cat: "dupes",
+    tags: ["pdrn", "glass-skin", "dupes"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-luxe-pdrn-balm-sticks.jpg",
+    alt: "Luxe Cosmetics Korean Under Eye Balm Stick and Korean PDRN Multi Balm Stick photographed side by side: two light-blue balm sticks, the under-eye stick open with its cap beside it, and the multi balm with its box and cap",
+    credit: "Luxe Cosmetics — Korean PDRN Under Eye Balm & Multi Balm Stick (Amazon product photography)",
+    blurb:
+      "Luxe Cosmetics is the Amazon-native K-beauty label behind the pale-blue PDRN sticks: a Korean Under Eye Balm Stick ($21.99) and a Korean Multi Balm Stick with PDRN and 5% Volufiline ($39). The under-eye stick has 3.7 stars from 746 ratings and 3K+ bought in the past month; the multi balm sits at 4.2 stars from 10 ratings with an Amazon's Choice tag. The pair is $60.99 at list; swapping in Dr.Melaxin's calcium collagen eye stick ($11.40) and KAHI's PDRN + collagen multi balm ($16.63) brings the set to $28.03. Disclosure: the shopping links on this page are Amazon affiliate links, and we may earn a commission on qualifying purchases.",
+    items: [
+      {
+        role: "Under-eye balm stick",
+        original: {
+          brand: "Luxe Cosmetics",
+          name: "Korean Under Eye Balm Stick, PDRN Under Eye Cream 1.41 oz",
+          query: "luxe korean under eye balm stick",
+          price: 21.99,
+          src: "amazon.com US$21.99 (campaign listing; buy box US$27.99); 3.7 stars, 746 ratings",
+          url: "https://www.amazon.com/dp/B0GYK3T766?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2Z7JKJSUOC9MM&linkCode=tr1&tag=kim09f4-20&linkId=amzn1.campaign.2Z7JKJSUOC9MM_1797687240977"
+        },
+        dupe: {
+          brand: "Dr.Melaxin",
+          name: "Calcium Collagen Multi Balm Stick for Eye, Neck & Face 0.31 oz",
+          price: 11.4,
+          retailer: "amazon",
+          query: "dr melaxin multi balm stick",
+          src: "amazon.com US$11.40 (list US$19.00); 4.1 stars, 13,992 ratings"
+        },
+        note: "The stick reviewers glide under the eye without fingers: PDRN extract in a twist-up balm. Its 3.7 stars (746 ratings) come with a common complaint that it is pricey for the size; Dr.Melaxin's stick scores 4.1 stars on 13,992 ratings at about half the price.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: Korean twist-up balm stick made for the under-eye area · Diff: Dr.Melaxin leans on collagen and adenosine, not PDRN, and the stick is 0.31 oz",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Multi balm stick",
+        original: {
+          brand: "Luxe Cosmetics",
+          name: "Korean Multi Balm Stick with PDRN 7 g / 0.24 oz",
+          query: "luxe korean multi balm stick",
+          price: 39,
+          src: "amazon.com US$39.00; 4.2 stars, 10 ratings",
+          url: "https://www.amazon.com/dp/B0HQNZSN6H?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2ST3P2DJTLJ3F&linkCode=tr1&tag=kim09f4-20&linkId=amzn1.campaign.2ST3P2DJTLJ3F_1797687263973"
+        },
+        dupe: {
+          brand: "KAHI",
+          name: "Balm Series Multi Balm Stick — PDRN + Collagen 0.32 oz",
+          price: 16.63,
+          retailer: "amazon",
+          query: "kahi multi balm stick pdrn collagen",
+          src: "amazon.com US$16.63 (list US$24.99); 4.2 stars, 17,644 ratings"
+        },
+        note: "The 7 g face-and-body stick carries PDRN and 5% Volufiline and rates 4.2 stars from 10 ratings, with an Amazon's Choice tag and a $10 coupon on the listing. KAHI's PDRN + collagen multi balm is the Korean stick it gets compared to: 4.2 stars across 17,644 ratings for $16.63.",
+        matchScore: "86% Formula Match",
+        compareNote: "Same: Korean PDRN balm stick for face, eye and neck · Diff: Luxe carries 5% Volufiline at $39 for 7 g; KAHI is $16.63 for 9 g with PDRN and collagen",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
   }
 ];
 
@@ -7558,9 +7631,9 @@ function swatchMarkup(item) {
 function itemMarkup(item) {
   const retailer = item.dupe.retailer;
   const dupeQuery = item.dupe.query || `${item.dupe.brand} ${item.dupe.name}`;
-  const dupeHref = affiliateUrl(retailer, dupeQuery);
+  const dupeHref = item.dupe.url || affiliateUrl(retailer, dupeQuery);
   const origQuery = item.original.query || `${item.original.brand} ${item.original.name}`;
-  const origHref = amazonSearchUrl(origQuery);
+  const origHref = item.original.url || amazonSearchUrl(origQuery);
   const itemSave = Math.min(99, Math.max(0, Math.round((1 - item.dupe.price / item.original.price) * 100)));
   const match = item.matchScore ? `<span class="item-match">${item.matchScore}</span>` : "";
   const compare = compareNoteMarkup(item.compareNote);
