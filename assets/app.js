@@ -71,7 +71,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261219c";
+const ASSET_V = "20261219d";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -6858,7 +6858,7 @@ function routineStepMarkup(id, index) {
       <h3 class="routine-product">${product.name}</h3>
       <p class="routine-price">${fmtUSD(product.price)}</p>
       <p class="routine-why">${product.why}</p>
-      <a class="routine-shop" href="${href}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-routine-shop="${id}" data-query="${product.query}">SHOP ON AMAZON <span aria-hidden="true">→</span></a>
+      <a class="routine-shop" href="${href}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-routine-shop="${id}" data-shop="dupe" data-look-slug="glass-skin-routine" data-brand-name="${product.brand}" data-item="${product.brand} ${product.name}" data-query="${product.query}">SHOP ON AMAZON <span aria-hidden="true">→</span></a>
     </article>`;
 }
 
@@ -7323,7 +7323,7 @@ function comparisonMarkup(row) {
       <td data-label="You save"><span class="cmp-save">${save}%</span></td>
       <td data-label="Shop">
         <span class="cmp-links">
-          <a class="cmp-link" href="${affiliateUrl(row.dupe.retailer, row.dupe.query)}"${affiliateLinkAttrs(row.dupe.retailer)} data-affiliate="${row.dupe.retailer}" data-item="${row.dupe.brand} ${row.dupe.name}" data-query="${row.dupe.query}">${row.dupe.retailer === "amazon" ? "Amazon" : "YesStyle"} <span aria-hidden="true">→</span></a>
+          <a class="cmp-link" href="${affiliateUrl(row.dupe.retailer, row.dupe.query)}"${affiliateLinkAttrs(row.dupe.retailer)} data-affiliate="${row.dupe.retailer}" data-shop="dupe" data-look-slug="${row.look || "dupe-table"}" data-brand-name="${row.dupe.brand}" data-item="${row.dupe.brand} ${row.dupe.name}" data-query="${row.dupe.query}">${row.dupe.retailer === "amazon" ? "Amazon" : "YesStyle"} <span aria-hidden="true">→</span></a>
           ${look ? `<a class="cmp-link is-look" href="#look-${look.slug}">Styled in Look ${String(LOOKS.indexOf(look) + 1).padStart(2, "0")} <span aria-hidden="true">→</span></a>` : ""}
         </span>
       </td>
@@ -7589,8 +7589,8 @@ function itemMarkup(item) {
       </div>
       <p class="item-diff"><span class="item-diff-range">Original ${fmtUSD(item.original.price)} <span aria-hidden="true">→</span> Dupe ${fmtUSD(item.dupe.price)}</span><span class="item-diff-save">SAVE ${itemSave}%</span></p>
       <div class="item-actions">
-        <a class="item-buy is-orig" href="${origHref}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-shop="original" data-item="${item.original.brand} ${item.original.name}" data-query="${origQuery}" aria-label="Shop the original ${item.original.brand} ${item.original.name} on Amazon">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
-        <a class="item-buy is-dupe" href="${dupeHref}"${affiliateLinkAttrs(retailer)} data-affiliate="${retailer}" data-shop="dupe" data-item="${item.dupe.brand} ${item.dupe.name}" data-query="${dupeQuery}" aria-label="Shop the dupe ${item.dupe.brand} ${item.dupe.name} on ${retailer === "amazon" ? "Amazon" : "YesStyle"}">SHOP DUPE <span aria-hidden="true">→</span></a>
+        <a class="item-buy is-orig" href="${origHref}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-shop="original" data-brand-name="${item.original.brand}" data-item="${item.original.brand} ${item.original.name}" data-query="${origQuery}" aria-label="Shop the original ${item.original.brand} ${item.original.name} on Amazon">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
+        <a class="item-buy is-dupe" href="${dupeHref}"${affiliateLinkAttrs(retailer)} data-affiliate="${retailer}" data-shop="dupe" data-brand-name="${item.dupe.brand}" data-item="${item.dupe.brand} ${item.dupe.name}" data-query="${dupeQuery}" aria-label="Shop the dupe ${item.dupe.brand} ${item.dupe.name} on ${retailer === "amazon" ? "Amazon" : "YesStyle"}">SHOP DUPE <span aria-hidden="true">→</span></a>
       </div>
       ${compare}
       <p class="item-note">${item.note}</p>
@@ -7634,14 +7634,15 @@ function openLook(slug) {
         ${look.items.map(itemMarkup).join("")}
 
         <div class="modal-cta">
-          <a class="btn btn-primary" href="${amazonSearchUrl(look.shopQuery ? look.shopQuery.amazon : look.title)}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-item="${look.title}">Shop the dupe set on Amazon</a>
-          <a class="btn btn-ghost" href="${affiliateUrl("yesstyle", look.shopQuery ? look.shopQuery.yesstyle : look.title)}"${affiliateLinkAttrs("yesstyle")} data-affiliate="yesstyle" data-item="${look.title}">Shop on YesStyle</a>
+          <a class="btn btn-primary" href="${amazonSearchUrl(look.shopQuery ? look.shopQuery.amazon : look.title)}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-shop="dupe" data-look-slug="${look.slug}" data-brand-name="Dupe set" data-item="${look.title}">Shop the dupe set on Amazon</a>
+          <a class="btn btn-ghost" href="${affiliateUrl("yesstyle", look.shopQuery ? look.shopQuery.yesstyle : look.title)}"${affiliateLinkAttrs("yesstyle")} data-affiliate="yesstyle" data-shop="dupe" data-look-slug="${look.slug}" data-brand-name="Dupe set" data-item="${look.title}">Shop on YesStyle</a>
           <a class="btn btn-ghost" href="looks/${look.slug}.html">Permalink / Share</a>
           <p class="fine">Prices checked ${PRICE_CHECKED}, in USD, and they are comparison estimates rather than live quotes — confirm on the retailer’s page. As an Amazon Associate we earn from qualifying purchases.</p>
         </div>
       </div>
     </div>`;
 
+  modal.dataset.lookSlug = slug;
   modal.classList.add("is-open");
   modal.setAttribute("aria-hidden", "false");
   document.body.style.overflow = "hidden";

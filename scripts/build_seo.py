@@ -29,6 +29,21 @@ from pathlib import Path
 from urllib.parse import quote
 
 SITE = "https://unsegol.com"
+GA_ID = "G-4TM4RSFZNZ"
+GA_EVENTS_FILE = "assets/ga-events.js"
+
+
+def ga_head(prefix: str, asset_v: str) -> str:
+    """GA4 gtag.js snippet + shared affiliate-click listener for every generated page."""
+    return f'''<!-- Google tag (gtag.js) — GA4 SEOUL EDIT (unsegol.com) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', '{GA_ID}');
+</script>
+<script src="{prefix}{GA_EVENTS_FILE}?v={asset_v}" defer></script>'''
 REPORT_SLUG = "most-worn-k-drama-beauty-brands"
 REPORT_URL = f"{SITE}/guides/{REPORT_SLUG}.html"
 
@@ -604,8 +619,8 @@ def item_markup(site: Site, item) -> str:
           </div>
           <p class="item-diff"><span class="item-diff-range">Original {fmt_usd(item["original"]["price"])} <span aria-hidden="true">→</span> Dupe {fmt_usd(item["dupe"]["price"])}</span><span class="item-diff-save">SAVE {save}%</span></p>
           <div class="item-actions">
-            <a class="item-buy is-orig" href="{attr(orig_href)}"{site.affiliate_attrs("amazon")} data-affiliate="amazon" data-shop="original" data-item="{attr(orig_name)}" data-query="{attr(orig_query)}" aria-label="Shop the original {attr(orig_name)} on Amazon">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
-            <a class="item-buy is-dupe" href="{attr(dupe_href)}"{site.affiliate_attrs(retailer)} data-affiliate="{attr(retailer)}" data-shop="dupe" data-item="{attr(dupe_name)}" data-query="{attr(dupe_query)}" aria-label="Shop the dupe {attr(dupe_name)} on {dupe_shop}">SHOP DUPE <span aria-hidden="true">→</span></a>
+            <a class="item-buy is-orig" href="{attr(orig_href)}"{site.affiliate_attrs("amazon")} data-affiliate="amazon" data-shop="original" data-brand-name="{attr(item["original"]["brand"])}" data-item="{attr(orig_name)}" data-query="{attr(orig_query)}" aria-label="Shop the original {attr(orig_name)} on Amazon">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
+            <a class="item-buy is-dupe" href="{attr(dupe_href)}"{site.affiliate_attrs(retailer)} data-affiliate="{attr(retailer)}" data-shop="dupe" data-brand-name="{attr(item["dupe"]["brand"])}" data-item="{attr(dupe_name)}" data-query="{attr(dupe_query)}" aria-label="Shop the dupe {attr(dupe_name)} on {dupe_shop}">SHOP DUPE <span aria-hidden="true">→</span></a>
           </div>
           {compare}
           <p class="item-note">{esc(item["note"])}</p>
@@ -824,6 +839,7 @@ def build_look_page(site: Site, look, idx, looks) -> str:
 <meta name="description" content="{attr(desc)}">
 <link rel="canonical" href="{canonical}">
 <meta name="theme-color" content="#faf7f2">
+{ga_head("../", site.asset_v)}
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="SEOUL EDIT">
 <meta property="og:title" content="{attr(title_tag)}">
@@ -877,8 +893,8 @@ def build_look_page(site: Site, look, idx, looks) -> str:
 {items_markup}
 
           <div class="modal-cta">
-            <a class="btn btn-primary" href="{attr(set_amazon_href)}"{site.affiliate_attrs("amazon")} data-affiliate="amazon" data-item="{attr(look["title"])}">Shop the dupe set on Amazon</a>
-            <a class="btn btn-ghost" href="{attr(set_yesstyle_href)}"{site.affiliate_attrs("yesstyle")} data-affiliate="yesstyle" data-item="{attr(look["title"])}">Shop on YesStyle</a>
+            <a class="btn btn-primary" href="{attr(set_amazon_href)}"{site.affiliate_attrs("amazon")} data-affiliate="amazon" data-shop="dupe" data-look-slug="{slug}" data-brand-name="Dupe set" data-item="{attr(look["title"])}">Shop the dupe set on Amazon</a>
+            <a class="btn btn-ghost" href="{attr(set_yesstyle_href)}"{site.affiliate_attrs("yesstyle")} data-affiliate="yesstyle" data-shop="dupe" data-look-slug="{slug}" data-brand-name="Dupe set" data-item="{attr(look["title"])}">Shop on YesStyle</a>
             <a class="btn btn-ghost" href="../#look-{slug}">Open Interactive Archive</a>
             <p class="fine">Prices checked {esc(site.price_checked)}, in USD, and they are comparison estimates rather than live quotes — confirm on the retailer’s page. As an Amazon Associate we earn from qualifying purchases. Some links on this page are affiliate links — <a href="../affiliate-disclosure.html">read the disclosure</a>.</p>
           </div>
@@ -1073,6 +1089,7 @@ def build_report_page(site: Site, today: str) -> str:
 <meta name="description" content="{attr(desc)}">
 <link rel="canonical" href="{canonical}">
 <meta name="theme-color" content="#faf7f2">
+{ga_head("../", site.asset_v)}
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="SEOUL EDIT">
 <meta property="og:title" content="{attr(headline)}">
