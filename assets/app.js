@@ -75,7 +75,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261220a";
+const ASSET_V = "20261220b";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -126,7 +126,13 @@ const BRAND_STORES = {
   "nothing written": { "name": "Nothing Written", "url": "https://global.nothing-written.com/" },
   "prada": { "name": "Prada", "url": "https://www.prada.com/us/en.html" },
   "reformation": { "name": "Reformation", "url": "https://www.thereformation.com/" },
-  "stand oil": { "name": "Stand Oil", "url": "https://standoil.global/" }
+  "stand oil": { "name": "Stand Oil", "url": "https://standoil.global/" },
+  "hanavo": { "name": "HANAVO", "url": "https://hanavo.com/" },
+  "self-portrait": { "name": "Self-Portrait", "url": "https://www.self-portrait.com/" },
+  "cult gaia": { "name": "Cult Gaia", "url": "https://cultgaia.com/" },
+  "fanciclub": { "name": "Fanciclub", "url": "https://fanciclub.com/" },
+  "avouavou": { "name": "AVOUAVOU", "url": "https://avouavou.com/" },
+  "insilence": { "name": "INSILENCE", "url": "https://insilence.co.kr/" }
 };
 
 const brandStore = (brand) =>
@@ -6459,6 +6465,1368 @@ const LOOKS = [
         note: "The 7 g face-and-body stick carries PDRN and 5% Volufiline and rates 4.2 stars from 10 ratings, with an Amazon's Choice tag and a $10 coupon on the listing. KAHI's PDRN + collagen multi balm is the Korean stick it gets compared to: 4.2 stars across 17,644 ratings for $16.63.",
         matchScore: "86% Formula Match",
         compareNote: "Same: Korean PDRN balm stick for face, eye and neck · Diff: Luxe carries 5% Volufiline at $39 for 7 g; KAHI is $16.63 for 9 g with PDRN and collagen",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+
+  {
+    slug: "creator-anda-pouch-raid",
+    vertical: "beauty",
+    section: "creator",
+    title: "ANDA's Pouch Raid: Three Brand Managers' Real K-Beauty Picks",
+    celebrity: "ANDA",
+    cardLabel: "ANDA",
+    show: "Creator Video",
+    episode: "안다 ANDA — 3대 브랜드 담당자들이 쓰는 찐템은?! (YouTube, Dec 13 2026)",
+    shopQuery: { amazon: "lilybyred", yesstyle: "lilybyred" },
+    eyebrow: "Creator Picks",
+    cat: "creator",
+    tags: ["creator", "kbeauty", "pouch"],
+    styles: ["clean-girl", "glass-skin"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-anda-pouch-raid.jpg",
+    alt: "ANDA in a pale pink knit top holding up a lip product, from her pouch-raid video with the managers of Lilybyred, d'Alba and Bringgreen",
+    credit: "안다 ANDA — 3대 브랜드 담당자들이 쓰는 찐템은?! (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@ANDA",
+      caption: "ANDA raids the pouches of the managers behind Lilybyred, d'Alba and Bringgreen — the eight products they actually repurchase, from aegyo-sal liner to tone-up sunscreen.",
+      embedUrl: "https://www.youtube.com/embed/Kc74pEDgzQ4",
+      postUrl: "https://www.youtube.com/watch?v=Kc74pEDgzQ4"
+    },
+    blurb:
+      "For her December 13 video, ANDA (1.56 million subscribers) lined up the brand managers of Lilybyred, d'Alba and Bringgreen and went through their real pouches on camera. Eight products came out — an aegyo-sal liner, a cream blush, a lip glaze, two d'Alba glow creams, a trouble serum, a cica toner and a skin-tint foundation. The full pouch is about $128.20 at list and $94.89 with the Amazon swaps, and every piece ships to the US.",
+    items: [
+      {
+        role: "Cream cheek balm",
+        original: { brand: "Lilybyred", name: "Love Beam Cheek Balm — 02 Soonsoo Beam", query: "lilybyred love beam cheek balm", price: 13.29, src: "amazon.com US$13.29 (KRW 13,000 at Olive Young)" },
+        dupe: { brand: "e.l.f.", name: "Monochromatic Multi Stick — Dazzling Peony", price: 6.0, retailer: "amazon", query: "cream blush", src: "amazon.com US$6.00" },
+        note: "The sheer, balmy pink the manager puts on the apples before anything else. e.l.f.'s cream-to-powder stick leaves the same damp finish on the cheek for half the price.",
+        matchScore: "86% Finish Match",
+        compareNote: "Same: buildable sheer pink balm that melts into the cheek · Diff: e.l.f. is drier and sets to powder, Lilybyred stays dewy longer",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Aegyo-sal liner",
+        original: { brand: "Lilybyred", name: "Smiley Aegyo-sal Liner — 01 Smile", query: "lilybyred smiley aegyo sal liner", price: 12.63, src: "amazon.com US$12.63 (KRW 11,000 at Olive Young)" },
+        dupe: { brand: "COLORGRAM", name: "Under Eye Highlighter Stick — 03 Real Tone", price: 5.6, retailer: "amazon", query: "under eye aegyo sal pencil", src: "amazon.com US$5.60" },
+        note: "One stroke under the eye and the aegyo-sal pops. COLORGRAM's stick is the same matte-satin beige in a thinner tip.",
+        matchScore: "90% Match",
+        compareNote: "Same: peachy-beige shading stick for the under-eye line · Diff: COLORGRAM is a touch cooler and needs a lighter hand",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Glossy lip glaze",
+        original: { brand: "Lilybyred", name: "Fruit Cheek Lip Glaze — 05 Rose", query: "lilybyred fruit cheek lip glaze", price: 13.29, src: "amazon.com US$13.29 (KRW 12,000 at Olive Young)" },
+        dupe: { brand: "COLORGRAM", name: "Fruity Glass Tint — 03 Fig Compote", price: 12.99, retailer: "amazon", query: "lip glaze korean", src: "amazon.com US$12.99" },
+        note: "A syrup-thick rose glaze that doubles on the cheek. COLORGRAM's fruit tint is the closest texture match on Amazon.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: jelly-glaze finish with a sheer rose tint · Diff: COLORGRAM stains a little harder and has no cheek use",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Barrier glow cream",
+        original: { brand: "d'Alba", name: "Vita Capsule Cream — Niacinamide 5%", query: "dalba vita capsule cream", price: 22.79, src: "amazon.com US$22.79 (KRW 58,000 at Olive Young)" },
+        dupe: { brand: "medicube", name: "PDRN Pink Collagen Capsule Cream", price: 16.1, retailer: "amazon", query: "pdrn collagen capsule cream", src: "amazon.com US$16.10" },
+        note: "The d'Alba manager's own night cream — yellow capsules of vitamin that burst into a rich pink base. medicube's salmon-DNA capsule cream has the same slip for $6 less.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: capsule-loaded glow cream for dry, dull skin · Diff: d'Alba leans vitamin C and niacinamide, medicube leans PDRN and collagen",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Tone-up sunscreen",
+        original: { brand: "d'Alba", name: "Waterfull Tone-Up Sun Cream — Blue", query: "dalba waterfull tone up sun cream", price: 16.99, src: "amazon.com US$16.99 (KRW 36,000 at Olive Young)" },
+        dupe: { brand: "SKIN1004", name: "Hyalu-Cica Water-Fit Sun Serum SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen spf50", src: "amazon.com US$14.00" },
+        note: "The blue tone-up cream ANDA reaches for on no-makeup days — it cools redness and leaves a soft pink cast. SKIN1004 is the cheaper daily SPF that does not tint.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: light SPF50+ Korean sunscreen with a hydrating finish · Diff: d'Alba has the blue tone-up pigment, SKIN1004 is clear",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Trouble serum",
+        original: { brand: "Bringgreen", name: "Zincteca Trouble Serum", query: "bringgreen zincteca trouble serum", price: 21.32, src: "amazon.com US$21.32 (KRW 39,600 at Olive Young)" },
+        dupe: { brand: "medicube", name: "TXA Niacinamide Serum", price: 14.6, retailer: "amazon", query: "medicube txa niacinamide serum", src: "amazon.com US$14.60" },
+        note: "The zinc-and-tea-tree serum Bringgreen's manager keeps for flare-ups. medicube's TXA serum is the brightening swap that also calms redness.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: lightweight serum for oily, blemish-prone skin · Diff: Bringgreen targets acne bacteria, medicube targets dark spots",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Cica toner",
+        original: { brand: "Bringgreen", name: "Tea Tree Cica Soothing Toner", query: "bringgreen tea tree cica toner", price: 13.99, src: "amazon.com US$13.99 (KRW 27,000 at Olive Young)" },
+        dupe: { brand: "BYOMA", name: "Milky Toner", price: 13.5, retailer: "amazon", query: "milky toner", src: "amazon.com US$13.50" },
+        note: "A watery tea-tree toner used as a morning wipe-down for angry skin. BYOMA's milky toner is the gentler barrier pick at the same price.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: first-step toner that preps and calms · Diff: Bringgreen has tea tree and cica, BYOMA is ceramide-milky with no herbal scent",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Skin-tint foundation",
+        original: { brand: "ABOUT TONE", name: "Skin Layer Fit Foundation", query: "about tone skin layer fit foundation", price: 13.9, src: "amazon.com US$13.90 (KRW 8,900 at Olive Young)" },
+        dupe: { brand: "MISSHA", name: "Magic Cushion Foundation — No.21 Light Beige", price: 12.1, retailer: "amazon", query: "korean cushion foundation", src: "amazon.com US$12.10" },
+        note: "The manager's pick for a thin second-skin base that does not cake. MISSHA's cushion is the $12 dewy swap for the same natural finish.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: lightweight Korean base with a natural finish · Diff: ABOUT TONE is a skin-tint foundation; MISSHA is a dewy cushion",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "medicube-pdrn-pink-collagen-glow",
+    vertical: "beauty",
+    title: "Medicube PDRN Pink Collagen Glow: Jelly Serum, Bubble Serum, Exosome Shot & Toner Pad",
+    celebrity: "",
+    cardLabel: "Medicube PDRN",
+    show: "Brand Campaign",
+    episode: "Medicube — PDRN Pink Peptide Serum film (YouTube)",
+    shopQuery: { amazon: "medicube pdrn pink collagen", yesstyle: "medicube pdrn" },
+    eyebrow: "K-Beauty PDRN & Glass Skin",
+    cat: "icon",
+    tags: ["pdrn", "glass-skin", "kbeauty"],
+    styles: ["glass-skin"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-medicube-pdrn-pink-peptide.jpg",
+    alt: "Glossy pink Medicube PDRN Pink Collagen serum pouring from a bottle, captured from the brand's PDRN film",
+    credit: "Medicube — 메디큐브 PDRN 앰플 | MEDICUBE PDRN PINK PEPTIDE SERUM (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@medicube4772",
+      caption: "Medicube's PDRN Pink Peptide Serum film — the salmon-DNA line that became the brand's fastest-selling glow range.",
+      embedUrl: "https://www.youtube.com/embed/7ObY5X_Vtgg",
+      postUrl: "https://www.youtube.com/watch?v=7ObY5X_Vtgg"
+    },
+    blurb:
+      "Medicube's pink PDRN line is the brand's 2026 bestseller: salmon-DNA collagen in a jelly serum, a bubble serum, an exosome shot and a gel toner pad, priced $22–$26 each on medicube.us. The sticky pink serum is what makes the glass-skin videos look wet, and the Amazon listings run $14–$15 a bottle. A full five-step night is about $120 at list, $78 with the Amazon prices below.",
+    items: [
+      {
+        role: "PDRN glow jelly serum",
+        original: { brand: "medicube", name: "PDRN Pink Collagen Glow Jelly Serum", query: "medicube pdrn pink collagen jelly serum", price: 24, src: "medicube.us US$24.00 (Amazon US$14.60)" },
+        dupe: { brand: "medicube", name: "PDRN Pink Peptide Serum with Salmon DNA", price: 14.6, retailer: "amazon", query: "korean pdrn serum", src: "amazon.com US$14.60" },
+        note: "The jelly serum that leaves the wet pink film in every Medicube video. The older Pink Peptide serum is the same salmon-DNA idea for $10 less on Amazon.",
+        matchScore: "88% Formula Match",
+        compareNote: "Same: salmon-DNA PDRN serum that boosts glow and bounce · Diff: the jelly is thicker and pinker; the peptide serum absorbs faster",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "PDRN bubble serum",
+        original: { brand: "medicube", name: "PDRN Pink Collagen Bubble Serum", query: "medicube pdrn bubble serum", price: 24, src: "medicube.us US$24.00 (Amazon US$14.60)" },
+        dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 14.7, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "amazon.com US$14.70" },
+        note: "A foaming bubble texture that goes on after the jelly serum. COSRX's six-peptide booster is the sober alternative if bubbles feel gimmicky.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: peptide-rich booster serum for firmness · Diff: Medicube self-foams and is collagen-led; COSRX is a clear watery peptide serum",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "PDRN exosome shot",
+        original: { brand: "medicube", name: "PDRN Pink Collagen Exosome Shot — MILD (2000)", query: "medicube pdrn exosome shot", price: 22, src: "medicube.us US$22.00 (Amazon US$14.20)" },
+        dupe: { brand: "medicube", name: "PDRN Pink Peptide Serum with Salmon DNA", price: 14.6, retailer: "amazon", query: "korean pdrn serum", src: "amazon.com US$14.60" },
+        note: "The strongest step in the range: a spiky exosome shot that tingles. If the 2000 shot is too much, the plain PDRN peptide serum gives the glow without the sting.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: PDRN-focused serum for firmness and glow · Diff: the Exosome Shot is a tingling booster; the peptide serum is a daily moisturising serum",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "PDRN gel toner pad",
+        original: { brand: "medicube", name: "PDRN Pink Collagen Gel Toner Pad", query: "medicube pdrn toner pad", price: 26, src: "medicube.us US$26.00 (Amazon US$15.30)" },
+        dupe: { brand: "medicube", name: "PDRN Toner Salmon DNA Milky Toner", price: 14.9, retailer: "amazon", query: "hydrating toner korean", src: "amazon.com US$14.90" },
+        note: "A gel pad that doubles as a ten-minute mask on the cheeks. The milky PDRN toner is the bottle version and costs about $11 less.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: PDRN toner step before the serum · Diff: the pad is a gel sheet you leave on; the toner is a liquid you pat in",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "TXA niacinamide serum",
+        original: { brand: "medicube", name: "TXA Niacinamide Serum", query: "medicube txa niacinamide serum", price: 24, src: "medicube.us US$24.00 (Amazon US$14.60)" },
+        dupe: { brand: "The Ordinary", name: "Niacinamide 10% + Zinc 1%", price: 6.0, retailer: "amazon", query: "niacinamide serum", src: "amazon.com US$6.00" },
+        note: "The brightening partner for the PDRN steps — tranexamic acid plus niacinamide for the dark spots PDRN does not touch. The Ordinary's classic is $18 cheaper.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: niacinamide-led serum for uneven tone and pores · Diff: medicube adds TXA for melasma; The Ordinary adds zinc for oil control",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "biodance-woni-collagen-glow",
+    vertical: "beauty",
+    title: "Biodance × WONI: Collagen Peptide & Caviar PDRN Under-Eye Glow",
+    celebrity: "WONI (RESCENE)",
+    cardLabel: "WONI × Biodance",
+    show: "Brand Campaign",
+    episode: "Biodance — 원이의 첫 콜라겐, 바이오던스 (YouTube)",
+    shopQuery: { amazon: "biodance collagen", yesstyle: "biodance" },
+    eyebrow: "K-Beauty Collagen & PDRN",
+    cat: "icon",
+    tags: ["pdrn", "collagen", "glass-skin"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-biodance-woni-collagen.jpg",
+    alt: "WONI of RESCENE in a lilac top at a desk with Biodance collagen products, from the Biodance x WONI film",
+    credit: "Biodance — [ Biodance X WONI ] 원이의 첫 콜라겐, 바이오던스 (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@biodance.official",
+      caption: "Biodance's film with RESCENE's WONI — her first collagen, a pink jar of Biodance Collagen Peptide Gua Sha Cream beside her desk.",
+      embedUrl: "https://www.youtube.com/embed/3vlpSYnGsk0",
+      postUrl: "https://www.youtube.com/watch?v=3vlpSYnGsk0"
+    },
+    blurb:
+      "Biodance's 2026 line moved past the hydrogel mask into jars: a Collagen Peptide Gua Sha Cream and a Caviar PDRN Gua Sha Cream ($26.99 each), a Caviar PDRN Eye Cream ($16.99) and collagen eye patches ($19). The brand's film with RESCENE's WONI sold the gua sha cream as her first collagen step. The four-piece set is about $90 at list and $73 with the Amazon swaps.",
+    items: [
+      {
+        role: "Collagen peptide gua sha cream",
+        original: { brand: "BIODANCE", name: "Collagen Peptide Gua Sha Cream", query: "biodance collagen peptide gua sha cream", price: 26.99, src: "biodance.com US$26.99 (list US$32.00)" },
+        dupe: { brand: "medicube", name: "PDRN Collagen Gua Sha Neck Wrinkle Cream", price: 23.1, retailer: "amazon", query: "gua sha cream", src: "amazon.com US$23.10" },
+        note: "The pink jar WONI keeps on her desk — a thick cream built to be dragged with a gua sha stone. medicube's PDRN version is the closest formula at $4 less.",
+        matchScore: "86% Formula Match",
+        compareNote: "Same: firming gua sha cream with collagen peptides · Diff: Biodance is peptide-led and slightly pinker; medicube adds PDRN",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Caviar PDRN gua sha cream",
+        original: { brand: "BIODANCE", name: "Caviar PDRN Gua Sha Cream", query: "biodance collagen peptide gua sha cream", price: 26.99, src: "biodance.com US$26.99 (list US$32.00)" },
+        dupe: { brand: "Anua", name: "Collagen Retinol Refining Gua Sha Cream", price: 25.5, retailer: "amazon", query: "gua sha cream", src: "amazon.com US$25.50" },
+        note: "The richer night version with caviar extract and PDRN for the jawline. Anua's refiner is the retinol alternative if you want smoothing too.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: rich gua sha massage cream for firmness · Diff: Biodance adds caviar and PDRN; Anua adds retinol",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Caviar PDRN eye cream",
+        original: { brand: "BIODANCE", name: "PDRN Caviar Eye Cream", query: "biodance caviar pdrn eye cream", price: 16.99, src: "amazon.com US$16.99" },
+        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30" },
+        note: "The cream WONI taps under the eye before the gua sha stroke. COSRX's hydrogel patches are the quicker fix for morning puffiness.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: under-eye firming care for fine lines and puffiness · Diff: Biodance is a leave-on cream, COSRX is a 20-minute patch",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Collagen hydrogel eye patches",
+        original: { brand: "BIODANCE", name: "Collagen Eye Patches (60 count)", query: "biodance eye patches", price: 19.0, src: "amazon.com US$19.00" },
+        dupe: { brand: "medicube", name: "Hydrogel Eye Patches with PDRN, Caffeine & Collagen (60 count)", price: 16.9, retailer: "amazon", query: "collagen eye patches", src: "amazon.com US$16.90" },
+        note: "The hydrogel eye patches that made Biodance famous in the US, now in a 60-count jar. medicube's PDRN patches are $2 cheaper and more cooling.",
+        matchScore: "86% Formula Match",
+        compareNote: "Same: 60-count collagen hydrogel under-eye patches · Diff: Biodance gel is thicker; medicube has caffeine and PDRN",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "anua-niacinamide-txa-dark-spot",
+    vertical: "beauty",
+    title: "Anua Niacinamide 10 + TXA 4: The Dark-Spot Glow Routine",
+    celebrity: "",
+    cardLabel: "Anua Glass Glow",
+    show: "Brand Campaign",
+    episode: "Anua × KPop Demon Hunters — Gonna Be Glowin' Official Campaign Film (YouTube)",
+    shopQuery: { amazon: "anua niacinamide txa serum", yesstyle: "anua" },
+    eyebrow: "K-Beauty Brightening",
+    cat: "icon",
+    tags: ["glass-skin", "niacinamide", "kbeauty"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["oily", "dry", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-anua-niacinamide-txa.jpg",
+    alt: "A model in a yellow and blue beach outfit holding a pink phone under bright sun, from Anua's KPop Demon Hunters campaign film",
+    credit: "Anua — Gonna Be Glowin' Official Campaign Film, KPop Demon Hunters x Anua (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@Anua_Global",
+      caption: "Anua's official campaign film with KPop Demon Hunters — SPF, collagen masks and spot patches in a summer-glow lineup.",
+      embedUrl: "https://www.youtube.com/embed/eP7Fe959rSM",
+      postUrl: "https://www.youtube.com/watch?v=eP7Fe959rSM"
+    },
+    blurb:
+      "Anua's Niacinamide 10 + TXA 4 serum is the dark-spot bottle on every US Sephora and Amazon list, and the brand leaned into the KPop Demon Hunters moment with a full campaign film. The four-step set — serum, peach serum, collagen mask and brightening pad — is $95.44 at list and $73.86 with the Amazon swaps. The serum alone is $28 on anua.com but $18.60 on Amazon.",
+    items: [
+      {
+        role: "Niacinamide + TXA serum",
+        original: { brand: "Anua", name: "Niacinamide 10 + TXA 4 Serum", query: "anua niacinamide 10 txa 4 serum", price: 28, src: "anua.com US$28.00" },
+        dupe: { brand: "The Ordinary", name: "Niacinamide 10% + Zinc 1%", price: 6.0, retailer: "amazon", query: "niacinamide serum", src: "amazon.com US$6.00" },
+        note: "Anua's hero: 10% niacinamide plus 4% tranexamic acid for melasma and old acne marks. The Ordinary's is $22 cheaper if TXA is not a must; Amazon's Anua listing is $18.60.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: 10% niacinamide brightening serum · Diff: Anua adds TXA for stubborn dark spots; The Ordinary adds zinc for oily skin",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Peach niacin serum",
+        original: { brand: "Anua", name: "Peach 70% Niacinamide Serum", query: "anua peach 70 niacin serum", price: 22, src: "anua.com US$22.00 (Amazon US$17.00)" },
+        dupe: { brand: "Good Molecules", name: "Niacinamide Serum 10%", price: 5.97, retailer: "amazon", query: "niacinamide serum", src: "amazon.com US$5.97" },
+        note: "A peach-toned niacinamide serum for a softer, dewy first layer. Good Molecules' straight 10% is the cheapest step-in.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: niacinamide serum for tone and glow · Diff: Anua is peach-extract and thicker; Good Molecules is a clear water serum",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Brightening collagen mask",
+        original: { brand: "Anua", name: "Peach 70 Niacin Brightening Collagen Mask", query: "anua heartleaf 70 collagen mask", price: 22, src: "anua.com US$22.00 (Amazon US$17.84)" },
+        dupe: { brand: "Anua", name: "Heartleaf 70 Soothing Collagen Mask", price: 17.84, retailer: "amazon", query: "anua heartleaf 70 collagen mask", src: "amazon.com US$17.84" },
+        note: "The hydrogel mask from the campaign for a wet-look glow after a long night. The Heartleaf version is the calming sister mask at the same price.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: Anua collagen hydrogel mask · Diff: Peach targets brightness, Heartleaf targets redness",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "TXA brightening pad",
+        original: { brand: "Anua", name: "Niacinamide 5 TXA Brightening Pad", query: "anua niacinamide txa pad", price: 23, src: "anua.com US$23.00 (Amazon US$17.60)" },
+        dupe: { brand: "medicube", name: "PDRN Toner Salmon DNA Milky Toner", price: 14.9, retailer: "amazon", query: "hydrating toner korean", src: "amazon.com US$14.90" },
+        note: "A gentle morning pad to wipe the T-zone before the serum. medicube's milky toner is the bottle swap if you prefer to pat.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: first-step brightening toner · Diff: Anua is a soaked pad with TXA; medicube is a creamy PDRN toner",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "cosrx-blue-peptide-mist",
+    vertical: "beauty",
+    title: "COSRX The Blue Peptide Mist: Copper Peptide Anti-Aging Glow",
+    celebrity: "",
+    cardLabel: "COSRX Blue Peptide",
+    show: "Brand Campaign",
+    episode: "COSRX — Your Anti-Aging Era Starts Now | The Blue Peptide Mist (YouTube)",
+    shopQuery: { amazon: "cosrx blue peptide mist", yesstyle: "cosrx peptide" },
+    eyebrow: "K-Beauty Peptide Anti-Aging",
+    cat: "icon",
+    tags: ["peptide", "anti-aging", "kbeauty"],
+    styles: ["glass-skin"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-cosrx-blue-peptide-mist.jpg",
+    alt: "COSRX The Blue Peptide Bakuchiol Hydra Plump Boosting Mist in blue, with a copper peptide ingredient card, from the COSRX film",
+    credit: "COSRX — Your Anti-Aging Era Starts Now. The Blue Peptide Mist (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@COSRXcosmetic",
+      caption: "COSRX's December 2026 film for The Blue Peptide Mist — copper peptide, five multi-peptides and bakuchiol in a blue mist.",
+      embedUrl: "https://www.youtube.com/embed/5wUmass_1Gs",
+      postUrl: "https://www.youtube.com/watch?v=5wUmass_1Gs"
+    },
+    blurb:
+      "COSRX's new Blue Peptide line is the brand's anti-aging push for 2027: a mist with copper peptide, five multi-peptides and bakuchiol ($24), a plump cream ($28) and a glow serum ($27). The mist is the easiest entry — a fine blue spray over makeup. A three-step routine is $74.70 on cosrx.com and $49.00 with the Amazon listings.",
+    items: [
+      {
+        role: "Peptide face mist",
+        original: { brand: "COSRX", name: "The Blue Peptide Bakuchiol Hydra Plump Boosting Mist", query: "cosrx blue peptide mist", price: 24, src: "cosrx.com US$24.00 (Amazon US$16.80)" },
+        dupe: { brand: "BIODANCE", name: "Collagen Peptides Jelly Serum Mist", price: 16.99, retailer: "amazon", query: "peptide mist face", src: "amazon.com US$16.99" },
+        note: "The blue mist from the film — copper peptide and bakuchiol in a fine spray that goes over makeup at 3pm. Biodance's jelly mist is the $17 glow swap.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: peptide mist that plumps and hydrates on the go · Diff: COSRX is a watery spray with bakuchiol; Biodance is a thicker jelly-serum mist",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Peptide booster serum",
+        original: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", query: "cosrx 6 peptide skin booster serum", price: 25, src: "cosrx.com US$25.00 (Amazon US$14.70)" },
+        dupe: { brand: "medicube", name: "PDRN Pink Peptide Serum with Salmon DNA", price: 14.6, retailer: "amazon", query: "korean pdrn serum", src: "amazon.com US$14.60" },
+        note: "The first-step peptide serum COSRX pairs with the mist. medicube's PDRN peptide serum is the same first-step idea for $10 less.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: first-step peptide booster before moisturiser · Diff: COSRX is a clear 6-peptide serum; medicube is pink salmon-DNA PDRN",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "PDRN repair cream",
+        original: { brand: "COSRX", name: "5 PDRN NAD+ Multi Repair Cream", query: "cosrx pdrn nad cream", price: 25, src: "cosrx.com US$25.00 (Amazon US$17.50)" },
+        dupe: { brand: "medicube", name: "PDRN Pink Collagen Capsule Cream", price: 16.1, retailer: "amazon", query: "pdrn collagen capsule cream", src: "amazon.com US$16.10" },
+        note: "A barrier cream that seals the peptides in. medicube's capsule cream is the cheaper PDRN moisturiser with a similar finish.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: PDRN repair moisturiser for a plumped barrier · Diff: COSRX adds NAD+; medicube uses collagen capsules for glow",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Peptide eye patches",
+        original: { brand: "BIODANCE", name: "Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 count)", query: "collagen eye patches", price: 19.0, src: "amazon.com US$19.00" },
+        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30" },
+        note: "The under-eye step COSRX pairs with the peptides. COSRX's own peptide eye patch is $3.70 cheaper than Biodance's jar.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: 60-count hydrogel under-eye patch for fine lines · Diff: Biodance is thicker and scented; COSRX is thinner and wetter",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "laneige-bouncy-firm-jin-eye-patches",
+    vertical: "beauty",
+    title: "Jin's Laneige Bouncy & Firm Eye Patch Routine",
+    celebrity: "Jin",
+    cardLabel: "Jin × Laneige",
+    show: "Brand Campaign",
+    episode: "LANEIGE — NEW! Bouncy & Firm Hydrogel Eye Patches (YouTube)",
+    shopQuery: { amazon: "laneige bouncy firm eye patches", yesstyle: "laneige" },
+    eyebrow: "K-Beauty Eye & Lip Care",
+    cat: "idol",
+    tags: ["idol", "glass-skin", "kbeauty"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-laneige-bouncy-firm-jin.jpg",
+    alt: "Jin of BTS in a black top looking at the camera in Laneige's Bouncy & Firm Hydrogel Eye Patches film",
+    credit: "LANEIGE US — NEW! LANEIGE Bouncy & Firm Hydrogel Eye Patches (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@LANEIGE_US",
+      caption: "Laneige US's film with Jin — the Bouncy & Firm Hydrogel Eye Patches that launched the brand's peptide-collagen line.",
+      embedUrl: "https://www.youtube.com/embed/ZAerF73I7bk",
+      postUrl: "https://www.youtube.com/watch?v=ZAerF73I7bk"
+    },
+    blurb:
+      "Laneige put Jin of BTS on its Bouncy & Firm Hydrogel Eye Patches film, the $27 jar of peptide-collagen eye patches that became the brand's 2026 bestseller. The full four-step: eye patches, the Bouncy & Firm Serum, the Lip Sleeping Mask and the Water Bank Blue Hyaluronic Cream — $134 at list, $71.76 with the Amazon swaps below.",
+    items: [
+      {
+        role: "Hydrogel eye patches",
+        original: { brand: "LANEIGE", name: "Bouncy & Firm Hydrogel Eye Patches", query: "laneige bouncy firm eye patches", price: 27, src: "us.laneige.com US$27.00" },
+        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30" },
+        note: "The patch from Jin's film — a thick pink hydrogel that stays put for 15 minutes. COSRX's peptide patch is $11.70 cheaper with a similar snap.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: peptide-collagen hydrogel eye patch for fine lines · Diff: Laneige opal patch clings tighter; COSRX is thinner and wetter",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Bouncy firm serum",
+        original: { brand: "LANEIGE", name: "Bouncy & Firm Serum", query: "laneige bouncy firm serum", price: 45, src: "us.laneige.com US$45.00" },
+        dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 14.7, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "amazon.com US$14.70" },
+        note: "The serum that turns the patch results into a routine — a bouncy, slightly tacky layer. COSRX's peptide booster is the $30-cheaper step-in.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: everyday peptide serum for bounce and firmness · Diff: Laneige has a heavier gel texture; COSRX is watery",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Lip sleeping mask",
+        original: { brand: "LANEIGE", name: "Lip Sleeping Mask — Berry", query: "laneige lip sleeping mask", price: 25, src: "us.laneige.com US$25.00 (Amazon US$24.00)" },
+        dupe: { brand: "Amazon", name: "Sleeping Lip Mask with Vitamin C", price: 4.99, retailer: "amazon", query: "lip sleeping mask", src: "amazon.com US$4.99" },
+        note: "The original overnight lip mask that has stayed a bestseller for a decade. The $5 Amazon mask smells sweeter but is thinner.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: overnight lip mask for flaky lips · Diff: Laneige is a thick balm with murumuru and shea; the dupe is a thinner jelly",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Water bank cream",
+        original: { brand: "LANEIGE", name: "Water Bank Blue Hyaluronic Moisturizer", query: "laneige water bank blue hyaluronic cream", price: 38, src: "us.laneige.com US$38.00" },
+        dupe: { brand: "medicube", name: "PDRN Pink Collagen Capsule Cream", price: 16.1, retailer: "amazon", query: "pdrn collagen capsule cream", src: "amazon.com US$16.10" },
+        note: "The blue hyaluronic moisturiser that closes the routine. medicube's capsule cream is the $22-cheaper barrier alternative.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: lightweight moisture that locks in hydration · Diff: Laneige is a hyaluronic gel-cream; medicube is a denser PDRN capsule cream",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "beauty-of-joseon-relief-sun-aqua-stick",
+    vertical: "beauty",
+    title: "Beauty of Joseon Relief Sun Aqua-Fresh & Matte Sun Stick: K-Beauty SPF for Every Day",
+    celebrity: "",
+    cardLabel: "Beauty of Joseon",
+    show: "Brand Campaign",
+    episode: "Beauty of Joseon — 조선미녀 맑은쌀 선크림 (YouTube)",
+    shopQuery: { amazon: "beauty of joseon sunscreen", yesstyle: "beauty of joseon" },
+    eyebrow: "K-Beauty Sun Care",
+    cat: "icon",
+    tags: ["sunscreen", "spf", "kbeauty"],
+    styles: ["clean-girl", "glass-skin"],
+    skinTypes: ["oily", "dry", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-beauty-of-joseon-relief-sun.jpg",
+    alt: "A woman applying Beauty of Joseon Relief Sun on her cheek under green willow leaves, from the brand's sunscreen film",
+    credit: "Beauty of Joseon — 조선미녀 맑은쌀 선크림 (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@beautyofjoseon_official",
+      caption: "Beauty of Joseon's film for Relief Sun, the rice-and-probiotics SPF50+ cream that became a US Sephora bestseller.",
+      embedUrl: "https://www.youtube.com/embed/iaBOM9D2OxQ",
+      postUrl: "https://www.youtube.com/watch?v=iaBOM9D2OxQ"
+    },
+    blurb:
+      "Beauty of Joseon's Relief Sun started the Korean SPF wave in the US; the 2026 line adds an Aqua-Fresh version for oily skin, a matte sun stick and the ginseng-retinal eye serum. The four-piece SPF kit is $71 on beautyofjoseon.com and $51.28 with the Amazon listings. Each item is a repurchase staple — nothing here is a gimmick.",
+    items: [
+      {
+        role: "Relief Sun SPF50+",
+        original: { brand: "Beauty of Joseon", name: "Relief Sun : Rice + Probiotics SPF50+ PA++++", query: "beauty of joseon relief sun", price: 18, src: "beautyofjoseon.com US$18.00 (Amazon US$17.98)" },
+        dupe: { brand: "SKIN1004", name: "Hyalu-Cica Water-Fit Sun Serum SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen spf50", src: "amazon.com US$14.00" },
+        note: "A creamy, non-white-cast SPF50+ that sits like a moisturiser. SKIN1004's water-fit sun serum is the lighter, $4-cheaper daily swap.",
+        matchScore: "88% Formula Match",
+        compareNote: "Same: Korean SPF50+ cream with no white cast · Diff: BoJ is creamier with rice extract; SKIN1004 is a watery serum",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Relief Sun Aqua-Fresh",
+        original: { brand: "Beauty of Joseon", name: "Relief Sun Aqua-Fresh : Rice + B5 SPF50+ PA++++", query: "beauty of joseon relief sun aqua fresh", price: 18, src: "beautyofjoseon.com US$18.00 (Amazon US$18.85)" },
+        dupe: { brand: "ROUND LAB", name: "Birch Juice Moisturizing Sunscreen SPF50+", price: 17.45, retailer: "amazon", query: "round lab birch juice sunscreen", src: "amazon.com US$17.45" },
+        note: "The 2026 aqua-fresh version for oily and combination skin — lighter than the original, with panthenol. Round Lab's birch sunscreen is the milky alternative.",
+        matchScore: "86% Formula Match",
+        compareNote: "Same: lightweight Korean SPF50+ for daily wear · Diff: BoJ Aqua-Fresh is a bouncy gel-cream; Round Lab is milkier",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Matte sun stick",
+        original: { brand: "Beauty of Joseon", name: "Matte Sun Stick : Mugwort + Camelia SPF50+ PA++++", query: "beauty of joseon matte sun stick", price: 18, src: "beautyofjoseon.com US$18.00 (Amazon US$9.99)" },
+        dupe: { brand: "Abib", name: "Quick Sunstick Protection Bar SPF50+", price: 13.72, retailer: "amazon", query: "korean sunscreen stick", src: "amazon.com US$13.72" },
+        note: "The stick for reapplying over makeup without turning shiny. Abib's Quick Sunstick is the glossy Korean alternative at $4 less.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: SPF50+ stick for on-the-go reapplication · Diff: BoJ is matte and powdery; Abib is dewy and leaves a glass finish",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Ginseng retinal eye serum",
+        original: { brand: "Beauty of Joseon", name: "Revive Eye Serum : Ginseng + Retinal", query: "beauty of joseon revive eye serum", price: 17, src: "beautyofjoseon.com US$17.00 (Amazon US$11.90)" },
+        dupe: { brand: "Beauty of Joseon", name: "Revive Eye Serum — Amazon listing", price: 11.9, retailer: "amazon", query: "beauty of joseon revive eye serum", src: "amazon.com US$11.90" },
+        note: "A gentle retinal eye serum with ginseng that BoJ sells at $17. The same tube on Amazon is $11.90 — the cheapest way to try retinal.",
+        matchScore: "86% Formula Match",
+        compareNote: "Same: low-strength retinal eye serum with ginseng · Diff: the Amazon listing is the same formula for $5 less",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "dalba-white-truffle-first-spray-serum",
+    vertical: "beauty",
+    title: "d'Alba White Truffle First Spray Serum: The Korean Glass Mist",
+    celebrity: "",
+    cardLabel: "d'Alba Spray",
+    show: "Brand Campaign",
+    episode: "d'Alba — White Truffle First Spray Serum | ENG version (YouTube)",
+    shopQuery: { amazon: "dalba white truffle first spray serum", yesstyle: "dalba" },
+    eyebrow: "K-Beauty Mist & Glow",
+    cat: "icon",
+    tags: ["glass-skin", "kbeauty", "mist"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-dalba-first-spray-serum.jpg",
+    alt: "A hand holding the d'Alba White Truffle First Spray Serum bottle in soft beige light, from the brand's English film",
+    credit: "d'Alba Official — d'Alba White Truffle First Spray Serum | ENG version (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@dalba_global",
+      caption: "d'Alba's English film for the White Truffle First Spray Serum — the two-layer oil mist Korean makeup artists spray on before and after makeup.",
+      embedUrl: "https://www.youtube.com/embed/zUNGiiiNyI8",
+      postUrl: "https://www.youtube.com/watch?v=zUNGiiiNyI8"
+    },
+    blurb:
+      "d'Alba's White Truffle First Spray Serum is the original Korean oil mist — a two-layer spray of white truffle and tocopherol that leaves the wet glow kind of finish. Four items from the line: the spray serum (180 ml + 100 ml, $62), the Double Serum & Cream ($29), the Vita Toning Capsule Serum ($25.99) and the intensive vegan ampoule ($26). The set is $142.99 at list and $104.37 with the Amazon listings — or just the 100 ml spray at $17.99.",
+    items: [
+      {
+        role: "White truffle spray serum",
+        original: { brand: "d'Alba", name: "White Truffle First Spray Serum — 180 ml + 100 ml", query: "dalba white truffle first spray serum", price: 62, src: "dalba.com US$62.00 (100 ml single US$21.00)" },
+        dupe: { brand: "d'Alba", name: "White Truffle First Spray Serum — 100 ml", price: 17.99, retailer: "amazon", query: "dalba white truffle first spray serum", src: "amazon.com US$17.99" },
+        note: "The two-layer oil mist to shake and spray after makeup. The Amazon 100 ml bottle is the same formula for about $18.",
+        matchScore: "92% Formula Match",
+        compareNote: "Same: bi-phase white truffle oil mist · Diff: the set gives 280 ml for $62; Amazon sells the 100 ml bottle for $17.99",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Double serum & cream",
+        original: { brand: "d'Alba", name: "White Truffle Double Serum & Cream — 70 g", query: "dalba white truffle double serum", price: 29, src: "dalba.com US$29.00" },
+        dupe: { brand: "d'Alba", name: "White Truffle Double Serum — 100 ml", price: 25.99, retailer: "amazon", query: "dalba white truffle double serum", src: "amazon.com US$25.99" },
+        note: "A dual-chamber serum and cream pumped together for the night step. The Amazon double serum is $26 if you only want the serum half.",
+        matchScore: "85% Formula Match",
+        compareNote: "Same: white truffle firming serum and cream · Diff: the 70 g pump mixes both; the Amazon bottle is serum only",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Vita toning capsule serum",
+        original: { brand: "d'Alba", name: "Vita Toning Capsule Serum — 100 ml", query: "dalba vita capsule cream", price: 25.99, src: "dalba.com US$25.99" },
+        dupe: { brand: "d'Alba", name: "Vita Toning Capsule Cream", price: 22.79, retailer: "amazon", query: "dalba vita capsule cream", src: "amazon.com US$22.79" },
+        note: "The yellow-capsule vitamin serum that d'Alba launched as the first tone-up step. The cream version on Amazon is $3 cheaper.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: vitamin capsule brightening step · Diff: the serum is a fluid; the cream is thicker and doubles as a base",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Intensive vegan ampoule",
+        original: { brand: "d'Alba", name: "White Truffle Intensive Vegan Ampoule — 50 ml", query: "dalba white truffle first spray serum", price: 26, src: "dalba.com US$26.00" },
+        dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 14.7, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "amazon.com US$14.70" },
+        note: "The fragrance-free vegan ampoule for sensitive skin that wants the d'Alba glow. COSRX's peptide booster is the budget first step.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: fragrance-free glow ampoule for sensitive skin · Diff: d'Alba is white-truffle vegan; COSRX is a 6-peptide booster",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "roundlab-dokdo-birch-glow",
+    vertical: "beauty",
+    title: "Round Lab 1025 Dokdo Toner & Birch Juice Sunscreen: The $11 Glass-Skin Starter",
+    celebrity: "",
+    cardLabel: "Round Lab",
+    show: "Brand Campaign",
+    episode: "Round Lab — 1025 Dokdo Toner (YouTube)",
+    shopQuery: { amazon: "round lab dokdo toner", yesstyle: "round lab" },
+    eyebrow: "K-Beauty Starter Routine",
+    cat: "icon",
+    tags: ["glass-skin", "kbeauty", "toner"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-roundlab-dokdo-birch.jpg",
+    alt: "A woman holding the Round Lab 1025 Dokdo Toner bottle beside her face against a sky-blue background, from the brand film",
+    credit: "RoundLab.Global — Round Lab 1025 Dokdo Toner (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@RoundLab.Global",
+      caption: "Round Lab's film for the 1025 Dokdo Toner — the deep-sea-water toner that became the brand's cheapest glass-skin step.",
+      embedUrl: "https://www.youtube.com/embed/2He2WYxM09o",
+      postUrl: "https://www.youtube.com/watch?v=2He2WYxM09o"
+    },
+    blurb:
+      "Round Lab's 1025 Dokdo Toner is the $13.60 bottle that made deep-sea water a Korean skincare step; the line now has an ampoule ($24.80), a Birch Juice Sun Serum ($19.99) and the Birch sunscreen that went viral in the US. The four-piece set is $75.84 on roundlab.com and $65.22 with the Amazon listings — or start with the 200 ml toner at $11.19.",
+    items: [
+      {
+        role: "1025 Dokdo toner",
+        original: { brand: "ROUND LAB", name: "1025 Dokdo Toner — 200 ml", query: "round lab 1025 dokdo toner", price: 13.6, src: "roundlab.com US$13.60 (200 ml; Amazon US$11.19)" },
+        dupe: { brand: "BYOMA", name: "Milky Toner", price: 13.5, retailer: "amazon", query: "milky toner", src: "amazon.com US$13.50" },
+        note: "A watery, mildly exfoliating toner to wipe on after cleansing. BYOMA's milky toner is the ceramide-rich alternative if your skin is drier.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: gentle daily toner that preps the skin · Diff: Round Lab is clear and mineral-water based; BYOMA is a milky ceramide toner",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Dokdo ampoule",
+        original: { brand: "ROUND LAB", name: "1025 Dokdo Ampoule", query: "round lab dokdo ampoule", price: 24.8, src: "roundlab.com US$24.80 (Amazon US$19.68)" },
+        dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 14.7, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "amazon.com US$14.70" },
+        note: "The thicker serum step built on the same deep-sea water. COSRX's peptide booster is the $10-cheaper alternative for a first serum.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: hydrating first serum that plumps the skin · Diff: Dokdo is mineral water and hyaluronic; COSRX is peptides",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Birch Juice sunscreen",
+        original: { brand: "ROUND LAB", name: "Birch Juice Moisturizing Sunscreen SPF50+", query: "round lab birch juice sunscreen", price: 17.45, src: "amazon.com US$17.45" },
+        dupe: { brand: "SKIN1004", name: "Hyalu-Cica Water-Fit Sun Serum SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen spf50", src: "amazon.com US$14.00" },
+        note: "The milky birch sunscreen that sold out through 2025. SKIN1004's water-fit serum is the lighter $14 swap for oily skin.",
+        matchScore: "86% Formula Match",
+        compareNote: "Same: Korean SPF50+ with a moisturising finish · Diff: Round Lab is creamier birch-milk; SKIN1004 is a watery serum",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Birch sun serum",
+        original: { brand: "ROUND LAB", name: "Birch Juice Moisturizing Sun Serum SPF50", query: "round lab birch juice sun serum", price: 19.99, src: "roundlab.com US$19.99" },
+        dupe: { brand: "SKIN1004", name: "Hyalu-Cica Water-Fit Sun Serum SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen spf50", src: "amazon.com US$14.00" },
+        note: "The serum-textured version for a glass-skin finish under makeup. SKIN1004 is the $14 dupe with the same watery texture.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: serum SPF50+ that leaves a dewy finish · Diff: Round Lab has birch sap; SKIN1004 has cica and hyaluronic acid",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "abib-pdrn-retinal-eye-patch",
+    vertical: "beauty",
+    title: "Abib PDRN Retinal Eye Patch: The Under-Eye Glass Look",
+    celebrity: "",
+    cardLabel: "Abib Eye Patch",
+    show: "Creator Video",
+    episode: "Anh Diary — Do Eye Patches Work? | Abib PDRN Eye Patch Test (YouTube)",
+    shopQuery: { amazon: "abib pdrn eye patch", yesstyle: "abib" },
+    eyebrow: "K-Beauty Eye Patches",
+    cat: "dupes",
+    tags: ["pdrn", "eye-patch", "kbeauty"],
+    styles: ["glass-skin"],
+    skinTypes: ["dry", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-abib-pdrn-eye-patch.jpg",
+    alt: "Close-up of Abib PDRN Retinal eye patches under the eye and on the cheek in a creator's patch test",
+    credit: "Anh Diary — Do Eye Patches Work? Abib PDRN Eye Patch Test (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@anhdiary",
+      caption: "Anh Diary tests the new Abib PDRN Retinal eye patches under makeup — the hydrogel patch that went from Olive Young to US Amazon.",
+      embedUrl: "https://www.youtube.com/embed/eTKNZs_lcfo",
+      postUrl: "https://www.youtube.com/watch?v=eTKNZs_lcfo"
+    },
+    blurb:
+      "Abib's hydrogel eye patches are the brand's 2026 push in the US: a PDRN Retinal Eye Patch and the long-running Collagen Eye Patch Jericho Rose Jelly, both around $16 on Amazon. Add the Quick Sunstick Protection Bar ($13.72) and the Heartleaf Spot Pad ($26.40) and you have the full Abib shelf for $72.32 — the brand's answer to the under-eye glass look.",
+    items: [
+      {
+        role: "PDRN retinal eye patch",
+        original: { brand: "Abib", name: "PDRN Retinal Eye Patch (60 count)", query: "abib pdrn eye patch", price: 16.1, src: "amazon.com US$16.10" },
+        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30" },
+        note: "The new patch in the test — a glossy gel that stays on the cheekbone for 20 minutes. COSRX's peptide patch is the closest price match.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: 60-count hydrogel under-eye patch for fine lines · Diff: Abib adds PDRN and retinal; COSRX is peptide-collagen only",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Collagen eye patch",
+        original: { brand: "Abib", name: "Collagen Eye Patch Jericho Rose Jelly (60 count)", query: "abib collagen eye patch", price: 16.1, src: "amazon.com US$16.10" },
+        dupe: { brand: "medicube", name: "Hydrogel Eye Patches with PDRN, Caffeine & Collagen (60 count)", price: 16.9, retailer: "amazon", query: "collagen eye patches", src: "amazon.com US$16.90" },
+        note: "The original Jericho Rose jelly patch that made Abib a name. medicube's is a cent more and adds caffeine for puffiness.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: collagen hydrogel eye patch with a cooling gel · Diff: Abib is rose-jelly scented; medicube adds PDRN and caffeine",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Quick sunstick",
+        original: { brand: "Abib", name: "Quick Sunstick Protection Bar SPF50+", query: "abib quick sunstick", price: 13.72, src: "amazon.com US$13.72" },
+        dupe: { brand: "Abib", name: "Airy Sunstick Protection Bar SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen stick", src: "amazon.com US$14.00" },
+        note: "The glowy stick that melts on the skin, unlike the powdery matte sticks. The Airy version is the semi-matte option for oily skin.",
+        matchScore: "88% Formula Match",
+        compareNote: "Same: SPF50+ Korean sun stick in a twist bar · Diff: Quick is dewy; Airy is semi-matte",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Heartleaf spot pad",
+        original: { brand: "Abib", name: "Heartleaf Spot Pad Calming Touch", query: "abib heartleaf spot pad", price: 26.4, src: "amazon.com US$26.40 (70 pads)" },
+        dupe: { brand: "Anua", name: "Niacinamide 5 TXA Brightening Pad", price: 17.6, retailer: "amazon", query: "anua niacinamide txa pad", src: "amazon.com US$17.60" },
+        note: "A pad to press onto angry spots before the patches. Anua's brightening pad is the $8-less swap if you want tone correction too.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: toner pad for localised trouble care · Diff: Abib is heartleaf calming; Anua is niacinamide and TXA brightening",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "romand-glasting-color-gloss-cream-nude",
+    vertical: "beauty",
+    title: "rom&nd Glasting Color Gloss Cream Nude: The Glass-Lip Finish",
+    celebrity: "",
+    cardLabel: "rom&nd Gloss",
+    show: "Brand Campaign",
+    episode: "롬앤 romand — 크리미하게 올라오는 엔젤링광, NEW #크림누드글로스 (YouTube)",
+    shopQuery: { amazon: "romand glasting color gloss", yesstyle: "romand" },
+    eyebrow: "K-Beauty Lip Gloss",
+    cat: "icon",
+    tags: ["lip", "gloss", "kbeauty"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-romand-glasting-color-gloss.jpg",
+    alt: "Extreme close-up of creamy pink glossy lips from rom&nd's Cream Nude Gloss film, with a model in white standing behind",
+    credit: "롬앤 romand — 크리미하게 올라오는 엔젤링광, NEW #크림누드글로스 (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@romand8164",
+      caption: "rom&nd's film for the new Cream Nude Gloss — the creamy, angel-ring shine shade that sits on top of any tint.",
+      embedUrl: "https://www.youtube.com/embed/nLEjWfDqW3I",
+      postUrl: "https://www.youtube.com/watch?v=nLEjWfDqW3I"
+    },
+    blurb:
+      "rom&nd's Glasting Color Gloss in Cream Nude is the lip topper of 2026: a creamy pink gloss that gives the angel-ring shine without a sticky film. The four-piece rom&nd lip and cheek edit — Glasting Color Gloss, Blur Fudge Tint, Better Than Cheek and Glasting Melting Balm — is about $52.20 on Amazon, and each piece is around $11–$14.",
+    items: [
+      {
+        role: "Glasting color gloss",
+        original: { brand: "rom&nd", name: "Glasting Color Gloss — Cream Nude 4 g", query: "romand glasting color gloss", price: 11.2, src: "amazon.com US$11.20" },
+        dupe: { brand: "NOONI", name: "Korean Lip Oil — Applepeony", price: 9.99, retailer: "amazon", query: "lip gloss korean", src: "amazon.com US$9.99" },
+        note: "The creamy pink gloss from the film — it sits on top of a matte tint without moving it. NOONI's lip oil is the $1.20-cheaper wet-oil version.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: high-shine Korean lip gloss with a plumping feel · Diff: rom&nd is creamier; NOONI is an oil that turns pink with pH",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Blur fudge tint",
+        original: { brand: "rom&nd", name: "Blur Fudge Tint 5.5 g", query: "romand blur fudge tint", price: 11.2, src: "amazon.com US$11.20" },
+        dupe: { brand: "Lilybyred", name: "Fruit Cheek Lip Glaze — 05 Rose", price: 12.99, retailer: "amazon", query: "lip glaze korean", src: "amazon.com US$12.99" },
+        note: "A soft-focus matte tint that blurs the lip line. The Lilybyred glaze is the glossy alternative if you want the tint and shine in one.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: Korean lip tint that stains the inner lip · Diff: rom&nd is matte and airy; Lilybyred is a glossy glaze",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Better than cheek blush",
+        original: { brand: "rom&nd", name: "Better Than Cheek — 9 shades", query: "romand better than cheek", price: 10.0, src: "amazon.com US$10.00" },
+        dupe: { brand: "e.l.f.", name: "Monochromatic Multi Stick", price: 6.0, retailer: "amazon", query: "cream blush", src: "amazon.com US$6.00" },
+        note: "The soft, powdery blush that rom&nd is known for. e.l.f.'s cream stick is the $4-cheaper flush if you prefer a dewy cheek.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: soft daily blush in a nude-pink shade · Diff: rom&nd is a pressed powder; e.l.f. is a cream-to-powder stick",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Glasting melting balm",
+        original: { brand: "rom&nd", name: "Glasting Melting Balm — 02 Lovey Pink 3.5 g", query: "romand glasting color gloss", price: 14.0, src: "amazon.com US$14.00" },
+        dupe: { brand: "NOONI", name: "Korean Lip Oil — Applepeony", price: 9.99, retailer: "amazon", query: "lip gloss korean", src: "amazon.com US$9.99" },
+        note: "The balm that melts to an oil on the lips — a softer, everyday version of the gloss. NOONI's lip oil is the cheaper glassy layer.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: glossy, moisturising Korean lip layer · Diff: rom&nd is a solid balm; NOONI is a lip oil with a pH tint",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "amuse-jel-fit-gloss-wonyoung",
+    vertical: "beauty",
+    title: "Wonyoung's Amuse Jel-Fit Gloss: The Glassy Plum Lip",
+    celebrity: "Wonyoung (IVE)",
+    cardLabel: "Wonyoung × Amuse",
+    show: "Brand Campaign",
+    episode: "어뮤즈 Amuse — 젤핏 글로스 (YouTube)",
+    shopQuery: { amazon: "amuse jel fit gloss", yesstyle: "amuse" },
+    eyebrow: "K-Beauty Lip Gloss",
+    cat: "idol",
+    tags: ["idol", "lip", "gloss"],
+    styles: ["glass-skin", "clean-girl"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-amuse-jel-fit-gloss.jpg",
+    alt: "Wonyoung in a lilac knit top with glossy plum lips, from Amuse's Jel-Fit Gloss film",
+    credit: "어뮤즈 Amuse — 젤핏 글로스 (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@amuse__official",
+      caption: "Amuse's film with Wonyoung for Jel-Fit Gloss — the jelly-gloss that gives the wet plum lip she wears on stage.",
+      embedUrl: "https://www.youtube.com/embed/51F-dr-stBI",
+      postUrl: "https://www.youtube.com/watch?v=51F-dr-stBI"
+    },
+    blurb:
+      "Amuse's Jel-Fit Gloss is the jelly gloss in Wonyoung's lip wardrobe: a bouncy, plumping layer with a wet plum finish. The line adds the Jel-Fit Tint ($18.99) and the Chouchou Lip Oil ($14.99). The three-piece lip set is $50.97 on Amazon, and the Jel-Fit Gloss alone is $16.99.",
+    items: [
+      {
+        role: "Jel-fit gloss",
+        original: { brand: "Amuse", name: "Jel-Fit Gloss", query: "amuse jel fit gloss", price: 16.99, src: "amazon.com US$16.99" },
+        dupe: { brand: "NOONI", name: "Korean Lip Oil — Applepeony", price: 9.99, retailer: "amazon", query: "lip gloss korean", src: "amazon.com US$9.99" },
+        note: "The jelly gloss Wonyoung wears in the film — thick, glassy and slightly plumping. NOONI's lip oil is the $7-cheaper shine.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: jelly-textured Korean gloss with a wet shine · Diff: Amuse is clear-jelly with a plum tint; NOONI is an oil that changes pink",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Jel-fit tint",
+        original: { brand: "Amuse", name: "Jel-Fit Tint", query: "amuse jel fit tint", price: 18.99, src: "amazon.com US$18.99" },
+        dupe: { brand: "rom&nd", name: "Glasting Color Gloss — Cream Nude", price: 11.2, retailer: "amazon", query: "romand glasting color gloss", src: "amazon.com US$11.20" },
+        note: "The tint version for the colour under the gloss. rom&nd's Cream Nude gloss is the $7.80-cheaper alternative for the same wet finish.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: glossy Korean lip tint with a juicy stain · Diff: Amuse is a jelly tint; rom&nd is a clear gloss topper",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Chouchou lip oil",
+        original: { brand: "Amuse", name: "Chouchou Lip Oil", query: "amuse chouchou lip oil", price: 14.99, src: "amazon.com US$14.99" },
+        dupe: { brand: "NOONI", name: "Korean Lip Oil — Applepeony", price: 9.99, retailer: "amazon", query: "lip gloss korean", src: "amazon.com US$9.99" },
+        note: "A lighter lip oil for daytime. NOONI's pH-tint oil is the $5-cheaper lip oil to keep in your bag.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: hydrating Korean lip oil with a glassy shine · Diff: Amuse is a pure oil; NOONI shifts colour with pH",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "nine-to-six-parkminyoung-cropped-blazer",
+    vertical: "fashion",
+    title: "Park Min-young's Nine to Six Cropped Blazer & Twilly Scarf Look",
+    celebrity: "Park Min-young",
+    character: "Kang Yi-ji",
+    cardLabel: "Park Min-young",
+    show: "Nine To Six",
+    episode: "Nine to Six — SBS 1st teaser (Kang Yi-ji office look)",
+    shopQuery: { amazon: "cropped blazer women", yesstyle: "office blazer" },
+    eyebrow: "K-Drama Office Chic",
+    cat: "drama",
+    tags: ["drama", "office"],
+    styles: ["office-chic"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-nine-to-six-parkminyoung.jpg",
+    alt: "Park Min-young in a navy cropped button jacket with a patterned neck scarf in the SBS teaser for Nine to Six",
+    credit: "SBS — 나인 투 식스 (Nine to Six) 1차 티저 with Park Min-young (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@SBSNOW",
+      caption: "SBS's first teaser for Nine to Six — Park Min-young as Kang Yi-ji in her cropped office jacket and silk neck scarf.",
+      embedUrl: "https://www.youtube.com/embed/9hvlMOY0UqA",
+      postUrl: "https://www.youtube.com/watch?v=9hvlMOY0UqA"
+    },
+    blurb:
+      "Nine to Six (SBS, from November 25) put Park Min-young in a wardrobe of HANAVO cropped suits: the No.30 blazer in grey ($402) with the No.13 pants ($301), softened by a BB'DE SOLI'DE wave twilly scarf ($69) knotted at the neck. It is the cleanest version of the Korean office uniform — about $772 at list and $165 with the dupes.",
+    items: [
+      {
+        role: "Cropped tailored blazer",
+        original: { brand: "HANAVO", name: "No.30 Blazer — Grey", query: "hanavo blazer", price: 402, src: "inkistyle.com / HANAVO, US$402" },
+        dupe: { brand: "Amazon", name: "Women's Cropped Blazer Lightweight Business Casual Jacket", price: 26.63, retailer: "amazon", query: "grey cropped blazer women", src: "amazon.com US$26.63" },
+        note: "A short, structured blazer cut at the waist — the signature of Kang Yi-ji's nine-to-six uniform. The Amazon cropped blazer is thinner but the length is right.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: cropped, single-breasted blazer with a clean shoulder · Diff: HANAVO is wool-blend with a slight stretch; dupe is polyester and lighter",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Matching trousers",
+        original: { brand: "HANAVO", name: "No.13 Pants — Grey", query: "hanavo blazer", price: 301, src: "inkistyle.com / HANAVO, US$301" },
+        dupe: { brand: "NIMIN", name: "Grey Tailored Wide Pants", price: 35.09, retailer: "amazon", query: "grey tailored wide pants women", src: "amazon.com US$35.09" },
+        note: "The trousers match the cropped blazer in the same grey. The Amazon wide-leg pair needs a hem but keeps the long line.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: high-waisted grey tailored trouser · Diff: dupe fabric is thinner and the crease does not hold all day",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Silk neck scarf",
+        original: { brand: "BB'DE SOLI'DE", name: "Wave Twilly Scarf", query: "silk neck scarf women", price: 69, src: "inkistyle.com / BB'DE SOLI'DE, US$69" },
+        dupe: { brand: "Aufeel", name: "Silk Neck Scarf", price: 13.99, retailer: "amazon", query: "silk neck scarf women", src: "amazon.com US$13.99" },
+        note: "A patterned silk twilly knotted around the collar — the one detail that turns a plain suit into the drama's office look. The Amazon scarf has a similar hand.",
+        matchScore: "88% Silhouette Match",
+        compareNote: "Same: narrow silk scarf tied at the neck · Diff: dupe print is simpler and the silk is thinner",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "White inner top",
+        original: { brand: "COS", name: "Slim Ribbed Cotton Tank Top", query: "cos slim ribbed cotton tank top", price: 25, src: "cos.com US$25.00" },
+        dupe: { brand: "Amazon Essentials", name: "Women's White Inner Top", price: 14.18, retailer: "amazon", query: "white inner top women", src: "amazon.com US$14.18 (second listing)" },
+        note: "The crisp white layer under the jacket. A plain white top is all the outfit needs — the collar and scarf do the rest.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: plain white layer for under a cropped jacket · Diff: COS is a ribbed cotton tank; the dupe is a tee",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "100-days-deception-kimyoojung-1932-office",
+    vertical: "fashion",
+    title: "Kim Yoo-jung's 100 Days of Deception 1932 Office Look",
+    celebrity: "Kim Yoo-jung",
+    character: "Lee Ga-kyung",
+    cardLabel: "Kim Yoo-jung",
+    show: "100 Days of Deception",
+    episode: "100 Days of Deception — tvN 잠입 티저 (Lee Ga-kyung infiltrates the Government-General)",
+    shopQuery: { amazon: "black wrap skirt", yesstyle: "wrap skirt" },
+    eyebrow: "K-Drama 1932 Style",
+    cat: "drama",
+    tags: ["drama", "office"],
+    styles: ["office-chic"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-100-days-deception-kimyoojung.jpg",
+    alt: "Kim Yoo-jung in a black 1932 office dress with a white lace collar, from tvN's 100 Days of Deception teaser",
+    credit: "tvN DRAMA — 100일의 거짓말 (100 Days of Deception) 잠입 티저 with Kim Yoo-jung (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@tvN",
+      caption: "tvN's infiltration teaser — Kim Yoo-jung as pickpocket-spy Lee Ga-kyung going undercover in 1932 Gyeongseong.",
+      embedUrl: "https://www.youtube.com/embed/V1b8VxrkbZU",
+      postUrl: "https://www.youtube.com/watch?v=V1b8VxrkbZU"
+    },
+    blurb:
+      "In tvN's 100 Days of Deception, Kim Yoo-jung plays Lee Ga-kyung, a Gyeongseong pickpocket who infiltrates the Government-General. Her 1932 office look — a black tailored jacket, a wrap skirt and a silk tie blouse — came from HANAVO: the No.25 blazer ($493), the cotton linen wrap skirt ($337) and the satin tie blouse. About $1,112 at list and $105 with the dupes.",
+    items: [
+      {
+        role: "Black tailored blazer",
+        original: { brand: "HANAVO", name: "No.25 Blazer — Black", query: "hanavo blazer", price: 493, src: "inkistyle.com / HANAVO, US$493" },
+        dupe: { brand: "Amazon", name: "Black Single-Breasted Blazer Women", price: 43.68, retailer: "amazon", query: "black single breasted blazer women", src: "amazon.com US$43.68" },
+        note: "A single-breasted black jacket worn buttoned to the neck for the undercover office scenes. The Amazon blazer reads the same in dim period lighting.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: single-breasted black blazer with a clean line · Diff: HANAVO has a sharper shoulder; dupe is softer",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Wrap skirt",
+        original: { brand: "HANAVO", name: "Cotton Linen Wrap Skirt — Black", query: "black wrap skirt", price: 337, src: "inkistyle.com / HANAVO, US$337" },
+        dupe: { brand: "Stelle", name: "Black Wrap Skirt", price: 9.49, retailer: "amazon", query: "black wrap skirt", src: "amazon.com US$9.49" },
+        note: "The wrapped skirt that keeps the 1932 line clean. The $9.49 Amazon wrap skirt is the cheap stand-in for the silhouette.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: black wrap-front skirt · Diff: dupe is a lighter jersey and shorter than HANAVO's cotton linen",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Silk tie blouse",
+        original: { brand: "Escalier", name: "Satin Blouse Bow Tie Neck Long Sleeve", query: "silk pussy bow blouse", price: 32.99, src: "amazon.com US$32.99" },
+        dupe: { brand: "siliteelon", name: "White Button-Down Shirt Women", price: 14.99, retailer: "amazon", query: "white button down shirt women", src: "amazon.com US$14.99" },
+        note: "The tie blouse layered under the blazer — the collar that shows at the neck. Escalier's satin bow blouse is the tie-neck shape; a plain white shirt is the $15 base.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: white blouse with a bow at the neck · Diff: Escalier is satin; siliteelon is crisp cotton poplin",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Wool wide trousers",
+        original: { brand: "COS", name: "Tailored Wool Straight-Leg Pants", query: "black wide leg trousers women", price: 249, src: "cos.com US$249" },
+        dupe: { brand: "PRETTYGARDEN", name: "Black Wide Leg Trousers Women", price: 36.89, retailer: "amazon", query: "black wide leg trousers women", src: "amazon.com US$36.89" },
+        note: "The wide trouser that pairs with the jacket in the darker scenes. The Amazon trouser is thinner but falls straight.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: high-waisted black wide-leg trouser · Diff: dupe has a lighter drape and a narrower waistband",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "love-in-disguise-seolinah-ep11-pinstripe",
+    vertical: "fashion",
+    title: "Seol In-ah's Love in Disguise Ep. 11 Pinstripe Blazer Look",
+    celebrity: "Seol In-ah",
+    character: "Kang Jae-hee",
+    cardLabel: "Seol In-ah",
+    show: "Love in Disguise",
+    episode: "Love in Disguise — tvN 11화 예고 (Kang Jae-hee off-duty pinstripe blazer)",
+    shopQuery: { amazon: "pinstripe blazer women", yesstyle: "pinstripe blazer" },
+    eyebrow: "K-Drama Off-Duty Style",
+    cat: "drama",
+    tags: ["drama", "office"],
+    styles: ["office-chic", "seoul-street"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-love-in-disguise-ep11.jpg",
+    alt: "Seol In-ah in a grey pinstripe blazer over a white pointelle top with silver hoop earrings, walking beside Im Si-wan in the tvN preview for Love in Disguise episode 11",
+    credit: "tvN DRAMA — 나의 유죄인간 (Love in Disguise) 11화 예고 with Seol In-ah (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@tvN",
+      caption: "tvN's episode 11 preview for Love in Disguise — Seol In-ah as Kang Jae-hee in her off-duty pinstripe blazer and white pointelle top.",
+      embedUrl: "https://www.youtube.com/embed/U6B7fo8sDTw",
+      postUrl: "https://www.youtube.com/watch?v=U6B7fo8sDTw"
+    },
+    blurb:
+      "Love in Disguise (나의 유죄인간) ends with Seol In-ah's Kang Jae-hee switching from detective blacks to an off-duty uniform: an oversized grey pinstripe blazer, a white pointelle cardigan and a silver hoop. The four pieces — blazer, cardigan, hoops and black trousers — are about $505 in originals and $108.85 with the dupes. The well-documented ep. 11 pieces also include the INSILENCE suede trucker jacket ($133.91) and RHEME racer jacket ($259).",
+    items: [
+      {
+        role: "Oversized pinstripe blazer",
+        original: { brand: "ZESICA", name: "Pinstripe Blazer Women", query: "pinstripe blazer women", price: 75.99, src: "amazon.com US$75.99 (second listing)" },
+        dupe: { brand: "Mina Self", name: "Pinstripe Blazer Women", price: 39.99, retailer: "amazon", query: "pinstripe blazer women", src: "amazon.com US$39.99" },
+        note: "The grey pinstripe blazer is the anchor of the ep. 11 look — worn open over a white top. Mina Self's $39.99 blazer is the same cut in a lighter cloth.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: oversized grey pinstripe blazer · Diff: Mina Self is softer and shorter; ZESICA holds a stiffer shoulder",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "White pointelle cardigan",
+        original: { brand: "leterie", name: "LR Basic Layered Cardigan", query: "white pointelle cardigan", price: 85, src: "inkistyle.com / leterie, US$85" },
+        dupe: { brand: "Amazon", name: "White Pointelle Cardigan", price: 16.99, retailer: "amazon", query: "white pointelle cardigan", src: "amazon.com US$16.99" },
+        note: "The buttoned white knit under the blazer, with a fine pointelle texture. The Amazon cardigan is the same button-front shape at $17.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: white button-front knit cardigan · Diff: leterie is a finer pointelle; the dupe is a plain rib",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Silver hoop earrings",
+        original: { brand: "Mejuri", name: "Sterling Silver Hoop Earrings", query: "silver hoop earrings", price: 95, src: "mejuri.com US$95" },
+        dupe: { brand: "FUNRUN JEWELRY", name: "Silver Hoop Earrings", price: 14.98, retailer: "amazon", query: "silver hoop earrings", src: "amazon.com US$14.98" },
+        note: "The only jewellery in the look — a mid-size silver hoop that catches the light. The Amazon pair is sterling-plated and $80 cheaper.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: mid-size silver hoop earring · Diff: dupe is plated and lighter; Mejuri is solid sterling silver",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Black wide-leg trousers",
+        original: { brand: "COS", name: "Tailored Wool Straight-Leg Pants", query: "black wide leg trousers women", price: 249, src: "cos.com US$249" },
+        dupe: { brand: "PRETTYGARDEN", name: "Black Wide Leg Trousers Women", price: 36.89, retailer: "amazon", query: "black wide leg trousers women", src: "amazon.com US$36.89" },
+        note: "Relaxed black trousers that let the pinstripe blazer do the talking. The Amazon pair is lighter but the same straight cut.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: relaxed black straight-leg trouser · Diff: dupe fabric is thinner and the hem is unfinished",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "tantara-kimseolhyun-minhui-1970s",
+    vertical: "fashion",
+    title: "Kim Seol-hyun's Tantara 1970s Singer Look (Min-hui)",
+    celebrity: "Kim Seol-hyun",
+    character: "Kim Min-hui",
+    cardLabel: "Kim Seol-hyun",
+    show: "Tantara",
+    episode: "Tantara — Netflix Part 2 Trailer (Kim Min-hui, 1970s recording-era look)",
+    shopQuery: { amazon: "white short sleeve blouse", yesstyle: "vintage blouse" },
+    eyebrow: "K-Drama 1970s Style",
+    cat: "drama",
+    tags: ["drama", "vintage"],
+    styles: ["seoul-street", "clean-girl"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-tantara-kimseolhyun.jpg",
+    alt: "Kim Seol-hyun as Kim Min-hui in a white short-sleeved blouse with braided hair, seated in a wood-panelled record room in Netflix's Tantara Part 2 trailer",
+    credit: "Netflix K-Content — Tantara Part 2 Trailer with Kim Seol-hyun (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@NetflixKContent",
+      caption: "Netflix's Part 2 trailer for Tantara — Kim Seol-hyun as Min-hui, the rookie singer discovered by Min-ja and Dong-gu in 1960s–80s Seoul.",
+      embedUrl: "https://www.youtube.com/embed/qX9_1nsO1E0",
+      postUrl: "https://www.youtube.com/watch?v=qX9_1nsO1E0"
+    },
+    blurb:
+      "Tantara (Netflix, from December 11) follows the Korean music industry from the 1960s to the 1980s. Kim Seol-hyun plays Min-hui, the rookie singer with the voice that starts it all — in a white short-sleeved blouse, black mini skirt and braided hair. The look is about $780 in designer versions and $88 with the dupes. Her other archive pieces include Self-Portrait's Black Boucle Flower Jacket (₩650,000) and Boucle Mini Skirt (₩446,000).",
+    items: [
+      {
+        role: "White knit top",
+        original: { brand: "SELF-PORTRAIT", name: "Cream Pointelle Peplum Knit Top", query: "white short sleeve blouse", price: 327, src: "theworne.com / Self-Portrait, KRW 447,000" },
+        dupe: { brand: "Amazon", name: "White Short Sleeve Blouse", price: 14.99, retailer: "amazon", query: "white short sleeve blouse", src: "amazon.com US$14.99" },
+        note: "A neat white short-sleeved blouse tucked into the skirt — the 1970s singer uniform. The Amazon blouse is a simple button-front in the same shape.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: white short-sleeved blouse with a clean collar · Diff: Self-Portrait is a knit peplum; the dupe is a plain cotton button-down",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Black mini skirt",
+        original: { brand: "SELF-PORTRAIT", name: "Black Boucle Mini Skirt", query: "black mini skirt", price: 323, src: "theworne.com / Self-Portrait, KRW 446,000" },
+        dupe: { brand: "Amazon", name: "Black Mini Skirt", price: 19.99, retailer: "amazon", query: "black mini skirt", src: "amazon.com US$19.99" },
+        note: "A short black skirt that keeps the silhouette 1970s. The Amazon mini skirt is the plain version at $20.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: high-waisted short black skirt · Diff: Self-Portrait is a boucle knit; the dupe is a plain stretch mini",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Canvas sneakers",
+        original: { brand: "Converse", name: "Chuck 70 Canvas Sneakers", query: "canvas sneakers women", price: 90, src: "converse.com US$90" },
+        dupe: { brand: "ZGR", name: "Women's Canvas Sneakers", price: 17.09, retailer: "amazon", query: "canvas sneakers women", src: "amazon.com US$17.09" },
+        note: "Flat canvas shoes for the off-stage scenes. ZGR's canvas sneaker is the $17 version of the same white rubber-toe shape.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: low-top canvas sneaker with a rubber toe cap · Diff: dupe has a thinner sole and stiffer canvas",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Black Mary Janes",
+        original: { brand: "DREAM PAIRS", name: "Black Mary Jane Shoes Women", query: "black mary jane shoes women", price: 39.59, src: "amazon.com US$39.59 (second listing)" },
+        dupe: { brand: "DREAM PAIRS", name: "Black Mary Jane Shoes Women", price: 35.99, retailer: "amazon", query: "black mary jane shoes women", src: "amazon.com US$35.99" },
+        note: "The classic black Mary Jane under white socks — the 1970s schoolgirl finish. Both listings are DREAM PAIRS; pick the cheaper size.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: black Mary Jane with a strap and low heel · Diff: only the size and price differ between the two listings",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "ive-wonyoung-looks-can-kill-hero",
+    vertical: "fashion",
+    title: "Wonyoung's IVE 'Looks Can Kill' Hero Look: Crystal Earrings & Comic-Book Silhouette",
+    celebrity: "Wonyoung (IVE)",
+    cardLabel: "Wonyoung (IVE)",
+    show: "Music Video",
+    episode: "IVE — 'Looks Can Kill' MV (STARSHIP / IVE)",
+    shopQuery: { amazon: "crystal drop earrings", yesstyle: "statement earrings" },
+    eyebrow: "K-Pop Music Video",
+    cat: "idol",
+    tags: ["idol", "mv"],
+    styles: ["seoul-street"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-ive-wonyoung-looks-can-kill.jpg",
+    alt: "Wonyoung of IVE holding a Looks Can Kill lozenge box, wearing crystal drop earrings and a glossy lip in the IVE music video",
+    credit: "STARSHIP / IVE — IVE 'Looks Can Kill' MV (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@STARSHIP",
+      caption: "IVE's 'Looks Can Kill' music video — Wonyoung's crystal-drop hero styling, oversized jewellery and comic-book proportions.",
+      embedUrl: "https://www.youtube.com/embed/rsNhWkC4neE",
+      postUrl: "https://www.youtube.com/watch?v=rsNhWkC4neE"
+    },
+    blurb:
+      "IVE's 'Looks Can Kill' music video leaned on futuristic hero-core styling: Wonyoung's look pairs a baby-pink Fanciclub collar bodysuit ($92) with an unstitched long-train mini skirt ($360), yellow Tibia knee-high boots ($980) and black opera gloves ($120). About $1,552 at list and $103 with the dupes. The crystal drop earrings are the one piece to steal for a night out.",
+    items: [
+      {
+        role: "Crystal drop earrings",
+        original: { brand: "Alessandra Rich", name: "Crystal-Pendant Drop Earrings", query: "crystal drop earrings", price: 510, src: "inkistyle.com / Alessandra Rich, US$510" },
+        dupe: { brand: "Swarovski", name: "Crystal Drop Earrings", price: 55.0, retailer: "amazon", query: "crystal drop earrings", src: "amazon.com US$55.00" },
+        note: "The oversized crystal drop that frames Wonyoung's face in the MV. Swarovski's crystal drop is $55 and reads the same on camera.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: large crystal drop earring in a gold-tone setting · Diff: dupe crystals are smaller; Alessandra Rich is hand-set",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Pink collar bodysuit",
+        original: { brand: "Fanciclub", name: "Collar Bodysuit — Baby Pink", query: "pink bodysuit women", price: 92, src: "inkistyle.com / Fanciclub, US$92" },
+        dupe: { brand: "Trendy Queen", name: "Pink Bodysuit Women", price: 9.99, retailer: "amazon", query: "pink bodysuit women", src: "amazon.com US$9.99" },
+        note: "The baby-pink turtleneck bodysuit layered under the hero set. A basic $10 pink bodysuit is the base for the silhouette.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: fitted pink long-sleeve bodysuit · Diff: Fanciclub has a built-in collar; dupe is a plain jersey bodysuit",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Long-train mini skirt",
+        original: { brand: "Fanciclub", name: "Unstitched Long-Train Mini Skirt", query: "long train mini skirt", price: 360, src: "inkistyle.com / Fanciclub, US$360" },
+        dupe: { brand: "SSPalu", name: "Long Train Mini Skirt", price: 16.99, retailer: "amazon", query: "long train mini skirt", src: "amazon.com US$16.99" },
+        note: "The skirt that trails behind her in the choreography. The Amazon long-train mini is the $17 version of the same drape.",
+        matchScore: "78% Silhouette Match",
+        compareNote: "Same: mini skirt with a fabric train · Diff: dupe is thinner tulle and the train is shorter",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Knee-high boots",
+        original: { brand: "Fanciclub", name: "Tibia Knee-High Boots", query: "yellow knee high boots", price: 980, src: "inkistyle.com / Fanciclub, US$980" },
+        dupe: { brand: "Allegra K", name: "Yellow Knee-High Boots", price: 50.99, retailer: "amazon", query: "yellow knee high boots", src: "amazon.com US$50.99" },
+        note: "The bold yellow boot that makes the palette pop. Allegra K's knee-high boot is the $51 colour match.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: knee-high pointed boot in yellow · Diff: dupe has a lower heel and a matte finish",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "itzy-chaeryeong-lovesick-pistachio",
+    vertical: "fashion",
+    title: "Chaeryeong's ITZY 'Lovesick' Pistachio Co-ord & Feathered Headpiece",
+    celebrity: "Chaeryeong (ITZY)",
+    cardLabel: "Chaeryeong",
+    show: "Music Video",
+    episode: "CHAERYEONG — 'Lovesick' M/V (JYP Entertainment / ITZY)",
+    shopQuery: { amazon: "green halter top", yesstyle: "halter top" },
+    eyebrow: "K-Pop Music Video",
+    cat: "idol",
+    tags: ["idol", "mv"],
+    styles: ["clean-girl", "seoul-street"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-itzy-chaeryeong-lovesick.jpg",
+    alt: "Chaeryeong of ITZY in a pistachio satin halter top and skort with a feathered black pillbox headpiece and houndstooth gloves in the Lovesick music video",
+    credit: "JYP Entertainment / ITZY — CHAERYEONG 'Lovesick' M/V (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@ITZY",
+      caption: "Chaeryeong's solo 'Lovesick' music video — the pistachio Cult Gaia co-ord, black feathered pillbox and houndstooth Oxford gloves from the lawn scene.",
+      embedUrl: "https://www.youtube.com/embed/pe-rk1ekb4w",
+      postUrl: "https://www.youtube.com/watch?v=pe-rk1ekb4w"
+    },
+    blurb:
+      "ITZY's Chaeryeong made her solo debut with 'Lovesick' in a garden-party wardrobe. The look: a pistachio satin Cult Gaia Tarini halter top ($304) and Vesper skort ($248), houndstooth Oxford gloves from Perilla ($197), a black feathered pillbox and cream knee-high socks. About $762 at list and $76 with the dupes.",
+    items: [
+      {
+        role: "Pistachio halter top",
+        original: { brand: "Cult Gaia", name: "Tarini Top — Pistachio", query: "halter top green", price: 304, src: "inkistyle.com / Cult Gaia, US$304" },
+        dupe: { brand: "BEAUDRM", name: "Green Halter Top", price: 19.99, retailer: "amazon", query: "halter top green", src: "amazon.com US$19.99" },
+        note: "The satin halter in pistachio green that opens the lawn scene. The $20 Amazon halter is the same neckline in a lighter satin.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: pistachio green satin halter top · Diff: dupe satin is thinner and the tie is shorter",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Matching skort",
+        original: { brand: "Cult Gaia", name: "Vesper Skort — Pistachio", query: "green skort", price: 248, src: "inkistyle.com / Cult Gaia, US$248" },
+        dupe: { brand: "PINSPARK", name: "Green Skort", price: 14.99, retailer: "amazon", query: "green skort", src: "amazon.com US$14.99 (second listing)" },
+        note: "A skort in the same satin so the choreography stays easy. The Amazon skort is $15 and the colour is close.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: short green skort with a flared leg · Diff: dupe is a matte poly; Cult Gaia is satin with a sharper pleat",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Houndstooth gloves",
+        original: { brand: "Perilla", name: "Oxford Gloves — Houndstooth", query: "houndstooth gloves", price: 197, src: "inkistyle.com / Perilla, US$197" },
+        dupe: { brand: "Jeanne Simmons", name: "Houndstooth Gloves", price: 30.95, retailer: "amazon", query: "houndstooth gloves", src: "amazon.com US$30.95" },
+        note: "The houndstooth gloves are the surprise detail that makes the garden look. Jeanne Simmons' pair is the $31 version.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: houndstooth patterned gloves · Diff: dupe is knit; Perilla is a tailored cotton Oxford",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Cream knee-high socks",
+        original: { brand: "Amazon", name: "Cream Knee-High Socks", query: "cream knee high socks", price: 12.99, src: "amazon.com US$12.99" },
+        dupe: { brand: "HONGTEYA", name: "Cream Knee-High Socks", price: 9.99, retailer: "amazon", query: "cream knee high socks", src: "amazon.com US$9.99 (second listing)" },
+        note: "The cream socks worn with heels in the lawn scene — the last vintage detail. The cheaper HONGTEYA pair is the same cream rib.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: cream knee-high sock worn with a heel · Diff: the cheaper pair is slightly thinner and shorter",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "illit-youre-under-arrest-track-look",
+    vertical: "fashion",
+    title: "ILLIT 'You're Under Arrest' Color-Block Track Jacket Look",
+    celebrity: "ILLIT",
+    cardLabel: "ILLIT",
+    show: "Music Video",
+    episode: "ILLIT — '체포하겠어 (You're Under Arrest)' Official MV (HYBE LABELS / ILLIT)",
+    shopQuery: { amazon: "blue track jacket women", yesstyle: "track jacket" },
+    eyebrow: "K-Pop Music Video",
+    cat: "idol",
+    tags: ["idol", "mv", "street"],
+    styles: ["seoul-street"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-illit-youre-under-arrest.jpg",
+    alt: "ILLIT members in a bright blue track jacket, white graphic tee and red track jacket in the diner scene of the You're Under Arrest music video",
+    credit: "HYBE LABELS / ILLIT — ILLIT '체포하겠어 (You're Under Arrest)' Official MV (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@HYBELABELS",
+      caption: "ILLIT's 'You're Under Arrest' music video — the members in color-block track jackets and graphic tees raiding the diner.",
+      embedUrl: "https://www.youtube.com/embed/V2V9-9VhYJo",
+      postUrl: "https://www.youtube.com/watch?v=V2V9-9VhYJo"
+    },
+    blurb:
+      "ILLIT's 'You're Under Arrest' music video is a detective caper with a wardrobe of color-block track jackets, graphic tees and low-slung trousers. The pieces are about $513 in designer versions — Miu Miu logo square glasses ($343), Acne Studios' striped polo ($580) and ERL's crest sweatshirt ($589) — and about $100 with the dupes below.",
+    items: [
+      {
+        role: "Color-block track jacket",
+        original: { brand: "Sandy Liang", name: "Lia Track Jacket — Navy", query: "blue track jacket women", price: 465, src: "inkistyle.com / Sandy Liang, US$465" },
+        dupe: { brand: "adidas", name: "Blue Track Jacket Women", price: 34.99, retailer: "amazon", query: "blue track jacket women", src: "amazon.com US$34.99 (second listing)" },
+        note: "The bright blue zip jacket the center member wears in the diner scene. The adidas track jacket is the sporty $35 version.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: colour-block zip track jacket with a stand collar · Diff: dupe is adidas polyester; Sandy Liang is a tailored jacket",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "White graphic tee",
+        original: { brand: "Miu Miu", name: "Logo-Embroidered Piqué Polo Shirt", query: "white inner top women", price: 1350, src: "inkistyle.com / Miu Miu, US$1,350" },
+        dupe: { brand: "Amazon Essentials", name: "Women's White Top", price: 14.18, retailer: "amazon", query: "white inner top women", src: "amazon.com US$14.18 (second listing)" },
+        note: "The white top peeking out under the jacket. A plain white tee is the base; the Miu Miu polo is the designer reference from the MV.",
+        matchScore: "76% Silhouette Match",
+        compareNote: "Same: white inner layer under a track jacket · Diff: Miu Miu is a piqué polo; dupe is a cotton crew-neck tee",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Low-slung track pants",
+        original: { brand: "Sandy Liang", name: "Broome Lounge Pants — Navy", query: "navy track pants", price: 395, src: "inkistyle.com / Sandy Liang, US$395" },
+        dupe: { brand: "XPONNI", name: "Navy Track Pants", price: 18.99, retailer: "amazon", query: "navy track pants", src: "amazon.com US$18.99" },
+        note: "Relaxed navy track pants that sit low on the hip. XPONNI's pair is $19 and matches the silhouette.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: relaxed navy track trouser · Diff: dupe is a lighter fleece and the leg is wider",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "White sneakers",
+        original: { brand: "Nike", name: "White Court Sneakers", query: "white sneakers women", price: 63.75, src: "amazon.com US$63.75" },
+        dupe: { brand: "adidas", name: "White Sneakers Women", price: 39.98, retailer: "amazon", query: "white sneakers women", src: "amazon.com US$39.98 (second listing)" },
+        note: "Clean white sneakers finish the sporty look. The adidas pair is $24 less and just as plain.",
+        matchScore: "88% Silhouette Match",
+        compareNote: "Same: low-top white leather sneaker · Diff: Nike has a thicker sole; adidas is a slimmer court shoe",
+        checkedAt: "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    slug: "aespa-switchblade-blue-track-set",
+    vertical: "fashion",
+    title: "aespa's 'Switchblade' Blue Track Jacket & Mini Skirt Look",
+    celebrity: "aespa",
+    cardLabel: "aespa",
+    show: "Music Video",
+    episode: "aespa — 'Switchblade (Feat. Ty Dolla $ign)' MV (SMTOWN / aespa)",
+    shopQuery: { amazon: "blue track jacket women", yesstyle: "track top" },
+    eyebrow: "K-Pop Music Video",
+    cat: "idol",
+    tags: ["idol", "mv", "street"],
+    styles: ["seoul-street"],
+    skinTypes: ["dry", "oily", "sensitive"],
+    undertones: ["warm", "cool", "neutral"],
+    image: "assets/img/look-aespa-switchblade.jpg",
+    alt: "An aespa member in a blue zip track jacket, black mini skirt, striped knee-high socks and black heels in the courtroom scene of the Switchblade music video",
+    credit: "SMTOWN / aespa — aespa 'Switchblade (Feat. Ty Dolla $ign)' MV (YouTube)",
+    referenceLook: {
+      platform: "youtube",
+      handle: "@SMTOWN",
+      caption: "aespa's 'Switchblade' music video — the courtroom scene with a blue zip track jacket, black mini skirt, striped over-the-knee socks and black heels.",
+      embedUrl: "https://www.youtube.com/embed/xcFbyuzd9S8",
+      postUrl: "https://www.youtube.com/watch?v=xcFbyuzd9S8"
+    },
+    blurb:
+      "aespa's 'Switchblade' (from LEMONADE) moves between sporty and designer: the courtroom scene puts a blue zip track jacket with a black mini skirt, striped over-the-knee socks and black stiletto boots. The MV wardrobe includes adidas x Avavav's baselayer jacket ($160), R&M Leathers' Kane hot pants ($606.89) and Prototypes' logo over-the-knee socks ($260). The full look is about $1,060 at list and $99.94 with the dupes.",
+    items: [
+      {
+        role: "Blue track jacket",
+        original: { brand: "adidas x Avavav", name: "Baselayer Double-Layered Neck Jacket", query: "blue track jacket women", price: 160, src: "inkistyle.com / adidas x Avavav, US$160" },
+        dupe: { brand: "adidas", name: "Blue Track Jacket Women", price: 34.99, retailer: "amazon", query: "blue track jacket women", src: "amazon.com US$34.99 (second listing)" },
+        note: "The cropped blue zip jacket with white stripes across the sleeves. The adidas track jacket is the $35 base that gives the same line.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: blue zip track jacket with contrast sleeve stripes · Diff: Avavav has a layered neck; dupe is a single-layer track top",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Black mini skirt",
+        original: { brand: "R&M Leathers", name: "Kane Hot Pants", query: "black mini skirt", price: 606.89, src: "inkistyle.com / R&M Leathers, US$606.89" },
+        dupe: { brand: "Amazon", name: "Black Mini Skirt", price: 19.99, retailer: "amazon", query: "black mini skirt", src: "amazon.com US$19.99" },
+        note: "A short black bottom that keeps the sporty top in proportion. The Amazon mini skirt is $20 and reads the same on stage.",
+        matchScore: "80% Silhouette Match",
+        compareNote: "Same: short black mini bottom · Diff: original is leather hot pants; dupe is a stretch mini skirt",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Striped over-the-knee socks",
+        original: { brand: "Prototypes", name: "Logo-Print Over-the-Knee Socks", query: "striped over the knee socks", price: 260, src: "inkistyle.com / Prototypes, US$260" },
+        dupe: { brand: "Zando", name: "Striped Over-the-Knee Socks", price: 12.97, retailer: "amazon", query: "striped over the knee socks", src: "amazon.com US$12.97" },
+        note: "The white socks with black stripes that give the look its schoolgirl edge. Zando's pair is $13.",
+        matchScore: "86% Silhouette Match",
+        compareNote: "Same: white over-the-knee sock with black stripes · Diff: dupe stripes are narrower and the cuff is looser",
+        checkedAt: "Checked Dec 2026"
+      },
+      {
+        role: "Black heeled boots",
+        original: { brand: "DREAM PAIRS", name: "Black Heeled Ankle Boots", query: "black heeled ankle boots", price: 33.24, src: "amazon.com US$33.24" },
+        dupe: { brand: "DREAM PAIRS", name: "Black Heeled Ankle Boots", price: 31.99, retailer: "amazon", query: "black heeled ankle boots", src: "amazon.com US$31.99 (second listing)" },
+        note: "Black platform heels that finish the striped-sock look. Both listings are DREAM PAIRS, so pick the cheaper size.",
+        matchScore: "88% Silhouette Match",
+        compareNote: "Same: black heeled ankle boot with a platform sole · Diff: only the size and price differ between the two listings",
         checkedAt: "Checked Dec 2026"
       }
     ]
