@@ -75,7 +75,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261219e";
+const ASSET_V = "20261219f";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -91,6 +91,64 @@ const AFFILIATE = {
   yesstyleLive: false,
   awinMid: "YOUR_AWIN_MID",
   awinAffid: "YOUR_AWIN_AFFID"
+};
+
+/* ----------------------------------------------------- official stores
+   Luxury houses and Korean designers with no Amazon US storefront: their
+   SHOP ORIGINAL button opens the brand's own US / global English store
+   instead of an Amazon search. No Associates tag applies, so these links
+   carry rel="noopener noreferrer" only — never `sponsored`.
+   One entry per brand keeps a later swap to a single edit: when a Rakuten or
+   AWIN programme is approved, replace `url` with its tracked deep link and
+   add `"sponsored": true` (plus `"network": "rakuten" | "awin"` for notes),
+   and every SHOP ORIGINAL button for that brand becomes an affiliate link.
+   A single item can point at its own product page with `officialUrl` inside
+   `original` (see Stand Oil Chubby Bag).
+   ------------------------------------------------------------------------- */
+const BRAND_STORES = {
+  "acne studios": { "name": "Acne Studios", "url": "https://www.acnestudios.com/us/en/home" },
+  "agolde": { "name": "AGOLDE", "url": "https://agolde.com/" },
+  "alo yoga": { "name": "Alo Yoga", "url": "https://www.aloyoga.com/" },
+  "bvlgari": { "name": "Bvlgari", "url": "https://www.bulgari.com/en-us/" },
+  "celine": { "name": "Celine", "url": "https://www.celine.com/en-us/home" },
+  "chanel": { "name": "CHANEL", "url": "https://www.chanel.com/us/" },
+  "cos": { "name": "COS", "url": "https://www.cos.com/en-us" },
+  "dior": { "name": "Dior", "url": "https://www.dior.com/en_us" },
+  "gentle monster": { "name": "Gentle Monster", "url": "https://www.gentlemonster.com/us/en" },
+  "low classic": { "name": "LOW CLASSIC", "url": "https://lowclassic.com/" },
+  "maje": { "name": "Maje", "url": "https://us.maje.com/" },
+  "mardi mercredi": { "name": "Mardi Mercredi", "url": "https://mardi9993.cafe24.com/shop3/" },
+  "matin kim": { "name": "Matin Kim", "url": "https://matinkim.shop/" },
+  "mejuri": { "name": "Mejuri", "url": "https://mejuri.com/" },
+  "mikimoto": { "name": "Mikimoto", "url": "https://www.mikimotoamerica.com/" },
+  "miu miu": { "name": "Miu Miu", "url": "https://www.miumiu.com/us/en.html" },
+  "nike": { "name": "Nike", "url": "https://www.nike.com/" },
+  "nothing written": { "name": "Nothing Written", "url": "https://global.nothing-written.com/" },
+  "prada": { "name": "Prada", "url": "https://www.prada.com/us/en.html" },
+  "reformation": { "name": "Reformation", "url": "https://www.thereformation.com/" },
+  "stand oil": { "name": "Stand Oil", "url": "https://standoil.global/" }
+};
+
+const brandStore = (brand) =>
+  BRAND_STORES[String(brand || "").trim().toLowerCase()] || null;
+
+/* An ORIGINAL button follows, in order: a per-item campaign URL, the brand's
+   own store (when Amazon US has no storefront for it), or an Amazon search. */
+const originalLink = (item) => {
+  if (item.original.url) {
+    return { href: item.original.url, retailer: "amazon", store: null, sponsored: true };
+  }
+  const store = brandStore(item.original.brand);
+  if (store) {
+    return {
+      href: item.original.officialUrl || store.url,
+      retailer: "official",
+      store,
+      sponsored: !!store.sponsored
+    };
+  }
+  const query = item.original.query || `${item.original.brand} ${item.original.name}`;
+  return { href: amazonSearchUrl(query), retailer: "amazon", store: null, sponsored: AFFILIATE.amazonLive };
 };
 
 /* a link only carries the sponsored attribute when a tracking id is attached */
@@ -113,10 +171,12 @@ const affiliateUrl = (retailer, query) => {
   return AFFILIATE.yesstyleLive ? yesstyleAwinUrl(query) : yesstyleSearchUrl(query);
 };
 
-const affiliateLinkAttrs = (retailer) =>
-  isLive(retailer)
+const linkAttrs = (sponsored) =>
+  sponsored
     ? ' target="_blank" rel="noopener noreferrer sponsored"'
     : ' target="_blank" rel="noopener noreferrer"';
+
+const affiliateLinkAttrs = (retailer) => linkAttrs(isLive(retailer));
 
 /* ==========================================================================
    LOOKS
@@ -208,6 +268,7 @@ const LOOKS = [
           brand: "Stand Oil",
           name: "Chubby Bag",
           query: "stand oil chubby bag",
+          officialUrl: "https://standoil.global/collections/chubby-collection",
           price: 85,
           src: "standoil.kr, KRW 119,000"
         },
@@ -4262,7 +4323,7 @@ const LOOKS = [
     show: "Brand Campaign",
     episode:
       "ALO — JISOO x ALO Fall '26",
-    shopQuery: { amazon: "alo yoga", yesstyle: "leggings" },
+    shopQuery: { amazon: "alo yoga leggings", yesstyle: "leggings" },
     eyebrow: "K-Idol Paris Front Row",
     cat: "idol",
     tags: ["idol", "street"],
@@ -5810,7 +5871,7 @@ const LOOKS = [
     cardLabel: "Jisoo",
     show: "Boyfriend on Demand",
     episode: "Boyfriend on Demand — Netflix official trailer (Seo Mi-rae)",
-    shopQuery: { amazon: "boyfriend on demand outfit", yesstyle: "blazer" },
+    shopQuery: { amazon: "black blazer women", yesstyle: "blazer" },
     eyebrow: "K-Drama Office Chic",
     cat: "drama",
     tags: ["drama", "office"],
@@ -5841,7 +5902,7 @@ const LOOKS = [
       },
       {
         role: "Sheer birdcage veil",
-        original: { brand: "ASOS", name: "Birdcage Veil Fascinator", query: "birdcage veil fascinator", price: 28, src: "asos.com US$28" },
+        original: { brand: "ASOS", name: "Birdcage Veil Fascinator", query: "birdcage veil fascinator headband", price: 28, src: "asos.com US$28" },
         dupe: { brand: "Amazon", name: "Black Birdcage Veil Hair Clip", price: 9, retailer: "amazon", query: "birdcage veil", src: "Amazon search, Dec 2026 range" },
         note: "The net veil dipped over one eye is the single detail that makes Mi-rae look unlike every other office blazer. It clips on and out in a second.",
         matchScore: "90% Silhouette Match",
@@ -6077,7 +6138,7 @@ const LOOKS = [
     cardLabel: "Hearts2Hearts",
     show: "Airport Fashion",
     episode: "Dispatch — Hearts2Hearts, Departing for 2026 AAA (Incheon Airport)",
-    shopQuery: { amazon: "airport fashion", yesstyle: "coat" },
+    shopQuery: { amazon: "wool coat women shearling jacket", yesstyle: "coat" },
     eyebrow: "K-Pop Airport",
     cat: "idol",
     tags: ["idol", "airport"],
@@ -6175,7 +6236,7 @@ const LOOKS = [
       {
         role: "White ribbed tank",
         original: { brand: "COS", name: "Slim Ribbed Cotton Tank Top", query: "cos ribbed tank top", price: 25, src: "cos.com US$25" },
-        dupe: { brand: "Amazon", name: "White Ribbed Tank Top", price: 12, retailer: "amazon", query: "white ribbed tank top", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "White Ribbed Tank Top", price: 12, retailer: "amazon", query: "white ribbed tank top women", src: "Amazon search, Dec 2026 range" },
         note: "The white scoop-neck tank showing at the neckline is what keeps the hoodie from looking grey. Basic ribbed tanks are nearly identical across brands.",
         matchScore: "88% Silhouette Match",
         compareNote: "Same: fitted white ribbed scoop-neck tank · Diff: dupe cotton is thinner and stretches faster",
@@ -6209,7 +6270,7 @@ const LOOKS = [
     cardLabel: "Rosé",
     show: "Music Video",
     episode: "ROSÉ — 'new trick' Official Music Video",
-    shopQuery: { amazon: "plaid pleated skirt", yesstyle: "skirt" },
+    shopQuery: { amazon: "plaid mini skirt women pleated school", yesstyle: "skirt" },
     eyebrow: "K-Pop MV Style",
     cat: "idol",
     tags: ["idol", "street"],
@@ -6241,7 +6302,7 @@ const LOOKS = [
       {
         role: "Plaid pleated mini skirt",
         original: { brand: "Miu Miu", name: "Pleated Pinstripe Miniskirt", query: "miu miu pleated miniskirt", price: 2150, src: "miumiu.com US$2,150" },
-        dupe: { brand: "Amazon", name: "Plaid Pleated Skirt", price: 22, retailer: "amazon", query: "plaid pleated skirt", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Plaid Pleated Skirt", price: 22, retailer: "amazon", query: "plaid mini skirt women pleated school", src: "Amazon search, Dec 2026 range" },
         note: "The blue-and-tan plaid pleated mini is the centre of the look. The Miu Miu original is a pinstripe; the Amazon plaid skirt gets the exact school-uniform colour block.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: high-waisted pleated mini skirt with a knife pleat · Diff: dupe is a cheaper poly-plaid and the pleats press out",
@@ -6275,7 +6336,7 @@ const LOOKS = [
     cardLabel: "IVE",
     show: "Airport Fashion",
     episode: "Dispatch — IVE, Departing for 2026 MAMA Awards (Incheon Airport)",
-    shopQuery: { amazon: "winter coat women", yesstyle: "coat" },
+    shopQuery: { amazon: "camel coat women", yesstyle: "coat" },
     eyebrow: "K-Pop Airport",
     cat: "idol",
     tags: ["idol", "airport"],
@@ -7633,7 +7694,8 @@ function itemMarkup(item) {
   const dupeQuery = item.dupe.query || `${item.dupe.brand} ${item.dupe.name}`;
   const dupeHref = item.dupe.url || affiliateUrl(retailer, dupeQuery);
   const origQuery = item.original.query || `${item.original.brand} ${item.original.name}`;
-  const origHref = item.original.url || amazonSearchUrl(origQuery);
+  const orig = originalLink(item);
+  const origShop = orig.store ? orig.store.name : "Amazon";
   const itemSave = Math.min(99, Math.max(0, Math.round((1 - item.dupe.price / item.original.price) * 100)));
   const match = item.matchScore ? `<span class="item-match">${item.matchScore}</span>` : "";
   const compare = compareNoteMarkup(item.compareNote);
@@ -7662,7 +7724,7 @@ function itemMarkup(item) {
       </div>
       <p class="item-diff"><span class="item-diff-range">Original ${fmtUSD(item.original.price)} <span aria-hidden="true">→</span> Dupe ${fmtUSD(item.dupe.price)}</span><span class="item-diff-save">SAVE ${itemSave}%</span></p>
       <div class="item-actions">
-        <a class="item-buy is-orig" href="${origHref}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-shop="original" data-brand-name="${item.original.brand}" data-item="${item.original.brand} ${item.original.name}" data-query="${origQuery}" aria-label="Shop the original ${item.original.brand} ${item.original.name} on Amazon">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
+        <a class="item-buy is-orig" href="${orig.href}"${linkAttrs(orig.sponsored)} data-affiliate="${orig.retailer}" data-shop="original" data-brand-name="${item.original.brand}" data-item="${item.original.brand} ${item.original.name}" data-query="${origQuery}" aria-label="Shop the original ${item.original.brand} ${item.original.name} on ${origShop}">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
         <a class="item-buy is-dupe" href="${dupeHref}"${affiliateLinkAttrs(retailer)} data-affiliate="${retailer}" data-shop="dupe" data-brand-name="${item.dupe.brand}" data-item="${item.dupe.brand} ${item.dupe.name}" data-query="${dupeQuery}" aria-label="Shop the dupe ${item.dupe.brand} ${item.dupe.name} on ${retailer === "amazon" ? "Amazon" : "YesStyle"}">SHOP DUPE <span aria-hidden="true">→</span></a>
       </div>
       ${compare}

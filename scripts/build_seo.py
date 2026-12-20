@@ -294,6 +294,7 @@ class Site:
         self.yesstyle_live = self._bool_const(app_src, "yesstyleLive", False)
         self.awin_mid = self._string_const(app_src, "awinMid") or "YOUR_AWIN_MID"
         self.awin_affid = self._string_const(app_src, "awinAffid") or "YOUR_AWIN_AFFID"
+        self.brand_stores = self._json_object_const(app_src, "BRAND_STORES")
 
     @staticmethod
     def _string_const(src, name):
@@ -307,6 +308,40 @@ class Site:
     def _bool_const(src, name, default):
         m = re.search(r"%s:\s*(true|false)" % re.escape(name), src)
         return (m.group(1) == "true") if m else default
+
+    @staticmethod
+    def _json_object_const(src, name):
+        """Read a JSON-shaped object literal such as BRAND_STORES from app.js."""
+        m = re.search(r"const\s+%s\s*=\s*\{" % re.escape(name), src)
+        if not m:
+            return {}
+        start = src.index("{", m.start())
+        depth = 0
+        in_str = False
+        escape = False
+        for i in range(start, len(src)):
+            ch = src[i]
+            if in_str:
+                if escape:
+                    escape = False
+                elif ch == "\\":
+                    escape = True
+                elif ch == '"':
+                    in_str = False
+                continue
+            if ch == '"':
+                in_str = True
+            elif ch == "{":
+                depth += 1
+            elif ch == "}":
+                depth -= 1
+                if depth == 0:
+                    body = src[start:i + 1]
+                    try:
+                        return json.loads(body)
+                    except ValueError:
+                        return {}
+        return {}
 
     # ---- affiliate plumbing (mirrors assets/app.js) ----
 
@@ -332,9 +367,34 @@ class Site:
         return self.amazon_live if retailer == "amazon" else self.yesstyle_live
 
     def affiliate_attrs(self, retailer: str) -> str:
-        if self.is_live(retailer):
+        return self.link_attrs(self.is_live(retailer))
+
+    @staticmethod
+    def link_attrs(sponsored: bool) -> str:
+        if sponsored:
             return ' target="_blank" rel="noopener noreferrer sponsored"'
         return ' target="_blank" rel="noopener noreferrer"'
+
+    # ---- first-party brand stores (mirrors BRAND_STORES / originalLink in app.js) ----
+
+    def brand_store(self, brand):
+        return self.brand_stores.get(str(brand or "").strip().lower())
+
+    def original_link(self, item):
+        orig = item["original"]
+        if orig.get("url"):
+            return {"href": orig["url"], "retailer": "amazon", "store": None, "sponsored": True}
+        store = self.brand_store(orig.get("brand"))
+        if store:
+            return {
+                "href": orig.get("officialUrl") or store["url"],
+                "retailer": "official",
+                "store": store,
+                "sponsored": bool(store.get("sponsored")),
+            }
+        query = orig.get("query") or f"{orig['brand']} {orig['name']}"
+        return {"href": self.amazon_search_url(query), "retailer": "amazon", "store": None,
+                "sponsored": self.amazon_live}
 
     def image_url(self, look, prefix=""):
         return f"{prefix}{look['image']}?v={self.asset_v}"
@@ -585,7 +645,9 @@ def item_markup(site: Site, item) -> str:
     dupe_query = item["dupe"].get("query") or f"{item['dupe']['brand']} {item['dupe']['name']}"
     orig_query = item["original"].get("query") or f"{item['original']['brand']} {item['original']['name']}"
     dupe_href = item["dupe"].get("url") or site.affiliate_url(retailer, dupe_query)
-    orig_href = item["original"].get("url") or site.amazon_search_url(orig_query)
+    orig = site.original_link(item)
+    orig_href = orig["href"]
+    orig_shop = orig["store"]["name"] if orig["store"] else "Amazon"
     save = item_save_pct(item)
     orig_name = f"{item['original']['brand']} {item['original']['name']}"
     dupe_name = f"{item['dupe']['brand']} {item['dupe']['name']}"
@@ -619,7 +681,7 @@ def item_markup(site: Site, item) -> str:
           </div>
           <p class="item-diff"><span class="item-diff-range">Original {fmt_usd(item["original"]["price"])} <span aria-hidden="true">→</span> Dupe {fmt_usd(item["dupe"]["price"])}</span><span class="item-diff-save">SAVE {save}%</span></p>
           <div class="item-actions">
-            <a class="item-buy is-orig" href="{attr(orig_href)}"{site.affiliate_attrs("amazon")} data-affiliate="amazon" data-shop="original" data-brand-name="{attr(item["original"]["brand"])}" data-item="{attr(orig_name)}" data-query="{attr(orig_query)}" aria-label="Shop the original {attr(orig_name)} on Amazon">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
+            <a class="item-buy is-orig" href="{attr(orig_href)}"{site.link_attrs(orig["sponsored"])} data-affiliate="{attr(orig["retailer"])}" data-shop="original" data-brand-name="{attr(item["original"]["brand"])}" data-item="{attr(orig_name)}" data-query="{attr(orig_query)}" aria-label="Shop the original {attr(orig_name)} on {attr(orig_shop)}">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
             <a class="item-buy is-dupe" href="{attr(dupe_href)}"{site.affiliate_attrs(retailer)} data-affiliate="{attr(retailer)}" data-shop="dupe" data-brand-name="{attr(item["dupe"]["brand"])}" data-item="{attr(dupe_name)}" data-query="{attr(dupe_query)}" aria-label="Shop the dupe {attr(dupe_name)} on {dupe_shop}">SHOP DUPE <span aria-hidden="true">→</span></a>
           </div>
           {compare}
@@ -768,7 +830,7 @@ def look_jsonld(site: Site, look, t, canonical, desc) -> str:
                         "name": "Original",
                         "price": f"{item['original']['price']:.2f}",
                         "priceCurrency": "USD",
-                        "url": item["original"].get("url") or site.amazon_search_url(orig_query),
+                        "url": site.original_link(item)["href"],
                         "availability": "https://schema.org/InStock",
                     },
                     {
