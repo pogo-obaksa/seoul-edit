@@ -789,7 +789,166 @@ def related_cards_html(look, looks) -> str:
     return "".join(cards)
 
 
-def look_jsonld(site: Site, look, t, canonical, desc) -> str:
+# --------------------------------------------------------------------------
+# Per-look FAQ (visible accordion + FAQPage JSON-LD)
+# --------------------------------------------------------------------------
+
+def join_and(parts) -> str:
+    parts = list(parts)
+    if len(parts) == 1:
+        return parts[0]
+    return ", ".join(parts[:-1]) + " and " + parts[-1]
+
+
+def original_display_name(item) -> str:
+    brand, name = item["original"]["brand"], item["original"]["name"]
+    if name.lower().startswith(brand.lower()):
+        return name
+    return f"{brand} {name}"
+
+
+def celebrity_in_title(look) -> bool:
+    """True when the look title already repeats the celebrity's first name."""
+    celeb = (look.get("celebrity") or "").strip()
+    if not celeb:
+        return False
+    first = re.split(r"[\s(]", celeb)[0]
+    if len(first) < 1:
+        return False
+    return re.search(r"\b%s\b" % re.escape(first), look["title"], re.I) is not None
+
+
+def possessive(name: str) -> str:
+    return name + ("'" if name.endswith("s") else "'s")
+
+
+def look_faq(site: Site, look, t) -> list:
+    """Three plain-text Q/A pairs derived from the look data (page + JSON-LD share them)."""
+    title = look["title"]
+    celeb = (look.get("celebrity") or "").strip()
+    celeb_short = short_name(celeb) if celeb else ""
+    character = (look.get("character") or "").strip()
+    show = look["show"].rstrip().rstrip("?").rstrip()
+    beauty = look["vertical"] == "beauty"
+    verb = "use" if beauty else "wear"
+    noun = "product" if beauty else "piece"
+    n = len(look["items"])
+    in_title = celebrity_in_title(look)
+    all_word = "Both" if n == 2 else f"All {n}"
+
+    # Q1 — what is in the look
+    if character and celeb:
+        q1 = f"What did {celeb} {verb} as {character} in {show}?"
+    elif celeb and in_title:
+        q1 = f"What did {celeb} {verb} in this look?"
+    elif celeb:
+        q1 = f"What did {celeb} {verb} in the {title}?"
+    elif beauty:
+        q1 = f"What products are in {title}?"
+    else:
+        q1 = f"What pieces make up the {title} look?"
+
+    listing = join_and(
+        f"{original_display_name(it)} ({fmt_usd(it['original']['price'])})" for it in look["items"]
+    )
+    plural = f"{noun}s" if n != 1 else noun
+    if beauty:
+        a1 = (f"{title} is built around {n} {plural}: {listing}. "
+              "Each one is paired with an affordable dupe that does the same job in the routine.")
+    else:
+        a1 = (f"{title} is built around {n} {plural}: {listing}. "
+              "Each piece is matched with a cheaper dupe chosen for the same silhouette and finish.")
+
+    # Q2 — where to buy originals and dupes
+    if celeb and not in_title:
+        q2 = f"Where can I buy {possessive(celeb_short)} look or affordable dupes?"
+    elif "'s" in title or "’s" in title:
+        q2 = f"Where can I buy {title} pieces or affordable dupes?"
+    else:
+        q2 = f"Where can I buy the {title} pieces or affordable dupes?"
+
+    official_names = []
+    amazon_orig = 0
+    for it in look["items"]:
+        ol = site.original_link(it)
+        if ol["retailer"] == "official" and ol["store"]:
+            if ol["store"]["name"] not in official_names:
+                official_names.append(ol["store"]["name"])
+        elif ol["retailer"] == "amazon":
+            amazon_orig += 1
+    dupe_amazon = sum(1 for it in look["items"] if it["dupe"].get("retailer", "amazon") == "amazon")
+    dupe_yesstyle = n - dupe_amazon
+    if not official_names and dupe_yesstyle == 0:
+        buy_sentence = f"{all_word} originals and their affordable dupes link to Amazon."
+    else:
+        if official_names:
+            rest = ("" if amazon_orig == 0 else
+                    ", with the other piece on Amazon" if amazon_orig == 1 else
+                    f", with the other {amazon_orig} pieces on Amazon")
+            orig_sentence = f"Shop the originals at the official stores for {join_and(official_names)}{rest}."
+        else:
+            orig_sentence = f"{all_word} originals link to Amazon."
+        if dupe_yesstyle == 0:
+            dupe_sentence = f"Affordable dupes for {'both' if n == 2 else 'all ' + str(n)} pieces are on Amazon."
+        elif dupe_amazon == 0:
+            dupe_sentence = f"Affordable dupes for {'both' if n == 2 else 'all ' + str(n)} pieces are on YesStyle."
+        else:
+            dupe_sentence = f"Affordable dupes are split between Amazon ({dupe_amazon}) and YesStyle ({dupe_yesstyle})."
+        buy_sentence = f"{orig_sentence} {dupe_sentence}"
+    a2 = (f"{buy_sentence} The SHOP ORIGINAL and SHOP DUPE buttons on this page "
+          "open the matching store, product or search page; some links are affiliate links.")
+
+    # Q3 — original total vs. dupe set
+    dupe_label = "Amazon dupe set" if dupe_amazon == n else "dupe set"
+    if celeb and not in_title:
+        q3 = f"How much does {possessive(celeb_short)} look cost vs. the {dupe_label}?"
+    else:
+        q3 = f"How much does {title} cost vs. the {dupe_label}?"
+    save_usd = fmt_usd(round(t["orig"] - t["dupe"], 2))
+    dupe_phrase = "the Amazon dupe set" if dupe_amazon == n else "the dupe set"
+    a3 = (f"The original set totals {fmt_usd(t['orig'])} and {dupe_phrase} comes to {fmt_usd(t['dupe'])}, "
+          f"so swapping every piece saves {save_usd} ({t['save']}%). Prices are comparison estimates in USD "
+          f"checked on {site.price_checked}, not live quotes, so confirm the current price on the retailer’s page.")
+
+    return [{"q": q1, "a": a1}, {"q": q2, "a": a2}, {"q": q3, "a": a3}]
+
+
+def faq_jsonld(faq) -> dict:
+    return {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": entry["q"],
+                "acceptedAnswer": {"@type": "Answer", "text": entry["a"]},
+            }
+            for entry in faq
+        ],
+    }
+
+
+def faq_section(faq) -> str:
+    rows = []
+    for i, entry in enumerate(faq, 1):
+        rows.append(f'''        <details class="faq-item" open>
+          <summary><span class="faq-num" aria-hidden="true">{i:02d}</span><span class="faq-q">{esc(entry["q"])}</span></summary>
+          <p class="faq-a">{esc(entry["a"])}</p>
+        </details>''')
+    return f'''
+    <section class="look-faq" aria-labelledby="look-faq-title">
+      <div class="look-faq-head">
+        <p class="look-faq-kicker">FAQ</p>
+        <h2 id="look-faq-title">Frequently asked</h2>
+        <p class="look-faq-note">Quick answers on the pieces, where to buy them, and what the dupe swap saves.</p>
+      </div>
+      <div class="look-faq-list">
+{chr(10).join(rows)}
+      </div>
+    </section>'''
+
+
+def look_jsonld(site: Site, look, t, canonical, desc, faq=None) -> str:
     product = {
         "@context": "https://schema.org",
         "@type": "Product",
@@ -860,7 +1019,10 @@ def look_jsonld(site: Site, look, t, canonical, desc) -> str:
             {"@type": "ListItem", "position": 3, "name": look["title"], "item": canonical},
         ],
     }
-    return "\n".join([jsonld_block(product), jsonld_block(item_list), jsonld_block(breadcrumb)])
+    blocks = [jsonld_block(product), jsonld_block(item_list), jsonld_block(breadcrumb)]
+    if faq:
+        blocks.append(jsonld_block(faq_jsonld(faq)))
+    return "\n".join(blocks)
 
 
 def build_look_page(site: Site, look, idx, looks) -> str:
@@ -890,7 +1052,8 @@ def build_look_page(site: Site, look, idx, looks) -> str:
 
     items_markup = "".join(item_markup(site, item) for item in look["items"])
     ref_html = reference_section(site, look)
-    jsonld = look_jsonld(site, look, t, canonical, desc)
+    faq = look_faq(site, look, t)
+    jsonld = look_jsonld(site, look, t, canonical, desc, faq)
 
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -963,6 +1126,7 @@ def build_look_page(site: Site, look, idx, looks) -> str:
         </div>
       </div>
     </article>
+{faq_section(faq)}
 
     <section class="look-related" aria-labelledby="related-title">
       <h2 id="related-title">Related looks</h2>

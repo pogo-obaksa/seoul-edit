@@ -2306,6 +2306,85 @@ button { font: inherit; color: inherit; }
 }
 .look-permalink a { border-bottom: 1px solid var(--rule-2); padding-bottom: 2px; }
 .look-permalink a:hover { border-color: var(--ink); }
+.look-faq {
+  margin-top: 56px;
+  padding-top: 18px;
+  border-top: 1px solid var(--ink);
+  display: grid;
+  grid-template-columns: minmax(0, 0.55fr) minmax(0, 1.45fr);
+  gap: 18px 48px;
+}
+.look-faq-kicker {
+  margin: 0 0 10px;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.look-faq-head h2 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(28px, 3vw, 38px);
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  margin: 0;
+}
+.look-faq-note {
+  margin: 12px 0 0;
+  max-width: 30ch;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.look-faq-list { border-top: 1px solid var(--rule); min-width: 0; }
+.faq-item { border-bottom: 1px solid var(--rule); }
+.faq-item summary {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) 18px;
+  align-items: baseline;
+  gap: 0 8px;
+  padding: 16px 0 14px;
+  cursor: pointer;
+  list-style: none;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "+";
+  grid-column: 3;
+  justify-self: end;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.2;
+  color: var(--muted);
+}
+.faq-item[open] summary::after { content: "–"; }
+.faq-num {
+  font-size: 9.5px;
+  letter-spacing: 0.16em;
+  color: var(--muted-2);
+  font-variant-numeric: tabular-nums;
+}
+.faq-q {
+  font-family: var(--display);
+  font-size: 21px;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.faq-a {
+  margin: 0 0 18px;
+  padding-left: 38px;
+  max-width: 68ch;
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: var(--ink-2);
+}
+@media (max-width: 900px) {
+  .look-faq { grid-template-columns: 1fr; gap: 8px; margin-top: 44px; }
+  .look-faq-note { max-width: none; margin-bottom: 10px; }
+  .faq-q { font-size: 18px; }
+  .faq-a { padding-left: 0; }
+}
 
 /* ---------- responsive --------------------------------------------------- */
 
