@@ -3221,3 +3221,254 @@ body.cq-cam-open { overflow: hidden; }
   .cq-picks-head { padding-top: 20px; }
   .cq-result-actions .btn { flex: 1 1 140px; justify-content: center; }
 }
+
+/* ---------- SEO hub pages: celebs / shows / brands / items ---------- */
+
+.hub-main { padding-bottom: 80px; }
+.hub-main .guide-lede { max-width: 64ch; }
+
+.hub-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 26px 0 38px;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+}
+.hub-stat {
+  padding: 15px 18px 16px 0;
+  border-right: 1px solid var(--rule);
+  min-width: 0;
+}
+.hub-stat + .hub-stat { padding-left: 18px; }
+.hub-stat:last-child { border-right: 0; }
+.hub-stat dt {
+  margin: 0 0 6px;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.hub-stat dd {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(22px, 2.3vw, 30px);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.hub-stat dd small {
+  display: inline-block;
+  margin-left: 4px;
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.hub-grid { padding-top: 6px; }
+
+.hub-section { margin: 46px 0 0; }
+.hub-section h2 {
+  margin: 0 0 6px;
+  padding-top: 18px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(22px, 2.3vw, 28px);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.hub-section-note {
+  margin: 0 0 18px;
+  max-width: 74ch;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.hub-more {
+  margin: 30px 0 0;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--muted-2);
+}
+.hub-more a { border-bottom: 1px solid var(--rule-2); padding-bottom: 1px; }
+.hub-more a:hover { border-color: var(--ink); color: var(--ink); }
+
+.hub-directory {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--ink);
+  border-left: 1px solid var(--rule);
+}
+.hub-directory a {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 13px 14px 12px;
+  border-right: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  transition: background 0.2s ease;
+  min-width: 0;
+}
+.hub-directory a:hover { background: var(--wash); }
+.hub-directory b {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  overflow-wrap: anywhere;
+}
+.hub-directory span {
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+  line-height: 1.4;
+}
+
+.hub-index-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 18px;
+  margin: 0;
+}
+.hub-index-links a {
+  font-size: 13px;
+  color: var(--ink-2);
+  border-bottom: 1px solid var(--rule-2);
+  padding-bottom: 1px;
+}
+.hub-index-links a:hover { border-color: var(--ink); color: var(--ink); }
+.hub-index-links a span {
+  margin-left: 4px;
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+  color: var(--muted-2);
+  font-variant-numeric: tabular-nums;
+}
+.hub-index-lead {
+  margin: 18px 0 10px;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.hub-index-lead a { border-bottom: 1px solid var(--rule-2); padding-bottom: 1px; }
+.hub-index-lead a:hover { border-color: var(--ink); color: var(--ink); }
+.hub-index-links-page { margin-top: 4px; }
+
+.hub-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px 10px;
+  margin: 16px 0 0;
+  padding: 10px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.hub-links-label {
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+  margin-right: 2px;
+}
+.hub-links a {
+  color: var(--ink-2);
+  border-bottom: 1px solid var(--rule-2);
+  padding-bottom: 1px;
+}
+.hub-links a:hover { border-color: var(--ink); color: var(--ink); }
+.hub-links .sep { color: var(--rule-2); }
+
+.hub-shop-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 34px;
+  padding: 16px 18px;
+  border: 1px solid var(--rule);
+  border-left: 2px solid var(--ink);
+  background: var(--wash);
+}
+.hub-shop-box p {
+  flex: 1 1 320px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--ink-2);
+}
+.hub-shop-box .btn { padding: 10px 16px; font-size: 9.5px; letter-spacing: 0.14em; }
+
+.hub-korea-note {
+  margin: 0 0 26px;
+  padding: 13px 16px;
+  border-left: 2px solid var(--accent);
+  background: var(--wash);
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--ink-2);
+}
+.item-korea-tip-inline {
+  margin-right: 8px;
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 14px;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.hub-shop-link {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--rule-2);
+  padding-bottom: 1px;
+}
+.hub-shop-link:hover { border-color: var(--ink); color: var(--ink); }
+.hub-shop-cell { display: inline-flex; flex-wrap: wrap; gap: 4px 6px; align-items: baseline; }
+.hub-shop-cell .sep { color: var(--rule-2); }
+
+/* item cards: K-beauty "Cheaper in Korea" tip + brand links */
+.item-korea-tip {
+  display: block;
+  margin-top: 5px;
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 12.5px;
+  line-height: 1.35;
+  letter-spacing: 0;
+  color: var(--accent);
+}
+a.brand-link { border-bottom: 1px solid transparent; padding-bottom: 1px; }
+a.brand-link:hover { border-color: currentColor; color: var(--ink); }
+
+@media (max-width: 1024px) {
+  .hub-directory { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 900px) {
+  .hub-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hub-stat:nth-child(2n) { border-right: 0; }
+  .hub-stat:nth-child(2n + 1) { padding-left: 0; }
+  .hub-stat:nth-child(n + 3) { border-top: 1px solid var(--rule); }
+}
+@media (max-width: 780px) {
+  .hub-directory { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hub-directory b { font-size: 16px; }
+  .hub-section { margin-top: 34px; }
+  .hub-shop-box { padding: 14px 14px; }
+  .hub-shop-box .btn { flex: 1 1 140px; justify-content: center; }
+  .item-korea-tip { font-size: 11.5px; }
+}

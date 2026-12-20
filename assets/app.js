@@ -75,7 +75,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261219g";
+const ASSET_V = "20261220a";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -7689,7 +7689,63 @@ function swatchMarkup(item) {
       </div>`;
 }
 
-function itemMarkup(item) {
+/* ------------------------------------------- K-beauty "Cheaper in Korea" tip
+   Korean K-beauty brands are usually cheaper at Olive Young and Korean retail
+   than on US listings, so every item card carrying one shows a minimal
+   one-line tip. `item.koreaTip` overrides the default text; `false` hides it.
+   ------------------------------------------------------------------------- */
+const K_BEAUTY_BRANDS = new Set([
+  "3ce", "amuse", "anua", "aphrona", "banila co", "beauty of joseon", "biodance",
+  "clio", "colorgram", "cosrx", "d'alba", "d’alba", "dasique", "dr.althea",
+  "dr.melaxin", "espoir", "etude", "fwee", "goodal", "haruharu wonder", "hera",
+  "i'm from", "innisfree", "jungsaemmool", "kahi", "laka", "laneige", "ma:nyo",
+  "medicube", "missha", "peripera", "purito", "rom&nd", "sulwhasoo", "tirtir",
+  "too cool for school", "torriden", "unleashia"
+]);
+
+const BRAND_SLUG_OVERRIDE = {
+  "rom&nd": "romand",
+  "d'alba": "dalba",
+  "d’alba": "dalba",
+  "ma:nyo": "manyo",
+  "dr.althea": "dr-althea",
+  "banila co": "banila-co",
+  "i'm from": "im-from",
+  "l'oréal paris": "loreal-paris"
+};
+
+function brandSlug(name) {
+  const key = String(name || "").trim().toLowerCase().replace(/’/g, "'");
+  if (BRAND_SLUG_OVERRIDE[key]) return BRAND_SLUG_OVERRIDE[key];
+  return key
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/'/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+function brandMarkup(name) {
+  const text = htmlEsc(name);
+  if (!name || BRAND_EXCLUDE.has(name)) return text;
+  return `<a class="brand brand-link" href="brands/${brandSlug(name)}.html">${text}</a>`;
+}
+
+function koreaTipFor(item, side, look) {
+  if (item.koreaTip === false) return "";
+  const custom = typeof item.koreaTip === "string" ? item.koreaTip.trim() : "";
+  const brand = String((item[side] && item[side].brand) || "").trim().toLowerCase().replace(/’/g, "'");
+  if (look && look.vertical === "beauty" && K_BEAUTY_BRANDS.has(brand)) {
+    return custom || "Tip: Cheaper in Korea";
+  }
+  return "";
+}
+
+function koreaTipMarkup(tip) {
+  return tip ? `<span class="item-korea-tip">· ${htmlEsc(tip)}</span>` : "";
+}
+
+function itemMarkup(item, look) {
   const retailer = item.dupe.retailer;
   const dupeQuery = item.dupe.query || `${item.dupe.brand} ${item.dupe.name}`;
   const dupeHref = item.dupe.url || affiliateUrl(retailer, dupeQuery);
@@ -7701,6 +7757,8 @@ function itemMarkup(item) {
   const compare = compareNoteMarkup(item.compareNote);
   const checked = item.checkedAt ? `<p class="item-checked">${item.checkedAt}</p>` : "";
   const swatch = swatchMarkup(item);
+  const origTip = koreaTipFor(item, "original", look);
+  const dupeTip = koreaTipFor(item, "dupe", look);
   return `
     <div class="item">
       <div class="item-head">
@@ -7711,15 +7769,17 @@ function itemMarkup(item) {
       <div class="item-cols">
         <div class="item-col orig">
           <span class="item-badge">Original</span>
-          <span class="brand">${item.original.brand}</span>
+          ${brandMarkup(item.original.brand)}
           <span class="name">${item.original.name}</span>
           <span class="amt">${fmtUSD(item.original.price)}</span>
+          ${koreaTipMarkup(origTip)}
         </div>
         <div class="item-col dupe">
           <span class="item-badge">Dupe · Save ${itemSave}%</span>
-          <span class="brand">${item.dupe.brand}</span>
+          ${brandMarkup(item.dupe.brand)}
           <span class="name">${item.dupe.name}</span>
           <span class="amt">${fmtUSD(item.dupe.price)}</span>
+          ${koreaTipMarkup(dupeTip)}
         </div>
       </div>
       <p class="item-diff"><span class="item-diff-range">Original ${fmtUSD(item.original.price)} <span aria-hidden="true">→</span> Dupe ${fmtUSD(item.dupe.price)}</span><span class="item-diff-save">SAVE ${itemSave}%</span></p>
@@ -7766,7 +7826,7 @@ function openLook(slug) {
         ${referenceMarkup(look)}
 
         <div class="items-head"><h3>The breakdown</h3><span>${look.items.length} pieces</span></div>
-        ${look.items.map(itemMarkup).join("")}
+        ${look.items.map((item) => itemMarkup(item, look)).join("")}
 
         <div class="modal-cta">
           <a class="btn btn-primary" href="${amazonSearchUrl(look.shopQuery ? look.shopQuery.amazon : look.title)}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-shop="dupe" data-look-slug="${look.slug}" data-brand-name="Dupe set" data-item="${look.title}">Shop the dupe set on Amazon</a>
