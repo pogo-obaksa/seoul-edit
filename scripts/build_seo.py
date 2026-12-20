@@ -2769,6 +2769,57 @@ def _write_pages(dir_path: Path, pages: dict):
     return removed
 
 
+CANONICAL_RE = re.compile(r'<link rel="canonical" href="([^"]+)"')
+# Root files that intentionally carry no canonical: the GitHub Pages 404 page
+# (noindex) and the Google Search Console HTML verification file.
+NO_CANONICAL_FILES = {"404.html", "84c19c8cc1fe5c46d777db0081ccabe9.html"}
+
+
+def expected_canonical(root: Path, page: Path) -> str:
+    rel = page.relative_to(root).as_posix()
+    if rel == "index.html":
+        return f"{SITE}/"
+    if rel.endswith("/index.html"):
+        return f"{SITE}/{rel[:-len('index.html')]}"
+    return f"{SITE}/{rel}"
+
+
+def audit_canonicals(root: Path) -> list:
+    """Every live page must have exactly one self-referencing canonical.
+
+    Duplicate URLs without a user-selected canonical (Search Console 2026-12-21:
+    the legacy /test/harutest-cream-bun from the pre-relaunch site) come from
+    pages that were crawled without a canonical. This keeps the static site from
+    shipping another one; the legacy URL itself now hits 404.html (noindex).
+    """
+    problems: list = []
+    seen: dict = {}
+    for page in sorted(root.rglob("*.html")):
+        rel = page.relative_to(root).as_posix()
+        if rel.startswith(".git/") or rel in NO_CANONICAL_FILES:
+            continue
+        html_text = page.read_text(encoding="utf-8")
+        found = CANONICAL_RE.findall(html_text)
+        expected = expected_canonical(root, page)
+        if len(found) != 1:
+            problems.append(f"{rel}: {len(found)} canonical tags (expected 1)")
+            continue
+        if found[0] != expected:
+            problems.append(f"{rel}: canonical {found[0]} != {expected}")
+        if found[0] in seen:
+            problems.append(f"{rel}: canonical {found[0]} also used by {seen[found[0]]}")
+        seen[found[0]] = rel
+    sitemap = root / "sitemap.xml"
+    if sitemap.exists():
+        locs = set(re.findall(r"<loc>([^<]+)</loc>", sitemap.read_text(encoding="utf-8")))
+        for url, rel in seen.items():
+            if rel == "404.html":
+                continue
+            if url not in locs:
+                problems.append(f"{rel}: canonical {url} missing from sitemap.xml")
+    return problems
+
+
 def update_index_hub_links(index_path: Path, hub: HubIndex):
     """Refresh the crawlable static <a href> directory blocks in index.html."""
     original = index_path.read_text(encoding="utf-8")
@@ -2941,6 +2992,10 @@ def main() -> int:
     changed_index = update_index_noscript(root / "index.html", site)
     hub_updated, hub_missing = update_index_hub_links(root / "index.html", hub)
 
+    canon_problems = audit_canonicals(root)
+    for problem in canon_problems:
+        print(f"[canonical] {problem}", file=sys.stderr)
+
     print(f"looks: {written} pages -> {looks_dir}")
     print(f"report: {report_path.relative_to(root)}")
     print(f"celebs: {len(hub.celeb_entries)} pages + index")
@@ -2951,7 +3006,8 @@ def main() -> int:
     print(f"index noscript: {'updated' if changed_index else 'unchanged'}")
     print(f"index hub links: {', '.join(hub_updated) if hub_updated else 'unchanged'}"
           + (f" (missing markers: {', '.join(hub_missing)})" if hub_missing else ""))
-    return 0
+    print(f"canonical audit: {'OK' if not canon_problems else str(len(canon_problems)) + ' problem(s)'}")
+    return 1 if canon_problems else 0
 
 
 if __name__ == "__main__":
