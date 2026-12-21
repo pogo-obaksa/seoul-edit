@@ -25,6 +25,8 @@
     var path = location.pathname || "";
     var m = path.match(/\/looks\/([^\/]+)\.html$/);
     if (m) return m[1];
+    var pm = path.match(/\/products\/([^\/]+)\.html$/);
+    if (pm && pm[1] !== "index") return "product-" + pm[1];
     var h = (location.hash || "").match(/^#look-(.+)$/);
     if (h) return h[1];
     if (/personal-color\.html$/.test(path)) return "personal-color";

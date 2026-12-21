@@ -299,7 +299,337 @@ def item_category_slugs(look, item) -> list:
         if vertical == "beauty" and rx.search(full_text):
             return [slug]
     return ["skincare"]
-    
+
+
+# --------------------------------------------------------------------------
+# P1② Multi-dimensional facets: mood · season · occasion · concern
+#
+# The tags are stored on every LOOK in assets/app.js (mood/season/occasion/
+# concern); derive_facets() below is the rule set that wrote them and acts as
+# the fallback for any look that arrives without the fields (the Tue/Fri
+# update routine appends looks to LOOKS).
+# --------------------------------------------------------------------------
+
+LUXURY_BRANDS = {
+    "chanel", "dior", "prada", "miu miu", "celine", "bvlgari", "ysl", "khaite", "lemaire",
+    "acne studios", "low classic", "theory", "maje", "self-portrait", "coach", "longines",
+    "mikimoto", "swarovski", "bode", "eenk", "nothing written", "matin kim", "stand oil",
+    "gentle monster",
+}
+
+FACET_LABELS = {
+    "mood": {
+        "old-money": "Old Money",
+        "office": "Office",
+        "date-night": "Date Night",
+        "glam": "Stage & Red Carpet",
+        "street": "Seoul Street",
+        "cozy": "Cozy Winter",
+    },
+    "season": {
+        "winter": "Winter",
+        "fall": "Fall",
+        "spring": "Spring",
+        "summer": "Summer",
+    },
+    "concern": {
+        "dryness": "Dryness & Hydration",
+        "sensitive": "Redness & Sensitivity",
+        "brightening": "Dark Spots & Brightening",
+        "anti-aging": "Firming & Anti-Aging",
+        "pores": "Pores & Texture",
+        "acne": "Blemishes & Acne",
+    },
+    "occasion": {
+        "airport": "Airport",
+        "office": "Office",
+        "date": "Date",
+        "stage": "Stage & Red Carpet",
+        "wedding": "Wedding Guest",
+        "everyday": "Everyday",
+    },
+}
+
+MOOD_ORDER = ["old-money", "office", "date-night", "glam", "street", "cozy"]
+SEASON_ORDER = ["winter", "fall", "spring", "summer"]
+CONCERN_ORDER = ["dryness", "sensitive", "brightening", "anti-aging", "pores", "acne"]
+
+FACET_BLURBS = {
+    "mood": {
+        "old-money": "Tailored coats, cashmere, pearls and monochrome — the quiet-luxury wardrobe K-drama heiresses and brand ambassadors keep wearing, priced twice.",
+        "office": "Blazers, tailored trousers, poplin shirts and the understated beauty that goes with a 9-to-6 desk.",
+        "date-night": "Velvet, sequins, satin and soft-glow makeup for dinner dates, weddings, parties and year-end nights.",
+        "glam": "Stage-cam makeup, sculpted cat-eyes, sequins, crystal earrings and the hero looks from music videos and award stages.",
+        "street": "Oversized hoodies, track jackets, baggy jeans, chunky sneakers and Y2K layers straight from Seoul's streets and dance practices.",
+        "cozy": "Shearling, cashmere, knit beanies, UGG boots and the layered airport looks that survive a Seoul December.",
+    },
+    "season": {
+        "winter": "Shearling, wool coats, cashmere knits, beanie-and-boot layers and the winter skincare that keeps glass skin through a Seoul December.",
+        "fall": "Trench coats, suede, cardigans, blazers and the transitional layered looks between warm and cold.",
+        "spring": "Pastel knits, light dresses and fresh, dewy makeup for the first warm weeks of the year.",
+        "summer": "Tank tops, tees, mini dresses and the light layers that work when the temperature climbs.",
+    },
+    "concern": {
+        "dryness": "Hyaluronic acid, barrier creams, essences and overnight masks for tight, dull, dehydrated skin.",
+        "sensitive": "Cica, heartleaf, madecassoside and oat — calming K-beauty for flushing, stinging, reactive skin.",
+        "brightening": "Niacinamide, tranexamic acid, vitamin C, rice and arbutin for dark spots and uneven tone.",
+        "anti-aging": "PDRN, retinol, peptides and collagen for firmness, fine lines and tired eyes.",
+        "pores": "Toner pads, AHA/BHA and pore-tightening serums for visible pores and rough texture.",
+        "acne": "Tea tree, cica and blemish pads for breakouts, spots and excess sebum.",
+    },
+}
+
+
+def _facet_text(look, fields=("title", "blurb", "eyebrow", "episode")) -> str:
+    return " ".join(str(look.get(f) or "") for f in fields).lower()
+
+
+def _facet_items_text(look) -> str:
+    return " ".join(
+        f"{it['role']} {it['original']['name']} {it['dupe']['name']}" for it in look["items"]
+    ).lower()
+
+
+def _facet_brands(look):
+    return {norm_brand_key(it[s]["brand"]) for it in look["items"] for s in ("original", "dupe")}
+
+
+def derive_facets(look) -> dict:
+    """Rule-based facet tags (mood/season/occasion/concern) for one look."""
+    txt = _facet_text(look)
+    title = str(look.get("title") or "").lower()
+    it = _facet_items_text(look)
+    brands = _facet_brands(look)
+    styles = set(look.get("styles") or [])
+    tags = set(look.get("tags") or [])
+    fashion = look.get("vertical") == "fashion"
+    beauty = look.get("vertical") == "beauty"
+
+    mood, season, occasion, concern = set(), set(), set(), set()
+
+    # ---- mood
+    if tags & {"glam", "mv", "awards"} or re.search(
+            r"\bred carpet\b|\bspotlight\b|sequin|\bcrystal\b|feather|hero look|comic-book|glitter|\bstage\b", txt):
+        mood.add("glam")
+    if fashion and ("seoul-street" in styles or tags & {"street", "y2k"}):
+        mood.add("street")
+    if "date-night" in tags or re.search(r"\bdate\b|romantic|wedding|holiday|evening|valentine|anniversary", txt):
+        mood.add("date-night")
+    if ("office" in tags or re.search(r"office|nine to six|good partner|undercover|power suit", title)
+            or (fashion and "office-chic" in styles and "drama" in tags)):
+        mood.add("office")
+    if (fashion and (brands & LUXURY_BRANDS) and styles & {"office-chic", "clean-girl"}
+            and tags & {"drama", "glam", "office", "icon", "idol"}
+            and not ("street" in mood and not mood & {"office", "glam", "date-night"})):
+        mood.add("old-money")
+    if fashion and (
+            "airport" in tags
+            or re.search(r"\bwinter\b(?![\'’]s)|\bcozy\b|\bcafe\b|\bautumn\b|\bfall\b", txt)
+            or re.search(r"shearling|cashmere|beanie|\bugg\b|\bfur\b|muffler|turtleneck|wool coat|overcoat|\btrench\b|\bscarf\b|\bcardigan\b|\bknit\b", it)):
+        mood.add("cozy")
+
+    # ---- season
+    if (re.search(r"\bwinter\b(?![\'’]s)|christmas|\bdecember\b|\bholiday\b|\bsnow\b", txt)
+            or (fashion and re.search(r"shearling|cashmere|beanie|turtleneck|wool coat|wool-blend coat|overcoat|\bugg\b|\bfur\b|muffler|puffer|down jacket|gloves|parka", it))):
+        season.add("winter")
+    if (re.search(r"\bspring\b|\bprintemps\b|\bapril\b|floral|pastel", txt)
+            or (fashion and not season and re.search(r"pastel|floral|pointelle|pistachio", it))):
+        season.add("spring")
+    if (re.search(r"\bsummer\b|\bjune\b|\bjuly\b|\baugust\b|\bbeach\b|\bvacation\b", txt)
+            or (fashion and not season and re.search(r"\btank\b|sleeveless|\bshorts\b|\bsandals\b|mini ?dress|\bsundress\b", it))):
+        season.add("summer")
+    if (re.search(r"\bautumn\b|\bfall\b|\btrench\b|september|october|november", txt)
+            or (fashion and not season and re.search(r"trench|suede|bomber|denim jacket|blazer|cardigan|ankle boots|loafer|argyle|plaid", it))):
+        season.add("fall")
+
+    # ---- occasion
+    if "airport" in tags or "airport" in title:
+        occasion.add("airport")
+    if "office" in mood:
+        occasion.add("office")
+    if "date-night" in mood:
+        occasion.add("date")
+    if "glam" in mood:
+        occasion.add("stage")
+    if re.search(r"wedding", txt):
+        occasion.add("wedding")
+    if ("casual" in tags or "off-duty" in title or "everyday" in title
+            or (beauty and "clean-girl" in styles and "glam" not in mood)):
+        occasion.add("everyday")
+
+    # ---- concern (beauty looks only)
+    if beauty:
+        full = f"{txt} {it} {' '.join(tags)}"
+        if re.search(r"hyaluron|hydrat|moistur|\bdive.in\b|barrier|atobarrier|\bessence\b|skin refiner|water bank|\baqua\b|\bb5\b|snail|ceramide|squalane|\boat\b|panthenol|\bmoisture\b", full):
+            concern.add("dryness")
+        if re.search(r"cica|centella|heartleaf|houttuynia|madecassoside|calming|soothing|\brelief\b|tea tree|mugwort|\boat\b|\bb5\b|purito|cicaplast|panthenol|zinc|trouble", full):
+            concern.add("sensitive")
+        if re.search(r"niacinamide|\btxa\b|tranexamic|vitamin c|vita c|arbutin|\brice\b|glutathione|tone.up|brighten|glow deep|peach|dark spot|tone brightening", full):
+            concern.add("brightening")
+        if re.search(r"pdrn|retinol|retinal|peptide|collagen|firm|bouncy|wrinkle|lift|booster|age.r|eye patch|eye cream|gua sha|skinbooster|spicule|reedle|bakuchiol|exosome|\bnad\b", full):
+            concern.add("anti-aging")
+        if re.search(r"\bpore\b|\bpores\b|\bpad\b|\baha\b|\bbha\b|salicylic|peel|tightening|sebum|softener|blackhead|tomato", full):
+            concern.add("pores")
+        if re.search(r"acne|trouble|tea tree|blemish|\bspot\b|breakout", full):
+            concern.add("acne")
+
+    def _order(values, order):
+        return [v for v in order if v in values]
+
+    return {
+        "mood": _order(mood, MOOD_ORDER),
+        "season": _order(season, SEASON_ORDER),
+        "occasion": _order(occasion, list(FACET_LABELS["occasion"].keys())),
+        "concern": _order(concern, CONCERN_ORDER),
+    }
+
+
+def look_facets(look) -> dict:
+    """Facet tags stored on the LOOK literal, falling back to derive_facets()."""
+    derived = derive_facets(look)
+    out = {}
+    for key in ("mood", "season", "occasion", "concern"):
+        stored = look.get(key)
+        if isinstance(stored, list):
+            valid = {v for v in stored if v in FACET_LABELS[key]}
+            out[key] = [v for v in FACET_LABELS[key] if v in valid]
+        else:
+            out[key] = derived[key]
+    return out
+
+
+# --------------------------------------------------------------------------
+# P1① Product unit DB — every original/dupe in LOOKS normalized into one
+# shared catalogue (mirrors productSlug()/ITEMS in assets/app.js).
+# --------------------------------------------------------------------------
+
+OLIVEYOUNG_SEARCH_URL = "https://www.oliveyoung.co.kr/store/search/getSearchMain.do?query={q}"
+WCONCEPT_SEARCH_URL = "https://www.wconcept.co.kr/Search?keyword={q}"
+CM29_SEARCH_URL = "https://www.29cm.co.kr/store/search?keyword={q}"
+MUSINSA_SEARCH_URL = "https://www.musinsa.com/search/goods?keyword={q}"
+
+# Korean retailer domains cited in each item's `src` price note, and where the
+# Shop in Korea tab should send a reader for that retailer. Search URLs were
+# checked on 2026-12-22 (W Concept, 29CM and Musinsa resolve to live results;
+# the brand sites are the domains quoted in `src`).
+KR_DOMAIN_RETAILERS = {
+    "wconcept.co.kr": {"retailer": "wconcept", "label": "W Concept", "search": WCONCEPT_SEARCH_URL},
+    "29cm.co.kr": {"retailer": "29cm", "label": "29CM", "search": CM29_SEARCH_URL},
+    "musinsa.com": {"retailer": "musinsa", "label": "Musinsa", "search": MUSINSA_SEARCH_URL},
+    "lowclassic.com": {"retailer": "lowclassic", "label": "LOW CLASSIC (Korea)", "url": "https://lowclassic.com/"},
+    "standoil.kr": {"retailer": "standoil", "label": "Stand Oil (Korea)", "url": "https://standoil.kr/"},
+    "mardimercredi.com": {"retailer": "mardimercredi", "label": "Mardi Mercredi (Korea)", "url": "https://mardimercredi.com/"},
+    "dalba.co.kr": {"retailer": "dalba", "label": "d’Alba (Korea)", "url": "https://dalba.co.kr/"},
+    "bobbibrown.co.kr": {"retailer": "bobbibrown", "label": "Bobbi Brown Korea", "url": "https://www.bobbibrown.co.kr/"},
+    "levi.co.kr": {"retailer": "levis", "label": "Levi’s Korea", "url": "https://www.levi.co.kr/"},
+    "shop.vans.co.kr": {"retailer": "vans", "label": "Vans Korea", "url": "https://shop.vans.co.kr/"},
+    "innisfree.com": {"retailer": "innisfree", "label": "Innisfree Korea", "url": "https://www.innisfree.com/"},
+    "ssfshop.com": {"retailer": "ssfshop", "label": "SSF Shop", "url": "https://www.ssfshop.com/"},
+}
+
+
+def product_name_key(name) -> str:
+    """Lower-case, punctuation-free key so 'Gold Serum, 30 ml' == 'Gold Serum 30 ml'."""
+    s = str(name or "").replace("’", "'").replace("‘", "'")
+    s = re.sub(r"[^a-z0-9]+", " ", s.lower())
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def product_slug(brand, name) -> str:
+    return slugify(f"{brand} {product_name_key(name)}")
+
+
+def parse_krw(text):
+    m = re.search(r"KRW\s*([\d,]+)", str(text or ""), re.I)
+    return int(m.group(1).replace(",", "")) if m else None
+
+
+def parse_oliveyoung_krw(text):
+    m = re.search(r"KRW\s*([\d,]+)\s+at\s+Olive Young", str(text or ""), re.I)
+    return int(m.group(1).replace(",", "")) if m else None
+
+
+def _offer(retailer, label, href, sponsored, *, query="", side="", brand_name="", item_name="",
+           price=None, currency="USD", note="", kind=""):
+    return {
+        "retailer": retailer, "label": label, "href": href, "sponsored": bool(sponsored),
+        "query": query, "side": side, "brand_name": brand_name, "item_name": item_name,
+        "price": price, "currency": currency, "note": note, "kind": kind,
+    }
+
+
+def global_offers_for_item(site: "Site", item, side: str) -> list:
+    """Shop-globally offers for one side of one item: the existing look-page route
+    (originalLink / affiliateUrl, with its AWIN deep link and sponsored flag) plus
+    K-beauty alternatives (tagged Amazon search, Stylevana AWIN brand search)."""
+    d = item[side]
+    brand = d.get("brand", "")
+    name = d.get("name", "")
+    brand_key = norm_brand_key(brand)
+    item_name = f"{brand} {name}"
+    offers = []
+    if side == "original":
+        orig = site.original_link(item)
+        query = d.get("query") or item_name
+        label = orig["store"]["name"] if orig["store"] else site.retailer_label(orig["retailer"])
+        offers.append(_offer(orig["retailer"], label, orig["href"], orig["sponsored"],
+                             query=query, side=side, brand_name=brand, item_name=item_name,
+                             price=d.get("price"), note="", kind="primary"))
+    else:
+        retailer = d.get("retailer", "amazon")
+        query = d.get("query") or item_name
+        href = d.get("url") or site.affiliate_url(retailer, query)
+        offers.append(_offer(retailer, site.retailer_label(retailer), href, site.is_live(retailer),
+                             query=query, side=side, brand_name=brand, item_name=item_name,
+                             price=d.get("price"), note="", kind="primary"))
+    existing = {o["retailer"] for o in offers}
+    kbeauty = brand_key in K_BEAUTY_BRANDS or brand_key in STYLEVANA_BRANDS
+    if kbeauty and brand_key not in BRAND_EXCLUDE:
+        if "amazon" not in existing:
+            offers.append(_offer("amazon", "Amazon", site.amazon_search_url(item_name), site.amazon_live,
+                                 query=item_name, side=side, brand_name=brand, item_name=item_name,
+                                 price=d.get("price"), note="search", kind="alt"))
+        if "stylevana" not in existing and brand_key in STYLEVANA_BRANDS:
+            q = STYLEVANA_BRAND_QUERIES.get(brand_key, brand_display(brand))
+            offers.append(_offer("stylevana", "Stylevana", site.stylevana_awin_url(q), site.stylevana_live,
+                                 query=q, side=side, brand_name=brand, item_name=item_name,
+                                 price=d.get("price"), note="brand search", kind="alt"))
+    return offers
+
+
+def kr_offers_for_item(site: "Site", item, side: str) -> list:
+    """Shop-in-Korea offers: Olive Young (K-beauty brands / Olive Young price notes)
+    and any Korean retailer or brand site cited in the item's `src` price note."""
+    d = item[side]
+    brand = d.get("brand", "")
+    name = d.get("name", "")
+    brand_key = norm_brand_key(brand)
+    src = str(d.get("src") or "")
+    item_name = f"{brand} {name}"
+    offers = []
+    seen = set()
+    if brand_key in K_BEAUTY_BRANDS or "olive young" in src.lower():
+        q = brand_display(brand)
+        krw = parse_oliveyoung_krw(src)
+        if krw is None and "olive young" in src.lower():
+            krw = parse_krw(src)
+        note = f"KRW {krw:,} at Olive Young (Dec 2026)" if krw else "Olive Young shelf price, Korea"
+        offers.append(_offer("oliveyoung", "Olive Young", OLIVEYOUNG_SEARCH_URL.format(q=quote(q)), False,
+                             query=q, side=side, brand_name=brand, item_name=item_name,
+                             price=krw, currency="KRW", note=note, kind="kr"))
+        seen.add("oliveyoung")
+    low = src.lower()
+    for domain, meta in KR_DOMAIN_RETAILERS.items():
+        if domain in low and meta["retailer"] not in seen:
+            krw = parse_krw(src)
+            q = brand_display(brand)
+            href = meta["search"].format(q=quote(q)) if meta.get("search") else meta["url"]
+            note = f"KRW {krw:,} · {domain} (Dec 2026)" if krw else f"{domain} (Dec 2026)"
+            offers.append(_offer(meta["retailer"], meta["label"], href, False,
+                                 query=q if meta.get("search") else "", side=side, brand_name=brand,
+                                 item_name=item_name, price=krw, currency="KRW", note=note, kind="kr"))
+            seen.add(meta["retailer"])
+    return offers
 
 
 # --------------------------------------------------------------------------
@@ -732,6 +1062,7 @@ def header_html(prefix: str) -> str:
     <div class="header-meta"><span>Seoul</span><span class="dot" aria-hidden="true"></span><span>Winter 2026</span></div>
     <a class="masthead" href="{prefix}" aria-label="SEOUL EDIT home"><strong>SEOUL EDIT</strong><span>K-Beauty &amp; Fashion Archive</span></a>
     <div class="header-right">
+      <a class="header-link" href="{prefix}search.html">Search</a>
       <a class="header-link" href="{prefix}#compare">Dupe table</a>
       <a class="header-link" href="{prefix}guides/">Guides</a>
       <a class="header-link" href="{prefix}personal-color.html">Color quiz</a>
@@ -769,6 +1100,10 @@ def footer_html(prefix: str) -> str:
         <a href="{prefix}shows/">Shows &amp; scenes</a>
         <a href="{prefix}brands/">Brands</a>
         <a href="{prefix}items/">Shop by item</a>
+        <a href="{prefix}products/">Products A–Z</a>
+        <a href="{prefix}style/">Style edits</a>
+        <a href="{prefix}beauty/concern/">Skin concerns</a>
+        <a href="{prefix}search.html">Search</a>
         <a href="{prefix}guides/">Editorial Guides</a>
       </div>
       <div class="footer-col">
@@ -965,7 +1300,70 @@ def compare_note_html(note) -> str:
     return f'<p class="item-compare">{" ".join(cells)}</p>'
 
 
-def item_markup(site: Site, item, look) -> str:
+def offer_link_html(site: Site, o, look_slug, css="offer-link"):
+    side_label = "Original" if o["side"] == "original" else "Dupe"
+    note = f' <span class="offer-note">{esc(o["note"])}</span>' if o.get("note") else ""
+    return (
+        f'<a class="{css}" href="{attr(o["href"])}"{site.link_attrs(o["sponsored"])} '
+        f'data-affiliate="{attr(o["retailer"])}" data-shop="{attr(o["side"] or "dupe")}" '
+        f'data-look-slug="{attr(look_slug)}" data-brand-name="{attr(o["brand_name"])}" '
+        f'data-item="{attr(o["item_name"])}" data-query="{attr(o["query"])}">'
+        f'<span class="offer-label">{esc(o["label"])}</span> '
+        f'<span class="offer-side">{side_label}</span>{note}'
+        f' <span aria-hidden="true">→</span></a>'
+    )
+
+
+def collect_item_offers(site: Site, item):
+    """(global_offers, kr_offers) for both sides of one item, de-duplicated."""
+    global_offers, kr = [], []
+    seen_g, seen_k = set(), set()
+    for side in ("original", "dupe"):
+        for o in global_offers_for_item(site, item, side):
+            if o["href"] in seen_g:
+                continue
+            seen_g.add(o["href"])
+            global_offers.append(o)
+        for o in kr_offers_for_item(site, item, side):
+            if o["retailer"] in seen_k:
+                continue
+            seen_k.add(o["retailer"])
+            kr.append(o)
+    return global_offers, kr
+
+
+def item_offers_html(site: Site, item, look, uid: str) -> str:
+    """Shop in Korea / Shop globally tabs for one item row (CSS-only radio tabs,
+    so they work on static look pages without JavaScript)."""
+    global_offers, kr = collect_item_offers(site, item)
+    if not global_offers and not kr:
+        return ""
+    look_slug = look["slug"]
+    kr_items = "".join(offer_link_html(site, o, look_slug) for o in kr)
+    gl_items = "".join(offer_link_html(site, o, look_slug) for o in global_offers)
+    if kr:
+        return f'''
+      <div class="item-offers shop-tabs">
+        <div class="shop-tab-row">
+          <input class="shop-tab-input is-kr" type="radio" name="shop-{attr(uid)}" id="shop-kr-{attr(uid)}" checked>
+          <label class="shop-tab shop-tab-sm" for="shop-kr-{attr(uid)}">Shop in Korea <span>{len(kr)}</span></label>
+          <input class="shop-tab-input is-global" type="radio" name="shop-{attr(uid)}" id="shop-global-{attr(uid)}">
+          <label class="shop-tab shop-tab-sm" for="shop-global-{attr(uid)}">Shop globally <span>{len(global_offers)}</span></label>
+        </div>
+        <div class="shop-panel shop-panel-kr">{kr_items}</div>
+        <div class="shop-panel shop-panel-global">{gl_items}</div>
+      </div>'''
+    return f'''
+      <div class="item-offers shop-tabs">
+        <div class="shop-tab-row">
+          <input class="shop-tab-input is-global" type="radio" name="shop-{attr(uid)}" id="shop-global-{attr(uid)}" checked>
+          <label class="shop-tab shop-tab-sm" for="shop-global-{attr(uid)}">Shop globally <span>{len(global_offers)}</span></label>
+        </div>
+        <div class="shop-panel shop-panel-global">{gl_items}</div>
+      </div>'''
+
+
+def item_markup(site: Site, item, look, index: int = 0, prefix: str = "../") -> str:
     retailer = item["dupe"].get("retailer", "amazon")
     dupe_query = item["dupe"].get("query") or f"{item['dupe']['brand']} {item['dupe']['name']}"
     orig_query = item["original"].get("query") or f"{item['original']['brand']} {item['original']['name']}"
@@ -977,6 +1375,8 @@ def item_markup(site: Site, item, look) -> str:
     orig_name = f"{item['original']['brand']} {item['original']['name']}"
     dupe_name = f"{item['dupe']['brand']} {item['dupe']['name']}"
     dupe_shop = site.retailer_label(retailer)
+    orig_slug = product_slug(item["original"]["brand"], item["original"]["name"])
+    dupe_slug = product_slug(item["dupe"]["brand"], item["dupe"]["name"])
     match = (f'<span class="item-match">{esc(item["matchScore"])}</span>'
              if item.get("matchScore") else "")
     compare = compare_note_html(item.get("compareNote"))
@@ -985,6 +1385,7 @@ def item_markup(site: Site, item, look) -> str:
     swatch = swatch_html(item)
     orig_tip = korea_tip_span(korea_tip_for(item, "original", look))
     dupe_tip = korea_tip_span(korea_tip_for(item, "dupe", look))
+    offers = item_offers_html(site, item, look, f"{look['slug']}-{index}")
     return f'''
         <div class="item">
           <div class="item-head">
@@ -996,14 +1397,14 @@ def item_markup(site: Site, item, look) -> str:
             <div class="item-col orig">
               <span class="item-badge">Original</span>
               {site.brand_link(item["original"]["brand"])}
-              <span class="name">{esc(item["original"]["name"])}</span>
+              <a class="name item-product-link" href="{prefix}products/{orig_slug}.html" title="View product page">{esc(item["original"]["name"])}</a>
               <span class="amt">{fmt_usd(item["original"]["price"])}</span>
               {orig_tip}
             </div>
             <div class="item-col dupe">
               <span class="item-badge">Dupe · Save {save}%</span>
               {site.brand_link(item["dupe"]["brand"])}
-              <span class="name">{esc(item["dupe"]["name"])}</span>
+              <a class="name item-product-link" href="{prefix}products/{dupe_slug}.html" title="View product page">{esc(item["dupe"]["name"])}</a>
               <span class="amt">{fmt_usd(item["dupe"]["price"])}</span>
               {dupe_tip}
             </div>
@@ -1011,8 +1412,10 @@ def item_markup(site: Site, item, look) -> str:
           <p class="item-diff"><span class="item-diff-range">Original {fmt_usd(item["original"]["price"])} <span aria-hidden="true">→</span> Dupe {fmt_usd(item["dupe"]["price"])}</span><span class="item-diff-save">SAVE {save}%</span></p>
           <div class="item-actions">
             <a class="item-buy is-orig" href="{attr(orig_href)}"{site.link_attrs(orig["sponsored"])} data-affiliate="{attr(orig["retailer"])}" data-shop="original" data-brand-name="{attr(item["original"]["brand"])}" data-item="{attr(orig_name)}" data-query="{attr(orig_query)}" aria-label="Shop the original {attr(orig_name)} on {attr(orig_shop)}">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
-            <a class="item-buy is-dupe" href="{attr(dupe_href)}"{site.affiliate_attrs(retailer)} data-affiliate="{attr(retailer)}" data-shop="dupe" data-brand-name="{attr(item["dupe"]["brand"])}" data-item="{attr(dupe_name)}" data-query="{attr(dupe_query)}" aria-label="Shop the dupe {attr(dupe_name)} on {dupe_shop}">SHOP DUPE <span aria-hidden="true">→</span></a>
+            <a class="item-buy is-dupe" href="{attr(dupe_href)}"{site.affiliate_attrs(retailer)} data-affiliate="{attr(retailer)}" data-shop="dupe" data-brand-name="{attr(item["dupe"]["brand"])}" data-item="{attr(dupe_name)}" data-query="{attr(dupe_query)}" aria-label="Shop the dupe {attr(dupe_name)} on {attr(dupe_shop)}">SHOP DUPE <span aria-hidden="true">→</span></a>
           </div>
+          {offers}
+          <p class="item-product-links"><a href="{prefix}products/{orig_slug}.html">Product page: {esc(orig_name)} <span aria-hidden="true">→</span></a><a href="{prefix}products/{dupe_slug}.html">Product page: {esc(dupe_name)} <span aria-hidden="true">→</span></a></p>
           {compare}
           <p class="item-note">{esc(item["note"])}</p>
           {checked}
@@ -1442,7 +1845,7 @@ def build_look_page(site: Site, look, idx, looks) -> str:
             f'data-item="{attr(look["title"])}">Shop on YesStyle</a>'
         )
 
-    items_markup = "".join(item_markup(site, item, look) for item in look["items"])
+    items_markup = "".join(item_markup(site, item, look, idx) for idx, item in enumerate(look["items"]))
     ref_html = reference_section(site, look)
     faq = look_faq(site, look, t)
     jsonld = look_jsonld(site, look, t, canonical, desc, faq)
@@ -2039,6 +2442,223 @@ class HubIndex:
         self.item_entries = [item_groups[d["slug"]] for d in ITEM_CATEGORY_DEFS if item_groups[d["slug"]]["pairs"]]
 
 
+class ProductIndex:
+    """Normalized product catalogue (P1①): one entry per brand + product name.
+
+    Every original and dupe across LOOKS becomes a product with a stable slug,
+    its category, prices, retail offers (Shop in Korea / Shop globally) and the
+    looks it appears in. Mirrors productSlug()/ITEMS in assets/app.js.
+    """
+
+    def __init__(self, site: Site):
+        self.site = site
+        self.products = []
+        self.by_slug = {}
+        self._build()
+
+    def _build(self):
+        site = self.site
+        for li, look in enumerate(site.looks):
+            for ii, item in enumerate(look["items"]):
+                cats = item_category_slugs(look, item)
+                cat = cats[0] if cats else "accessories"
+                for side in ("original", "dupe"):
+                    d = item.get(side) or {}
+                    brand = str(d.get("brand") or "").strip()
+                    name = str(d.get("name") or "").strip()
+                    if not brand or not name:
+                        continue
+                    slug = product_slug(brand, name)
+                    p = self.by_slug.get(slug)
+                    if p is None:
+                        p = {
+                            "id": f"p{len(self.products) + 1:03d}",
+                            "slug": slug, "brand": brand, "brand_key": norm_brand_key(brand),
+                            "name": name, "vertical": look["vertical"],
+                            "categories": defaultdict(int), "prices": [],
+                            "usedIn": [], "usedInSet": set(), "occurrences": [],
+                            "notes": [], "matchScores": [], "compareNotes": [],
+                            "offersKR": [], "offersGlobal": [],
+                        }
+                        self.by_slug[slug] = p
+                        self.products.append(p)
+                    p["categories"][cat] += 1
+                    price = d.get("price")
+                    if isinstance(price, (int, float)):
+                        p["prices"].append(float(price))
+                    p["occurrences"].append({
+                        "look": look, "look_slug": look["slug"], "look_index": li + 1, "item_index": ii,
+                        "side": side, "role": item["role"], "price": price,
+                        "matchScore": item.get("matchScore", ""), "compareNote": item.get("compareNote", ""),
+                        "note": item.get("note", ""), "checkedAt": item.get("checkedAt", ""),
+                        "src": d.get("src", ""), "retailer": d.get("retailer") or ("amazon" if side == "original" else ""),
+                    })
+                    if look["slug"] not in p["usedInSet"]:
+                        p["usedInSet"].add(look["slug"])
+                        p["usedIn"].append(look["slug"])
+                    if item.get("note") and item["note"] not in p["notes"]:
+                        p["notes"].append(item["note"])
+                    if item.get("matchScore") and item["matchScore"] not in p["matchScores"]:
+                        p["matchScores"].append(item["matchScore"])
+                    if item.get("compareNote") and item["compareNote"] not in p["compareNotes"]:
+                        p["compareNotes"].append(item["compareNote"])
+
+        for p in self.products:
+            self._finalize(p)
+
+    def _finalize(self, p):
+        site = self.site
+        # category = most frequent slot category across appearances (tie → earlier category)
+        cat_order = {d["slug"]: i for i, d in enumerate(ITEM_CATEGORY_DEFS)}
+        cat = max(p["categories"].items(), key=lambda kv: (kv[1], -cat_order.get(kv[0], 99)))[0]
+        p["category"] = cat
+        p["category_label"] = ITEM_LABELS.get(cat, cat)
+        p["category_vertical"] = _CATEGORY_DEF_BY_SLUG.get(cat, {}).get("vertical", p["vertical"])
+        prices = p["prices"] or [0.0]
+        counts = defaultdict(int)
+        for v in prices:
+            counts[v] += 1
+        p["priceUSD"] = max(counts.items(), key=lambda kv: (kv[1], -kv[0]))[0]
+        p["priceLow"] = min(prices)
+        p["priceHigh"] = max(prices)
+        p["priceCount"] = len(prices)
+
+        seen_global, seen_kr = set(), set()
+        for occ in p["occurrences"]:
+            item = occ["look"]["items"][occ["item_index"]]
+            for o in global_offers_for_item(site, item, occ["side"]):
+                if o["href"] in seen_global:
+                    continue
+                seen_global.add(o["href"])
+                p["offersGlobal"].append(o)
+            for o in kr_offers_for_item(site, item, occ["side"]):
+                key = o["retailer"]
+                if key in seen_kr:
+                    continue
+                seen_kr.add(key)
+                p["offersKR"].append(o)
+
+        first = p["occurrences"][0]
+        p["look"] = first["look"]
+        p["image"] = first["look"]["image"]
+        p["image_alt"] = first["look"]["alt"]
+        p["image_credit"] = first["look"]["credit"]
+        p["sourceUrl"] = p["offersGlobal"][0]["href"] if p["offersGlobal"] else ""
+        p["priceSource"] = next((o["src"] for o in p["occurrences"] if o["src"]), "")
+        p["usedInDetail"] = [
+            {
+                "look_slug": occ["look_slug"], "look_title": occ["look"]["title"],
+                "look_index": occ["look_index"], "side": occ["side"], "role": occ["role"],
+                "price": occ["price"], "matchScore": occ["matchScore"],
+                "compareNote": occ["compareNote"], "note": occ["note"],
+            }
+            for occ in p["occurrences"]
+        ]
+
+    def for_category(self, category_slug, exclude_slug=None, limit=None):
+        out = [p for p in self.products if p["category"] == category_slug and p["slug"] != exclude_slug]
+        out.sort(key=lambda p: (-len(p["usedIn"]), p["priceUSD"], p["name"].lower()))
+        return out[:limit] if limit else out
+
+    def related(self, product, limit=8):
+        used = set(product["usedIn"])
+        scored = []
+        for p in self.products:
+            if p["slug"] == product["slug"]:
+                continue
+            s = 0
+            if p["category"] == product["category"]:
+                s += 4
+            if p["brand_key"] == product["brand_key"]:
+                s += 6
+            shared = used & set(p["usedIn"])
+            s += 5 * len(shared)
+            if s:
+                scored.append((s, p))
+        scored.sort(key=lambda t: (-t[0], -len(t[1]["usedIn"]), t[1]["priceUSD"], t[1]["name"].lower()))
+        return [p for _, p in scored[:limit]]
+
+
+class FacetIndex:
+    """Multi-dimensional facet pages (P1②): moods, seasons, skin concerns and
+    celebrity × mood combinations, with a 2-look threshold so only combinations
+    with enough looks become a static landing page."""
+
+    THRESHOLD = 2
+    CONCERN_LIMIT = 4
+    CELEB_MOOD_LIMIT = 5
+
+    def __init__(self, site: Site, hub: "HubIndex"):
+        self.site = site
+        self.hub = hub
+        self.by_group = {g: {} for g in ("mood", "season", "concern", "occasion")}
+        self.look_tags = {}
+        for look in site.looks:
+            f = look_facets(look)
+            self.look_tags[look["slug"]] = f
+            for g, vals in f.items():
+                for v in vals:
+                    self.by_group[g].setdefault(v, []).append(look)
+
+        # celebrity × mood combos with at least 2 looks
+        cm = {}
+        for look in site.looks:
+            celeb = look.get("celebrity")
+            if not celeb or celeb not in site.celeb_slug_map:
+                continue
+            for m in self.look_tags[look["slug"]]["mood"]:
+                cm.setdefault((celeb, m), []).append(look)
+        self.celeb_mood_all = [
+            {"celebrity": celeb, "celeb_slug": site.celeb_slug_map[celeb], "mood": m, "looks": looks,
+             "count": len(looks),
+             "url": f"celebs/{site.celeb_slug_map[celeb]}/{m}.html",
+             "key": f"{site.celeb_slug_map[celeb]}/{m}"}
+            for (celeb, m), looks in cm.items() if len(looks) >= self.THRESHOLD
+        ]
+        celeb_looks = {e["name"]: len(e["looks"]) for e in hub.celeb_entries}
+        # one combo per celebrity so the 5 celeb × mood hubs cover 5 names
+        best_by_celeb = {}
+        for e in self.celeb_mood_all:
+            cur = best_by_celeb.get(e["celebrity"])
+            if cur is None or (e["count"], -MOOD_ORDER.index(e["mood"])) > (cur["count"], -MOOD_ORDER.index(cur["mood"])):
+                best_by_celeb[e["celebrity"]] = e
+        self.celeb_mood_all.sort(
+            key=lambda e: (-e["count"], -celeb_looks.get(e["celebrity"], 0), e["celebrity"], MOOD_ORDER.index(e["mood"]))
+        )
+        self.celeb_mood = sorted(
+            best_by_celeb.values(),
+            key=lambda e: (-e["count"], -celeb_looks.get(e["celebrity"], 0), e["celebrity"], MOOD_ORDER.index(e["mood"])),
+        )[: self.CELEB_MOOD_LIMIT]
+
+        self.mood_keys = [m for m in MOOD_ORDER if len(self.by_group["mood"].get(m, [])) >= self.THRESHOLD]
+        self.season_keys = [s for s in SEASON_ORDER if len(self.by_group["season"].get(s, [])) >= self.THRESHOLD]
+        concerns = [(c, len(self.by_group["concern"].get(c, []))) for c in CONCERN_ORDER]
+        concerns = [c for c, n in sorted(concerns, key=lambda t: (-t[1], CONCERN_ORDER.index(t[0])))
+                    if n >= self.THRESHOLD][: self.CONCERN_LIMIT]
+        self.concern_keys = [c for c in CONCERN_ORDER if c in concerns]
+
+        # mood pairs ("what goes with what") with >= 3 shared looks
+        pair_counts = defaultdict(int)
+        for look in site.looks:
+            moods = [m for m in self.look_tags[look["slug"]]["mood"] if m in self.mood_keys]
+            for i in range(len(moods)):
+                for j in range(i + 1, len(moods)):
+                    pair_counts[(moods[i], moods[j])] += 1
+        self.pairs = sorted(
+            [{"a": a, "b": b, "count": n} for (a, b), n in pair_counts.items() if n >= 3],
+            key=lambda e: (-e["count"], MOOD_ORDER.index(e["a"]), MOOD_ORDER.index(e["b"])),
+        )
+
+    def looks_for(self, group, key):
+        return self.by_group[group].get(key, [])
+
+    def url_for_mood(self, key):
+        return f"style/{key}.html"
+
+    def url_for_concern(self, key):
+        return f"beauty/concern/{key}.html"
+
+
 def hub_collection_jsonld(name, desc, canonical, items):
     return {
         "@context": "https://schema.org",
@@ -2070,7 +2690,7 @@ def breadcrumb_jsonld(crumbs):
     }
 
 
-def render_hub_page(site: Site, *, title_tag, desc, canonical, abs_img, blocks, crumbs, eyebrow, h1, lede, body):
+def render_hub_page(site: Site, *, title_tag, desc, canonical, abs_img, blocks, crumbs, eyebrow, h1, lede, body, prefix="../"):
     jsonld = "\n".join(jsonld_block(b) for b in blocks)
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -2081,7 +2701,7 @@ def render_hub_page(site: Site, *, title_tag, desc, canonical, abs_img, blocks, 
 <meta name="description" content="{attr(desc)}">
 <link rel="canonical" href="{canonical}">
 <meta name="theme-color" content="#faf7f2">
-{ga_head("../", site.asset_v)}
+{ga_head(prefix, site.asset_v)}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SEOUL EDIT">
 <meta property="og:title" content="{attr(title_tag)}">
@@ -2092,13 +2712,13 @@ def render_hub_page(site: Site, *, title_tag, desc, canonical, abs_img, blocks, 
 <meta name="twitter:title" content="{attr(title_tag)}">
 <meta name="twitter:description" content="{attr(desc)}">
 <meta name="twitter:image" content="{abs_img}">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/fonts.css?v={site.asset_v}">
-<link rel="stylesheet" href="../assets/style.css?v={site.asset_v}">
+<link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{prefix}assets/fonts.css?v={site.asset_v}">
+<link rel="stylesheet" href="{prefix}assets/style.css?v={site.asset_v}">
 {jsonld}
 </head>
 <body>
-{header_html("../")}
+{header_html(prefix)}
 
 <main class="page-main hub-main" id="main">
   <div class="wrap">
@@ -2109,14 +2729,14 @@ def render_hub_page(site: Site, *, title_tag, desc, canonical, abs_img, blocks, 
 {body}
     <p class="guide-footnote">
       Prices are comparison estimates in USD checked on {esc(site.price_checked)}, not live quotes. Some links on this
-      page are affiliate links — <a href="../affiliate-disclosure.html">read the disclosure</a>. Photographs are
-      credited stills from the brands’ own campaign films. <a href="../#looks">Open the interactive archive</a> or
-      <a href="../guides/{REPORT_SLUG}.html">read the 2026 brand report</a>.
+      page are affiliate links — <a href="{prefix}affiliate-disclosure.html">read the disclosure</a>. Photographs are
+      credited stills from the brands’ own campaign films. <a href="{prefix}#looks">Open the interactive archive</a> or
+      <a href="{prefix}guides/{REPORT_SLUG}.html">read the 2026 brand report</a>.
     </p>
   </div>
 </main>
 
-{footer_html("../")}
+{footer_html(prefix)}
 </body>
 </html>
 '''
@@ -2129,12 +2749,12 @@ def hub_stats_html(stats):
     return f'    <dl class="hub-stats">{cells}</dl>'
 
 
-def hub_look_cards(site: Site, looks) -> str:
+def hub_look_cards(site: Site, looks, prefix="../") -> str:
     cards = []
     for look in looks:
         t = totals(look)
-        cards.append(f'''      <a class="card" href="../looks/{look['slug']}.html" aria-label="{attr(look['title'])} — open look page">
-        <span class="card-media"><img src="{site.image_url(look, "../")}" alt="{attr(look['alt'])}" width="895" height="1120" loading="lazy" decoding="async"></span>
+        cards.append(f'''      <a class="card" href="{prefix}looks/{look['slug']}.html" aria-label="{attr(look['title'])} — open look page">
+        <span class="card-media"><img src="{site.image_url(look, prefix)}" alt="{attr(look['alt'])}" width="895" height="1120" loading="lazy" decoding="async"></span>
         <span class="card-body">
           <span class="card-row card-row-top"><span class="card-name">{esc(card_name(look))}</span><span class="card-from">from {fmt_usd(t["dupe"])}</span></span>
           <span class="card-row card-row-bottom"><span class="card-scene">{esc(look["show"])}</span><span class="card-save">Save {t["save"]}%</span></span>
@@ -2144,7 +2764,7 @@ def hub_look_cards(site: Site, looks) -> str:
     return '<div class="grid hub-grid">\n' + "\n".join(cards) + "\n    </div>"
 
 
-def hub_brand_directory(site: Site, brands, limit=None) -> str:
+def hub_brand_directory(site: Site, brands, limit=None, prefix="../") -> str:
     items = sorted(brands.items(), key=lambda kv: (-kv[1]["count"], kv[1]["name"].lower()))
     if limit:
         items = items[:limit]
@@ -2155,19 +2775,19 @@ def hub_brand_directory(site: Site, brands, limit=None) -> str:
             continue
         n = st["count"]
         cells.append(
-            f'<a href="../brands/{slug}.html"><b>{esc(st["name"])}</b>'
+            f'<a href="{prefix}brands/{slug}.html"><b>{esc(st["name"])}</b>'
             f'<span>{n} piece{"s" if n != 1 else ""} · original {st["original"]} · dupe {st["dupe"]}</span></a>'
         )
     return '<div class="hub-directory">' + "".join(cells) + "</div>"
 
 
-def hub_category_links(categories) -> str:
+def hub_category_links(categories, prefix="../") -> str:
     cells = []
     for d in ITEM_CATEGORY_DEFS:
         slug = d["slug"]
         if slug in categories:
             cells.append(
-                f'<a href="../items/{slug}.html">{esc(d["label"])} <span>{categories[slug]}</span></a>'
+                f'<a href="{prefix}items/{slug}.html">{esc(d["label"])} <span>{categories[slug]}</span></a>'
             )
     return '<div class="hub-index-links hub-index-links-page">' + "".join(cells) + "</div>"
 
@@ -2778,6 +3398,1040 @@ def build_item_index_page(site: Site, hub: HubIndex, today: str) -> str:
 
 
 # --------------------------------------------------------------------------
+# P1① Product pages: /products/{slug}.html + /products/ index
+# --------------------------------------------------------------------------
+
+def product_vertical_label(p):
+    return "K-Fashion" if p.get("category_vertical") == "fashion" else "K-Beauty"
+
+
+def product_side_summary(p):
+    sides = {o["side"] for o in p["occurrences"]}
+    if sides == {"original"}:
+        return "original piece"
+    if sides == {"dupe"}:
+        return "dupe pick"
+    return "original and dupe"
+
+
+def product_desc(site: Site, p, limit=None) -> str:
+    n = len(p["usedIn"])
+    pl = "s" if n != 1 else ""
+    roles = []
+    for o in p["occurrences"]:
+        if o["role"] and o["role"] not in roles:
+            roles.append(o["role"])
+    price_line = (fmt_usd(p["priceUSD"]) if p["priceLow"] == p["priceHigh"]
+                  else f"{fmt_usd(p['priceLow'])}–{fmt_usd(p['priceHigh'])}")
+    text = (f"{p['brand']} {p['name']} — {p['category_label']} ({product_vertical_label(p)}). "
+            f"{price_line} in the SEOUL EDIT archive, checked {site.price_checked}. "
+            f"It appears in {n} look{pl} as {join_and(roles[:4])}.")
+    if p["notes"]:
+        text += f" Editor note: {' '.join(str(p['notes'][0]).split())}"
+    text = " ".join(text.split())
+    if limit:
+        return truncate(text, limit)
+    return text
+
+
+def product_title_tag(site: Site, p) -> str:
+    base = f"{p['brand']} {p['name']}"
+    title = f"{base} — Price, Where to Buy & Looks | SEOUL EDIT"
+    if len(title) > 78:
+        title = f"{base} | SEOUL EDIT"
+    if len(title) > 78:
+        title = truncate(base, 58) + " | SEOUL EDIT"
+    return title
+
+
+def product_offer_rows(offers, prefix_look=True):
+    rows = []
+    for o in offers:
+        side_label = "Original" if o["side"] == "original" else "Dupe"
+        note = f'<span class="offer-note">{esc(o["note"])}</span>' if o.get("note") else ""
+        price_bit = ""
+        if o.get("price") and o.get("currency") != "KRW":
+            price_bit = f'<span class="offer-price">{fmt_usd(o["price"])}</span>'
+        rows.append(
+            f'<li class="offer-item"><a class="offer-link is-lg" href="{attr(o["href"])}"'
+            f'{link_attrs_static(o["sponsored"])} data-affiliate="{attr(o["retailer"])}" '
+            f'data-shop="{attr(o["side"] or "dupe")}" data-brand-name="{attr(o["brand_name"])}" '
+            f'data-item="{attr(o["item_name"])}" data-query="{attr(o["query"])}">'
+            f'<span class="offer-label">{esc(o["label"])}</span> '
+            f'<span class="offer-side">{side_label}</span> {price_bit} {note}'
+            f' <span aria-hidden="true">→</span></a></li>'
+        )
+    return "\n            ".join(rows)
+
+
+def link_attrs_static(sponsored: bool) -> str:
+    if sponsored:
+        return ' target="_blank" rel="noopener noreferrer nofollow sponsored"'
+    return ' target="_blank" rel="noopener noreferrer"'
+
+
+def product_offers_block(site: Site, p) -> str:
+    kr = p["offersKR"]
+    gl = p["offersGlobal"]
+    uid = f"p-{p['slug']}"
+    kr_rows = product_offer_rows(kr)
+    gl_rows = product_offer_rows(gl)
+    if kr:
+        tabs = f'''      <div class="shop-tab-row">
+        <input class="shop-tab-input is-kr" type="radio" name="shop-{attr(uid)}" id="shop-kr-{attr(uid)}" checked>
+        <label class="shop-tab" for="shop-kr-{attr(uid)}">Shop in Korea <span>{len(kr)}</span></label>
+        <input class="shop-tab-input is-global" type="radio" name="shop-{attr(uid)}" id="shop-global-{attr(uid)}">
+        <label class="shop-tab" for="shop-global-{attr(uid)}">Shop globally <span>{len(gl)}</span></label>
+      </div>
+      <div class="shop-panel shop-panel-kr">
+        <ul class="offer-list">
+            {kr_rows}
+        </ul>
+        <p class="shop-panel-note">Korean shelf prices are in KRW and were checked in December 2026 where noted. Olive Young ships within Korea; the brand and department-store sites are Korean-language.</p>
+      </div>
+      <div class="shop-panel shop-panel-global">
+        <ul class="offer-list">
+            {gl_rows}
+        </ul>
+        <p class="shop-panel-note">Amazon links carry our Associates tag; Stylevana links are AWIN deep links. YesStyle opens a plain search while the programme is pending.</p>
+      </div>'''
+    else:
+        tabs = f'''      <div class="shop-tab-row">
+        <input class="shop-tab-input is-global" type="radio" name="shop-{attr(uid)}" id="shop-global-{attr(uid)}" checked>
+        <label class="shop-tab" for="shop-global-{attr(uid)}">Shop globally <span>{len(gl)}</span></label>
+      </div>
+      <div class="shop-panel shop-panel-global">
+        <ul class="offer-list">
+            {gl_rows}
+        </ul>
+        <p class="shop-panel-note">No Korean retailer is tracked for this piece yet. See <a href="../guides/where-to-buy-k-beauty.html">where to buy K-beauty</a> for the Korea-to-US routes.</p>
+      </div>'''
+    return f'''    <div class="shop-tabs product-shop-tabs">
+{tabs}
+    </div>'''
+
+
+def product_looks_block(site: Site, p) -> str:
+    rows = []
+    for d in p["usedInDetail"]:
+        side_label = "Original" if d["side"] == "original" else "Dupe"
+        match = f' <span class="offer-note">{esc(d["matchScore"])}</span>' if d.get("matchScore") else ""
+        note = f'<p class="product-used-note">{esc(d["note"])}</p>' if d.get("note") else ""
+        rows.append(
+            f'''        <li class="product-used-item">
+          <a class="product-used-look" href="../looks/{d['look_slug']}.html"><strong>{esc(d["look_title"])}</strong> <span aria-hidden="true">→</span></a>
+          <span class="product-used-meta">Look {d['look_index']:02d} · {side_label} · {esc(d["role"])} · {fmt_usd(d["price"])}{match}</span>
+          {note}
+        </li>'''
+        )
+    return "\n".join(rows)
+
+
+def product_related_block(site: Site, products: "ProductIndex", p) -> str:
+    related = products.related(p, limit=8)
+    if not related:
+        return ""
+    cells = []
+    for r in related:
+        cells.append(
+            f'<a href="./{r["slug"]}.html"><b>{esc(r["name"])}</b>'
+            f'<span>{esc(r["brand"])} · {fmt_usd(r["priceUSD"])}</span></a>'
+        )
+    return ('<div class="hub-directory product-related-grid">' + "".join(cells) + "</div>")
+
+
+def product_jsonld(site: Site, p, canonical, desc) -> dict:
+    offers = []
+    for o in p["offersGlobal"]:
+        if not o.get("price"):
+            continue
+        offers.append({
+            "@type": "Offer",
+            "name": f"{o['label']} — {('Original' if o['side'] == 'original' else 'Dupe')}",
+            "price": f"{float(o['price']):.2f}",
+            "priceCurrency": "USD",
+            "url": o["href"],
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "https://schema.org/NewCondition",
+        })
+    low, high = p["priceLow"], p["priceHigh"]
+    agg = {
+        "@type": "AggregateOffer",
+        "priceCurrency": "USD",
+        "lowPrice": f"{float(low):.2f}",
+        "highPrice": f"{float(high):.2f}",
+        "offerCount": len(offers),
+        "url": canonical,
+    }
+    if offers:
+        agg["offers"] = offers
+    product = {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": f"{p['brand']} {p['name']}",
+        "description": desc,
+        "image": f"{SITE}/{p['image'].lstrip('/')}",
+        "brand": {"@type": "Brand", "name": p["brand"]},
+        "category": p["category_label"],
+        "sku": p["slug"],
+        "url": canonical,
+        "offers": agg,
+    }
+    return product
+
+
+def build_product_page(site: Site, products: "ProductIndex", p, today: str) -> str:
+    canonical = f"{SITE}/products/{p['slug']}.html"
+    title_tag = product_title_tag(site, p)
+    full_desc = product_desc(site, p)
+    meta_desc = product_desc(site, p, limit=156)
+    image = site.image_url(p["look"], "../")
+    abs_img = f"{SITE}/{p['image'].lstrip('/')}"
+    brand_link = site.brand_link(p["brand"], prefix="../")
+    category_url = f"../items/{p['category']}.html"
+    n_looks = len(p["usedIn"])
+    pieces = len(p["occurrences"])
+    price_line = (fmt_usd(p["priceUSD"]) if p["priceLow"] == p["priceHigh"]
+                  else f"{fmt_usd(p['priceLow'])}–{fmt_usd(p['priceHigh'])}")
+    occ_roles = []
+    for o in p["occurrences"]:
+        if o["role"] and o["role"] not in occ_roles:
+            occ_roles.append(o["role"])
+    jsonld_product = jsonld_block(product_jsonld(site, p, canonical, full_desc))
+    crumb_trail = [("SEOUL EDIT", f"{SITE}/"), ("Products", f"{SITE}/products/")]
+    bslug = site.brand_slug_for(p["brand"])
+    if bslug:
+        crumb_trail.append((p["brand"], f"{SITE}/brands/{bslug}.html"))
+    crumb_trail.append((f"{p['brand']} {p['name']}", canonical))
+    jsonld_crumbs = jsonld_block(breadcrumb_jsonld(crumb_trail))
+    crumbs_html = f'<a href="../">SEOUL EDIT</a><span>/</span><a href="./">Products</a><span>/</span>'
+    if bslug:
+        crumbs_html += f'<a href="../brands/{bslug}.html">{esc(p["brand"])}</a><span>/</span>'
+    crumbs_html += esc(p["name"])
+
+    notes = ""
+    if p["notes"]:
+        notes = "\n            ".join(f"<p>{esc(n)}</p>" for n in p["notes"][:3])
+    match_line = ""
+    if p["matchScores"] or p["compareNotes"]:
+        bits = []
+        if p["matchScores"]:
+            bits.append(f'<span class="item-match">{esc(" / ".join(p["matchScores"][:2]))}</span>')
+        if p["compareNotes"]:
+            bits.append(f'<span class="product-compare">{" · ".join(esc(c) for c in p["compareNotes"][:2])}</span>')
+        match_line = f'<div class="product-match">{" ".join(bits)}</div>'
+
+    facts = hub_stats_html([
+        ("Price", fmt_usd(p["priceUSD"]) if p["priceLow"] == p["priceHigh"] else price_line),
+        ("Appears in", f"{n_looks} look{'s' if n_looks != 1 else ''}"),
+        ("Listed as", f"{pieces} piece{'s' if pieces != 1 else ''}"),
+        ("Category", f'<a href="{category_url}">{esc(p["category_label"])}</a>'),
+    ])
+
+    body = f'''  <article class="product-page" itemscope itemtype="https://schema.org/Product">
+    <div class="modal-grid product-grid">
+      <div class="modal-visual product-visual">
+        <img src="{image}" alt="{attr(p["image_alt"])}" width="895" height="1120" decoding="async">
+        <span class="visual-tag">{esc(p["image_credit"])}</span>
+        <p class="product-visual-cap">Shown in <a href="../looks/{p["look"]["slug"]}.html">{esc(p["look"]["title"])}</a></p>
+      </div>
+      <div class="modal-body product-body">
+        <p class="modal-eyebrow">Product · {esc(product_vertical_label(p))} · {esc(p["category_label"])}</p>
+        <p class="product-brand">{brand_link}</p>
+        <h1 class="modal-title product-title">{esc(p["name"])}</h1>
+        <p class="product-price"><b>{esc(price_line)}</b> <span>· checked {esc(site.price_checked)} · USD comparison estimate</span></p>
+        <p class="modal-blurb">{esc(full_desc)}</p>
+        {match_line}
+        {facts}
+        <section class="product-shop" aria-labelledby="product-shop-title">
+          <h2 class="product-subhead" id="product-shop-title">Where to buy</h2>
+{product_offers_block(site, p)}
+          <p class="fine">Prices are comparison estimates checked {esc(site.price_checked)}, not live quotes — confirm on the retailer’s page. As an Amazon Associate we earn from qualifying purchases; Stylevana links are AWIN affiliate links. <a href="../affiliate-disclosure.html">Read the disclosure</a>.</p>
+        </section>
+        <section class="product-looks" aria-labelledby="product-looks-title">
+          <h2 class="product-subhead" id="product-looks-title">Also worn / used in</h2>
+          <p class="hub-section-note">The {n_looks} look{'s' if n_looks != 1 else ''} in the archive that list {esc(p["brand"])} {esc(p["name"])} — open a look for the full breakdown, official film and dupe swap.</p>
+          <ul class="product-used-list">
+{product_looks_block(site, p)}
+          </ul>
+        </section>
+        {f'<section class="product-notes" aria-labelledby="product-notes-title"><h2 class="product-subhead" id="product-notes-title">Editor note</h2><div class="product-notes-body">{notes}</div></section>' if notes else ''}
+        <section class="product-related" aria-labelledby="product-related-title">
+          <h2 class="product-subhead" id="product-related-title">More like this</h2>
+          {product_related_block(site, products, p)}
+        </section>
+        <p class="hub-more"><a href="./">← All products A–Z</a> · <a href="{category_url}">Shop by item: {esc(p["category_label"])}</a> · <a href="../#looks">Open the interactive archive</a></p>
+      </div>
+    </div>
+  </article>
+  <p class="guide-footnote">
+    Product pages group every look that lists the same piece. Prices are comparison estimates in USD checked on {esc(site.price_checked)}.
+    Photographs are credited stills from the brands’ own campaign films. <a href="../guides/{REPORT_SLUG}.html">Read the 2026 brand report</a>.
+  </p>'''
+
+    html_text = f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title_tag)}</title>
+<meta name="description" content="{attr(meta_desc)}">
+<link rel="canonical" href="{canonical}">
+<meta name="theme-color" content="#faf7f2">
+{ga_head("../", site.asset_v)}
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="SEOUL EDIT">
+<meta property="og:title" content="{attr(title_tag)}">
+<meta property="og:description" content="{attr(meta_desc)}">
+<meta property="og:url" content="{canonical}">
+<meta property="og:image" content="{abs_img}">
+<meta property="og:image:alt" content="{attr(p["image_alt"])}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{attr(title_tag)}">
+<meta name="twitter:description" content="{attr(meta_desc)}">
+<meta name="twitter:image" content="{abs_img}">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts.css?v={site.asset_v}">
+<link rel="stylesheet" href="../assets/style.css?v={site.asset_v}">
+{jsonld_product}
+{jsonld_crumbs}
+</head>
+<body>
+{header_html("../")}
+
+<main class="look-main product-main" id="main">
+  <div class="wrap">
+    <p class="crumbs">{crumbs_html}</p>
+{body}
+  </div>
+</main>
+
+{footer_html("../")}
+</body>
+</html>
+'''
+    return html_text
+
+
+def render_product_page(site: Site, products: "ProductIndex", p, today: str) -> str:
+    """Render one /products/{slug}.html page (build_product_page alias)."""
+    return build_product_page(site, products, p, today)
+
+
+def build_products_index_page(site: Site, products: "ProductIndex", today: str) -> str:
+    canonical = f"{SITE}/products/"
+    title_tag = "All Products A–Z — K-Beauty & K-Fashion Originals and Dupes | SEOUL EDIT"
+    n = len(products.products)
+    desc = (f"Every product in the SEOUL EDIT archive — {n} K-beauty and K-fashion originals and dupes, "
+            f"each with price, where to buy in Korea or globally, and the looks it appears in.")
+    groups = []
+    for d in ITEM_CATEGORY_DEFS:
+        items = products.for_category(d["slug"])
+        if not items:
+            continue
+        cells = "".join(
+            f'<a href="./{p["slug"]}.html"><b>{esc(p["name"])}</b>'
+            f'<span>{esc(p["brand"])} · {fmt_usd(p["priceUSD"])} · {len(p["usedIn"])} look{"s" if len(p["usedIn"]) != 1 else ""}</span></a>'
+            for p in items
+        )
+        groups.append(f'''    <section class="hub-section" aria-labelledby="prod-cat-{d["slug"]}">
+      <h2 id="prod-cat-{d["slug"]}"><a href="../items/{d["slug"]}.html">{esc(d["label"])}</a> <small>{len(items)} product{"s" if len(items) != 1 else ""}</small></h2>
+      <p class="hub-section-note">{esc(d["blurb"])}</p>
+      <div class="hub-directory">{cells}</div>
+    </section>''')
+    body = "\n".join(groups) + '''
+    <p class="hub-more"><a href="../#looks">Open the interactive archive</a> · <a href="../items/">Shop by item</a> · <a href="../brands/">Browse by brand</a> · <a href="../style/">Style edits</a></p>'''
+    blocks = [
+        hub_collection_jsonld(title_tag, desc, canonical,
+                              [(f"{p['brand']} {p['name']}", f"{SITE}/products/{p['slug']}.html") for p in products.products]),
+        breadcrumb_jsonld([("SEOUL EDIT", f"{SITE}/"), ("Products", canonical)]),
+    ]
+    crumbs = '<a href="../">SEOUL EDIT</a><span>/</span>Products'
+    return render_hub_page(
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]),
+        blocks=blocks, crumbs=crumbs, eyebrow=f"Directory · {n} products",
+        h1="All products A–Z",
+        lede=("Every product that appears in the SEOUL EDIT archive, grouped by the piece it is — each page lists "
+              "the price, the Korean and global retailers to buy it from, and every look it is worn or used in."),
+        body=body,
+    )
+
+
+# --------------------------------------------------------------------------
+# P1② Facet hubs: /style/{mood}.html · /style/{season}.html ·
+#                  /beauty/concern/{concern}.html · /celebs/{celeb}/{mood}.html
+# --------------------------------------------------------------------------
+
+def facet_stats_html(looks) -> str:
+    ts = [totals(l) for l in looks]
+    orig = sum(t["orig"] for t in ts)
+    dupe = sum(t["dupe"] for t in ts)
+    save = js_round((1 - dupe / orig) * 100) if orig else 0
+    pieces = sum(len(l["items"]) for l in looks)
+    return hub_stats_html([
+        ("Looks", f"{len(looks)}"),
+        ("Pieces", f"{pieces}"),
+        ("Original set", fmt_usd(orig)),
+        ("Dupe set", f"{fmt_usd(dupe)} <small>save {save}%</small>"),
+    ])
+
+
+def facet_brands(looks):
+    brands = {}
+    for look in looks:
+        for item in look["items"]:
+            for side in ("original", "dupe"):
+                raw = item[side].get("brand") or ""
+                key = norm_brand_key(raw)
+                if not key or key in BRAND_EXCLUDE:
+                    continue
+                st = brands.setdefault(key, {"name": brand_display(raw), "count": 0, "original": 0, "dupe": 0})
+                st["count"] += 1
+                st["original" if side == "original" else "dupe"] += 1
+    return brands
+
+
+def facet_categories(looks):
+    cats = {}
+    for look in looks:
+        for item in look["items"]:
+            for cslug in item_category_slugs(look, item):
+                cats[cslug] = cats.get(cslug, 0) + 1
+    return cats
+
+
+def facet_celebs(site: Site, looks, prefix="../"):
+    counts = {}
+    order = {}
+    for look in looks:
+        celeb = look.get("celebrity")
+        if not celeb:
+            continue
+        if celeb not in counts:
+            counts[celeb] = 0
+            order[celeb] = len(order)
+        counts[celeb] += 1
+    ranked = sorted(counts.items(), key=lambda kv: (-kv[1], order[kv[0]]))
+    cells = []
+    for celeb, n in ranked:
+        slug = site.celeb_slug_map.get(celeb)
+        if slug:
+            cells.append(f'<a href="{prefix}celebs/{slug}.html">{esc(celeb)} <span>{n}</span></a>')
+        else:
+            cells.append(f'{esc(celeb)} <span>{n}</span>')
+    return '<div class="hub-index-links hub-index-links-page">' + "".join(cells) + "</div>"
+
+
+def facet_chip_links(items) -> str:
+    """items: [(label, href, count)]"""
+    if not items:
+        return ""
+    cells = "".join(
+        f'<a class="facet-chip" href="{attr(href)}">{esc(label)} <span>{count}</span></a>'
+        for label, href, count in items
+    )
+    return f'<div class="facet-chips">{cells}</div>'
+
+
+def facet_itemlist_jsonld(name, items) -> dict:
+    return {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": name,
+        "numberOfItems": len(items),
+        "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": nm, "url": url}
+            for i, (nm, url) in enumerate(items, 1)
+        ],
+    }
+
+
+def _related_mood_links(facets: "FacetIndex", current=None, prefix=""):
+    out = []
+    for m in facets.mood_keys:
+        if m == current:
+            continue
+        looks = facets.looks_for("mood", m)
+        out.append((FACET_LABELS["mood"][m], f"{prefix}{m}.html", len(looks)))
+    return out
+
+
+def _related_season_links(facets: "FacetIndex", current=None, prefix=""):
+    out = []
+    for s in facets.season_keys:
+        if s == current:
+            continue
+        looks = facets.looks_for("season", s)
+        out.append((FACET_LABELS["season"][s], f"{prefix}{s}.html", len(looks)))
+    return out
+
+
+def _related_concern_links(facets: "FacetIndex", prefix="../beauty/concern/", current=None):
+    out = []
+    for c in facets.concern_keys:
+        if c == current:
+            continue
+        looks = facets.looks_for("concern", c)
+        out.append((FACET_LABELS["concern"][c], f"{prefix}{c}.html", len(looks)))
+    return out
+
+
+def _facet_pair_links(facets: "FacetIndex", mood_key, href_prefix=""):
+    out = []
+    for pair in facets.pairs:
+        if mood_key == pair["a"]:
+            other = pair["b"]
+        elif mood_key == pair["b"]:
+            other = pair["a"]
+        else:
+            continue
+        out.append((f'{FACET_LABELS["mood"][mood_key]} × {FACET_LABELS["mood"][other]}',
+                    f'{href_prefix}{other}.html', pair["count"]))
+    return out
+
+
+def _facet_faq_footer(site, looks, label, faq):
+    return faq_section(faq)
+
+
+def _top_names(counts, limit=4):
+    return [name for name, _ in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[:limit]]
+
+
+def build_mood_page(site: Site, facets: "FacetIndex", key: str, today: str) -> str:
+    looks = facets.looks_for("mood", key)
+    label = FACET_LABELS["mood"][key]
+    blurb = FACET_BLURBS["mood"][key]
+    canonical = f"{SITE}/style/{key}.html"
+    n = len(looks)
+    ts = [totals(l) for l in looks]
+    orig = sum(t["orig"] for t in ts)
+    dupe = sum(t["dupe"] for t in ts)
+    save = js_round((1 - dupe / orig) * 100) if orig else 0
+    categories = facet_categories(looks)
+    brands = facet_brands(looks)
+    cat_names = [ITEM_LABELS[c] for c in ordered_categories(categories)]
+    top_brands = _top_names({k: v["count"] for k, v in brands.items()}, 4)
+    celeb_counts = {}
+    for l in looks:
+        if l.get("celebrity"):
+            celeb_counts[l["celebrity"]] = celeb_counts.get(l["celebrity"], 0) + 1
+    top_celebs = list(celeb_counts.keys())[:6]
+    title_tag = f"{label} Style — {n} K-Fashion & K-Beauty Looks, Original vs. Dupe | SEOUL EDIT"
+    if len(title_tag) > 78:
+        title_tag = f"{label} Style — {n} Looks, Original vs. Dupe | SEOUL EDIT"
+    desc = f"{blurb} {n} looks in the SEOUL EDIT archive, priced original vs. dupe — save up to {max((t['save'] for t in ts), default=0)}%."
+    if len(desc) > 158:
+        desc = truncate(desc, 156)
+    lede = f"{esc(blurb)} {n} look{'s' if n != 1 else ''} across {join_and(esc(c) for c in cat_names[:3])}. The original total is <strong>{fmt_usd(orig)}</strong> and the dupe total <strong>{fmt_usd(dupe)}</strong> — <strong>{save}%</strong> less."
+    faq = [
+        {"q": f"What is the {label} look?",
+         "a": f"{blurb} In the SEOUL EDIT archive {n} looks carry this mood — from {join_and(esc(c) for c in top_celebs[:3]) if top_celebs else 'brand campaigns and creator videos'} and more."},
+        {"q": f"Which items and brands define {label}?",
+         "a": f"The {label} edit leans on {join_and(cat_names[:3]) if cat_names else 'tailored pieces'} and brands such as {join_and(top_brands[:3]) if top_brands else 'the labels in the archive'}."},
+        {"q": f"How much does it cost to copy a {label} look?",
+         "a": f"Across these {n} looks the original pieces total {fmt_usd(orig)} and the dupe picks {fmt_usd(dupe)} — a saving of {save}%. Prices are comparison estimates in USD checked {site.price_checked}."},
+        {"q": f"Who wears {label} in the archive?",
+         "a": (f"Celebrities in this mood include {join_and(top_celebs[:5])}." if top_celebs else "Brand ambassadors, idols and beauty creators feature across this mood.")},
+    ]
+    body = f'''
+    {facet_stats_html(looks)}
+    <section class="hub-section" aria-labelledby="facet-looks-title">
+      <h2 id="facet-looks-title">{esc(label)} looks</h2>
+      <p class="hub-section-note">Open any look for the full piece-by-piece breakdown, the official film and the SHOP ORIGINAL / SHOP DUPE links.</p>
+      {hub_look_cards(site, looks, prefix="../")}
+    </section>
+    <section class="hub-section" aria-labelledby="facet-cats-title">
+      <h2 id="facet-cats-title">Shop {esc(label)} by item</h2>
+      <p class="hub-section-note">The item categories that make up these looks.</p>
+      {hub_category_links(categories, prefix="../")}
+    </section>
+    <section class="hub-section" aria-labelledby="facet-celebs-title">
+      <h2 id="facet-celebs-title">Celebrities in {esc(label)}</h2>
+      {facet_celebs(site, looks, prefix="../")}
+    </section>
+    <section class="hub-section" aria-labelledby="facet-brands-title">
+      <h2 id="facet-brands-title">Brands in {esc(label)}</h2>
+      {hub_brand_directory(site, brands, limit=18, prefix="../")}
+      <p class="hub-more"><a href="../brands/">All brands in the archive →</a></p>
+    </section>
+    <section class="hub-section" aria-labelledby="facet-near-title">
+      <h2 id="facet-near-title">Explore nearby</h2>
+      <p class="hub-section-note">Other moods, seasons and skin concerns that overlap with {esc(label)}.</p>
+      <p class="facet-row-label">Other moods</p>
+      {facet_chip_links(_related_mood_links(facets, key, prefix=""))}
+      <p class="facet-row-label">Season</p>
+      {facet_chip_links(_related_season_links(facets, None, prefix=""))}
+      <p class="facet-row-label">Goes with</p>
+      {facet_chip_links(_facet_pair_links(facets, key))}
+      <p class="facet-row-label">Skin concerns</p>
+      {facet_chip_links(_related_concern_links(facets, prefix="../beauty/concern/"))}
+    </section>
+{faq_section(faq)}
+    <p class="hub-more"><a href="./">← All style edits</a> · <a href="../#looks">Open the interactive archive</a> · <a href="../products/">All products A–Z</a></p>'''
+    blocks = [
+        hub_collection_jsonld(title_tag, desc, canonical, [(l["title"], f"{SITE}/looks/{l['slug']}.html") for l in looks]),
+        facet_itemlist_jsonld(f"{label} looks", [(l["title"], f"{SITE}/looks/{l['slug']}.html") for l in looks]),
+        breadcrumb_jsonld([("SEOUL EDIT", f"{SITE}/"), ("Style edits", f"{SITE}/style/"), (label, canonical)]),
+        faq_jsonld(faq),
+    ]
+    crumbs = f'<a href="../">SEOUL EDIT</a><span>/</span><a href="./">Style edits</a><span>/</span>{esc(label)}'
+    return render_hub_page(
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]),
+        blocks=blocks, crumbs=crumbs,
+        eyebrow=f"Style edit · Mood · {n} look{'s' if n != 1 else ''}",
+        h1=esc(f"{label} style"), lede=lede, body=body,
+    )
+
+
+def ordered_categories(categories):
+    return [d["slug"] for d in ITEM_CATEGORY_DEFS if d["slug"] in categories]
+
+
+def build_season_page(site: Site, facets: "FacetIndex", key: str, today: str) -> str:
+    looks = facets.looks_for("season", key)
+    label = FACET_LABELS["season"][key]
+    blurb = FACET_BLURBS["season"][key]
+    canonical = f"{SITE}/style/{key}.html"
+    n = len(looks)
+    ts = [totals(l) for l in looks]
+    orig = sum(t["orig"] for t in ts)
+    dupe = sum(t["dupe"] for t in ts)
+    save = js_round((1 - dupe / orig) * 100) if orig else 0
+    categories = facet_categories(looks)
+    brands = facet_brands(looks)
+    cat_names = [ITEM_LABELS[c] for c in ordered_categories(categories)]
+    top_brands = _top_names({k: v["count"] for k, v in brands.items()}, 4)
+    celeb_counts = {}
+    for l in looks:
+        if l.get("celebrity"):
+            celeb_counts[l["celebrity"]] = celeb_counts.get(l["celebrity"], 0) + 1
+    top_celebs = list(celeb_counts.keys())[:6]
+    title_tag = f"{label} Looks — {n} K-Fashion & K-Beauty Picks, Original vs. Dupe | SEOUL EDIT"
+    if len(title_tag) > 78:
+        title_tag = f"{label} Looks — {n} Picks, Original vs. Dupe | SEOUL EDIT"
+    desc = f"{blurb} {n} looks in the SEOUL EDIT archive, priced original vs. dupe — save up to {max((t['save'] for t in ts), default=0)}%."
+    if len(desc) > 158:
+        desc = truncate(desc, 156)
+    lede = f"{esc(blurb)} {n} look{'s' if n != 1 else ''} for {label.lower()} across {join_and(esc(c) for c in cat_names[:3])}. Original pieces total <strong>{fmt_usd(orig)}</strong> against <strong>{fmt_usd(dupe)}</strong> in dupes — <strong>{save}%</strong> less."
+    faq = [
+        {"q": f"What should I wear in {label.lower()}?",
+         "a": f"{blurb} The {n} looks below lean on {join_and(cat_names[:3]) if cat_names else 'layered pieces'} and labels such as {join_and(top_brands[:3]) if top_brands else 'the brands in the archive'}."},
+        {"q": f"Who wears the {label.lower()} looks in the archive?",
+         "a": (f"Celebrities in this edit include {join_and(top_celebs[:5])}." if top_celebs else "Idols, drama leads and beauty creators feature across this edit.")},
+        {"q": f"How much do {label.lower()} looks cost with dupes?",
+         "a": f"The original pieces total {fmt_usd(orig)} and the dupe picks {fmt_usd(dupe)} — a saving of {save}%. Prices are comparison estimates in USD checked {site.price_checked}."},
+    ]
+    body = f'''
+    {facet_stats_html(looks)}
+    <section class="hub-section" aria-labelledby="facet-looks-title">
+      <h2 id="facet-looks-title">{esc(label)} looks</h2>
+      <p class="hub-section-note">Open any look for the full piece-by-piece breakdown, the official film and the SHOP ORIGINAL / SHOP DUPE links.</p>
+      {hub_look_cards(site, looks, prefix="../")}
+    </section>
+    <section class="hub-section" aria-labelledby="facet-cats-title">
+      <h2 id="facet-cats-title">Shop {esc(label)} by item</h2>
+      {hub_category_links(categories, prefix="../")}
+    </section>
+    <section class="hub-section" aria-labelledby="facet-celebs-title">
+      <h2 id="facet-celebs-title">Celebrities in {esc(label)}</h2>
+      {facet_celebs(site, looks, prefix="../")}
+    </section>
+    <section class="hub-section" aria-labelledby="facet-brands-title">
+      <h2 id="facet-brands-title">Brands in {esc(label)}</h2>
+      {hub_brand_directory(site, brands, limit=18, prefix="../")}
+      <p class="hub-more"><a href="../brands/">All brands in the archive →</a></p>
+    </section>
+    <section class="hub-section" aria-labelledby="facet-near-title">
+      <h2 id="facet-near-title">Explore nearby</h2>
+      <p class="facet-row-label">Other seasons</p>
+      {facet_chip_links(_related_season_links(facets, key, prefix=""))}
+      <p class="facet-row-label">Moods</p>
+      {facet_chip_links(_related_mood_links(facets, None, prefix=""))}
+      <p class="facet-row-label">Skin concerns</p>
+      {facet_chip_links(_related_concern_links(facets, prefix="../beauty/concern/"))}
+    </section>
+{faq_section(faq)}
+    <p class="hub-more"><a href="./">← All style edits</a> · <a href="../#looks">Open the interactive archive</a> · <a href="../products/">All products A–Z</a></p>'''
+    blocks = [
+        hub_collection_jsonld(title_tag, desc, canonical, [(l["title"], f"{SITE}/looks/{l['slug']}.html") for l in looks]),
+        facet_itemlist_jsonld(f"{label} looks", [(l["title"], f"{SITE}/looks/{l['slug']}.html") for l in looks]),
+        breadcrumb_jsonld([("SEOUL EDIT", f"{SITE}/"), ("Style edits", f"{SITE}/style/"), (label, canonical)]),
+        faq_jsonld(faq),
+    ]
+    crumbs = f'<a href="../">SEOUL EDIT</a><span>/</span><a href="./">Style edits</a><span>/</span>{esc(label)}'
+    return render_hub_page(
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]),
+        blocks=blocks, crumbs=crumbs,
+        eyebrow=f"Style edit · Season · {n} look{'s' if n != 1 else ''}",
+        h1=esc(f"{label} looks"), lede=lede, body=body,
+    )
+
+
+def build_concern_page(site: Site, facets: "FacetIndex", key: str, today: str) -> str:
+    looks = facets.looks_for("concern", key)
+    label = FACET_LABELS["concern"][key]
+    blurb = FACET_BLURBS["concern"][key]
+    canonical = f"{SITE}/beauty/concern/{key}.html"
+    n = len(looks)
+    ts = [totals(l) for l in looks]
+    orig = sum(t["orig"] for t in ts)
+    dupe = sum(t["dupe"] for t in ts)
+    save = js_round((1 - dupe / orig) * 100) if orig else 0
+    categories = facet_categories(looks)
+    brands = facet_brands(looks)
+    cat_names = [ITEM_LABELS[c] for c in ordered_categories(categories)]
+    top_brands = _top_names({k: v["count"] for k, v in brands.items()}, 4)
+    celeb_counts = {}
+    for l in looks:
+        if l.get("celebrity"):
+            celeb_counts[l["celebrity"]] = celeb_counts.get(l["celebrity"], 0) + 1
+    top_celebs = list(celeb_counts.keys())[:6]
+    title_tag = f"{label} — K-Beauty Routine Picks & Dupes ({n} looks) | SEOUL EDIT"
+    desc = f"{blurb} {n} K-beauty looks in the SEOUL EDIT archive, original vs. dupe — save up to {max((t['save'] for t in ts), default=0)}%."
+    if len(desc) > 158:
+        desc = truncate(desc, 156)
+    lede = f"{esc(blurb)} {n} K-beauty look{'s' if n != 1 else ''} built around {join_and(esc(c) for c in cat_names[:3])}. Original total <strong>{fmt_usd(orig)}</strong> vs. dupe total <strong>{fmt_usd(dupe)}</strong> — <strong>{save}%</strong> less."
+    faq = [
+        {"q": f"What K-beauty products help with {label.lower()}?",
+         "a": f"{blurb} The {n} looks below cover it with {join_and(cat_names[:3]) if cat_names else 'serums, creams and masks'} from brands such as {join_and(top_brands[:3]) if top_brands else 'the archive'}."},
+        {"q": f"Which celebrity looks cover {label.lower()}?",
+         "a": (f"Looks in this edit include {join_and(top_celebs[:5])}." if top_celebs else "This edit collects idol, creator and Olive Young looks from the archive.")},
+        {"q": f"How much does a {label.lower()} routine cost?",
+         "a": f"Across these looks the original products total {fmt_usd(orig)} and the dupe picks {fmt_usd(dupe)} — a saving of {save}%. Prices are comparison estimates in USD checked {site.price_checked}."},
+    ]
+    body = f'''
+    {facet_stats_html(looks)}
+    <section class="hub-section" aria-labelledby="facet-looks-title">
+      <h2 id="facet-looks-title">{esc(label)} looks</h2>
+      <p class="hub-section-note">Open any look for the full product-by-product breakdown, the official film and the SHOP ORIGINAL / SHOP DUPE links.</p>
+      {hub_look_cards(site, looks, prefix="../../")}
+    </section>
+    <section class="hub-section" aria-labelledby="facet-cats-title">
+      <h2 id="facet-cats-title">Shop by product type</h2>
+      {hub_category_links(categories, prefix="../../")}
+    </section>
+    <section class="hub-section" aria-labelledby="facet-brands-title">
+      <h2 id="facet-brands-title">K-beauty brands for {esc(label.lower())}</h2>
+      {hub_brand_directory(site, brands, limit=18, prefix="../../")}
+      <p class="hub-more"><a href="../../brands/">All brands in the archive →</a></p>
+    </section>
+    <section class="hub-section" aria-labelledby="facet-near-title">
+      <h2 id="facet-near-title">Other skin concerns</h2>
+      {facet_chip_links(_related_concern_links(facets, prefix="", current=key))}
+      <p class="facet-row-label">Style edits</p>
+      {facet_chip_links([(FACET_LABELS["mood"][m], f"../../style/{m}.html", len(facets.looks_for("mood", m))) for m in facets.mood_keys])}
+    </section>
+{faq_section(faq)}
+    <p class="hub-more"><a href="./">← All skin concerns</a> · <a href="../../#looks">Open the interactive archive</a> · <a href="../../products/">All products A–Z</a> · <a href="../../guides/korean-glass-skin-routine-under-50.html">The $50 glass skin guide</a></p>'''
+    blocks = [
+        hub_collection_jsonld(title_tag, desc, canonical, [(l["title"], f"{SITE}/looks/{l['slug']}.html") for l in looks]),
+        facet_itemlist_jsonld(f"{label} looks", [(l["title"], f"{SITE}/looks/{l['slug']}.html") for l in looks]),
+        breadcrumb_jsonld([("SEOUL EDIT", f"{SITE}/"), ("Skin concerns", f"{SITE}/beauty/concern/"), (label, canonical)]),
+        faq_jsonld(faq),
+    ]
+    crumbs = f'<a href="../../">SEOUL EDIT</a><span>/</span><a href="./">Skin concerns</a><span>/</span>{esc(label)}'
+    return render_hub_page(
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]),
+        blocks=blocks, crumbs=crumbs, prefix="../../",
+        eyebrow=f"Beauty concern · {n} look{'s' if n != 1 else ''}",
+        h1=esc(f"{label} K-beauty"), lede=lede, body=body,
+    )
+
+
+def build_celeb_mood_page(site: Site, facets: "FacetIndex", entry, today: str) -> str:
+    looks = entry["looks"]
+    name = entry["celebrity"]
+    mood = entry["mood"]
+    label = FACET_LABELS["mood"][mood]
+    blurb = FACET_BLURBS["mood"][mood]
+    canonical = f"{SITE}/{entry['url']}"
+    n = len(looks)
+    ts = [totals(l) for l in looks]
+    orig = sum(t["orig"] for t in ts)
+    dupe = sum(t["dupe"] for t in ts)
+    save = js_round((1 - dupe / orig) * 100) if orig else 0
+    categories = facet_categories(looks)
+    brands = facet_brands(looks)
+    cat_names = [ITEM_LABELS[c] for c in ordered_categories(categories)]
+    top_brands = _top_names({k: v["count"] for k, v in brands.items()}, 4)
+    title_tag = f"{name} {label} Looks & Outfits ({n}) — Original vs. Dupe | SEOUL EDIT"
+    if len(title_tag) > 80:
+        title_tag = f"{name} {label} Looks ({n}) | SEOUL EDIT"
+    desc = f"{name} in the {label.lower()} mood: {n} looks in the SEOUL EDIT archive, priced original vs. dupe — save up to {max((t['save'] for t in ts), default=0)}%."
+    if len(desc) > 158:
+        desc = truncate(desc, 156)
+    lede = f"{esc(name)} in the <strong>{esc(label.lower())}</strong> mood — {n} look{'s' if n != 1 else ''} from the SEOUL EDIT archive. {esc(blurb)} Original total <strong>{fmt_usd(orig)}</strong>, dupe total <strong>{fmt_usd(dupe)}</strong> ({save}% less)."
+    faq = [
+        {"q": f"What does {name} wear in the {label.lower()} looks?",
+         "a": f"{name} has {n} looks in the {label.lower()} mood in this archive, including {join_and(esc(l['title']) for l in looks[:3])}. Each look is split into the original piece and a cheaper dupe."},
+        {"q": f"Which pieces and brands make up {name}’s {label.lower()} looks?",
+         "a": f"The looks lean on {join_and(cat_names[:3]) if cat_names else 'tailored pieces'} from {join_and(top_brands[:3]) if top_brands else 'the brands in the archive'}."},
+        {"q": f"How much does {name}’s {label.lower()} look cost to copy?",
+         "a": f"The original pieces total {fmt_usd(orig)} and the dupe picks {fmt_usd(dupe)} — a saving of {save}%. Prices are comparison estimates in USD checked {site.price_checked}."},
+    ]
+    other_moods = [
+        (FACET_LABELS["mood"][e["mood"]], f"{e['mood']}.html", e["count"])
+        for e in facets.celeb_mood if e["celebrity"] == name and e["mood"] != mood
+    ]
+    other_celebs = [
+        (e["celebrity"], f"../{e['celeb_slug']}/{e['mood']}.html", e["count"])
+        for e in facets.celeb_mood if e["mood"] == mood and e["celebrity"] != name
+    ]
+    body = f'''
+    {facet_stats_html(looks)}
+    <section class="hub-section" aria-labelledby="facet-looks-title">
+      <h2 id="facet-looks-title">{esc(name)} {esc(label)} looks</h2>
+      <p class="hub-section-note">Open any look for the full piece-by-piece breakdown, the official film and the SHOP ORIGINAL / SHOP DUPE links.</p>
+      {hub_look_cards(site, looks, prefix="../../")}
+    </section>
+    <section class="hub-section" aria-labelledby="facet-cats-title">
+      <h2 id="facet-cats-title">Shop the look by item</h2>
+      {hub_category_links(categories, prefix="../../")}
+    </section>
+    <section class="hub-section" aria-labelledby="facet-brands-title">
+      <h2 id="facet-brands-title">Brands in these looks</h2>
+      {hub_brand_directory(site, brands, limit=18, prefix="../../")}
+    </section>
+    <section class="hub-section" aria-labelledby="facet-near-title">
+      <h2 id="facet-near-title">Explore nearby</h2>
+      {f'<p class="facet-row-label">{esc(name)} in other moods</p>' + facet_chip_links(other_moods) if other_moods else ''}
+      {f'<p class="facet-row-label">More {esc(label)} looks</p>' + facet_chip_links(other_celebs) if other_celebs else ''}
+      <p class="facet-row-label">Mood</p>
+      {facet_chip_links([(label, f"../../style/{mood}.html", len(facets.looks_for("mood", mood)))])}
+    </section>
+{faq_section(faq)}
+    <p class="hub-more"><a href="../{entry['celeb_slug']}.html">← All {esc(name)} looks</a> · <a href="../../style/{mood}.html">All {esc(label)} looks</a> · <a href="../../#looks">Open the interactive archive</a></p>'''
+    blocks = [
+        hub_collection_jsonld(title_tag, desc, canonical, [(l["title"], f"{SITE}/looks/{l['slug']}.html") for l in looks]),
+        facet_itemlist_jsonld(f"{name} {label} looks", [(l["title"], f"{SITE}/looks/{l['slug']}.html") for l in looks]),
+        breadcrumb_jsonld([("SEOUL EDIT", f"{SITE}/"), ("Celebrities", f"{SITE}/celebs/"),
+                           (name, f"{SITE}/celebs/{entry['celeb_slug']}.html"), (label, canonical)]),
+        faq_jsonld(faq),
+    ]
+    crumbs = f'<a href="../../">SEOUL EDIT</a><span>/</span><a href="../">{esc(name)}</a><span>/</span>{esc(label)}'
+    return render_hub_page(
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]),
+        blocks=blocks, crumbs=crumbs, prefix="../../",
+        eyebrow=f"Celebrity edit · {name} · {label} · {n} look{'s' if n != 1 else ''}",
+        h1=esc(f"{name} in {label}"), lede=lede, body=body,
+    )
+
+
+def build_style_index_page(site: Site, facets: "FacetIndex", today: str) -> str:
+    canonical = f"{SITE}/style/"
+    title_tag = "Style Edits — K-Fashion Moods & Seasons, Original vs. Dupe | SEOUL EDIT"
+    n_mood = len(facets.mood_keys)
+    n_season = len(facets.season_keys)
+    desc = (f"Browse SEOUL EDIT by mood and season — {n_mood} style moods and {n_season} seasons of K-fashion and "
+            f"K-beauty looks, each priced as the original and the cheaper dupe.")
+    cards = []
+    for m in facets.mood_keys:
+        looks = facets.looks_for("mood", m)
+        cards.append(f'''      <a class="guide-card" href="./{m}.html">
+        <span class="guide-num">Mood · {len(looks)} looks</span>
+        <h3>{esc(FACET_LABELS["mood"][m])}</h3>
+        <p>{esc(FACET_BLURBS["mood"][m])}</p>
+        <span class="guide-meta">{len(looks)} look{"s" if len(looks) != 1 else ""} · original vs. dupe</span>
+      </a>''')
+    for s in facets.season_keys:
+        looks = facets.looks_for("season", s)
+        cards.append(f'''      <a class="guide-card" href="./{s}.html">
+        <span class="guide-num">Season · {len(looks)} looks</span>
+        <h3>{esc(FACET_LABELS["season"][s])}</h3>
+        <p>{esc(FACET_BLURBS["season"][s])}</p>
+        <span class="guide-meta">{len(looks)} look{"s" if len(looks) != 1 else ""} · original vs. dupe</span>
+      </a>''')
+    grid = '<div class="guide-grid">\n' + "\n".join(cards) + "\n    </div>"
+    body = f'''
+    {grid}
+    <section class="hub-section" aria-labelledby="style-index-near">
+      <h2 id="style-index-near">Explore nearby</h2>
+      <p class="facet-row-label">Skin concerns</p>
+      {facet_chip_links([(FACET_LABELS["concern"][c], f"../beauty/concern/{c}.html", len(facets.looks_for("concern", c))) for c in facets.concern_keys])}
+      <p class="facet-row-label">Celebrity × mood</p>
+      {facet_chip_links([(f"{e['celebrity']} · {FACET_LABELS['mood'][e['mood']]}", f"../{e['url']}", e["count"]) for e in facets.celeb_mood])}
+    </section>
+    <p class="hub-more"><a href="../#looks">Open the interactive archive</a> · <a href="../beauty/concern/">Skin concerns</a> · <a href="../products/">All products A–Z</a> · <a href="../items/">Shop by item</a></p>'''
+    items = [(FACET_LABELS["mood"][m], f"{SITE}/style/{m}.html") for m in facets.mood_keys]
+    items += [(FACET_LABELS["season"][s], f"{SITE}/style/{s}.html") for s in facets.season_keys]
+    blocks = [
+        hub_collection_jsonld(title_tag, desc, canonical, items),
+        breadcrumb_jsonld([("SEOUL EDIT", f"{SITE}/"), ("Style edits", canonical)]),
+    ]
+    crumbs = '<a href="../">SEOUL EDIT</a><span>/</span>Style edits'
+    return render_hub_page(
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]),
+        blocks=blocks, crumbs=crumbs, eyebrow=f"Directory · {n_mood} moods · {n_season} seasons",
+        h1="Style edits", lede=("Pick a mood or a season — every look in it is split into the original piece and the "
+                               "cheaper dupe that photographs the same."), body=body,
+    )
+
+
+def build_concern_index_page(site: Site, facets: "FacetIndex", today: str) -> str:
+    canonical = f"{SITE}/beauty/concern/"
+    title_tag = "Skin Concerns — K-Beauty Routines for Dryness, Redness & Glow | SEOUL EDIT"
+    n = len(facets.concern_keys)
+    desc = (f"K-beauty by skin concern — {n} concerns, each linked to the looks, products, brands and cheap dupes "
+            f"that target it.")
+    cards = []
+    for i, c in enumerate(facets.concern_keys, 1):
+        looks = facets.looks_for("concern", c)
+        cards.append(f'''      <a class="guide-card" href="./{c}.html">
+        <span class="guide-num">{i:02d} · {len(looks)} looks</span>
+        <h3>{esc(FACET_LABELS["concern"][c])}</h3>
+        <p>{esc(FACET_BLURBS["concern"][c])}</p>
+        <span class="guide-meta">{len(looks)} look{"s" if len(looks) != 1 else ""} · original vs. dupe</span>
+      </a>''')
+    grid = '<div class="guide-grid">\n' + "\n".join(cards) + "\n    </div>"
+    body = f'''
+    {grid}
+    <p class="hub-more"><a href="../../#looks">Open the interactive archive</a> · <a href="../../style/">Style edits</a> · <a href="../../items/">Shop by item</a> · <a href="../../products/">All products A–Z</a> · <a href="../../guides/korean-glass-skin-routine-under-50.html">The $50 glass skin guide</a></p>'''
+    items = [(FACET_LABELS["concern"][c], f"{SITE}/beauty/concern/{c}.html") for c in facets.concern_keys]
+    blocks = [
+        hub_collection_jsonld(title_tag, desc, canonical, items),
+        breadcrumb_jsonld([("SEOUL EDIT", f"{SITE}/"), ("Skin concerns", canonical)]),
+    ]
+    crumbs = '<a href="../../">SEOUL EDIT</a><span>/</span>Skin concerns'
+    return render_hub_page(
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]),
+        blocks=blocks, crumbs=crumbs, prefix="../../", eyebrow=f"Directory · {n} skin concerns",
+        h1="K-beauty by skin concern", lede=("Start from what your skin is doing — dryness, redness, dark spots, "
+                                              "firmness — and see the K-beauty looks and dupes that target it."),
+        body=body,
+    )
+
+
+def build_facet_pages(site: Site, facets: "FacetIndex", today: str) -> dict:
+    """All P1② facet hub pages as {relative path: html}.
+
+    style/{mood,season}.html · beauty/concern/{concern}.html ·
+    celebs/{celeb}/{mood}.html · style/index.html · beauty/concern/index.html
+    Only combinations above FacetIndex.THRESHOLD (2 looks) are generated.
+    """
+    pages = {}
+    for m in facets.mood_keys:
+        pages[f"style/{m}.html"] = build_mood_page(site, facets, m, today)
+    for s in facets.season_keys:
+        pages[f"style/{s}.html"] = build_season_page(site, facets, s, today)
+    pages["style/index.html"] = build_style_index_page(site, facets, today)
+    for c in facets.concern_keys:
+        pages[f"beauty/concern/{c}.html"] = build_concern_page(site, facets, c, today)
+    pages["beauty/concern/index.html"] = build_concern_index_page(site, facets, today)
+    for e in facets.celeb_mood:
+        pages[e["url"]] = build_celeb_mood_page(site, facets, e, today)
+    return pages
+
+
+# --------------------------------------------------------------------------
+# P1③ Search page: /search.html (noindex, follow) + assets/search.js
+# --------------------------------------------------------------------------
+
+def build_search_page(site: Site, today: str) -> str:
+    title_tag = "Search — SEOUL EDIT"
+    desc = "Search the SEOUL EDIT archive for celebrity looks, K-dramas, brands, styles and K-beauty or K-fashion products."
+    return f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<title>{esc(title_tag)}</title>
+<meta name="description" content="{attr(desc)}">
+<meta name="theme-color" content="#faf7f2">
+{ga_head("", site.asset_v)}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SEOUL EDIT">
+<meta property="og:title" content="{attr(title_tag)}">
+<meta property="og:description" content="{attr(desc)}">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css?v={site.asset_v}">
+<link rel="stylesheet" href="assets/style.css?v={site.asset_v}">
+</head>
+<body>
+{header_html("")}
+
+<main class="page-main search-main" id="main">
+  <div class="wrap">
+    <p class="crumbs"><a href="./">SEOUL EDIT</a><span>/</span>Search</p>
+    <p class="eyebrow">Search the archive</p>
+    <h1 id="search-title">Search</h1>
+    <p class="guide-lede">Find a celebrity, a drama, a brand, a style, a skin concern or a product — the whole SEOUL EDIT archive, priced original vs. dupe.</p>
+    <form class="search-page-form" action="search.html" method="get" role="search">
+      <label class="sr-only" for="search-page-input">Search the SEOUL EDIT archive</label>
+      <input id="search-page-input" name="q" type="search" placeholder="Search a look, celebrity, brand, show or product…" autocomplete="off">
+      <button class="btn btn-primary" type="submit">Search</button>
+    </form>
+    <div class="search-popular" id="search-popular" aria-label="Popular searches"></div>
+    <p class="search-status" id="search-status" aria-live="polite"></p>
+    <div id="search-results" class="search-results"></div>
+    <noscript>
+      <div class="search-noscript">
+        <p>Search needs JavaScript. Browse instead:</p>
+        <ul>
+          <li><a href="looks/wonyoung-innisfree-glow.html">Wonyoung's Innisfree Tone-Up Glow</a> — a look page</li>
+          <li><a href="celebs/">All celebrities</a></li>
+          <li><a href="shows/">Shows &amp; scenes</a></li>
+          <li><a href="brands/">Brands</a></li>
+          <li><a href="items/">Shop by item</a></li>
+          <li><a href="products/">All products A–Z</a></li>
+          <li><a href="style/">Style edits</a></li>
+          <li><a href="beauty/concern/">Skin concerns</a></li>
+        </ul>
+      </div>
+    </noscript>
+    <p class="hub-more"><a href="./#looks">← Back to the lookbook</a> · <a href="products/">All products A–Z</a> · <a href="style/">Style edits</a></p>
+  </div>
+</main>
+
+{footer_html("")}
+<script src="assets/app.js?v={site.asset_v}" defer></script>
+<script src="assets/facets.js?v={site.asset_v}" defer></script>
+<script src="assets/search.js?v={site.asset_v}" defer></script>
+</body>
+</html>
+'''
+
+
+# --------------------------------------------------------------------------
+# assets/facets.js — generated data for the home cross-explore block + search
+# --------------------------------------------------------------------------
+
+def build_facets_js(site: Site, facets: "FacetIndex", today: str) -> str:
+    groups = []
+
+    def items_for(keys, group, url_fn, label_fn):
+        return [{"key": k, "label": label_fn(k), "url": url_fn(k),
+                 "count": len(facets.looks_for(group, k))} for k in keys]
+
+    groups.append({
+        "key": "mood", "label": "Mood",
+        "items": items_for(facets.mood_keys, "mood", facets.url_for_mood, lambda k: FACET_LABELS["mood"][k]),
+    })
+    groups.append({
+        "key": "season", "label": "Season",
+        "items": items_for(facets.season_keys, "season", facets.url_for_mood, lambda k: FACET_LABELS["season"][k]),
+    })
+    groups.append({
+        "key": "concern", "label": "Skin concern",
+        "items": items_for(facets.concern_keys, "concern", facets.url_for_concern, lambda k: FACET_LABELS["concern"][k]),
+    })
+    groups.append({
+        "key": "celeb-mood", "label": "Celebrity × mood",
+        "items": [{"key": e["key"], "label": f"{e['celebrity']} · {FACET_LABELS['mood'][e['mood']]}",
+                   "url": e["url"], "count": e["count"]} for e in facets.celeb_mood],
+    })
+    pairs = [{"a": p["a"], "b": p["b"], "count": p["count"],
+              "label": f"{FACET_LABELS['mood'][p['a']]} × {FACET_LABELS['mood'][p['b']]}",
+              "url": facets.url_for_mood(p["a"])} for p in facets.pairs[:8]]
+    payload = {"generated": today, "groups": groups, "pairs": pairs,
+               "labels": {"mood": FACET_LABELS["mood"], "season": FACET_LABELS["season"],
+                          "concern": FACET_LABELS["concern"]}}
+    return ("/* generated by scripts/build_seo.py — do not edit by hand */\n"
+            "window.SEOUL_EDIT_FACETS = " + json.dumps(payload, ensure_ascii=False, indent=2) + ";\n")
+
+
+# --------------------------------------------------------------------------
 # sitemap.xml & index noscript
 # --------------------------------------------------------------------------
 
@@ -2796,7 +4450,7 @@ LEGAL_SLUGS = [
 ]
 
 
-def build_sitemap(site: Site, hub: HubIndex, today: str) -> str:
+def build_sitemap(site: Site, hub: HubIndex, today: str, products: "ProductIndex" = None, facets: "FacetIndex" = None) -> str:
     entries = []
 
     def add(loc, changefreq, priority):
@@ -2831,6 +4485,26 @@ def build_sitemap(site: Site, hub: HubIndex, today: str) -> str:
     for e in hub.item_entries:
         add(f"{SITE}/items/{e['slug']}.html", "monthly", "0.7")
 
+    # P1① products: one page per original/dupe + the A–Z index
+    if products is not None:
+        add(f"{SITE}/products/", "weekly", "0.7")
+        for p in products.products:
+            add(f"{SITE}/products/{p['slug']}.html", "monthly", "0.6")
+
+    # P1② facet hubs: style moods/seasons, skin concerns, celebrity × mood
+    if facets is not None:
+        add(f"{SITE}/style/", "weekly", "0.7")
+        for m in facets.mood_keys:
+            add(f"{SITE}/style/{m}.html", "weekly", "0.7")
+        for s in facets.season_keys:
+            add(f"{SITE}/style/{s}.html", "monthly", "0.7")
+        add(f"{SITE}/beauty/concern/", "weekly", "0.6")
+        for c in facets.concern_keys:
+            add(f"{SITE}/beauty/concern/{c}.html", "monthly", "0.7")
+        for e in facets.celeb_mood:
+            add(f"{SITE}/{e['url']}", "monthly", "0.6")
+
+    # search.html is deliberately noindex + absent from the sitemap
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             + "\n".join(entries) + "\n</urlset>\n")
@@ -2838,7 +4512,7 @@ def build_sitemap(site: Site, hub: HubIndex, today: str) -> str:
 
 def _write_pages(dir_path: Path, pages: dict):
     """Write/refresh a page dict and remove stale .html files in that folder."""
-    dir_path.mkdir(exist_ok=True)
+    dir_path.mkdir(parents=True, exist_ok=True)
     for name, content in pages.items():
         p = dir_path / name
         if not p.exists() or p.read_text(encoding="utf-8") != content:
@@ -2854,8 +4528,9 @@ def _write_pages(dir_path: Path, pages: dict):
 
 CANONICAL_RE = re.compile(r'<link rel="canonical" href="([^"]+)"')
 # Root files that intentionally carry no canonical: the GitHub Pages 404 page
-# (noindex) and the Google Search Console HTML verification file.
-NO_CANONICAL_FILES = {"404.html", "84c19c8cc1fe5c46d777db0081ccabe9.html"}
+# (noindex), the Search page (noindex, follow — search results are not indexable)
+# and the Google Search Console HTML verification file.
+NO_CANONICAL_FILES = {"404.html", "84c19c8cc1fe5c46d777db0081ccabe9.html", "search.html"}
 
 
 def expected_canonical(root: Path, page: Path) -> str:
@@ -2903,7 +4578,7 @@ def audit_canonicals(root: Path) -> list:
     return problems
 
 
-def update_index_hub_links(index_path: Path, hub: HubIndex):
+def update_index_hub_links(index_path: Path, hub: HubIndex, facets: "FacetIndex" = None):
     """Refresh the crawlable static <a href> directory blocks in index.html."""
     original = index_path.read_text(encoding="utf-8")
     text = original
@@ -2948,6 +4623,21 @@ def update_index_hub_links(index_path: Path, hub: HubIndex):
         [f'<a href="items/{e["slug"]}.html">{esc(e["label"])} <span>{len(e["pairs"])}</span></a>'
          for e in hub.item_entries],
     )
+    if facets is not None:
+        facet_anchors = []
+        for m in facets.mood_keys:
+            facet_anchors.append(f'<a href="style/{m}.html">{esc(FACET_LABELS["mood"][m])} <span>{len(facets.looks_for("mood", m))}</span></a>')
+        for s in facets.season_keys:
+            facet_anchors.append(f'<a href="style/{s}.html">{esc(FACET_LABELS["season"][s])} <span>{len(facets.looks_for("season", s))}</span></a>')
+        for c in facets.concern_keys:
+            facet_anchors.append(f'<a href="beauty/concern/{c}.html">{esc(FACET_LABELS["concern"][c])} <span>{len(facets.looks_for("concern", c))}</span></a>')
+        for e in facets.celeb_mood:
+            facet_anchors.append(f'<a href="{e["url"]}">{esc(e["celebrity"])} · {esc(FACET_LABELS["mood"][e["mood"]])} <span>{e["count"]}</span></a>')
+        block_replace(
+            "FACETS",
+            f'<a href="style/">All {len(facets.mood_keys) + len(facets.season_keys)} style edits →</a> · <a href="beauty/concern/">All {len(facets.concern_keys)} skin concerns →</a>'.replace('→', '&rarr;'),
+            facet_anchors,
+        )
     if text != original:
         index_path.write_text(text, encoding="utf-8")
     return updated, missing
@@ -3030,6 +4720,8 @@ def main() -> int:
 
     site = Site(app_js.read_text(encoding="utf-8"))
     hub = HubIndex(site)
+    products = ProductIndex(site)
+    facets = FacetIndex(site, hub)
     LOOKS_TITLES.clear()
     LOOKS_TITLES.update({l["slug"]: l["title"] for l in site.looks})
 
@@ -3069,11 +4761,53 @@ def main() -> int:
         for removed in _write_pages(root / dirname, pages):
             print(f"[clean] removed stale {dirname}/{removed}")
 
-    sitemap_text = build_sitemap(site, hub, today)
+    # P1① product pages: /products/{slug}.html + /products/ index
+    product_pages = {f"{p['slug']}.html": build_product_page(site, products, p, today) for p in products.products}
+    product_pages["index.html"] = build_products_index_page(site, products, today)
+    for removed in _write_pages(root / "products", product_pages):
+        print(f"[clean] removed stale products/{removed}")
+
+    # P1② facet hubs: /style/{mood,season}.html, /beauty/concern/{concern}.html,
+    #                   /celebs/{celeb}/{mood}.html (+ two small index pages)
+    facet_pages = build_facet_pages(site, facets, today)
+    style_pages = {k.split("/", 1)[1]: v for k, v in facet_pages.items() if k.startswith("style/")}
+    for removed in _write_pages(root / "style", style_pages):
+        print(f"[clean] removed stale style/{removed}")
+
+    concern_pages = {k[len("beauty/concern/"):]: v for k, v in facet_pages.items() if k.startswith("beauty/concern/")}
+    for removed in _write_pages(root / "beauty" / "concern", concern_pages):
+        print(f"[clean] removed stale beauty/concern/{removed}")
+
+    valid_cm = set()
+    for rel, page in facet_pages.items():
+        if not rel.startswith("celebs/"):
+            continue
+        target = root / rel
+        target.parent.mkdir(parents=True, exist_ok=True)
+        valid_cm.add(rel[len("celebs/"):])
+        if not target.exists() or target.read_text(encoding="utf-8") != page:
+            target.write_text(page, encoding="utf-8")
+    # remove stale celebrity × mood pages / empty subfolders
+    for sub in (root / "celebs").iterdir():
+        if not sub.is_dir():
+            continue
+        for page in sub.glob("*.html"):
+            rel = page.relative_to(root / "celebs").as_posix()
+            if rel not in valid_cm:
+                page.unlink()
+                print(f"[clean] removed stale celebs/{rel}")
+        if not any(sub.iterdir()):
+            sub.rmdir()
+
+    # P1③ search page (noindex, follow) + generated facets data for the home page
+    (root / "search.html").write_text(build_search_page(site, today), encoding="utf-8")
+    (root / "assets" / "facets.js").write_text(build_facets_js(site, facets, today), encoding="utf-8")
+
+    sitemap_text = build_sitemap(site, hub, today, products=products, facets=facets)
     (root / "sitemap.xml").write_text(sitemap_text, encoding="utf-8")
 
     changed_index = update_index_noscript(root / "index.html", site)
-    hub_updated, hub_missing = update_index_hub_links(root / "index.html", hub)
+    hub_updated, hub_missing = update_index_hub_links(root / "index.html", hub, facets=facets)
 
     canon_problems = audit_canonicals(root)
     for problem in canon_problems:
@@ -3085,6 +4819,9 @@ def main() -> int:
     print(f"shows: {len(hub.show_entries)} pages + index")
     print(f"brands: {len(hub.brand_entries)} pages + index")
     print(f"items: {len(hub.item_entries)} pages + index")
+    print(f"products: {len(products.products)} pages + index")
+    print(f"facets: style {len(style_pages) - 1} + concerns {len(concern_pages) - 1} + celeb-mood {len(facets.celeb_mood)} + 2 indexes")
+    print(f"search: search.html + assets/facets.js")
     print(f"sitemap: {sitemap_text.count('<url>')} URLs")
     print(f"index noscript: {'updated' if changed_index else 'unchanged'}")
     print(f"index hub links: {', '.join(hub_updated) if hub_updated else 'unchanged'}"

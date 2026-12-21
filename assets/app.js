@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261221c";
+const ASSET_V = "20261222a";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -251,6 +251,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "airport"],
     styles: ["seoul-street"],
+    mood: ["glam", "street", "cozy"],
+    season: ["winter"],
+    occasion: ["airport", "stage"],
+    concern: [],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "neutral"],
     image: "assets/img/look-airport.jpg",
@@ -375,6 +379,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "glass-skin"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["dryness", "sensitive", "brightening", "anti-aging", "acne"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-wonyoung-innisfree.jpg",
@@ -493,6 +501,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "street"],
     styles: ["seoul-street"],
+    mood: ["glam", "street", "cozy"],
+    season: ["summer"],
+    occasion: ["stage"],
+    concern: [],
     skinTypes: ["oily"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-seoul-mono.jpg",
@@ -638,6 +650,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama"],
     styles: ["clean-girl"],
+    mood: ["old-money", "date-night", "cozy"],
+    season: ["winter"],
+    occasion: ["date"],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["warm", "neutral"],
     image: "assets/img/look-drama-cardigan.jpg",
@@ -761,6 +777,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "glass-skin"],
     styles: ["glass-skin"],
+    mood: ["glam"],
+    season: [],
+    occasion: ["stage"],
+    concern: [],
     skinTypes: ["dry", "sensitive"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-karina-chanel.jpg",
@@ -883,6 +903,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama"],
     styles: ["clean-girl"],
+    mood: ["old-money", "date-night", "cozy"],
+    season: ["winter"],
+    occasion: ["date"],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["warm"],
     image: "assets/img/look-cafe-date.jpg",
@@ -1006,6 +1030,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "dupes"],
     styles: ["clean-girl"],
+    mood: ["glam"],
+    season: [],
+    occasion: ["stage"],
+    concern: [],
     skinTypes: ["oily", "sensitive"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-winter-espoir.jpg",
@@ -1126,6 +1154,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "street"],
     styles: ["seoul-street"],
+    mood: ["glam", "street"],
+    season: [],
+    occasion: ["stage"],
+    concern: [],
     skinTypes: ["oily"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-dance-practice.jpg",
@@ -1249,6 +1281,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama"],
     styles: ["office-chic"],
+    mood: ["old-money", "office", "cozy"],
+    season: ["winter", "fall"],
+    occasion: ["office"],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["warm"],
     image: "assets/img/look-trench-scarf.jpg",
@@ -1373,6 +1409,10 @@ const LOOKS = [
     cat: "dupes",
     tags: ["lip-combo", "dupes", "oliveyoung"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: [],
     skinTypes: ["dry", "oily"],
     undertones: ["warm", "cool"],
     image: "assets/img/look-lip-combo-romand.jpg",
@@ -1500,6 +1540,10 @@ const LOOKS = [
     cat: "dupes",
     tags: ["pdrn", "glass-skin", "dupes"],
     styles: ["glass-skin"],
+    mood: [],
+    season: [],
+    occasion: [],
+    concern: ["dryness", "sensitive", "anti-aging"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-biodance-collagen-mask.jpg",
@@ -1619,6 +1663,10 @@ const LOOKS = [
     cat: "dupes",
     tags: ["device", "glass-skin", "dupes"],
     styles: ["glass-skin"],
+    mood: [],
+    season: [],
+    occasion: [],
+    concern: ["dryness", "sensitive", "anti-aging"],
     skinTypes: ["dry", "oily"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-medicube-booster-pro-device.jpg",
@@ -1738,6 +1786,10 @@ const LOOKS = [
     cat: "dupes",
     tags: ["aegyo-sal", "glass-skin", "dupes"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: [],
     skinTypes: ["dry", "oily"],
     undertones: ["warm", "cool"],
     image: "assets/img/look-fwee-glass-cheek.jpg",
@@ -1865,6 +1917,10 @@ const LOOKS = [
     cat: "dupes",
     tags: ["aegyo-sal", "glass-skin", "dupes"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: [],
     skinTypes: ["dry", "sensitive"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-3ce-glass-cheek.jpg",
@@ -1993,6 +2049,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "glass-skin"],
     styles: ["glass-skin", "clean-girl"],
+    mood: ["glam"],
+    season: [],
+    occasion: ["stage"],
+    concern: [],
     skinTypes: ["dry", "sensitive"],
     undertones: ["cool"],
     image: "assets/img/look-illit-its-me.jpg",
@@ -2066,6 +2126,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "glam"],
     styles: ["seoul-street", "glass-skin"],
+    mood: ["glam"],
+    season: [],
+    occasion: ["stage"],
+    concern: ["anti-aging"],
     skinTypes: ["oily"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-meovv-go-hard.jpg",
@@ -2138,6 +2202,10 @@ const LOOKS = [
     cat: "icon",
     tags: ["icon", "glass-skin"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: ["winter"],
+    occasion: ["everyday"],
+    concern: ["dryness"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-can-this-love-goyounjung.jpg",
@@ -2209,6 +2277,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "dupes"],
     styles: ["glass-skin"],
+    mood: ["glam"],
+    season: [],
+    occasion: ["stage"],
+    concern: ["dryness", "sensitive"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-glass-skin.jpg",
@@ -2336,6 +2408,10 @@ const LOOKS = [
     cat: "icon",
     tags: ["icon", "glass-skin"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["sensitive", "brightening", "pores", "acne"],
     skinTypes: ["dry", "oily"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-anua-suzy.jpg",
@@ -2405,6 +2481,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "glass-skin"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-amuse-wonyoung.jpg",
@@ -2480,6 +2560,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "airport"],
     styles: ["seoul-street", "office-chic"],
+    mood: ["street", "cozy"],
+    season: ["winter"],
+    occasion: ["airport"],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["warm", "neutral"],
     image: "assets/img/look-jennie-chanel.jpg",
@@ -2598,6 +2682,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "dupes"],
     styles: ["clean-girl", "office-chic"],
+    mood: ["old-money", "glam", "cozy"],
+    season: ["winter"],
+    occasion: ["stage"],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-wonyoung-miumiu.jpg",
@@ -2716,6 +2804,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "dupes"],
     styles: ["clean-girl"],
+    mood: ["old-money", "date-night", "cozy"],
+    season: ["winter"],
+    occasion: ["date"],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-karina-prada.jpg",
@@ -2834,6 +2926,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama", "office"],
     styles: ["office-chic"],
+    mood: ["old-money", "office", "cozy"],
+    season: ["summer"],
+    occasion: ["office"],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["warm", "neutral"],
     image: "assets/img/look-suzy-longines.jpg",
@@ -2953,6 +3049,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama", "glam"],
     styles: ["clean-girl", "office-chic"],
+    mood: ["old-money", "office", "date-night", "glam"],
+    season: ["winter"],
+    occasion: ["office", "date", "stage"],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-kim-jiwon.jpg",
@@ -3073,6 +3173,10 @@ const LOOKS = [
     cat: "creator",
     tags: ["creator", "dupes", "oliveyoung"],
     styles: ["clean-girl", "glass-skin"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["dryness", "brightening"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "neutral"],
     image: "assets/img/look-creator-pony.jpg",
@@ -3194,6 +3298,10 @@ const LOOKS = [
     cat: "creator",
     tags: ["creator", "dupes"],
     styles: ["glass-skin"],
+    mood: ["glam"],
+    season: ["winter"],
+    occasion: ["stage"],
+    concern: [],
     skinTypes: ["dry", "sensitive"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-creator-risabae.jpg",
@@ -3324,6 +3432,10 @@ const LOOKS = [
     cat: "creator",
     tags: ["creator", "dupes"],
     styles: ["glass-skin", "office-chic"],
+    mood: [],
+    season: [],
+    occasion: [],
+    concern: [],
     skinTypes: ["dry", "sensitive"],
     undertones: ["neutral", "warm"],
     image: "assets/img/look-creator-hyojin.jpg",
@@ -3449,6 +3561,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama", "glam"],
     styles: ["seoul-street", "office-chic"],
+    mood: ["office", "glam", "street", "cozy"],
+    season: ["winter"],
+    occasion: ["office", "stage"],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-doctor-x-kimjiwon.jpg",
@@ -3516,6 +3632,10 @@ const LOOKS = [
     cat: "icon",
     tags: ["icon", "glass-skin"],
     styles: ["clean-girl", "glass-skin"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["dryness", "sensitive", "pores"],
     skinTypes: ["sensitive", "oily"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-go-youn-jung.jpg",
@@ -3637,6 +3757,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama", "glam"],
     styles: ["clean-girl", "office-chic"],
+    mood: ["glam"],
+    season: [],
+    occasion: ["stage"],
+    concern: ["anti-aging"],
     skinTypes: ["dry"],
     undertones: ["warm", "neutral"],
     image: "assets/img/look-100-days-kimyoojung.jpg",
@@ -3711,6 +3835,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama", "office"],
     styles: ["office-chic", "clean-girl"],
+    mood: ["old-money", "office"],
+    season: ["fall"],
+    occasion: ["office"],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["cool"],
     image: "assets/img/look-good-partner2-kimhyeyoon.jpg",
@@ -3781,6 +3909,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama", "street"],
     styles: ["seoul-street", "clean-girl"],
+    mood: ["glam", "street", "cozy"],
+    season: ["winter", "spring"],
+    occasion: ["stage"],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["neutral", "warm"],
     image: "assets/img/look-tantara-songhyekyo.jpg",
@@ -3851,6 +3983,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama", "street"],
     styles: ["seoul-street"],
+    mood: ["street"],
+    season: [],
+    occasion: [],
+    concern: [],
     skinTypes: ["oily"],
     undertones: ["cool"],
     image: "assets/img/look-gift-kimoobin.jpg",
@@ -3921,6 +4057,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama", "office"],
     styles: ["office-chic", "seoul-street"],
+    mood: ["old-money", "office", "street", "cozy"],
+    season: ["winter"],
+    occasion: ["office"],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["neutral"],
     image: "assets/img/look-blue-road-sonsukku.jpg",
@@ -3990,6 +4130,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "glass-skin"],
     styles: ["glass-skin"],
+    mood: [],
+    season: [],
+    occasion: [],
+    concern: ["anti-aging", "pores"],
     skinTypes: ["dry", "oily"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-medicube-wonyoung.jpg",
@@ -4057,6 +4201,10 @@ const LOOKS = [
     cat: "icon",
     tags: ["icon", "glass-skin"],
     styles: ["glass-skin"],
+    mood: [],
+    season: [],
+    occasion: [],
+    concern: ["dryness"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["neutral", "warm"],
     image: "assets/img/look-song-hye-kyo.jpg",
@@ -4177,6 +4325,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "street"],
     styles: ["seoul-street", "clean-girl"],
+    mood: ["street", "cozy"],
+    season: ["winter"],
+    occasion: [],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["warm", "neutral"],
     image: "assets/img/look-kiiikiii-core.jpg",
@@ -4246,6 +4398,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "street"],
     styles: ["seoul-street"],
+    mood: ["street", "cozy"],
+    season: ["winter"],
+    occasion: [],
+    concern: [],
     skinTypes: ["oily"],
     undertones: ["cool"],
     image: "assets/img/look-cortis-vans.jpg",
@@ -4315,6 +4471,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "airport"],
     styles: ["clean-girl", "seoul-street"],
+    mood: ["old-money", "date-night", "street", "cozy"],
+    season: ["winter"],
+    occasion: ["airport", "date"],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["cool", "neutral"],
     image: "assets/img/look-wonyoung-ugg.jpg",
@@ -4384,6 +4544,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "street"],
     styles: ["seoul-street", "office-chic"],
+    mood: ["street", "cozy"],
+    season: ["fall"],
+    occasion: [],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["cool"],
     image: "assets/img/look-jisoo-alo.jpg",
@@ -4453,6 +4617,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "glam"],
     styles: ["office-chic", "clean-girl"],
+    mood: ["old-money", "glam", "cozy"],
+    season: ["spring"],
+    occasion: ["stage"],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["neutral"],
     image: "assets/img/look-v-celine.jpg",
@@ -4522,6 +4690,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "glam"],
     styles: ["seoul-street", "office-chic"],
+    mood: ["old-money", "glam", "street"],
+    season: ["winter"],
+    occasion: ["stage"],
+    concern: [],
     skinTypes: ["dry"],
     undertones: ["cool"],
     image: "assets/img/look-jennie-rayban.jpg",
@@ -4591,6 +4763,10 @@ const LOOKS = [
     cat: "icon",
     tags: ["icon", "glass-skin"],
     styles: ["glass-skin"],
+    mood: [],
+    season: [],
+    occasion: [],
+    concern: ["sensitive", "brightening", "anti-aging"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "neutral"],
     image: "assets/img/look-beauty-of-joseon-tiffany.jpg",
@@ -4658,6 +4834,10 @@ const LOOKS = [
     cat: "oliveyoung",
     tags: ["oliveyoung", "dupes"],
     styles: ["clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["anti-aging"],
     skinTypes: ["oily", "sensitive"],
     undertones: ["neutral", "warm"],
     image: "assets/img/look-clean-girl.jpg",
@@ -4785,6 +4965,10 @@ const LOOKS = [
     cat: "oliveyoung",
     tags: ["oliveyoung", "dupes"],
     styles: ["glass-skin"],
+    mood: [],
+    season: [],
+    occasion: [],
+    concern: ["dryness", "sensitive", "brightening"],
     skinTypes: ["oily", "sensitive"],
     undertones: ["neutral", "cool"],
     image: "assets/img/look-oliveyoung-routine.jpg",
@@ -4909,6 +5093,10 @@ const LOOKS = [
     cat: "dupes",
     tags: ["dupes", "oliveyoung"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: [],
     skinTypes: ["sensitive", "dry"],
     undertones: ["cool", "warm"],
     image: "assets/img/look-lip-gradient.jpg",
@@ -5044,6 +5232,10 @@ const LOOKS = [
     cat: "creator",
     tags: ["creator", "glass-skin"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: ["winter"],
+    occasion: ["everyday"],
+    concern: ["dryness", "sensitive"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "neutral"],
     image: "assets/img/look-minsco-amuse.jpg",
@@ -5116,6 +5308,10 @@ const LOOKS = [
     cat: "icon",
     tags: ["idol", "glass-skin", "pdrn"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["dryness", "sensitive", "brightening", "anti-aging", "acne"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-dr-althea-wonyoung.jpg",
@@ -5182,6 +5378,10 @@ const LOOKS = [
     cat: "icon",
     tags: ["idol", "glass-skin", "dupes"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["dryness", "sensitive", "pores"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-torriden-cortis.jpg",
@@ -5248,6 +5448,10 @@ const LOOKS = [
     cat: "dupes",
     tags: ["lip-combo", "glass-skin", "dupes"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["dryness", "brightening"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-laneige-glaze-craze.jpg",
@@ -5318,6 +5522,10 @@ const LOOKS = [
     cat: "dupes",
     tags: ["glass-skin", "pdrn", "dupes"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["dryness", "anti-aging"],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-cosrx-rx-lab.jpg",
@@ -5384,6 +5592,10 @@ const LOOKS = [
     cat: "dupes",
     tags: ["cushion", "glass-skin", "dupes"],
     styles: ["glass-skin", "office-chic"],
+    mood: [],
+    season: [],
+    occasion: [],
+    concern: ["dryness", "sensitive", "brightening"],
     skinTypes: ["oily", "dry"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-hera-black-cushion.jpg",
@@ -5452,6 +5664,10 @@ const LOOKS = [
     cat: "dupes",
     tags: ["cushion", "glass-skin", "dupes"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["pores"],
     skinTypes: ["dry", "oily"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-tirtir-glow-cushion.jpg",
@@ -5518,6 +5734,10 @@ const LOOKS = [
     cat: "icon",
     tags: ["idol", "lip-combo", "glass-skin"],
     styles: ["glass-skin", "clean-girl"],
+    mood: ["glam"],
+    season: [],
+    occasion: ["stage"],
+    concern: [],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-clio-heritage.jpg",
@@ -5586,6 +5806,10 @@ const LOOKS = [
     cat: "dupes",
     tags: ["cushion", "glass-skin", "dupes"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["anti-aging"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-jungsaemmool-cushion.jpg",
@@ -5653,6 +5877,10 @@ const LOOKS = [
     cat: "creator",
     tags: ["creator", "glass-skin"],
     styles: ["glass-skin", "clean-girl"],
+    mood: ["date-night"],
+    season: [],
+    occasion: ["date", "wedding", "everyday"],
+    concern: ["anti-aging"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "neutral"],
     image: "assets/img/look-inbora-wedding-guest.jpg",
@@ -5724,6 +5952,10 @@ const LOOKS = [
     cat: "creator",
     tags: ["creator", "clean-girl"],
     styles: ["clean-girl", "glass-skin"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["sensitive", "brightening"],
     skinTypes: ["oily", "dry"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-anda-morning-makeup.jpg",
@@ -5794,6 +6026,10 @@ const LOOKS = [
     cat: "dupes",
     tags: ["pdrn", "glass-skin", "dupes"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["dryness", "sensitive", "anti-aging"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-anua-pdrn.jpg",
@@ -5860,6 +6096,10 @@ const LOOKS = [
     cat: "dupes",
     tags: ["aegyo-sal", "glass-skin", "dupes"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: [],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-dasique-cottagecore.jpg",
@@ -5933,6 +6173,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama", "office"],
     styles: ["office-chic"],
+    mood: ["office"],
+    season: ["fall"],
+    occasion: ["office"],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-boyfriend-on-demand.jpg",
@@ -6000,6 +6244,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama", "office"],
     styles: ["office-chic"],
+    mood: ["old-money", "office"],
+    season: ["fall"],
+    occasion: ["office"],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-love-in-disguise.jpg",
@@ -6067,6 +6315,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama", "glam"],
     styles: ["office-chic"],
+    mood: ["old-money", "office", "glam", "cozy"],
+    season: ["fall"],
+    occasion: ["office", "stage"],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-queen-of-tears-ep2.jpg",
@@ -6134,6 +6386,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama", "office"],
     styles: ["office-chic"],
+    mood: ["office", "cozy"],
+    season: ["winter"],
+    occasion: ["office"],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-can-this-love-hojin.jpg",
@@ -6200,6 +6456,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "airport"],
     styles: ["seoul-street", "clean-girl"],
+    mood: ["street", "cozy"],
+    season: ["winter"],
+    occasion: ["airport"],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-hearts2hearts-airport.jpg",
@@ -6266,6 +6526,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "airport"],
     styles: ["seoul-street"],
+    mood: ["street", "cozy"],
+    season: ["summer"],
+    occasion: ["airport"],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-le-sserafim-airport.jpg",
@@ -6332,6 +6596,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "street"],
     styles: ["seoul-street"],
+    mood: ["street", "cozy"],
+    season: ["fall"],
+    occasion: [],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-rose-new-trick.jpg",
@@ -6398,6 +6666,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "airport"],
     styles: ["seoul-street", "office-chic"],
+    mood: ["street", "cozy"],
+    season: ["winter"],
+    occasion: ["airport"],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-ive-airport.jpg",
@@ -6464,6 +6736,10 @@ const LOOKS = [
     cat: "dupes",
     tags: ["pdrn", "glass-skin", "dupes"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["anti-aging"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-luxe-pdrn-balm-sticks.jpg",
@@ -6535,6 +6811,10 @@ const LOOKS = [
     cat: "creator",
     tags: ["creator", "kbeauty", "pouch"],
     styles: ["clean-girl", "glass-skin"],
+    mood: [],
+    season: ["winter"],
+    occasion: ["everyday"],
+    concern: ["dryness", "sensitive", "brightening", "anti-aging", "acne"],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-anda-pouch-raid.jpg",
@@ -6637,6 +6917,10 @@ const LOOKS = [
     cat: "icon",
     tags: ["pdrn", "glass-skin", "kbeauty"],
     styles: ["glass-skin"],
+    mood: [],
+    season: [],
+    occasion: [],
+    concern: ["sensitive", "brightening", "anti-aging", "pores"],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-medicube-pdrn-pink-peptide.jpg",
@@ -6712,6 +6996,10 @@ const LOOKS = [
     cat: "icon",
     tags: ["pdrn", "collagen", "glass-skin"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["anti-aging"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-biodance-woni-collagen.jpg",
@@ -6778,6 +7066,10 @@ const LOOKS = [
     cat: "icon",
     tags: ["glass-skin", "niacinamide", "kbeauty"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["sensitive", "brightening", "anti-aging", "pores", "acne"],
     skinTypes: ["oily", "dry", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-anua-niacinamide-txa.jpg",
@@ -6844,6 +7136,10 @@ const LOOKS = [
     cat: "icon",
     tags: ["peptide", "anti-aging", "kbeauty"],
     styles: ["glass-skin"],
+    mood: [],
+    season: [],
+    occasion: [],
+    concern: ["anti-aging"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-cosrx-blue-peptide-mist.jpg",
@@ -6910,6 +7206,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "glass-skin", "kbeauty"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["dryness", "brightening", "anti-aging"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-laneige-bouncy-firm-jin.jpg",
@@ -6976,6 +7276,10 @@ const LOOKS = [
     cat: "icon",
     tags: ["sunscreen", "spf", "kbeauty"],
     styles: ["clean-girl", "glass-skin"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["dryness", "sensitive", "brightening", "anti-aging"],
     skinTypes: ["oily", "dry", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-beauty-of-joseon-relief-sun.jpg",
@@ -7042,6 +7346,10 @@ const LOOKS = [
     cat: "icon",
     tags: ["glass-skin", "kbeauty", "mist"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["anti-aging"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-dalba-first-spray-serum.jpg",
@@ -7108,6 +7416,10 @@ const LOOKS = [
     cat: "icon",
     tags: ["glass-skin", "kbeauty", "toner"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["dryness", "sensitive", "anti-aging"],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-roundlab-dokdo-birch.jpg",
@@ -7174,6 +7486,10 @@ const LOOKS = [
     cat: "dupes",
     tags: ["pdrn", "eye-patch", "kbeauty"],
     styles: ["glass-skin"],
+    mood: [],
+    season: [],
+    occasion: [],
+    concern: ["sensitive", "brightening", "anti-aging", "pores", "acne"],
     skinTypes: ["dry", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-abib-pdrn-eye-patch.jpg",
@@ -7240,6 +7556,10 @@ const LOOKS = [
     cat: "icon",
     tags: ["lip", "gloss", "kbeauty"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-romand-glasting-color-gloss.jpg",
@@ -7306,6 +7626,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "lip", "gloss"],
     styles: ["glass-skin", "clean-girl"],
+    mood: [],
+    season: [],
+    occasion: ["everyday"],
+    concern: ["anti-aging"],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-amuse-jel-fit-gloss.jpg",
@@ -7364,6 +7688,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama", "office"],
     styles: ["office-chic"],
+    mood: ["office", "cozy"],
+    season: ["fall", "summer"],
+    occasion: ["office"],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-nine-to-six-parkminyoung.jpg",
@@ -7431,6 +7759,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama", "office"],
     styles: ["office-chic"],
+    mood: ["office"],
+    season: ["fall"],
+    occasion: ["office"],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-100-days-deception-kimyoojung.jpg",
@@ -7498,6 +7830,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama", "office"],
     styles: ["office-chic", "seoul-street"],
+    mood: ["office", "street", "cozy"],
+    season: ["spring"],
+    occasion: ["office"],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-love-in-disguise-ep11.jpg",
@@ -7565,6 +7901,10 @@ const LOOKS = [
     cat: "drama",
     tags: ["drama", "vintage"],
     styles: ["seoul-street", "clean-girl"],
+    mood: ["street", "cozy"],
+    season: ["winter"],
+    occasion: [],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-tantara-kimseolhyun.jpg",
@@ -7631,6 +7971,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "mv"],
     styles: ["seoul-street"],
+    mood: ["glam", "street"],
+    season: [],
+    occasion: ["stage"],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-ive-wonyoung-looks-can-kill.jpg",
@@ -7697,6 +8041,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "mv"],
     styles: ["clean-girl", "seoul-street"],
+    mood: ["glam", "street"],
+    season: ["winter"],
+    occasion: ["stage"],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-itzy-chaeryeong-lovesick.jpg",
@@ -7763,6 +8111,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "mv", "street"],
     styles: ["seoul-street"],
+    mood: ["glam", "street"],
+    season: [],
+    occasion: ["stage"],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-illit-youre-under-arrest.jpg",
@@ -7829,6 +8181,10 @@ const LOOKS = [
     cat: "idol",
     tags: ["idol", "mv", "street"],
     styles: ["seoul-street"],
+    mood: ["glam", "street"],
+    season: ["fall"],
+    occasion: ["stage"],
+    concern: [],
     skinTypes: ["dry", "oily", "sensitive"],
     undertones: ["warm", "cool", "neutral"],
     image: "assets/img/look-aespa-switchblade.jpg",
@@ -7907,6 +8263,16 @@ const LOOKS = [
   "styles": [
     "clean-girl",
     "glass-skin"
+  ],
+  "mood": [],
+  "season": [
+    "winter"
+  ],
+  "occasion": [
+    "everyday"
+  ],
+  "concern": [
+    "pores"
   ],
   "skinTypes": [
     "dry",
@@ -8232,6 +8598,21 @@ const LOOKS = [
     "glass-skin",
     "clean-girl"
   ],
+  "mood": [
+    "date-night"
+  ],
+  "season": [
+    "winter"
+  ],
+  "occasion": [
+    "date",
+    "everyday"
+  ],
+  "concern": [
+    "dryness",
+    "sensitive",
+    "pores"
+  ],
   "skinTypes": [
     "dry",
     "oily",
@@ -8524,6 +8905,21 @@ const LOOKS = [
   "styles": [
     "glass-skin",
     "clean-girl"
+  ],
+  "mood": [
+    "glam"
+  ],
+  "season": [],
+  "occasion": [
+    "stage"
+  ],
+  "concern": [
+    "dryness",
+    "sensitive",
+    "brightening",
+    "anti-aging",
+    "pores",
+    "acne"
   ],
   "skinTypes": [
     "dry",
@@ -8842,6 +9238,17 @@ const LOOKS = [
     "glass-skin",
     "clean-girl"
   ],
+  "mood": [],
+  "season": [],
+  "occasion": [
+    "everyday"
+  ],
+  "concern": [
+    "dryness",
+    "sensitive",
+    "brightening",
+    "acne"
+  ],
   "skinTypes": [
     "dry",
     "oily",
@@ -9001,6 +9408,16 @@ const LOOKS = [
     "glass-skin",
     "clean-girl"
   ],
+  "mood": [],
+  "season": [],
+  "occasion": [
+    "everyday"
+  ],
+  "concern": [
+    "dryness",
+    "sensitive",
+    "anti-aging"
+  ],
   "skinTypes": [
     "dry",
     "sensitive"
@@ -9158,6 +9575,17 @@ const LOOKS = [
   "styles": [
     "glass-skin",
     "clean-girl"
+  ],
+  "mood": [],
+  "season": [],
+  "occasion": [
+    "everyday"
+  ],
+  "concern": [
+    "sensitive",
+    "anti-aging",
+    "pores",
+    "acne"
   ],
   "skinTypes": [
     "dry",
@@ -9318,6 +9746,17 @@ const LOOKS = [
     "glass-skin",
     "clean-girl"
   ],
+  "mood": [],
+  "season": [],
+  "occasion": [
+    "everyday"
+  ],
+  "concern": [
+    "dryness",
+    "sensitive",
+    "brightening",
+    "pores"
+  ],
   "skinTypes": [
     "dry",
     "oily",
@@ -9477,6 +9916,16 @@ const LOOKS = [
     "glass-skin",
     "clean-girl"
   ],
+  "mood": [],
+  "season": [],
+  "occasion": [
+    "everyday"
+  ],
+  "concern": [
+    "dryness",
+    "sensitive",
+    "anti-aging"
+  ],
   "skinTypes": [
     "dry",
     "oily",
@@ -9635,6 +10084,17 @@ const LOOKS = [
   "styles": [
     "glass-skin",
     "clean-girl"
+  ],
+  "mood": [],
+  "season": [
+    "winter"
+  ],
+  "occasion": [
+    "everyday"
+  ],
+  "concern": [
+    "dryness",
+    "anti-aging"
   ],
   "skinTypes": [
     "dry",
@@ -9801,6 +10261,15 @@ const LOOKS = [
     "glass-skin",
     "clean-girl"
   ],
+  "mood": [],
+  "season": [],
+  "occasion": [
+    "everyday"
+  ],
+  "concern": [
+    "sensitive",
+    "anti-aging"
+  ],
   "skinTypes": [
     "dry",
     "oily",
@@ -9944,6 +10413,17 @@ const LOOKS = [
     "glass-skin",
     "clean-girl"
   ],
+  "mood": [],
+  "season": [
+    "winter"
+  ],
+  "occasion": [
+    "everyday"
+  ],
+  "concern": [
+    "dryness",
+    "anti-aging"
+  ],
   "skinTypes": [
     "dry",
     "oily",
@@ -10085,6 +10565,15 @@ const LOOKS = [
     "glass-skin",
     "clean-girl"
   ],
+  "mood": [],
+  "season": [],
+  "occasion": [
+    "everyday"
+  ],
+  "concern": [
+    "sensitive",
+    "pores"
+  ],
   "skinTypes": [
     "dry",
     "oily",
@@ -10221,6 +10710,18 @@ const LOOKS = [
     "office-chic",
     "clean-girl"
   ],
+  "mood": [
+    "old-money",
+    "office",
+    "cozy"
+  ],
+  "season": [
+    "fall"
+  ],
+  "occasion": [
+    "office"
+  ],
+  "concern": [],
   "skinTypes": [
     "dry",
     "oily",
@@ -10378,6 +10879,17 @@ const LOOKS = [
   "styles": [
     "office-chic"
   ],
+  "mood": [
+    "old-money",
+    "office"
+  ],
+  "season": [
+    "fall"
+  ],
+  "occasion": [
+    "office"
+  ],
+  "concern": [],
   "skinTypes": [
     "dry",
     "oily",
@@ -10536,6 +11048,16 @@ const LOOKS = [
     "clean-girl",
     "seoul-street"
   ],
+  "mood": [
+    "street"
+  ],
+  "season": [
+    "fall"
+  ],
+  "occasion": [
+    "everyday"
+  ],
+  "concern": [],
   "skinTypes": [
     "dry",
     "oily",
@@ -10672,6 +11194,17 @@ const LOOKS = [
     "clean-girl",
     "seoul-street"
   ],
+  "mood": [
+    "street",
+    "cozy"
+  ],
+  "season": [
+    "fall"
+  ],
+  "occasion": [
+    "everyday"
+  ],
+  "concern": [],
   "skinTypes": [
     "dry",
     "oily",
@@ -10830,6 +11363,18 @@ const LOOKS = [
     "clean-girl",
     "office-chic"
   ],
+  "mood": [
+    "old-money",
+    "office",
+    "cozy"
+  ],
+  "season": [
+    "spring"
+  ],
+  "occasion": [
+    "office"
+  ],
+  "concern": [],
   "skinTypes": [
     "dry",
     "oily",
@@ -10987,6 +11532,17 @@ const LOOKS = [
   "styles": [
     "seoul-street"
   ],
+  "mood": [
+    "glam",
+    "street"
+  ],
+  "season": [
+    "fall"
+  ],
+  "occasion": [
+    "stage"
+  ],
+  "concern": [],
   "skinTypes": [
     "dry",
     "oily",
@@ -11145,6 +11701,17 @@ const LOOKS = [
     "seoul-street",
     "clean-girl"
   ],
+  "mood": [
+    "street",
+    "cozy"
+  ],
+  "season": [
+    "fall"
+  ],
+  "occasion": [
+    "everyday"
+  ],
+  "concern": [],
   "skinTypes": [
     "dry",
     "oily",
@@ -11302,6 +11869,18 @@ const LOOKS = [
   "styles": [
     "office-chic"
   ],
+  "mood": [
+    "old-money",
+    "office",
+    "cozy"
+  ],
+  "season": [
+    "fall"
+  ],
+  "occasion": [
+    "office"
+  ],
+  "concern": [],
   "skinTypes": [
     "dry",
     "oily",
@@ -11519,6 +12098,296 @@ const COMPARISONS = [
   }
 ];
 
+/* ==========================================================================
+   P1① PRODUCT CATALOGUE — shared ITEMS dictionary
+   Every original and dupe stored on LOOKS[].items[] is normalized here into
+   one product unit keyed by productSlug(brand, name). The Python builder
+   (scripts/build_seo.py · ProductIndex / product_slug) mirrors these exact
+   rules, so /products/{slug}.html links from the interactive archive always
+   match the static pages.
+   ========================================================================== */
+
+const K_BEAUTY_BRANDS = new Set([
+  "3ce", "amuse", "anua", "aphrona", "banila co", "beauty of joseon", "biodance",
+  "clio", "colorgram", "cosrx", "d'alba", "d’alba", "dasique", "dr.althea",
+  "dr.melaxin", "espoir", "etude", "fwee", "goodal", "haruharu wonder", "hera",
+  "i'm from", "innisfree", "jungsaemmool", "kahi", "laka", "laneige", "ma:nyo",
+  "medicube", "missha", "peripera", "purito", "rom&nd", "sulwhasoo", "tirtir",
+  "too cool for school", "torriden", "unleashia"
+]);
+
+const BRAND_SLUG_OVERRIDE = {
+  "rom&nd": "romand",
+  "d'alba": "dalba",
+  "d’alba": "dalba",
+  "ma:nyo": "manyo",
+  "dr.althea": "dr-althea",
+  "banila co": "banila-co",
+  "i'm from": "im-from",
+  "l'oréal paris": "loreal-paris"
+};
+
+const CATALOG_BRAND_EXCLUDE = new Set(["amazon", "yesstyle", "stylevana", "vintage"]);
+
+/* Stylevana stocks these K-beauty brands (mirrors STYLEVANA_BRANDS in build_seo.py) */
+const STYLEVANA_BRANDS = new Set(
+  [...K_BEAUTY_BRANDS]
+    .filter((b) => !["torriden", "aphrona", "too cool for school"].includes(b))
+    .concat(["abib", "bringgreen", "about tone", "round lab"])
+);
+const STYLEVANA_BRAND_QUERIES = {
+  "rom&nd": "romand",
+  "ma:nyo": "manyo",
+  "d'alba": "dalba",
+  "dr.althea": "dr althea"
+};
+
+const normBrandKey = (name) =>
+  String(name || "").trim().toLowerCase().replace(/’/g, "'").replace(/‘/g, "'");
+
+const productNameKey = (name) =>
+  String(name || "").replace(/[’‘]/g, "'").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+
+const productSlug = (brand, name) =>
+  `${brand || ""} ${productNameKey(name)}`
+    .replace(/[’‘]/g, "'")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/'/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+
+/* ---- Shop in Korea retail routes (same list as KR_DOMAIN_RETAILERS in build_seo.py) */
+const oliveyoungSearchUrl = (q) =>
+  "https://www.oliveyoung.co.kr/store/search/getSearchMain.do?query=" + encodeURIComponent(q);
+const wconceptSearchUrl = (q) =>
+  "https://www.wconcept.co.kr/Search?keyword=" + encodeURIComponent(q);
+const cm29SearchUrl = (q) =>
+  "https://www.29cm.co.kr/store/search?keyword=" + encodeURIComponent(q);
+const musinsaSearchUrl = (q) =>
+  "https://www.musinsa.com/search/goods?keyword=" + encodeURIComponent(q);
+
+const KR_DOMAIN_RETAILERS = [
+  { domain: "wconcept.co.kr", retailer: "wconcept", label: "W Concept", search: wconceptSearchUrl },
+  { domain: "29cm.co.kr", retailer: "29cm", label: "29CM", search: cm29SearchUrl },
+  { domain: "musinsa.com", retailer: "musinsa", label: "Musinsa", search: musinsaSearchUrl },
+  { domain: "lowclassic.com", retailer: "lowclassic", label: "LOW CLASSIC (Korea)", url: "https://lowclassic.com/" },
+  { domain: "standoil.kr", retailer: "standoil", label: "Stand Oil (Korea)", url: "https://standoil.kr/" },
+  { domain: "mardimercredi.com", retailer: "mardimercredi", label: "Mardi Mercredi (Korea)", url: "https://mardimercredi.com/" },
+  { domain: "dalba.co.kr", retailer: "dalba", label: "d’Alba (Korea)", url: "https://dalba.co.kr/" },
+  { domain: "bobbibrown.co.kr", retailer: "bobbibrown", label: "Bobbi Brown Korea", url: "https://www.bobbibrown.co.kr/" },
+  { domain: "levi.co.kr", retailer: "levis", label: "Levi’s Korea", url: "https://www.levi.co.kr/" },
+  { domain: "shop.vans.co.kr", retailer: "vans", label: "Vans Korea", url: "https://shop.vans.co.kr/" },
+  { domain: "innisfree.com", retailer: "innisfree", label: "Innisfree Korea", url: "https://www.innisfree.com/" },
+  { domain: "ssfshop.com", retailer: "ssfshop", label: "SSF Shop", url: "https://www.ssfshop.com/" }
+];
+
+const parseKrw = (text) => {
+  const m = /KRW\s*([\d,]+)/i.exec(String(text || ""));
+  return m ? Number(m[1].replace(/,/g, "")) : null;
+};
+const parseOliveYoungKrw = (text) => {
+  const m = /KRW\s*([\d,]+)\s+at\s+Olive Young/i.exec(String(text || ""));
+  return m ? Number(m[1].replace(/,/g, "")) : null;
+};
+
+const makeOffer = (retailer, label, href, sponsored, opts) => ({
+  retailer, label, href, sponsored: Boolean(sponsored),
+  query: (opts && opts.query) || "",
+  side: (opts && opts.side) || "",
+  brand_name: (opts && opts.brand_name) || "",
+  item_name: (opts && opts.item_name) || "",
+  price: opts && opts.price != null ? opts.price : null,
+  currency: (opts && opts.currency) || "USD",
+  note: (opts && opts.note) || "",
+  kind: (opts && opts.kind) || ""
+});
+
+/* Shop-globally offers for one side of one item: the existing look-page route
+   (originalLink / affiliateUrl — AWIN deep links, Amazon tag, sponsored rel)
+   plus K-beauty alternatives (tagged Amazon search, Stylevana AWIN brand search). */
+function globalOffersForItem(item, side) {
+  const d = item[side];
+  const brand = d.brand || "";
+  const name = d.name || "";
+  const brandKey = normBrandKey(brand);
+  const itemName = `${brand} ${name}`;
+  const offers = [];
+  if (side === "original") {
+    const orig = originalLink(item);
+    const query = d.query || itemName;
+    const label = orig.store ? orig.store.name : retailerLabel(orig.retailer);
+    offers.push(makeOffer(orig.retailer, label, orig.href, orig.sponsored,
+      { query, side, brand_name: brand, item_name: itemName, price: d.price, note: "", kind: "primary" }));
+  } else {
+    const retailer = d.retailer || "amazon";
+    const query = d.query || itemName;
+    const href = d.url || affiliateUrl(retailer, query);
+    offers.push(makeOffer(retailer, retailerLabel(retailer), href, isLive(retailer),
+      { query, side, brand_name: brand, item_name: itemName, price: d.price, note: "", kind: "primary" }));
+  }
+  const existing = new Set(offers.map((o) => o.retailer));
+  const kbeauty = K_BEAUTY_BRANDS.has(brandKey) || STYLEVANA_BRANDS.has(brandKey);
+  if (kbeauty && !CATALOG_BRAND_EXCLUDE.has(brandKey)) {
+    if (!existing.has("amazon")) {
+      offers.push(makeOffer("amazon", "Amazon", amazonSearchUrl(itemName), AFFILIATE.amazonLive,
+        { query: itemName, side, brand_name: brand, item_name: itemName, price: d.price, note: "search", kind: "alt" }));
+    }
+    if (!existing.has("stylevana") && STYLEVANA_BRANDS.has(brandKey)) {
+      const q = STYLEVANA_BRAND_QUERIES[brandKey] || brand;
+      offers.push(makeOffer("stylevana", "Stylevana", stylevanaAwinUrl(q), AFFILIATE.stylevanaLive,
+        { query: q, side, brand_name: brand, item_name: itemName, price: d.price, note: "brand search", kind: "alt" }));
+    }
+  }
+  return offers;
+}
+
+/* Shop-in-Korea offers: Olive Young for K-beauty brands (or an Olive Young
+   price note) and any Korean retailer / brand site cited in the item's `src`. */
+function krOffersForItem(item, side) {
+  const d = item[side];
+  const brand = d.brand || "";
+  const name = d.name || "";
+  const brandKey = normBrandKey(brand);
+  const src = String(d.src || "");
+  const itemName = `${brand} ${name}`;
+  const offers = [];
+  const seen = new Set();
+  if (K_BEAUTY_BRANDS.has(brandKey) || src.toLowerCase().includes("olive young")) {
+    const q = brand;
+    let krw = parseOliveYoungKrw(src);
+    if (krw == null && src.toLowerCase().includes("olive young")) krw = parseKrw(src);
+    const note = krw ? `KRW ${krw.toLocaleString("en-US")} at Olive Young (Dec 2026)` : "Olive Young shelf price, Korea";
+    offers.push(makeOffer("oliveyoung", "Olive Young", oliveyoungSearchUrl(q), false,
+      { query: q, side, brand_name: brand, item_name: itemName, price: krw, currency: "KRW", note, kind: "kr" }));
+    seen.add("oliveyoung");
+  }
+  const low = src.toLowerCase();
+  for (const meta of KR_DOMAIN_RETAILERS) {
+    if (low.includes(meta.domain) && !seen.has(meta.retailer)) {
+      const krw = parseKrw(src);
+      const q = brand;
+      const href = meta.search ? meta.search(q) : meta.url;
+      const note = krw ? `KRW ${krw.toLocaleString("en-US")} · ${meta.domain} (Dec 2026)` : `${meta.domain} (Dec 2026)`;
+      offers.push(makeOffer(meta.retailer, meta.label, href, false,
+        { query: meta.search ? q : "", side, brand_name: brand, item_name: itemName, price: krw, currency: "KRW", note, kind: "kr" }));
+      seen.add(meta.retailer);
+    }
+  }
+  return offers;
+}
+
+/* ---- category classifier (mirrors ITEM_CATEGORY_DEFS in build_seo.py) */
+const PRODUCT_CATEGORY_DEFS = [
+  { slug: "outerwear", label: "Coats & Outerwear", vertical: "fashion", pattern: /\b(coats?|trench|overcoat|bomber|shearling|jackets?|blazers?|cardigans?|parka)\b/i },
+  { slug: "tops", label: "Tops & Knitwear", vertical: "fashion", pattern: /\b(tops?|tees?|t-shirts?|shirts?|blouses?|sweaters?|crewnecks?|hoodies?|turtlenecks?|tank|sweatshirts?|knit|polo|camisole|bralette)\b/i },
+  { slug: "bottoms", label: "Trousers & Bottoms", vertical: "fashion", pattern: /\b(trousers?|pants?|jeans?|(mini)?skirts?|leggings?|shorts?)\b/i },
+  { slug: "dresses", label: "Dresses", vertical: "fashion", pattern: /\b(mini)?dress(?!\s*shirt)\b|\bgown\b|\bjumpsuit\b|\bromper\b/i },
+  { slug: "bags", label: "Bags", vertical: "fashion", pattern: /\b(bags?|tote|clutch|backpack|handbag|hobo|purse)\b/i },
+  { slug: "shoes", label: "Shoes", vertical: "fashion", pattern: /\b(shoes?|sneakers?|trainers?|boots?|sandals?|heels?|flats?|loafers?|oxfords?|derby|ballerinas?|mules?)\b/i },
+  { slug: "accessories", label: "Accessories", vertical: "fashion", pattern: /\b(sunglass(es)?|eyewear|glasses|cap|hat|beanie|scarf|muffler|earrings?|necklace|watch|bracelet|ring|tie|necktie|veil|clip|belt|jewel(lery)?|fascinator|headband)\b/i },
+  { slug: "skincare", label: "Skincare", vertical: "beauty", pattern: /\b(toner|serum|moisturi[sz]er|sunscreen|sun cream|spf|cleansing|cleanser|essence|ampoule|cream|mask|pad|mist|balm stick|oil|peptide|skin refiner|skin prep|sleeping|uv protector|protector)\b/i },
+  { slug: "lip", label: "Lips", vertical: "beauty", pattern: /\blips?\b|\blipstick\b|\bgloss\b|\btint\b(?!\s*base)|\bbalm\b.*\blip\b/i },
+  { slug: "base", label: "Base & Cushion", vertical: "beauty", pattern: /\b(cushion|foundation|concealer|bb cream|tint base|glow base|matte base|second-skin|setting mist|fixer|finisher)\b/i },
+  { slug: "eye", label: "Eye Makeup & Brows", vertical: "beauty", pattern: /\b(mascara|eyeliner|lash(es)?|eye\s*palette|eye\s*shadow|eyeshadow|shadow\s*palette|brow|aegyo-sal)\b/i },
+  { slug: "cheek", label: "Cheek & Highlight", vertical: "beauty", pattern: /\b(blush|cheek|highlighter|contour|shading|glow balm|glow stick|beauty wand|jelly pot)\b/i },
+  { slug: "devices", label: "Beauty Devices", vertical: "beauty", pattern: /\b(device|booster pro|led (face|facial)? ?mask)\b/i }
+];
+const PRODUCT_CATEGORY_ORDER = ["outerwear", "bags", "shoes", "dresses", "bottoms", "accessories", "tops", "devices", "base", "lip", "eye", "cheek", "skincare"];
+const PRODUCT_CATEGORY_LABELS = Object.fromEntries(PRODUCT_CATEGORY_DEFS.map((d) => [d.slug, d.label]));
+const _BEAUTY_HAIR_ACCESSORY = /\b(hair clip|hairpin|hair pin|scrunchie|headband|fascinator)\b/i;
+const _BEAUTY_CHEEK_ROLE = /\bcheek\b/i;
+const _BEAUTY_LIP_ROLE = /\blip\b/i;
+
+function itemCategorySlugs(item, look) {
+  const roleName = `${item.role} ${item.original.name}`;
+  const fullText = `${roleName} ${item.dupe.name}`;
+  const ordered = PRODUCT_CATEGORY_ORDER.map((slug) => PRODUCT_CATEGORY_DEFS.find((d) => d.slug === slug));
+  if (look.vertical === "fashion") {
+    for (const d of ordered) if (d.vertical === "fashion" && d.pattern.test(roleName)) return [d.slug];
+    for (const d of ordered) if (d.vertical === "fashion" && d.pattern.test(fullText)) return [d.slug];
+    return ["accessories"];
+  }
+  if (_BEAUTY_HAIR_ACCESSORY.test(roleName)) return ["accessories"];
+  if (_BEAUTY_CHEEK_ROLE.test(item.role) && !_BEAUTY_LIP_ROLE.test(item.role)) return ["cheek"];
+  for (const d of ordered) if (d.vertical === "beauty" && d.pattern.test(roleName)) return [d.slug];
+  for (const d of ordered) if (d.vertical === "beauty" && d.pattern.test(fullText)) return [d.slug];
+  return ["skincare"];
+}
+
+/* ---- ITEMS: keyed by slug. Fields: id, slug, brand, name, category, priceUSD,
+   prices, offersKR[], offersGlobal[], notes[], sourceUrl, usedIn[] (+ occurrences). */
+const ITEMS = {};
+const ITEM_LIST = [];
+
+(function buildProductCatalog() {
+  const catOrder = ["outerwear", "tops", "bottoms", "dresses", "bags", "shoes", "accessories", "skincare", "lip", "base", "eye", "cheek", "devices"];
+  for (const look of LOOKS) {
+    look.items.forEach((item) => {
+      const cats = itemCategorySlugs(item, look);
+      const cat = cats[0] || "accessories";
+      for (const side of ["original", "dupe"]) {
+        const d = item[side] || {};
+        const brand = String(d.brand || "").trim();
+        const name = String(d.name || "").trim();
+        if (!brand || !name) continue;
+        const slug = productSlug(brand, name);
+        let p = ITEMS[slug];
+        if (!p) {
+          p = ITEMS[slug] = {
+            id: "p" + String(ITEM_LIST.length + 1).padStart(3, "0"),
+            slug, brand, name, category: "", categoryLabel: "", vertical: look.vertical,
+            priceUSD: d.price, priceLow: d.price, priceHigh: d.price,
+            prices: [], offersKR: [], offersGlobal: [], notes: [], sourceUrl: "",
+            usedIn: [], occurrences: [], _cats: {}, _seenOffers: {}, _seenKr: {}
+          };
+          ITEM_LIST.push(p);
+        }
+        p._cats[cat] = (p._cats[cat] || 0) + 1;
+        if (typeof d.price === "number") p.prices.push(d.price);
+        p.occurrences.push({
+          look, lookSlug: look.slug, lookIndex: LOOKS.indexOf(look) + 1, side, role: item.role,
+          price: d.price, matchScore: item.matchScore || "", compareNote: item.compareNote || "",
+          note: item.note || "", src: d.src || ""
+        });
+        if (!p.usedIn.includes(look.slug)) p.usedIn.push(look.slug);
+        if (item.note && !p.notes.includes(item.note)) p.notes.push(item.note);
+        for (const o of globalOffersForItem(item, side)) {
+          if (p._seenOffers[o.href]) continue;
+          p._seenOffers[o.href] = 1;
+          p.offersGlobal.push(o);
+        }
+        for (const o of krOffersForItem(item, side)) {
+          if (p._seenKr[o.retailer]) continue;
+          p._seenKr[o.retailer] = 1;
+          p.offersKR.push(o);
+        }
+      }
+    });
+  }
+  for (const p of ITEM_LIST) {
+    let bestCat = "accessories", bestN = -1, bestOrder = 99;
+    for (const [c, n] of Object.entries(p._cats)) {
+      const ord = catOrder.indexOf(c);
+      if (n > bestN || (n === bestN && ord < bestOrder)) { bestCat = c; bestN = n; bestOrder = ord; }
+    }
+    p.category = bestCat;
+    p.categoryLabel = PRODUCT_CATEGORY_LABELS[bestCat] || bestCat;
+    const prices = p.prices.length ? p.prices : [p.priceUSD || 0];
+    const counts = new Map();
+    for (const v of prices) counts.set(v, (counts.get(v) || 0) + 1);
+    let mode = prices[0], modeN = -1;
+    for (const [v, n] of counts) {
+      if (n > modeN || (n === modeN && v < mode)) { mode = v; modeN = n; }
+    }
+    p.priceUSD = mode;
+    p.priceLow = Math.min(...prices);
+    p.priceHigh = Math.max(...prices);
+    p.sourceUrl = p.offersGlobal.length ? p.offersGlobal[0].href : "";
+  }
+})();
+
 /* ------------------------------------------------------------------ utils */
 
 const fmtUSD = (value) => {
@@ -11635,6 +12504,10 @@ const celebrityMatches = (look, name) => {
   const esc = name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   return new RegExp("(^|[^a-z])" + esc + "([^a-z]|$)", "i").test(look.celebrity);
 };
+
+/* The interactive archive only boots on pages that have the look grid (index.html).
+   search.html loads this file for LOOKS / ITEMS and skips everything below. */
+if (document.getElementById("grid")) {
 
 /* -------------------------------------------------------------- rendering */
 
@@ -12128,6 +13001,63 @@ function editSectionMarkup(section, looks) {
     </section>`;
 }
 
+/* ----------------------------------------------------- count badges (P1②)
+   facetCounts() tallies every filter chip against the other active filters,
+   so each chip shows how many looks would be left if it were pressed. */
+function facetCounts() {
+  const groups = ["celebrity", "show", "budget", "style", "skin", "undertone", "item"];
+  const out = {};
+  for (const group of groups) {
+    const saved = state[group];
+    state[group] = "any";
+    const pool = LOOKS.filter(matches);
+    const tally = { any: pool.length };
+    const matcher = {
+      celebrity: (look, v) => celebrityMatches(look, v),
+      show: (look, v) => look.show === v,
+      budget: (look, v) => allDupesUnder(look, Number(v)),
+      style: (look, v) => look.styles.includes(v),
+      skin: (look, v) => look.skinTypes.includes(v),
+      undertone: (look, v) => look.undertones.includes(v),
+      item: (look, v) => itemCategoryMatches(look, v)
+    }[group];
+    const values = new Set();
+    document.querySelectorAll(`[data-${group === "item" ? "item-cat" : group}]`).forEach((chip) => {
+      const v = group === "item" ? chip.dataset.itemCat : chip.dataset[group];
+      if (v && v !== "any") values.add(v);
+    });
+    for (const v of values) tally[v] = pool.filter((look) => matcher(look, v)).length;
+    out[group] = tally;
+    state[group] = saved;
+  }
+  return out;
+}
+
+function paintChipCounts() {
+  const counts = facetCounts();
+  const paint = (selector, group, dataKey) => {
+    document.querySelectorAll(selector).forEach((chip) => {
+      let span = chip.querySelector(".chip-count");
+      if (!span) {
+        span = document.createElement("span");
+        span.className = "chip-count";
+        chip.appendChild(span);
+      }
+      const v = chip.dataset[dataKey];
+      const n = counts[group] && Object.prototype.hasOwnProperty.call(counts[group], v) ? counts[group][v] : null;
+      span.textContent = n == null ? "" : String(n);
+      span.hidden = n == null;
+    });
+  };
+  paint("[data-celebrity]", "celebrity", "celebrity");
+  paint("[data-show]", "show", "show");
+  paint("[data-budget]", "budget", "budget");
+  paint("[data-style]", "style", "style");
+  paint("[data-skin]", "skin", "skin");
+  paint("[data-undertone]", "undertone", "undertone");
+  paint("[data-item-cat]", "item", "itemCat");
+}
+
 function render() {
   const shown = LOOKS.filter(matches);
   const unfiltered =
@@ -12229,6 +13159,7 @@ function render() {
   document.querySelectorAll("[data-brand]").forEach((tile) => {
     tile.setAttribute("aria-pressed", state.brand && tile.dataset.brandKey === state.brand ? "true" : "false");
   });
+  paintChipCounts();
 }
 
 /* ------------------------------------------------ discovery sections
@@ -12343,10 +13274,32 @@ function renderBrandGrid() {
     .join("");
 }
 
+function renderFacetLinks() {
+  const host = document.getElementById("facet-links");
+  const data = window.SEOUL_EDIT_FACETS;
+  if (!host || !data || !Array.isArray(data.groups)) return;
+  const rows = [];
+  data.groups.forEach((group) => {
+    if (!group.items || !group.items.length) return;
+    const links = group.items
+      .map((it) => `<a href="${htmlEsc(it.url)}">${htmlEsc(it.label)} <span>${it.count}</span></a>`)
+      .join("");
+    rows.push(`<div class="facet-row"><span class="facet-row-label">${htmlEsc(group.label)}</span><div class="facet-row-links">${links}</div></div>`);
+  });
+  if (Array.isArray(data.pairs) && data.pairs.length) {
+    const links = data.pairs
+      .map((p) => `<a href="${htmlEsc(p.url)}">${htmlEsc(p.label)} <span>${p.count}</span></a>`)
+      .join("");
+    rows.push(`<div class="facet-row"><span class="facet-row-label">Goes with</span><div class="facet-row-links">${links}</div></div>`);
+  }
+  host.innerHTML = rows.join("");
+}
+
 function renderDiscovery() {
   renderShowCards();
   renderItemBar();
   renderBrandGrid();
+  renderFacetLinks();
 }
 
 function scrollToLooks() {
@@ -12666,27 +13619,9 @@ function swatchMarkup(item) {
    Korean K-beauty brands are usually cheaper at Olive Young and Korean retail
    than on US listings, so every item card carrying one shows a minimal
    one-line tip. `item.koreaTip` overrides the default text; `false` hides it.
+   K_BEAUTY_BRANDS and BRAND_SLUG_OVERRIDE live in the catalogue section above
+   so the shared ITEMS dictionary and this DOM section use the same sets.
    ------------------------------------------------------------------------- */
-const K_BEAUTY_BRANDS = new Set([
-  "3ce", "amuse", "anua", "aphrona", "banila co", "beauty of joseon", "biodance",
-  "clio", "colorgram", "cosrx", "d'alba", "d’alba", "dasique", "dr.althea",
-  "dr.melaxin", "espoir", "etude", "fwee", "goodal", "haruharu wonder", "hera",
-  "i'm from", "innisfree", "jungsaemmool", "kahi", "laka", "laneige", "ma:nyo",
-  "medicube", "missha", "peripera", "purito", "rom&nd", "sulwhasoo", "tirtir",
-  "too cool for school", "torriden", "unleashia"
-]);
-
-const BRAND_SLUG_OVERRIDE = {
-  "rom&nd": "romand",
-  "d'alba": "dalba",
-  "d’alba": "dalba",
-  "ma:nyo": "manyo",
-  "dr.althea": "dr-althea",
-  "banila co": "banila-co",
-  "i'm from": "im-from",
-  "l'oréal paris": "loreal-paris"
-};
-
 function brandSlug(name) {
   const key = String(name || "").trim().toLowerCase().replace(/’/g, "'");
   if (BRAND_SLUG_OVERRIDE[key]) return BRAND_SLUG_OVERRIDE[key];
@@ -12718,7 +13653,64 @@ function koreaTipMarkup(tip) {
   return tip ? `<span class="item-korea-tip">· ${htmlEsc(tip)}</span>` : "";
 }
 
-function itemMarkup(item, look) {
+function offerLinkMarkup(o, lookSlug, css) {
+  const sideLabel = o.side === "original" ? "Original" : "Dupe";
+  const note = o.note ? ` <span class="offer-note">${htmlEsc(o.note)}</span>` : "";
+  return `<a class="${css || "offer-link"}" href="${o.href}"${linkAttrs(o.sponsored)} data-affiliate="${o.retailer}" data-shop="${o.side || "dupe"}" data-look-slug="${lookSlug}" data-brand-name="${htmlEsc(o.brand_name)}" data-item="${htmlEsc(o.item_name)}" data-query="${htmlEsc(o.query)}"><span class="offer-label">${htmlEsc(o.label)}</span> <span class="offer-side">${sideLabel}</span>${note} <span aria-hidden="true">→</span></a>`;
+}
+
+/* Shop in Korea / Shop globally offers for one item row (mirrors
+   collect_item_offers() in scripts/build_seo.py). */
+function collectItemOffers(item) {
+  const globalOffers = [];
+  const kr = [];
+  const seenG = new Set();
+  const seenK = new Set();
+  for (const side of ["original", "dupe"]) {
+    for (const o of globalOffersForItem(item, side)) {
+      if (seenG.has(o.href)) continue;
+      seenG.add(o.href);
+      globalOffers.push(o);
+    }
+    for (const o of krOffersForItem(item, side)) {
+      if (seenK.has(o.retailer)) continue;
+      seenK.add(o.retailer);
+      kr.push(o);
+    }
+  }
+  return { globalOffers, kr };
+}
+
+function itemOffersMarkup(item, look, index) {
+  const { globalOffers, kr } = collectItemOffers(item);
+  if (!globalOffers.length && !kr.length) return "";
+  const uid = htmlEsc(`${look.slug}-${index || 0}`);
+  const krItems = kr.map((o) => offerLinkMarkup(o, look.slug)).join("");
+  const glItems = globalOffers.map((o) => offerLinkMarkup(o, look.slug)).join("");
+  if (kr.length) {
+    return `
+      <div class="item-offers shop-tabs">
+        <div class="shop-tab-row">
+          <input class="shop-tab-input is-kr" type="radio" name="shop-${uid}" id="shop-kr-${uid}" checked>
+          <label class="shop-tab shop-tab-sm" for="shop-kr-${uid}">Shop in Korea <span>${kr.length}</span></label>
+          <input class="shop-tab-input is-global" type="radio" name="shop-${uid}" id="shop-global-${uid}">
+          <label class="shop-tab shop-tab-sm" for="shop-global-${uid}">Shop globally <span>${globalOffers.length}</span></label>
+        </div>
+        <div class="shop-panel shop-panel-kr">${krItems}</div>
+        <div class="shop-panel shop-panel-global">${glItems}</div>
+      </div>`;
+  }
+  return `
+      <div class="item-offers shop-tabs">
+        <div class="shop-tab-row">
+          <input class="shop-tab-input is-global" type="radio" name="shop-${uid}" id="shop-global-${uid}" checked>
+          <label class="shop-tab shop-tab-sm" for="shop-global-${uid}">Shop globally <span>${globalOffers.length}</span></label>
+        </div>
+        <div class="shop-panel shop-panel-global">${glItems}</div>
+      </div>`;
+}
+
+function itemMarkup(item, look, index) {
   const retailer = item.dupe.retailer;
   const dupeQuery = item.dupe.query || `${item.dupe.brand} ${item.dupe.name}`;
   const dupeHref = item.dupe.url || affiliateUrl(retailer, dupeQuery);
@@ -12732,6 +13724,9 @@ function itemMarkup(item, look) {
   const swatch = swatchMarkup(item);
   const origTip = koreaTipFor(item, "original", look);
   const dupeTip = koreaTipFor(item, "dupe", look);
+  const origSlug = productSlug(item.original.brand, item.original.name);
+  const dupeSlug = productSlug(item.dupe.brand, item.dupe.name);
+  const offers = itemOffersMarkup(item, look, index || 0);
   return `
     <div class="item">
       <div class="item-head">
@@ -12743,14 +13738,14 @@ function itemMarkup(item, look) {
         <div class="item-col orig">
           <span class="item-badge">Original</span>
           ${brandMarkup(item.original.brand)}
-          <span class="name">${item.original.name}</span>
+          <a class="name item-product-link" href="products/${origSlug}.html" title="View product page">${item.original.name}</a>
           <span class="amt">${fmtUSD(item.original.price)}</span>
           ${koreaTipMarkup(origTip)}
         </div>
         <div class="item-col dupe">
           <span class="item-badge">Dupe · Save ${itemSave}%</span>
           ${brandMarkup(item.dupe.brand)}
-          <span class="name">${item.dupe.name}</span>
+          <a class="name item-product-link" href="products/${dupeSlug}.html" title="View product page">${item.dupe.name}</a>
           <span class="amt">${fmtUSD(item.dupe.price)}</span>
           ${koreaTipMarkup(dupeTip)}
         </div>
@@ -12760,6 +13755,8 @@ function itemMarkup(item, look) {
         <a class="item-buy is-orig" href="${orig.href}"${linkAttrs(orig.sponsored)} data-affiliate="${orig.retailer}" data-shop="original" data-brand-name="${item.original.brand}" data-item="${item.original.brand} ${item.original.name}" data-query="${origQuery}" aria-label="Shop the original ${item.original.brand} ${item.original.name} on ${origShop}">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
         <a class="item-buy is-dupe" href="${dupeHref}"${affiliateLinkAttrs(retailer)} data-affiliate="${retailer}" data-shop="dupe" data-brand-name="${item.dupe.brand}" data-item="${item.dupe.brand} ${item.dupe.name}" data-query="${dupeQuery}" aria-label="Shop the dupe ${item.dupe.brand} ${item.dupe.name} on ${retailerLabel(retailer)}">SHOP DUPE <span aria-hidden="true">→</span></a>
       </div>
+      ${offers}
+      <p class="item-product-links"><a href="products/${origSlug}.html">Product page: ${item.original.brand} ${item.original.name} <span aria-hidden="true">→</span></a><a href="products/${dupeSlug}.html">Product page: ${item.dupe.brand} ${item.dupe.name} <span aria-hidden="true">→</span></a></p>
       ${compare}
       <p class="item-note">${item.note}</p>
       ${checked}
@@ -12799,7 +13796,7 @@ function openLook(slug) {
         ${referenceMarkup(look)}
 
         <div class="items-head"><h3>The breakdown</h3><span>${look.items.length} pieces</span></div>
-        ${look.items.map((item) => itemMarkup(item, look)).join("")}
+        ${look.items.map((item, i) => itemMarkup(item, look, i)).join("")}
 
         <div class="modal-cta">
           <a class="btn btn-primary" href="${amazonSearchUrl(look.shopQuery ? look.shopQuery.amazon : look.title)}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-shop="dupe" data-look-slug="${look.slug}" data-brand-name="Dupe set" data-item="${look.title}">Shop the dupe set on Amazon</a>
@@ -13061,3 +14058,5 @@ renderDiscovery();
 render();
 renderComparisons();
 openFromHash();
+
+} /* end DOM guard */

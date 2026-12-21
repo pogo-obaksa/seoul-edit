@@ -11,7 +11,7 @@
   gtag('js', new Date());
   gtag('config', 'G-4TM4RSFZNZ');
 </script>
-<script src="assets/ga-events.js?v=20261221c" defer></script>
+<script src="assets/ga-events.js?v=20261222a" defer></script>
 <title>SEOUL EDIT — K-Drama Outfit Finder, K-Beauty Dupes &amp; Korean Celebrity Fashion</title>
 <meta name="description" content="Korean celebrity fashion and K-drama outfit finder, priced twice: K-beauty dupes, Olive Young alternatives and luxury look-alikes — save up to 99% on every look. Search by celebrity, show, brand or item.">
 <meta name="keywords" content="K-drama outfit finder, K-beauty dupes, Korean celebrity fashion, Olive Young alternatives">
@@ -35,8 +35,8 @@
 <meta name="twitter:image" content="https://unsegol.com/assets/img/og-seoul-edit-20261219.jpg">
 <meta name="twitter:image:alt" content="SEOUL EDIT editorial card: Wonyoung for Amuse, Jennie for Chanel and Karina for Chanel beside the masthead SEOUL EDIT — K-Beauty Dupes &amp; Korean Celebrity Style">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/fonts.css?v=20261221c">
-<link rel="stylesheet" href="assets/style.css?v=20261221c">
+<link rel="stylesheet" href="assets/fonts.css?v=20261222a">
+<link rel="stylesheet" href="assets/style.css?v=20261222a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,7 +48,7 @@
   "inLanguage": "en",
   "potentialAction": {
     "@type": "SearchAction",
-    "target": { "@type": "EntryPoint", "urlTemplate": "https://unsegol.com/?q={search_term_string}" },
+    "target": { "@type": "EntryPoint", "urlTemplate": "https://unsegol.com/search.html?q={search_term_string}" },
     "query-input": "required name=search_term_string"
   }
 }
@@ -111,9 +111,9 @@
       </div>
 
       <div class="hero-strip" aria-label="Three looks from the winter edit">
-        <figure><img src="assets/img/look-song-hye-kyo.jpg?v=20261221c" alt="Still of Song Hye-kyo with dewy bare skin beside the Sulwhasoo wordmark, from Sulwhasoo's First Care Activating Serum film" width="895" height="1120" loading="lazy" decoding="async"></figure>
-        <figure><img src="assets/img/look-jennie-chanel.jpg?v=20261221c" alt="Still of Jennie in a cream textured jacket on a blue-sky New York street, from the CHANEL 25 handbag campaign" width="895" height="1120" loading="lazy" decoding="async"></figure>
-        <figure><img src="assets/img/look-kim-jiwon.jpg?v=20261221c" alt="Still of Kim Ji-won in a white square-neck top with a gold pendant, smiling beside a Bvlgari display" width="895" height="1120" loading="lazy" decoding="async"></figure>
+        <figure><img src="assets/img/look-song-hye-kyo.jpg?v=20261222a" alt="Still of Song Hye-kyo with dewy bare skin beside the Sulwhasoo wordmark, from Sulwhasoo's First Care Activating Serum film" width="895" height="1120" loading="lazy" decoding="async"></figure>
+        <figure><img src="assets/img/look-jennie-chanel.jpg?v=20261222a" alt="Still of Jennie in a cream textured jacket on a blue-sky New York street, from the CHANEL 25 handbag campaign" width="895" height="1120" loading="lazy" decoding="async"></figure>
+        <figure><img src="assets/img/look-kim-jiwon.jpg?v=20261222a" alt="Still of Kim Ji-won in a white square-neck top with a gold pendant, smiling beside a Bvlgari display" width="895" height="1120" loading="lazy" decoding="async"></figure>
       </div>
     </div>
   </section>
@@ -125,10 +125,10 @@
         <button class="v-tab" role="tab" type="button" data-vertical="beauty" aria-selected="false" tabindex="-1">K-Beauty</button>
         <button class="v-tab" role="tab" type="button" data-vertical="fashion" aria-selected="false" tabindex="-1">K-Fashion</button>
       </div>
-      <div class="search-box">
+      <form class="search-box" action="search.html" method="get" role="search">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
-        <input id="search" type="search" placeholder="Search a look, celebrity, show, character…" aria-label="Search looks by celebrity, show, character, episode, brand or dupe" autocomplete="off">
-      </div>
+        <input id="search" name="q" type="search" placeholder="Search a look, celebrity, show, character…" aria-label="Search looks by celebrity, show, character, episode, brand or dupe" autocomplete="off">
+      </form>
       <button class="filters-toggle" type="button" id="filters-toggle" aria-expanded="false" aria-controls="toolbar-filters" aria-label="Filters">
         <span>Filters</span>
         <span class="filters-count" id="filters-count" hidden></span>
@@ -237,6 +237,43 @@
         <button class="clear-filters" type="button" id="clear-filters" hidden>Clear filters</button>
       </div>
       <div class="grid" id="grid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="discover facet-explore" id="style-edit" aria-labelledby="style-edit-title">
+    <div class="wrap">
+      <header class="discover-head">
+        <div>
+          <h2 class="discover-title" id="style-edit-title">EXPLORE BY MOOD, SEASON &amp; CONCERN</h2>
+          <p class="discover-sub">Jump straight into a style edit — old-money tailoring, office looks, date-night glam, Seoul street, cozy winter, or a skin concern like dryness and dark spots.</p>
+        </div>
+        <a class="edit-view-all" href="style/"><span class="edit-view-label">All style edits</span> <span aria-hidden="true">→</span></a>
+      </header>
+      <div class="facet-link-block" id="facet-links"></div>
+      <!-- SEO:HUB:FACETS:START -->
+      <p class="hub-index-lead"><a href="style/">All 10 style edits &rarr;</a> · <a href="beauty/concern/">All 4 skin concerns &rarr;</a></p>
+      <div class="hub-index-links">
+        <a href="style/old-money.html">Old Money <span>18</span></a>
+        <a href="style/office.html">Office <span>17</span></a>
+        <a href="style/date-night.html">Date Night <span>7</span></a>
+        <a href="style/glam.html">Stage &amp; Red Carpet <span>24</span></a>
+        <a href="style/street.html">Seoul Street <span>27</span></a>
+        <a href="style/cozy.html">Cozy Winter <span>31</span></a>
+        <a href="style/winter.html">Winter <span>28</span></a>
+        <a href="style/fall.html">Fall <span>17</span></a>
+        <a href="style/spring.html">Spring <span>4</span></a>
+        <a href="style/summer.html">Summer <span>4</span></a>
+        <a href="beauty/concern/dryness.html">Dryness &amp; Hydration <span>28</span></a>
+        <a href="beauty/concern/sensitive.html">Redness &amp; Sensitivity <span>29</span></a>
+        <a href="beauty/concern/brightening.html">Dark Spots &amp; Brightening <span>18</span></a>
+        <a href="beauty/concern/anti-aging.html">Firming &amp; Anti-Aging <span>32</span></a>
+        <a href="celebs/kim-ji-won/office.html">Kim Ji-won · Office <span>3</span></a>
+        <a href="celebs/wonyoung/old-money.html">Wonyoung (IVE) · Old Money <span>2</span></a>
+        <a href="celebs/seol-in-ah/office.html">Seol In-ah · Office <span>2</span></a>
+        <a href="celebs/illit/glam.html">ILLIT · Stage &amp; Red Carpet <span>2</span></a>
+        <a href="celebs/ive/street.html">IVE · Seoul Street <span>2</span></a>
+      </div>
+      <!-- SEO:HUB:FACETS:END -->
     </div>
   </section>
 
@@ -783,6 +820,10 @@
         <a href="shows/">Shows &amp; scenes</a>
         <a href="brands/">Brands</a>
         <a href="items/">Shop by item</a>
+        <a href="products/">Products A–Z</a>
+        <a href="style/">Style edits</a>
+        <a href="beauty/concern/">Skin concerns</a>
+        <a href="search.html">Search</a>
         <a href="guides/most-worn-k-drama-beauty-brands.html">2026 brand report</a>
       </div>
       <div class="footer-col">
@@ -944,6 +985,7 @@
   <!-- SEO:LOOKS-NOSCRIPT:END -->
 </noscript>
 
-<script src="assets/app.js?v=20261221c" defer></script>
+<script src="assets/facets.js?v=20261222a" defer></script>
+<script src="assets/app.js?v=20261222a" defer></script>
 </body>
 </html>
