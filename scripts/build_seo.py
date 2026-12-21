@@ -80,6 +80,16 @@ K_BEAUTY_BRANDS = {
     "too cool for school", "torriden", "unleashia",
 }
 
+# K-beauty brands confirmed to have products on Stylevana (US store). Used to
+# add a tracked Stylevana button on the brand hub and as the search query for it.
+STYLEVANA_BRANDS = (K_BEAUTY_BRANDS | {"abib", "bringgreen", "about tone", "round lab"}) - {"torriden", "aphrona", "too cool for school"}
+STYLEVANA_BRAND_QUERIES = {
+    "rom&nd": "romand",
+    "ma:nyo": "manyo",
+    "d'alba": "dalba",
+    "dr.althea": "dr althea",
+}
+
 BRAND_SLUG_OVERRIDE = {
     "rom&nd": "romand",
     "d'alba": "dalba",
@@ -90,7 +100,7 @@ BRAND_SLUG_OVERRIDE = {
     "l'oréal paris": "loreal-paris",
 }
 BRAND_DISPLAY = {"chanel": "Chanel", "low classic": "Low Classic"}
-BRAND_EXCLUDE = {"amazon", "yesstyle", "vintage"}
+BRAND_EXCLUDE = {"amazon", "yesstyle", "stylevana", "vintage"}
 
 SHOW_ORDER = [
     "Doctor X: Mafia in White",
@@ -522,6 +532,8 @@ class Site:
         self.yesstyle_live = self._bool_const(app_src, "yesstyleLive", False)
         self.awin_mid = self._string_const(app_src, "awinMid") or "YOUR_AWIN_MID"
         self.awin_affid = self._string_const(app_src, "awinAffid") or "YOUR_AWIN_AFFID"
+        self.stylevana_live = self._bool_const(app_src, "stylevanaLive", False)
+        self.stylevana_mid = self._string_const(app_src, "stylevanaMid") or "90791"
         self.brand_stores = self._json_object_const(app_src, "BRAND_STORES")
         self.brand_slug_map = {}
         self.celeb_slug_map = {}
@@ -625,6 +637,15 @@ class Site:
     def yesstyle_search_url(query: str) -> str:
         return "https://www.yesstyle.com/en/list.html?q=" + quote(str(query), safe="-_.!~*'()")
 
+    @staticmethod
+    def stylevana_search_url(query: str) -> str:
+        return "https://www.stylevana.com/en_US/catalogsearch/result/?q=" + quote(str(query), safe="-_.!~*'()")
+
+    def stylevana_awin_url(self, query: str) -> str:
+        return ("https://www.awin1.com/cread.php?awinmid=" + self.stylevana_mid
+                + "&awinaffid=" + self.awin_affid
+                + "&ued=" + quote(self.stylevana_search_url(query), safe="-_.!~*'()"))
+
     def yesstyle_awin_url(self, query: str) -> str:
         return ("https://www.awin1.com/cread.php?awinmid=" + self.awin_mid
                 + "&awinaffid=" + self.awin_affid
@@ -633,10 +654,25 @@ class Site:
     def affiliate_url(self, retailer: str, query: str) -> str:
         if retailer == "amazon":
             return self.amazon_search_url(query)
+        if retailer == "stylevana":
+            return self.stylevana_awin_url(query) if self.stylevana_live else self.stylevana_search_url(query)
         return self.yesstyle_awin_url(query) if self.yesstyle_live else self.yesstyle_search_url(query)
 
     def is_live(self, retailer: str) -> bool:
-        return self.amazon_live if retailer == "amazon" else self.yesstyle_live
+        if retailer == "amazon":
+            return self.amazon_live
+        if retailer == "stylevana":
+            return self.stylevana_live
+        return self.yesstyle_live
+
+    @staticmethod
+    def retailer_label(retailer: str) -> str:
+        return "Amazon" if retailer == "amazon" else ("Stylevana" if retailer == "stylevana" else "YesStyle")
+
+    def stylevana_brand_query(self, brand_key: str, brand_name: str):
+        if brand_key not in STYLEVANA_BRANDS:
+            return None
+        return STYLEVANA_BRAND_QUERIES.get(brand_key, brand_name)
 
     def affiliate_attrs(self, retailer: str) -> str:
         return self.link_attrs(self.is_live(retailer))
@@ -644,7 +680,7 @@ class Site:
     @staticmethod
     def link_attrs(sponsored: bool) -> str:
         if sponsored:
-            return ' target="_blank" rel="noopener noreferrer sponsored"'
+            return ' target="_blank" rel="noopener noreferrer nofollow sponsored"'
         return ' target="_blank" rel="noopener noreferrer"'
 
     # ---- first-party brand stores (mirrors BRAND_STORES / originalLink in app.js) ----
@@ -665,6 +701,9 @@ class Site:
                 "sponsored": bool(store.get("sponsored")),
             }
         query = orig.get("query") or f"{orig['brand']} {orig['name']}"
+        if orig.get("retailer") == "stylevana" and self.stylevana_live:
+            return {"href": self.stylevana_awin_url(query), "retailer": "stylevana", "store": None,
+                    "sponsored": True}
         return {"href": self.amazon_search_url(query), "retailer": "amazon", "store": None,
                 "sponsored": self.amazon_live}
 
@@ -732,7 +771,7 @@ def footer_html(prefix: str) -> str:
     </div>
     <p class="amazon-note">
       <strong>As an Amazon Associate, we earn from qualifying purchases.</strong>
-      SEOUL EDIT also participates in the YesStyle affiliate programme. Prices are approximate comparison estimates,
+      SEOUL EDIT also participates in the Stylevana (AWIN) and YesStyle affiliate programmes. Prices are approximate comparison estimates,
       not live quotes, and change with sales, currencies and shipping — confirm the current price on the retailer’s page.
     </p>
     <div class="footer-bottom">
@@ -922,11 +961,11 @@ def item_markup(site: Site, item, look) -> str:
     dupe_href = item["dupe"].get("url") or site.affiliate_url(retailer, dupe_query)
     orig = site.original_link(item)
     orig_href = orig["href"]
-    orig_shop = orig["store"]["name"] if orig["store"] else "Amazon"
+    orig_shop = orig["store"]["name"] if orig["store"] else site.retailer_label(orig["retailer"])
     save = item_save_pct(item)
     orig_name = f"{item['original']['brand']} {item['original']['name']}"
     dupe_name = f"{item['dupe']['brand']} {item['dupe']['name']}"
-    dupe_shop = "Amazon" if retailer == "amazon" else "YesStyle"
+    dupe_shop = site.retailer_label(retailer)
     match = (f'<span class="item-match">{esc(item["matchScore"])}</span>'
              if item.get("matchScore") else "")
     compare = compare_note_html(item.get("compareNote"))
@@ -1148,6 +1187,7 @@ def look_faq(site: Site, look, t) -> list:
 
     official_names = []
     amazon_orig = 0
+    stylevana_orig = 0
     for it in look["items"]:
         ol = site.original_link(it)
         if ol["retailer"] == "official" and ol["store"]:
@@ -1155,25 +1195,35 @@ def look_faq(site: Site, look, t) -> list:
                 official_names.append(ol["store"]["name"])
         elif ol["retailer"] == "amazon":
             amazon_orig += 1
+        elif ol["retailer"] == "stylevana":
+            stylevana_orig += 1
     dupe_amazon = sum(1 for it in look["items"] if it["dupe"].get("retailer", "amazon") == "amazon")
-    dupe_yesstyle = n - dupe_amazon
-    if not official_names and dupe_yesstyle == 0:
-        buy_sentence = f"{all_word} originals and their affordable dupes link to Amazon."
+    dupe_stylevana = sum(1 for it in look["items"] if it["dupe"].get("retailer", "amazon") == "stylevana")
+    dupe_yesstyle = n - dupe_amazon - dupe_stylevana
+    all_pieces = 'both' if n == 2 else 'all ' + str(n)
+    orig_places = []
+    if official_names:
+        orig_places.append("official stores for " + join_and(official_names))
+    if stylevana_orig:
+        orig_places.append("Stylevana")
+    if amazon_orig:
+        orig_places.append("Amazon")
+    if len(orig_places) == 1 and not official_names:
+        orig_sentence = f"{all_word} originals link to {orig_places[0]}."
     else:
-        if official_names:
-            rest = ("" if amazon_orig == 0 else
-                    ", with the other piece on Amazon" if amazon_orig == 1 else
-                    f", with the other {amazon_orig} pieces on Amazon")
-            orig_sentence = f"Shop the originals at the official stores for {join_and(official_names)}{rest}."
-        else:
-            orig_sentence = f"{all_word} originals link to Amazon."
-        if dupe_yesstyle == 0:
-            dupe_sentence = f"Affordable dupes for {'both' if n == 2 else 'all ' + str(n)} pieces are on Amazon."
-        elif dupe_amazon == 0:
-            dupe_sentence = f"Affordable dupes for {'both' if n == 2 else 'all ' + str(n)} pieces are on YesStyle."
-        else:
-            dupe_sentence = f"Affordable dupes are split between Amazon ({dupe_amazon}) and YesStyle ({dupe_yesstyle})."
-        buy_sentence = f"{orig_sentence} {dupe_sentence}"
+        orig_sentence = f"Shop the originals at {join_and(orig_places)}."
+    dupe_places = []
+    if dupe_amazon:
+        dupe_places.append(f"Amazon ({dupe_amazon})" if dupe_stylevana or dupe_yesstyle else "Amazon")
+    if dupe_stylevana:
+        dupe_places.append(f"Stylevana ({dupe_stylevana})" if dupe_amazon or dupe_yesstyle else "Stylevana")
+    if dupe_yesstyle:
+        dupe_places.append(f"YesStyle ({dupe_yesstyle})" if dupe_amazon or dupe_stylevana else "YesStyle")
+    if len(dupe_places) == 1:
+        dupe_sentence = f"Affordable dupes for {all_pieces} pieces are on {dupe_places[0]}."
+    else:
+        dupe_sentence = f"Affordable dupes are split between {join_and(dupe_places)}."
+    buy_sentence = f"{orig_sentence} {dupe_sentence}"
     a2 = (f"{buy_sentence} The SHOP ORIGINAL and SHOP DUPE buttons on this page "
           "open the matching store, product or search page; some links are affiliate links.")
 
@@ -1364,8 +1414,22 @@ def build_look_page(site: Site, look, idx, looks) -> str:
 
     set_amazon_q = look.get("shopQuery", {}).get("amazon") or look["title"]
     set_yesstyle_q = look.get("shopQuery", {}).get("yesstyle") or look["title"]
+    set_stylevana_q = look.get("shopQuery", {}).get("stylevana") or set_yesstyle_q
     set_amazon_href = site.amazon_search_url(set_amazon_q)
     set_yesstyle_href = site.affiliate_url("yesstyle", set_yesstyle_q)
+    set_stylevana_href = site.affiliate_url("stylevana", set_stylevana_q)
+    if look["vertical"] == "beauty":
+        set_second_btn = (
+            f'<a class="btn btn-ghost" href="{attr(set_stylevana_href)}"{site.affiliate_attrs("stylevana")} '
+            f'data-affiliate="stylevana" data-shop="dupe" data-look-slug="{slug}" data-brand-name="K-beauty set" '
+            f'data-item="{attr(look["title"])}">Shop K-beauty on Stylevana</a>'
+        )
+    else:
+        set_second_btn = (
+            f'<a class="btn btn-ghost" href="{attr(set_yesstyle_href)}"{site.affiliate_attrs("yesstyle")} '
+            f'data-affiliate="yesstyle" data-shop="dupe" data-look-slug="{slug}" data-brand-name="Dupe set" '
+            f'data-item="{attr(look["title"])}">Shop on YesStyle</a>'
+        )
 
     items_markup = "".join(item_markup(site, item, look) for item in look["items"])
     ref_html = reference_section(site, look)
@@ -1437,9 +1501,9 @@ def build_look_page(site: Site, look, idx, looks) -> str:
 
           <div class="modal-cta">
             <a class="btn btn-primary" href="{attr(set_amazon_href)}"{site.affiliate_attrs("amazon")} data-affiliate="amazon" data-shop="dupe" data-look-slug="{slug}" data-brand-name="Dupe set" data-item="{attr(look["title"])}">Shop the dupe set on Amazon</a>
-            <a class="btn btn-ghost" href="{attr(set_yesstyle_href)}"{site.affiliate_attrs("yesstyle")} data-affiliate="yesstyle" data-shop="dupe" data-look-slug="{slug}" data-brand-name="Dupe set" data-item="{attr(look["title"])}">Shop on YesStyle</a>
+            {set_second_btn}
             <a class="btn btn-ghost" href="../#look-{slug}">Open Interactive Archive</a>
-            <p class="fine">Prices checked {esc(site.price_checked)}, in USD, and they are comparison estimates rather than live quotes — confirm on the retailer’s page. As an Amazon Associate we earn from qualifying purchases. Some links on this page are affiliate links — <a href="../affiliate-disclosure.html">read the disclosure</a>.</p>
+            <p class="fine">Prices checked {esc(site.price_checked)}, in USD, and they are comparison estimates rather than live quotes — confirm on the retailer’s page. As an Amazon Associate we earn from qualifying purchases. Some links on this page are affiliate links (Amazon, Stylevana via AWIN) — <a href="../affiliate-disclosure.html">read the disclosure</a>.</p>
           </div>
         </div>
       </div>
@@ -2100,7 +2164,7 @@ def hub_category_links(categories) -> str:
 def item_shop_links(site: Site, look, item):
     """(orig_anchor, dupe_anchor) — affiliate links with GA4 data attributes."""
     orig = site.original_link(item)
-    orig_label = orig["store"]["name"] if orig["store"] else "Amazon"
+    orig_label = orig["store"]["name"] if orig["store"] else site.retailer_label(orig["retailer"])
     orig_query = item["original"].get("query") or f"{item['original']['brand']} {item['original']['name']}"
     orig_name = f"{item['original']['brand']} {item['original']['name']}"
     orig_a = (
@@ -2112,7 +2176,7 @@ def item_shop_links(site: Site, look, item):
     retailer = item["dupe"].get("retailer", "amazon")
     dupe_query = item["dupe"].get("query") or f"{item['dupe']['brand']} {item['dupe']['name']}"
     dupe_href = item["dupe"].get("url") or site.affiliate_url(retailer, dupe_query)
-    dupe_label = "Amazon" if retailer == "amazon" else "YesStyle"
+    dupe_label = site.retailer_label(retailer)
     dupe_name = f"{item['dupe']['brand']} {item['dupe']['name']}"
     dupe_a = (
         f'<a class="hub-shop-link" href="{attr(dupe_href)}"{site.affiliate_attrs(retailer)} '
@@ -2375,11 +2439,18 @@ def build_brand_page(site: Site, hub: HubIndex, entry, today: str) -> str:
                   f'{esc(name)} is a Korean K-beauty brand — Olive Young and Korean retail prices are usually '
                   f'lower than US listings.</p>') if entry["kbeauty"] else ""
     store = entry["store"]
+    sv_query = site.stylevana_brand_query(entry["key"], name)
     shop_bits = []
     if store:
         shop_bits.append(
             f'<a class="btn btn-primary" href="{attr(store["url"])}"{site.link_attrs(bool(store.get("sponsored")))} '
             f'data-affiliate="official" data-shop="original" data-brand-name="{attr(name)}">Visit {esc(store["name"])} →</a>'
+        )
+    if sv_query:
+        shop_bits.append(
+            f'<a class="btn {"btn-ghost" if store else "btn-primary"}" href="{attr(site.stylevana_awin_url(sv_query))}"{site.affiliate_attrs("stylevana")} '
+            f'data-affiliate="stylevana" data-shop="original" data-brand-name="{attr(name)}" data-query="{attr(sv_query)}">'
+            f'Shop {esc(name)} on Stylevana →</a>'
         )
     shop_bits.append(
         f'<a class="btn btn-ghost" href="{attr(site.amazon_search_url(name))}"{site.affiliate_attrs("amazon")} '
@@ -2388,9 +2459,10 @@ def build_brand_page(site: Site, hub: HubIndex, entry, today: str) -> str:
     )
     store_sentence = (f'{esc(store["name"])} is the official store linked from this edit'
                       if store else 'No first-party US storefront is listed for this brand in the edit')
+    sv_sentence = (' The Stylevana button opens a tagged Stylevana search (AWIN).' if sv_query else '')
     shop_box = f'''
     <div class="hub-shop-box">
-      <p><strong>Where to shop {esc(name)}.</strong> {store_sentence} — the Amazon button opens a tagged search ({esc(site.amazon_tag)}). Every look below also pairs the piece with a cheaper dupe; open the look for the full original vs. dupe table.</p>
+      <p><strong>Where to shop {esc(name)}.</strong> {store_sentence} — the Amazon button opens a tagged search ({esc(site.amazon_tag)}).{sv_sentence} Every look below also pairs the piece with a cheaper dupe; open the look for the full original vs. dupe table.</p>
       {"".join(shop_bits)}
     </div>'''
     rows = []

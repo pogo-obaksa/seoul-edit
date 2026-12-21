@@ -5,6 +5,7 @@
 
 - 사이트 전체가 정적 파일입니다. 빌드 도구·서버 코드·외부 라이브러리 없음.
 - 외부로 배포하지 않았습니다(GitHub 푸시·도메인 연결 없음). 검토용 로컬 빌드입니다.
+- **2026-12-21 18차 개편 (Stylevana AWIN 소급 적용 · v=20261221a)**: 2026-12-21 11:59 승인된 **Stylevana (AWIN aid `90791`, 퍼블리셔 `3192348`, 미국, 5%·60일 쿠키)**를 소급 적용. `assets/app.js` `AFFILIATE`에 `stylevanaMid: "90791"`·`stylevanaLive: true`·`awinAffid: "3192348"`, `awinMid: "63156"`(YesStyle, 대기)를 넣고 `stylevanaSearchUrl`·`stylevanaAwinUrl`(`cread.php?awinmid=90791&awinaffid=3192348&ued=<encoded /en_US/catalogsearch/result/?q=...>`) 추가. 아마존 US 매칭이 없거나 다른 제품으로 가던 K-뷰티 정품 17개(SHOP ORIGINAL)를 Stylevana AWIN 직행으로 교체(`original.retailer = "stylevana"` — BOJ Relief Sun·Aqua-Fresh·Matte Sun Stick, COSRX 6 Peptide×2·Aloe Sun Cream·5 PDRN NAD+ Cream, d’Alba Glow Fit Cushion, espoir Nomudging Mascara, HERA UV Protector, Laneige Water Sleeping Mask, BIODANCE Eye Patches, ROUND LAB Birch Sun Cream, Bringgreen Tea Tree Cica Toner, ABOUT TONE Skin Layer Fit Foundation, Anua Peach 70 Collagen Mask), 기존 추적 없는 YesStyle 듀프 5개와 비교표 4행도 Stylevana 추적으로 전환, 뷰티 룩 51개 하단 CTA를 `Shop K-beauty on Stylevana`로 교체, K-뷰티 브랜드 허브 38개에 Stylevana 버튼 추가. `rel`을 `noopener noreferrer nofollow sponsored`로 보강, 제휴 고지·개인정보처리방침·푸터 갱신. `build_seo.py` 재빌드로 룩 89·허브 213·`sitemap.xml` 317 URL 재생성.
 - **2026-12-20 17차 개편 (전용 허브 URL 쪼개기 + K-뷰티 `Tip: Cheaper in Korea` · v=20261220a)**: `scripts/build_seo.py`가 `LOOKS`에서 **셀럽 37 · 작품/장면 16 · 브랜드 97 · 품목 13개** 정적 허브 페이지를 자동 생성. `/celebs/{slug}.html`(셀럽 룩 목록·아이템 수·대표 브랜드·링크), `/shows/{slug}.html`(작품 룩 목록·배역명·착장 수), `/brands/{slug}.html`(브랜드 룩/아이템 목록·공식몰/제휴 링크·아마존 듀프 안내), `/items/{slug}.html`(outerwear·tops·bottoms·dresses·bags·shoes·accessories·skincare·lip·base·eye·cheek·devices 13개 카테고리)와 각 `/celebs/`·`/shows/`·`/brands/`·`/items/` 인덱스, 전 페이지 `CollectionPage`+`BreadcrumbList` JSON-LD·canonical·og:*·GA4·에디토리얼 CSS. `index.html`에 네 허브 디렉토리 크롤러블 `<a href>` 블록(`SEO:HUB:*`), `/looks/*.html`에 `Browse` 허브 링크·아이템 카드 브랜드 링크 추가. K-뷰티 한국 브랜드 아이템(원본/듀프 각각, 136아이템·165면)에 `· Tip: Cheaper in Korea` 이탤릭 한 줄 팁을 모달(`assets/app.js`)·정적 룩 페이지에 표시하고 `item.koreaTip` 커스텀 문구·`false` 숨김 지원. `sitemap.xml` **248 URL**, 캐시 버스팅 `20261220a`.
 - **2026-12-20 16차 개편 (룩별 영문 FAQ 3문항 + FAQPage JSON-LD · v=20261219g)**: `scripts/build_seo.py`에 `look_faq()` 추가 — 각 룩 데이터(`title`·`celebrity`·`character`·`show`·`items`·원본/듀프 가격·공식몰/Amazon/YesStyle 링크)로 영문 FAQ 3문항을 자동 생성해 `/looks/{slug}.html` 69개 전부에 렌더. ① **What did {celebrity} wear/use in …?** — 룩 제목·드라마 배역명과 아이템 원본 브랜드·이름·가격 나열, ② **Where can I buy {celebrity}'s look or affordable dupes?** — 공식몰 입점 브랜드·Amazon 원본 수, Amazon/YesStyle 듀프 비중 안내, ③ **How much does … cost vs. the Amazon dupe set?** — 오리지널 총액 vs 듀프 총액·절약액·절약률(`Save n%`). 연예인 없는 17룩은 룩 제목 기준 질문으로 자동 전환, `celebrity`가 제목에 이미 있으면(`Wonyoung's …`) `in this look`으로 중복 회피, `Can This Love Be Translated?`처럼 물음표로 끝나는 작품명은 중복 `?` 제거. 본문 하단(`</article>` 아래·Related looks 위)에 `Instrument Serif`+`DM Sans`·화이트 헤어라인 에디토리얼 스타일의 `<details open>` 아코디언 `.look-faq` 추가(3문항 모두 열림, 900px 이하 1열). 같은 Q/A 텍스트로 **`FAQPage` JSON-LD**(`Question`/`acceptedAnswer`)를 기존 `Product`·`ItemList`·`BreadcrumbList` 뒤에 추가 — 69개 페이지 JSON 파싱·본문/스키마 텍스트 일치 검증 완료. 캐시 버스팅 `20261219g`.
 - **2026-12-20 15차 개편 (아마존 매칭 전수 점검 반영 · 오리지널 공식몰 교체 · v=20261219f)**: 606개 아마존 링크 매칭 점검(`주의` 112 · `불일치` 4) 결과 반영. `app.js`·`build_seo.py`에 **`BRAND_STORES`**(브랜드명 → 공식몰 이름·URL 21개)와 `originalLink` 로직 추가 — SHOP ORIGINAL은 ① 아이템별 캠페인 `original.url` → ② Amazon US 미입점 브랜드의 공식몰(US/글로벌 영문몰, `original.officialUrl`로 개별 상품 페이지 우선) → ③ Amazon 검색(`tag=kim09f4-20`) 순. 공식몰 링크는 `data-affiliate="official"`·`rel="noopener noreferrer"`(tag·sponsored 없음), 아마존 링크는 종전대로 `sponsored`. 나중에 Rakuten/AWIN 승인 시 해당 브랜드 항목 `url`을 추적 링크로 바꾸고 `sponsored: true`만 넣으면 전 룩에 소급 적용된다. **오리지널 90개 링크(21개 브랜드)** 공식몰로 교체 — COS 31 · CHANEL 7 · Acne Studios 6 · Miu Miu 6 · Maje 5 · Alo Yoga 4 · Prada 4 · LOW CLASSIC 3 · Matin Kim 3 · Reformation 3 · AGOLDE 2 · Celine 2 · Dior 2 · Gentle Monster 2 · Mejuri 2 · Mikimoto 2 · Nike 2 · Bvlgari 1 · Mardi Mercredi 1 · Nothing Written 1 · Stand Oil 1(Chubby Bag → `standoil.global/collections/chubby-collection`), 전 URL HTTP 200 또는 브라우저 실페이지 확인. 불일치 4건 정정 — `alo yoga`→`alo yoga leggings`, `boyfriend on demand outfit`→`black blazer women`, `airport fashion`→`wool coat women shearling jacket`, `stand oil chubby bag`→공식몰. 아마존 검색어 보완 7건(고유 7) — `plaid pleated skirt`→`plaid mini skirt women pleated school`(듀프+룩세트), `white ribbed tank top`→`white ribbed tank top women`, `winter coat women`→`camel coat women`, `birdcage veil fascinator`→`birdcage veil fascinator headband`. `build_seo.py` 재빌드로 `looks/*.html` 69개·`sitemap.xml` 81 URL·리포트·index noscript 갱신, 캐시 버스팅 `20261219f`.
@@ -222,7 +223,7 @@ web/kfit-magazine/
 
 > **재확인 필요**: Amazon/YesStyle 가격은 프로모션에 따라 며칠 단위로 바뀝니다. 실제 제휴 링크를 걸기 전에 `app.js`의 `src` 메모를 기준으로 한 번 더 확인하고, `PRICE_CHECKED` 상수와 각 페이지의 "checked … 2026" 문구를 갱신하세요.
 
-## 제휴 링크 (Amazon 태그 적용 · YesStyle 대기)
+## 제휴 링크 (Amazon · Stylevana AWIN 적용 · YesStyle 대기)
 
 `assets/app.js` 상단 한 곳에서 관리합니다.
 
@@ -230,15 +231,19 @@ web/kfit-magazine/
 const AFFILIATE = {
   amazonLive: true,          // Amazon: 태그 발급됨 → 클릭이 실제 제휴 URL로 이동
   amazonTag: "kim09f4-20",   // Amazon Associates 태그
-  yesstyleLive: false,       // YesStyle(AWIN) mid/affid 미발급 → 일반 검색으로 열림
-  awinMid:   "YOUR_AWIN_MID",   // YesStyle(AWIN) 광고주 ID
-  awinAffid: "YOUR_AWIN_AFFID"  // AWIN 게시자 ID
+  awinAffid: "3192348",      // AWIN 게시자 ID
+  awinMid: "63156",          // YesStyle(AWIN) 광고주 ID — 승인 대기
+  yesstyleLive: false,       // YesStyle 미승인 → 일반 검색으로 열림
+  stylevanaMid: "90791",     // Stylevana(AWIN) 광고주 ID
+  stylevanaLive: true        // 2026-12-21 승인 → cread.php 딥링크
 };
 ```
 
-- **Amazon(적용됨)**: `https://www.amazon.com/s?k=<검색어>&tag=kim09f4-20` — 새 탭(`target="_blank" rel="noopener noreferrer sponsored"`)으로 열립니다.
-- **YesStyle(대기)**: `yesstyleLive: false`인 동안에는 `https://www.yesstyle.com/en/list.html?q=<검색어>` 일반 검색으로 열립니다. 가짜 `awinmid=YOUR_AWIN_MID`가 붙은 `awin1.com/cread.php` 링크로는 나가지 않습니다. AWIN mid/affid를 발급받으면 두 값을 채우고 `yesstyleLive: true`로 바꾸면 그때부터 `cread.php` 딥링크로 전환됩니다.
-- 검색어는 아이템별 `dupe.query`(없으면 `브랜드 + 제품명`)로 만들어지고, 룩 상세 모달 하단의 세트 버튼은 룩별 `shopQuery: { amazon, yesstyle }`를 씁니다(없으면 `look.title`).
+- **Amazon(적용됨)**: `https://www.amazon.com/s?k=<검색어>&tag=kim09f4-20` — 새 탭(`target="_blank" rel="noopener noreferrer nofollow sponsored"`)으로 열립니다.
+- **Stylevana(2026-12-21 승인·적용)**: `https://www.awin1.com/cread.php?awinmid=90791&awinaffid=3192348&ued=<https://www.stylevana.com/en_US/catalogsearch/result/?q=<검색어>>` — 미국만·5%·60일 쿠키. SHOP ORIGINAL은 아이템의 `original.retailer: "stylevana"`가 있으면 Stylevana로 가고(아마존 US 매칭 불가/부정확 K-뷰티 17건), 듀프는 `dupe.retailer: "stylevana"`(기존 YesStyle 듀프에서 전환). 뷰티 룩은 하단 세트 버튼이 `Shop K-beauty on Stylevana`(`shopQuery.stylvana` 또는 `shopQuery.yesstyle`), K-뷰티 브랜드 허브에는 `Shop {brand} on Stylevana` 버튼이 붙습니다.
+- **YesStyle(대기)**: `yesstyleLive: false`인 동안에는 `https://www.yesstyle.com/en/list.html?q=<검색어>` 일반 검색으로 열립니다. AWIN에서 승인되면 `yesstyleLive: true`로 바꾸면 그때부터 `cread.php` 딥링크로 전환됩니다.
+- 검색어는 아이템별 `dupe.query`·`original.query`(없으면 `브랜드 + 제품명`)로 만들어지고, 룩 상세 모달 하단의 세트 버튼은 룩별 `shopQuery: { amazon, yesstyle, stylevana }`를 씁니다(없으면 `look.title`).
+- **Stylevana 검색도 단어를 엄격하게 매칭**합니다(`amuse powder velvet tint` → 0건). `retailer: "stylevana"`를 붙일 때는 반드시 실제 검색 결과를 확인하세요(2026-12-21 기준 Torriden·Aphrona·Too Cool for School·Lilybyred·Amuse Powder Velvet는 미취급).
 - **YesStyle 검색은 상품명 단어를 매우 문자 그대로 매칭**합니다(예: `oversized wool blend long coat` → 0건, `wool coat` → 6건). 2026-12-18 KR 기준으로 모든 YesStyle `query`/`shopQuery.yesstyle`을 실제 결과 1건 이상(대부분 5건 이상) 나오는 짧은 키워드로 검증해 교체했습니다. 검색어를 수정할 때는 반드시 YesStyle에서 직접 검색해 결과 수를 확인하세요.
 - `sponsored` 속성은 실제 추적 ID가 붙은 링크에만 들어갑니다(Amazon만 해당).
 - 아마존 어소시에이트 필수 문구는 푸터·`affiliate-disclosure.html`·모달 하단에 들어 있습니다.

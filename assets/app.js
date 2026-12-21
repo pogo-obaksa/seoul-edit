@@ -1,8 +1,10 @@
 /* ==========================================================================
    SEOUL EDIT lookbook data + rendering
    Affiliate links: Amazon carries the live Associates tag (kim09f4-20) and
-   opens in a new tab; YesStyle (AWIN) ids are not issued yet, so those buttons
-   open a plain YesStyle search with no tracking parameters.
+   opens in a new tab. Stylevana is live on AWIN (aid 90791, publisher 3192348)
+   and every Stylevana button is a cread.php deep link to a Stylevana search.
+   YesStyle is still pending on AWIN (mid 63156), so its buttons open a plain
+   YesStyle search with no tracking parameters.
 
    --------------------------------------------------------------------------
    PRICE SOURCES — every figure below was checked against a retailer or brand
@@ -75,22 +77,25 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261220b";
+const ASSET_V = "20261221a";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
    Amazon: standard search deep link + Associates tag (live, tag kim09f4-20).
-   YesStyle: AWIN deep link (cread.php) wrapping a real YesStyle search URL —
-   that is the only form YesStyle's programme accepts. The mid/affid are not
-   issued yet, so `yesstyleLive` stays false and the button opens a plain
-   YesStyle search instead of a cread.php link carrying placeholder ids.
+   Stylevana: AWIN deep link (cread.php) wrapping a Stylevana search URL —
+   live since 2026-12-21 (aid 90791, publisher 3192348, US, 5%).
+   YesStyle: AWIN deep link wrapping a YesStyle search URL. The programme is
+   still pending approval, so `yesstyleLive` stays false and its buttons open
+   a plain YesStyle search instead of a cread.php link.
    ------------------------------------------------------------------------- */
 const AFFILIATE = {
   amazonLive: true,
   amazonTag: "kim09f4-20",
+  awinAffid: "3192348",
+  awinMid: "63156",
   yesstyleLive: false,
-  awinMid: "YOUR_AWIN_MID",
-  awinAffid: "YOUR_AWIN_AFFID"
+  stylevanaMid: "90791",
+  stylevanaLive: true
 };
 
 /* ----------------------------------------------------- official stores
@@ -139,7 +144,9 @@ const brandStore = (brand) =>
   BRAND_STORES[String(brand || "").trim().toLowerCase()] || null;
 
 /* An ORIGINAL button follows, in order: a per-item campaign URL, the brand's
-   own store (when Amazon US has no storefront for it), or an Amazon search. */
+   own store (when Amazon US has no storefront for it), a Stylevana search
+   when the item is marked `retailer: "stylevana"` (K-beauty pieces whose US
+   Amazon listing is missing or mismatched), or an Amazon search. */
 const originalLink = (item) => {
   if (item.original.url) {
     return { href: item.original.url, retailer: "amazon", store: null, sponsored: true };
@@ -154,15 +161,31 @@ const originalLink = (item) => {
     };
   }
   const query = item.original.query || `${item.original.brand} ${item.original.name}`;
+  if (item.original.retailer === "stylevana" && AFFILIATE.stylevanaLive) {
+    return { href: stylevanaAwinUrl(query), retailer: "stylevana", store: null, sponsored: true };
+  }
   return { href: amazonSearchUrl(query), retailer: "amazon", store: null, sponsored: AFFILIATE.amazonLive };
 };
 
 /* a link only carries the sponsored attribute when a tracking id is attached */
-const isLive = (retailer) =>
-  retailer === "amazon" ? AFFILIATE.amazonLive : AFFILIATE.yesstyleLive;
+const isLive = (retailer) => {
+  if (retailer === "amazon") return AFFILIATE.amazonLive;
+  if (retailer === "stylevana") return AFFILIATE.stylevanaLive;
+  return AFFILIATE.yesstyleLive;
+};
+
+const retailerLabel = (retailer) => (retailer === "amazon" ? "Amazon" : retailer === "stylevana" ? "Stylevana" : "YesStyle");
 
 const amazonSearchUrl = (query) =>
   "https://www.amazon.com/s?k=" + encodeURIComponent(query) + "&tag=" + AFFILIATE.amazonTag;
+
+const stylevanaSearchUrl = (query) =>
+  "https://www.stylevana.com/en_US/catalogsearch/result/?q=" + encodeURIComponent(query);
+
+const stylevanaAwinUrl = (query) =>
+  "https://www.awin1.com/cread.php?awinmid=" + AFFILIATE.stylevanaMid +
+  "&awinaffid=" + AFFILIATE.awinAffid +
+  "&ued=" + encodeURIComponent(stylevanaSearchUrl(query));
 
 const yesstyleSearchUrl = (query) =>
   "https://www.yesstyle.com/en/list.html?q=" + encodeURIComponent(query);
@@ -174,12 +197,13 @@ const yesstyleAwinUrl = (query) =>
 
 const affiliateUrl = (retailer, query) => {
   if (retailer === "amazon") return amazonSearchUrl(query);
+  if (retailer === "stylevana") return AFFILIATE.stylevanaLive ? stylevanaAwinUrl(query) : stylevanaSearchUrl(query);
   return AFFILIATE.yesstyleLive ? yesstyleAwinUrl(query) : yesstyleSearchUrl(query);
 };
 
 const linkAttrs = (sponsored) =>
   sponsored
-    ? ' target="_blank" rel="noopener noreferrer sponsored"'
+    ? ' target="_blank" rel="noopener noreferrer nofollow sponsored"'
     : ' target="_blank" rel="noopener noreferrer"';
 
 const affiliateLinkAttrs = (retailer) => linkAttrs(isLive(retailer));
@@ -2388,7 +2412,7 @@ const LOOKS = [
       {
         role: "Dew Tint",
         original: { brand: "Amuse", name: "Dew Tint", query: "amuse dew tint", price: 19, src: "amuseseoulmakeup.com US$19.00" },
-        dupe: { brand: "YesStyle", name: "Watery Lip Tint", price: 8, retailer: "yesstyle", query: "lip tint", src: "YesStyle search, Dec 2026 range" },
+        dupe: { brand: "Stylevana", name: "Watery Lip Tint", price: 8, retailer: "stylevana", query: "lip tint", src: "YesStyle search, Dec 2026 range" },
         note: "Watery, glossy and buildable. The Dew Tint is the formula the brand built its US reputation on — one coat is a stain, three is the film.",
         matchScore: "82% Shade Match",
         compareNote: "Same: watery, buildable glossy tint · Diff: thinner wear, smaller shade range",
@@ -3173,6 +3197,7 @@ const LOOKS = [
           brand: "d’Alba",
           name: "Glow Fit Serum Cover Cushion 21",
           query: "dalba glow fit serum cover cushion",
+          retailer: "stylevana",
           price: 33,
           src: "dalba.co.kr, KRW 48,000"
         },
@@ -3219,6 +3244,7 @@ const LOOKS = [
           brand: "ESPOIR",
           name: "Nomudging Mascara Waterproof XP",
           query: "espoir nomudging mascara",
+          retailer: "stylevana",
           price: 19.55,
           src: "yesstyle.com US$19.55 (list US$23.00)"
         },
@@ -3371,7 +3397,7 @@ const LOOKS = [
           brand: "rom&nd",
           name: "Zero Velvet Tint",
           price: 12.6,
-          retailer: "yesstyle",
+          retailer: "stylevana",
           query: "romand zero velvet tint",
           src: "yesstyle.com US$12.60 (list US$14.00)"
         },
@@ -3607,7 +3633,7 @@ const LOOKS = [
       {
         role: "Crimson velvet lip",
         original: { brand: "YSL", name: "The Slim Velvet Radical", query: "ysl the slim velvet radical", price: 45, src: "yslbeautyus.com US$45" },
-        dupe: { brand: "Rom&nd", name: "Zero Velvet Tint", price: 12.6, retailer: "yesstyle", query: "romand zero velvet tint", src: "yesstyle.com US$12.60 (list)" },
+        dupe: { brand: "Rom&nd", name: "Zero Velvet Tint", price: 12.6, retailer: "stylevana", query: "romand zero velvet tint", src: "yesstyle.com US$12.60 (list)" },
         note: "Blot the first layer, then build the colour in the centre. A pointed bullet lets you draw the small, rounded shape the era asks for.",
         matchScore: "84% Shade Match",
         compareNote: "Same: deep crimson, soft-matte bullet shape · Diff: tint texture, slightly cooler red",
@@ -4058,7 +4084,7 @@ const LOOKS = [
           brand: "MISSHA",
           name: "Time Revolution The First Essence 5X 150 ml",
           price: 39,
-          retailer: "yesstyle",
+          retailer: "stylevana",
           query: "missha time revolution first essence",
           src: "yesstyle.com US$39.00 (list)"
         },
@@ -4560,7 +4586,7 @@ const LOOKS = [
     items: [
       {
         role: "Relief Sun SPF 50+",
-        original: { brand: "Beauty of Joseon", name: "Relief Sun : Rice + Probiotics SPF50+ 50 ml", query: "beauty of joseon relief sun spf50", price: 16.2, src: "beautyofjoseon.com US$16.20" },
+        original: { brand: "Beauty of Joseon", name: "Relief Sun : Rice + Probiotics SPF50+ 50 ml", query: "beauty of joseon relief sun spf50", retailer: "stylevana", price: 16.2, src: "beautyofjoseon.com US$16.20" },
         dupe: { brand: "Amazon", name: "Korean Rice Sunscreen SPF 50", price: 12, retailer: "amazon", query: "korean sunscreen spf 50", src: "Amazon search, Dec 2026 range" },
         note: "No white cast, no pilling. Two fingers every morning, and again before the walk home if you are near a window all day.",
         matchScore: "82% Formula Match",
@@ -4828,6 +4854,7 @@ const LOOKS = [
           brand: "COSRX",
           name: "Aloe Soothing Sun Cream SPF50+",
           query: "cosrx aloe soothing sun cream",
+          retailer: "stylevana",
           price: 16,
           src: "yesstyle.com US$16.00 (list)"
         },
@@ -5013,7 +5040,7 @@ const LOOKS = [
       {
         role: "Oat-rose lip tint",
         original: { brand: "Amuse", name: "Jel-Fit Tint — Oat Rose", query: "amuse jel fit tint oat rose", price: 19, src: "amuseseoulmakeup.com US$19.00" },
-        dupe: { brand: "YesStyle", name: "Jelly Lip Tint", price: 9, retailer: "yesstyle", query: "jelly lip tint", src: "YesStyle search, Dec 2026 range" },
+        dupe: { brand: "Stylevana", name: "Jelly Lip Tint", price: 9, retailer: "stylevana", query: "jelly lip tint", src: "YesStyle search, Dec 2026 range" },
         note: "The shade Minsco runs through the whole video. One coat for a blurred lip, two for the glass finish.",
         matchScore: "84% Shade Match",
         compareNote: "Same: muted oat-rose, blurred one-coat stain · Diff: thinner wear, less glassy on the second coat",
@@ -5126,7 +5153,7 @@ const LOOKS = [
     cardLabel: "CORTIS × Torriden",
     show: "Brand Campaign",
     episode: "torriden토리든 — Torriden with CORTIS: 컨ㅋㅋ롤 세럼이요? film",
-    shopQuery: { amazon: "torriden serum", yesstyle: "torriden" },
+    shopQuery: { amazon: "torriden serum", yesstyle: "torriden", stylevana: "korean skincare" },
     eyebrow: "K-Beauty Hydration",
     cat: "icon",
     tags: ["idol", "glass-skin", "dupes"],
@@ -5236,7 +5263,7 @@ const LOOKS = [
       },
       {
         role: "Overnight gel sleeping mask",
-        original: { brand: "Laneige", name: "Water Sleeping Mask 70 ml", query: "laneige water sleeping mask", price: 25, src: "us.laneige.com US$25" },
+        original: { brand: "Laneige", name: "Water Sleeping Mask 70 ml", query: "laneige water sleeping mask", retailer: "stylevana", price: 25, src: "us.laneige.com US$25" },
         dupe: { brand: "COSRX", name: "Overnight Rice Mask 60 ml", price: 15, retailer: "amazon", query: "cosrx overnight rice mask", src: "Amazon list price, Dec 2026" },
         note: "The night step that keeps lips and cheeks soft for the next day. Both are gel sleeping masks; the COSRX rice mask is cheaper and a little less bouncy.",
         matchScore: "82% Formula Match",
@@ -5302,7 +5329,7 @@ const LOOKS = [
       },
       {
         role: "Six-peptide booster",
-        original: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum 150 ml", query: "cosrx 6 peptide skin booster serum", price: 22, src: "cosrx.com US$22" },
+        original: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum 150 ml", query: "cosrx 6 peptide skin booster serum", retailer: "stylevana", price: 22, src: "cosrx.com US$22" },
         dupe: { brand: "Amazon", name: "Korean Peptide Serum 30 ml", price: 12, retailer: "amazon", query: "korean peptide serum", src: "Amazon search, Dec 2026 range" },
         note: "The newer RX Lab step: a watery peptide serum layered before moisturiser. Any Korean peptide serum from Amazon does the same firming prep for the price of a coffee.",
         matchScore: "78% Formula Match",
@@ -5379,7 +5406,7 @@ const LOOKS = [
       },
       {
         role: "UV protector",
-        original: { brand: "HERA", name: "UV Protector Multi-Defense SPF50+ PA++++ 50 ml", query: "hera uv protector", price: 32, src: "hera.com US$32" },
+        original: { brand: "HERA", name: "UV Protector Multi-Defense SPF50+ PA++++ 50 ml", query: "hera uv protector", retailer: "stylevana", price: 32, src: "hera.com US$32" },
         dupe: { brand: "Beauty of Joseon", name: "Relief Sun : Rice + Probiotics SPF50+ 50 ml", query: "beauty of joseon relief sun spf50", price: 16.2, retailer: "amazon", query: "beauty of joseon relief sun spf50", src: "amazon.com US$16.20" },
         note: "The sunscreen that goes on before the cushion. Beauty of Joseon's Relief Sun is the K-beauty sunscreen everyone replaced their luxury one with — no white cast and half the price.",
         matchScore: "85% Formula Match",
@@ -6408,7 +6435,7 @@ const LOOKS = [
     cardLabel: "Luxe PDRN",
     show: "Brand Campaign",
     episode: "Luxe Cosmetics — Korean PDRN Under Eye Balm & Multi Balm Stick (Amazon)",
-    shopQuery: { amazon: "luxe korean balm stick", yesstyle: "korean eye balm" },
+    shopQuery: { amazon: "luxe korean balm stick", yesstyle: "korean eye balm", stylevana: "korean skincare" },
     eyebrow: "K-Beauty Balm Sticks",
     cat: "dupes",
     tags: ["pdrn", "glass-skin", "dupes"],
@@ -6479,7 +6506,7 @@ const LOOKS = [
     cardLabel: "ANDA",
     show: "Creator Video",
     episode: "안다 ANDA — 3대 브랜드 담당자들이 쓰는 찐템은?! (YouTube, Dec 13 2026)",
-    shopQuery: { amazon: "lilybyred", yesstyle: "lilybyred" },
+    shopQuery: { amazon: "lilybyred", yesstyle: "lilybyred", stylevana: "korean makeup" },
     eyebrow: "Creator Picks",
     cat: "creator",
     tags: ["creator", "kbeauty", "pouch"],
@@ -6555,7 +6582,7 @@ const LOOKS = [
       },
       {
         role: "Cica toner",
-        original: { brand: "Bringgreen", name: "Tea Tree Cica Soothing Toner", query: "bringgreen tea tree cica toner", price: 13.99, src: "amazon.com US$13.99 (KRW 27,000 at Olive Young)" },
+        original: { brand: "Bringgreen", name: "Tea Tree Cica Soothing Toner", query: "bringgreen tea tree cica toner", retailer: "stylevana", price: 13.99, src: "amazon.com US$13.99 (KRW 27,000 at Olive Young)" },
         dupe: { brand: "BYOMA", name: "Milky Toner", price: 13.5, retailer: "amazon", query: "milky toner", src: "amazon.com US$13.50" },
         note: "A watery tea-tree toner used as a morning wipe-down for angry skin. BYOMA's milky toner is the gentler barrier pick at the same price.",
         matchScore: "78% Formula Match",
@@ -6564,7 +6591,7 @@ const LOOKS = [
       },
       {
         role: "Skin-tint foundation",
-        original: { brand: "ABOUT TONE", name: "Skin Layer Fit Foundation", query: "about tone skin layer fit foundation", price: 13.9, src: "amazon.com US$13.90 (KRW 8,900 at Olive Young)" },
+        original: { brand: "ABOUT TONE", name: "Skin Layer Fit Foundation", query: "about tone skin layer fit foundation", retailer: "stylevana", price: 13.9, src: "amazon.com US$13.90 (KRW 8,900 at Olive Young)" },
         dupe: { brand: "MISSHA", name: "Magic Cushion Foundation — No.21 Light Beige", price: 12.1, retailer: "amazon", query: "korean cushion foundation", src: "amazon.com US$12.10" },
         note: "The manager's pick for a thin second-skin base that does not cake. MISSHA's cushion is the $12 dewy swap for the same natural finish.",
         matchScore: "78% Formula Match",
@@ -6687,7 +6714,7 @@ const LOOKS = [
       },
       {
         role: "Caviar PDRN gua sha cream",
-        original: { brand: "BIODANCE", name: "Caviar PDRN Gua Sha Cream", query: "biodance collagen peptide gua sha cream", price: 26.99, src: "biodance.com US$26.99 (list US$32.00)" },
+        original: { brand: "BIODANCE", name: "Caviar PDRN Gua Sha Cream", query: "biodance caviar pdrn gua sha cream", price: 26.99, src: "biodance.com US$26.99 (list US$32.00)" },
         dupe: { brand: "Anua", name: "Collagen Retinol Refining Gua Sha Cream", price: 25.5, retailer: "amazon", query: "gua sha cream", src: "amazon.com US$25.50" },
         note: "The richer night version with caviar extract and PDRN for the jawline. Anua's refiner is the retinol alternative if you want smoothing too.",
         matchScore: "82% Formula Match",
@@ -6762,7 +6789,7 @@ const LOOKS = [
       },
       {
         role: "Brightening collagen mask",
-        original: { brand: "Anua", name: "Peach 70 Niacin Brightening Collagen Mask", query: "anua heartleaf 70 collagen mask", price: 22, src: "anua.com US$22.00 (Amazon US$17.84)" },
+        original: { brand: "Anua", name: "Peach 70 Niacin Brightening Collagen Mask", query: "anua peach 70 niacin collagen mask", retailer: "stylevana", price: 22, src: "anua.com US$22.00 (Amazon US$17.84)" },
         dupe: { brand: "Anua", name: "Heartleaf 70 Soothing Collagen Mask", price: 17.84, retailer: "amazon", query: "anua heartleaf 70 collagen mask", src: "amazon.com US$17.84" },
         note: "The hydrogel mask from the campaign for a wet-look glow after a long night. The Heartleaf version is the calming sister mask at the same price.",
         matchScore: "82% Formula Match",
@@ -6819,7 +6846,7 @@ const LOOKS = [
       },
       {
         role: "Peptide booster serum",
-        original: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", query: "cosrx 6 peptide skin booster serum", price: 25, src: "cosrx.com US$25.00 (Amazon US$14.70)" },
+        original: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", query: "cosrx 6 peptide skin booster serum", retailer: "stylevana", price: 25, src: "cosrx.com US$25.00 (Amazon US$14.70)" },
         dupe: { brand: "medicube", name: "PDRN Pink Peptide Serum with Salmon DNA", price: 14.6, retailer: "amazon", query: "korean pdrn serum", src: "amazon.com US$14.60" },
         note: "The first-step peptide serum COSRX pairs with the mist. medicube's PDRN peptide serum is the same first-step idea for $10 less.",
         matchScore: "84% Formula Match",
@@ -6828,7 +6855,7 @@ const LOOKS = [
       },
       {
         role: "PDRN repair cream",
-        original: { brand: "COSRX", name: "5 PDRN NAD+ Multi Repair Cream", query: "cosrx pdrn nad cream", price: 25, src: "cosrx.com US$25.00 (Amazon US$17.50)" },
+        original: { brand: "COSRX", name: "5 PDRN NAD+ Multi Repair Cream", query: "cosrx pdrn nad cream", retailer: "stylevana", price: 25, src: "cosrx.com US$25.00 (Amazon US$17.50)" },
         dupe: { brand: "medicube", name: "PDRN Pink Collagen Capsule Cream", price: 16.1, retailer: "amazon", query: "pdrn collagen capsule cream", src: "amazon.com US$16.10" },
         note: "A barrier cream that seals the peptides in. medicube's capsule cream is the cheaper PDRN moisturiser with a similar finish.",
         matchScore: "80% Formula Match",
@@ -6837,7 +6864,7 @@ const LOOKS = [
       },
       {
         role: "Peptide eye patches",
-        original: { brand: "BIODANCE", name: "Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 count)", query: "collagen eye patches", price: 19.0, src: "amazon.com US$19.00" },
+        original: { brand: "BIODANCE", name: "Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 count)", query: "biodance collagen eye patches", retailer: "stylevana", price: 19.0, src: "amazon.com US$19.00" },
         dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30" },
         note: "The under-eye step COSRX pairs with the peptides. COSRX's own peptide eye patch is $3.70 cheaper than Biodance's jar.",
         matchScore: "84% Formula Match",
@@ -6942,7 +6969,7 @@ const LOOKS = [
     items: [
       {
         role: "Relief Sun SPF50+",
-        original: { brand: "Beauty of Joseon", name: "Relief Sun : Rice + Probiotics SPF50+ PA++++", query: "beauty of joseon relief sun", price: 18, src: "beautyofjoseon.com US$18.00 (Amazon US$17.98)" },
+        original: { brand: "Beauty of Joseon", name: "Relief Sun : Rice + Probiotics SPF50+ PA++++", query: "beauty of joseon relief sun", retailer: "stylevana", price: 18, src: "beautyofjoseon.com US$18.00 (Amazon US$17.98)" },
         dupe: { brand: "SKIN1004", name: "Hyalu-Cica Water-Fit Sun Serum SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen spf50", src: "amazon.com US$14.00" },
         note: "A creamy, non-white-cast SPF50+ that sits like a moisturiser. SKIN1004's water-fit sun serum is the lighter, $4-cheaper daily swap.",
         matchScore: "88% Formula Match",
@@ -6951,7 +6978,7 @@ const LOOKS = [
       },
       {
         role: "Relief Sun Aqua-Fresh",
-        original: { brand: "Beauty of Joseon", name: "Relief Sun Aqua-Fresh : Rice + B5 SPF50+ PA++++", query: "beauty of joseon relief sun aqua fresh", price: 18, src: "beautyofjoseon.com US$18.00 (Amazon US$18.85)" },
+        original: { brand: "Beauty of Joseon", name: "Relief Sun Aqua-Fresh : Rice + B5 SPF50+ PA++++", query: "beauty of joseon relief sun aqua fresh", retailer: "stylevana", price: 18, src: "beautyofjoseon.com US$18.00 (Amazon US$18.85)" },
         dupe: { brand: "ROUND LAB", name: "Birch Juice Moisturizing Sunscreen SPF50+", price: 17.45, retailer: "amazon", query: "round lab birch juice sunscreen", src: "amazon.com US$17.45" },
         note: "The 2026 aqua-fresh version for oily and combination skin — lighter than the original, with panthenol. Round Lab's birch sunscreen is the milky alternative.",
         matchScore: "86% Formula Match",
@@ -6960,7 +6987,7 @@ const LOOKS = [
       },
       {
         role: "Matte sun stick",
-        original: { brand: "Beauty of Joseon", name: "Matte Sun Stick : Mugwort + Camelia SPF50+ PA++++", query: "beauty of joseon matte sun stick", price: 18, src: "beautyofjoseon.com US$18.00 (Amazon US$9.99)" },
+        original: { brand: "Beauty of Joseon", name: "Matte Sun Stick : Mugwort + Camelia SPF50+ PA++++", query: "beauty of joseon matte sun stick", retailer: "stylevana", price: 18, src: "beautyofjoseon.com US$18.00 (Amazon US$9.99)" },
         dupe: { brand: "Abib", name: "Quick Sunstick Protection Bar SPF50+", price: 13.72, retailer: "amazon", query: "korean sunscreen stick", src: "amazon.com US$13.72" },
         note: "The stick for reapplying over makeup without turning shiny. Abib's Quick Sunstick is the glossy Korean alternative at $4 less.",
         matchScore: "84% Formula Match",
@@ -7026,7 +7053,7 @@ const LOOKS = [
       },
       {
         role: "Vita toning capsule serum",
-        original: { brand: "d'Alba", name: "Vita Toning Capsule Serum — 100 ml", query: "dalba vita capsule cream", price: 25.99, src: "dalba.com US$25.99" },
+        original: { brand: "d'Alba", name: "Vita Toning Capsule Serum — 100 ml", query: "dalba vita toning capsule serum", price: 25.99, src: "dalba.com US$25.99" },
         dupe: { brand: "d'Alba", name: "Vita Toning Capsule Cream", price: 22.79, retailer: "amazon", query: "dalba vita capsule cream", src: "amazon.com US$22.79" },
         note: "The yellow-capsule vitamin serum that d'Alba launched as the first tone-up step. The cream version on Amazon is $3 cheaper.",
         matchScore: "82% Formula Match",
@@ -7035,7 +7062,7 @@ const LOOKS = [
       },
       {
         role: "Intensive vegan ampoule",
-        original: { brand: "d'Alba", name: "White Truffle Intensive Vegan Ampoule — 50 ml", query: "dalba white truffle first spray serum", price: 26, src: "dalba.com US$26.00" },
+        original: { brand: "d'Alba", name: "White Truffle Intensive Vegan Ampoule — 50 ml", query: "dalba white truffle intensive ampoule", price: 26, src: "dalba.com US$26.00" },
         dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 14.7, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "amazon.com US$14.70" },
         note: "The fragrance-free vegan ampoule for sensitive skin that wants the d'Alba glow. COSRX's peptide booster is the budget first step.",
         matchScore: "78% Formula Match",
@@ -7092,7 +7119,7 @@ const LOOKS = [
       },
       {
         role: "Birch Juice sunscreen",
-        original: { brand: "ROUND LAB", name: "Birch Juice Moisturizing Sunscreen SPF50+", query: "round lab birch juice sunscreen", price: 17.45, src: "amazon.com US$17.45" },
+        original: { brand: "ROUND LAB", name: "Birch Juice Moisturizing Sunscreen SPF50+", query: "round lab birch juice moisturizing sun cream", retailer: "stylevana", price: 17.45, src: "amazon.com US$17.45" },
         dupe: { brand: "SKIN1004", name: "Hyalu-Cica Water-Fit Sun Serum SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen spf50", src: "amazon.com US$14.00" },
         note: "The milky birch sunscreen that sold out through 2025. SKIN1004's water-fit serum is the lighter $14 swap for oily skin.",
         matchScore: "86% Formula Match",
@@ -7233,7 +7260,7 @@ const LOOKS = [
       },
       {
         role: "Glasting melting balm",
-        original: { brand: "rom&nd", name: "Glasting Melting Balm — 02 Lovey Pink 3.5 g", query: "romand glasting color gloss", price: 14.0, src: "amazon.com US$14.00" },
+        original: { brand: "rom&nd", name: "Glasting Melting Balm — 02 Lovey Pink 3.5 g", query: "romand glasting melting balm", price: 14.0, src: "amazon.com US$14.00" },
         dupe: { brand: "NOONI", name: "Korean Lip Oil — Applepeony", price: 9.99, retailer: "amazon", query: "lip gloss korean", src: "amazon.com US$9.99" },
         note: "The balm that melts to an oil on the lips — a softer, everyday version of the gloss. NOONI's lip oil is the cheaper glassy layer.",
         matchScore: "82% Formula Match",
@@ -7843,7 +7870,7 @@ const COMPARISONS = [
   {
     category: "Lips",
     highEnd: { brand: "Dior", name: "Addict Lip Glow Oil", price: 40, src: "dior.com, Dec 2026" },
-    dupe: { brand: "Rom&nd", name: "The Juicy Lasting Tint", price: 15, retailer: "yesstyle", query: "romand the juicy lasting tint" },
+    dupe: { brand: "Rom&nd", name: "The Juicy Lasting Tint", price: 15, retailer: "stylevana", query: "romand the juicy lasting tint" },
     difference: "Cherry oil that sits on the lip versus a water tint that stains. Identical wet shine in a photo; the tint is still there two coffees later, the oil is not.",
     matchScore: "82% Formula Match",
     checkedAt: "Checked Dec 2026",
@@ -7852,7 +7879,7 @@ const COMPARISONS = [
   {
     category: "Lips",
     highEnd: { brand: "Charlotte Tilbury", name: "Matte Revolution", price: 37, src: "charlottetilbury.com US$37" },
-    dupe: { brand: "3CE", name: "Blur Water Tint", price: 17.1, retailer: "yesstyle", query: "3ce blur water tint" },
+    dupe: { brand: "3CE", name: "Blur Water Tint", price: 17.1, retailer: "stylevana", query: "3ce blur water tint" },
     difference: "Cream pigment with a soft-focus finish versus an airy blur tint. The Korean one is thinner, sets faster, and reads softer at the lip line — less of the built-up matte look.",
     matchScore: "76% Shade Match",
     checkedAt: "Checked Dec 2026",
@@ -7861,7 +7888,7 @@ const COMPARISONS = [
   {
     category: "Skincare",
     highEnd: { brand: "Estée Lauder", name: "Advanced Night Repair, 30 ml", price: 90, src: "esteelauder.co.kr, KRW 132,000" },
-    dupe: { brand: "COSRX", name: "Advanced Snail 96 Mucin Essence", price: 25, retailer: "yesstyle", query: "cosrx advanced snail 96 mucin power essence" },
+    dupe: { brand: "COSRX", name: "Advanced Snail 96 Mucin Essence", price: 25, retailer: "stylevana", query: "cosrx advanced snail 96 mucin power essence" },
     difference: "Bifida ferment repair complex versus 96% snail mucin. Both are repair-first and layer under anything; the essence is lighter on oil and does nothing for firmness claims.",
     matchScore: "72% Formula Match",
     checkedAt: "Checked Dec 2026",
@@ -7879,7 +7906,7 @@ const COMPARISONS = [
   {
     category: "Suncare",
     highEnd: { brand: "Supergoop", name: "Unseen Sunscreen SPF40", price: 38, src: "US retail, Dec 2026" },
-    dupe: { brand: "COSRX", name: "Aloe Soothing Sun Cream SPF50+", price: 16, retailer: "yesstyle", query: "cosrx sun cream" },
+    dupe: { brand: "COSRX", name: "Aloe Soothing Sun Cream SPF50+", price: 16, retailer: "stylevana", query: "cosrx aloe soothing sun cream" },
     difference: "Silicone primer feel versus a hybrid cream. No white cast in either; the Korean one is more moisturising and less blurring, so skip it if you rely on the primer grip.",
     matchScore: "76% Formula Match",
     checkedAt: "Checked Dec 2026",
@@ -8654,7 +8681,7 @@ const SHOW_ORDER = [
   "Dance Practice",
   "Creator Video"
 ];
-const BRAND_EXCLUDE = new Set(["Amazon", "YesStyle", "Vintage"]);
+const BRAND_EXCLUDE = new Set(["Amazon", "YesStyle", "Stylevana", "Vintage"]);
 const BRAND_DISPLAY = { CHANEL: "Chanel", "LOW CLASSIC": "Low Classic" };
 
 const showGrid = document.getElementById("show-grid");
@@ -8825,7 +8852,7 @@ function comparisonMarkup(row) {
       <td data-label="You save"><span class="cmp-save">${save}%</span></td>
       <td data-label="Shop">
         <span class="cmp-links">
-          <a class="cmp-link" href="${affiliateUrl(row.dupe.retailer, row.dupe.query)}"${affiliateLinkAttrs(row.dupe.retailer)} data-affiliate="${row.dupe.retailer}" data-shop="dupe" data-look-slug="${row.look || "dupe-table"}" data-brand-name="${row.dupe.brand}" data-item="${row.dupe.brand} ${row.dupe.name}" data-query="${row.dupe.query}">${row.dupe.retailer === "amazon" ? "Amazon" : "YesStyle"} <span aria-hidden="true">→</span></a>
+          <a class="cmp-link" href="${affiliateUrl(row.dupe.retailer, row.dupe.query)}"${affiliateLinkAttrs(row.dupe.retailer)} data-affiliate="${row.dupe.retailer}" data-shop="dupe" data-look-slug="${row.look || "dupe-table"}" data-brand-name="${row.dupe.brand}" data-item="${row.dupe.brand} ${row.dupe.name}" data-query="${row.dupe.query}">${retailerLabel(row.dupe.retailer)} <span aria-hidden="true">→</span></a>
           ${look ? `<a class="cmp-link is-look" href="#look-${look.slug}">Styled in Look ${String(LOOKS.indexOf(look) + 1).padStart(2, "0")} <span aria-hidden="true">→</span></a>` : ""}
         </span>
       </td>
@@ -9119,7 +9146,7 @@ function itemMarkup(item, look) {
   const dupeHref = item.dupe.url || affiliateUrl(retailer, dupeQuery);
   const origQuery = item.original.query || `${item.original.brand} ${item.original.name}`;
   const orig = originalLink(item);
-  const origShop = orig.store ? orig.store.name : "Amazon";
+  const origShop = orig.store ? orig.store.name : retailerLabel(orig.retailer);
   const itemSave = Math.min(99, Math.max(0, Math.round((1 - item.dupe.price / item.original.price) * 100)));
   const match = item.matchScore ? `<span class="item-match">${item.matchScore}</span>` : "";
   const compare = compareNoteMarkup(item.compareNote);
@@ -9153,7 +9180,7 @@ function itemMarkup(item, look) {
       <p class="item-diff"><span class="item-diff-range">Original ${fmtUSD(item.original.price)} <span aria-hidden="true">→</span> Dupe ${fmtUSD(item.dupe.price)}</span><span class="item-diff-save">SAVE ${itemSave}%</span></p>
       <div class="item-actions">
         <a class="item-buy is-orig" href="${orig.href}"${linkAttrs(orig.sponsored)} data-affiliate="${orig.retailer}" data-shop="original" data-brand-name="${item.original.brand}" data-item="${item.original.brand} ${item.original.name}" data-query="${origQuery}" aria-label="Shop the original ${item.original.brand} ${item.original.name} on ${origShop}">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
-        <a class="item-buy is-dupe" href="${dupeHref}"${affiliateLinkAttrs(retailer)} data-affiliate="${retailer}" data-shop="dupe" data-brand-name="${item.dupe.brand}" data-item="${item.dupe.brand} ${item.dupe.name}" data-query="${dupeQuery}" aria-label="Shop the dupe ${item.dupe.brand} ${item.dupe.name} on ${retailer === "amazon" ? "Amazon" : "YesStyle"}">SHOP DUPE <span aria-hidden="true">→</span></a>
+        <a class="item-buy is-dupe" href="${dupeHref}"${affiliateLinkAttrs(retailer)} data-affiliate="${retailer}" data-shop="dupe" data-brand-name="${item.dupe.brand}" data-item="${item.dupe.brand} ${item.dupe.name}" data-query="${dupeQuery}" aria-label="Shop the dupe ${item.dupe.brand} ${item.dupe.name} on ${retailerLabel(retailer)}">SHOP DUPE <span aria-hidden="true">→</span></a>
       </div>
       ${compare}
       <p class="item-note">${item.note}</p>
@@ -9198,9 +9225,11 @@ function openLook(slug) {
 
         <div class="modal-cta">
           <a class="btn btn-primary" href="${amazonSearchUrl(look.shopQuery ? look.shopQuery.amazon : look.title)}"${affiliateLinkAttrs("amazon")} data-affiliate="amazon" data-shop="dupe" data-look-slug="${look.slug}" data-brand-name="Dupe set" data-item="${look.title}">Shop the dupe set on Amazon</a>
-          <a class="btn btn-ghost" href="${affiliateUrl("yesstyle", look.shopQuery ? look.shopQuery.yesstyle : look.title)}"${affiliateLinkAttrs("yesstyle")} data-affiliate="yesstyle" data-shop="dupe" data-look-slug="${look.slug}" data-brand-name="Dupe set" data-item="${look.title}">Shop on YesStyle</a>
+          ${look.vertical === "beauty"
+            ? `<a class="btn btn-ghost" href="${affiliateUrl("stylevana", (look.shopQuery && (look.shopQuery.stylevana || look.shopQuery.yesstyle)) || look.title)}"${affiliateLinkAttrs("stylevana")} data-affiliate="stylevana" data-shop="dupe" data-look-slug="${look.slug}" data-brand-name="K-beauty set" data-item="${look.title}">Shop K-beauty on Stylevana</a>`
+            : `<a class="btn btn-ghost" href="${affiliateUrl("yesstyle", look.shopQuery ? look.shopQuery.yesstyle : look.title)}"${affiliateLinkAttrs("yesstyle")} data-affiliate="yesstyle" data-shop="dupe" data-look-slug="${look.slug}" data-brand-name="Dupe set" data-item="${look.title}">Shop on YesStyle</a>`}
           <a class="btn btn-ghost" href="looks/${look.slug}.html">Permalink / Share</a>
-          <p class="fine">Prices checked ${PRICE_CHECKED}, in USD, and they are comparison estimates rather than live quotes — confirm on the retailer’s page. As an Amazon Associate we earn from qualifying purchases.</p>
+          <p class="fine">Prices checked ${PRICE_CHECKED}, in USD, and they are comparison estimates rather than live quotes — confirm on the retailer’s page. As an Amazon Associate we earn from qualifying purchases. Some links are Stylevana affiliate links (AWIN); <a href="affiliate-disclosure.html">read the disclosure</a>.</p>
         </div>
       </div>
     </div>`;
