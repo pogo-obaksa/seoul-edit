@@ -744,6 +744,17 @@ def header_html(prefix: str) -> str:
 def footer_html(prefix: str) -> str:
     return f'''<footer class="site-footer">
   <div class="wrap">
+    <div class="footer-news" id="newsletter">
+      <div class="footer-news-copy">
+        <span class="footer-news-kicker">Newsletter</span>
+        <h4>The SEOUL EDIT Letter</h4>
+        <p>Get the free K-Beauty shopping guide — straight to your inbox. New celebrity looks, dupes and Seoul price checks, a few times a month.</p>
+      </div>
+      <div class="footer-news-form">
+        <script async data-uid="c23c2c2f56" src="https://seoul-edit.kit.com/c23c2c2f56/index.js"></script>
+        <p class="footer-news-note">Free guide · No spam · Unsubscribe anytime</p>
+      </div>
+    </div>
     <div class="footer-top">
       <div class="footer-brand">
         <strong>SEOUL EDIT</strong>
