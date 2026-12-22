@@ -10,37 +10,37 @@ window.SEOUL_EDIT_FACETS = {
           "key": "old-money",
           "label": "Old Money",
           "url": "style/old-money.html",
-          "count": 18
+          "count": 20
         },
         {
           "key": "office",
           "label": "Office",
           "url": "style/office.html",
-          "count": 17
+          "count": 19
         },
         {
           "key": "date-night",
           "label": "Date Night",
           "url": "style/date-night.html",
-          "count": 7
+          "count": 9
         },
         {
           "key": "glam",
           "label": "Stage & Red Carpet",
           "url": "style/glam.html",
-          "count": 24
+          "count": 28
         },
         {
           "key": "street",
           "label": "Seoul Street",
           "url": "style/street.html",
-          "count": 27
+          "count": 30
         },
         {
           "key": "cozy",
           "label": "Cozy Winter",
           "url": "style/cozy.html",
-          "count": 31
+          "count": 34
         }
       ]
     },
@@ -52,13 +52,13 @@ window.SEOUL_EDIT_FACETS = {
           "key": "winter",
           "label": "Winter",
           "url": "style/winter.html",
-          "count": 28
+          "count": 44
         },
         {
           "key": "fall",
           "label": "Fall",
           "url": "style/fall.html",
-          "count": 17
+          "count": 21
         },
         {
           "key": "spring",
@@ -82,25 +82,25 @@ window.SEOUL_EDIT_FACETS = {
           "key": "dryness",
           "label": "Dryness & Hydration",
           "url": "beauty/concern/dryness.html",
-          "count": 28
+          "count": 40
         },
         {
           "key": "sensitive",
           "label": "Redness & Sensitivity",
           "url": "beauty/concern/sensitive.html",
-          "count": 29
-        },
-        {
-          "key": "brightening",
-          "label": "Dark Spots & Brightening",
-          "url": "beauty/concern/brightening.html",
-          "count": 18
+          "count": 31
         },
         {
           "key": "anti-aging",
           "label": "Firming & Anti-Aging",
           "url": "beauty/concern/anti-aging.html",
-          "count": 32
+          "count": 36
+        },
+        {
+          "key": "pores",
+          "label": "Pores & Texture",
+          "url": "beauty/concern/pores.html",
+          "count": 19
         }
       ]
     },
@@ -112,6 +112,12 @@ window.SEOUL_EDIT_FACETS = {
           "key": "kim-ji-won/office",
           "label": "Kim Ji-won · Office",
           "url": "celebs/kim-ji-won/office.html",
+          "count": 4
+        },
+        {
+          "key": "seol-in-ah/street",
+          "label": "Seol In-ah · Seoul Street",
+          "url": "celebs/seol-in-ah/street.html",
           "count": 3
         },
         {
@@ -121,21 +127,15 @@ window.SEOUL_EDIT_FACETS = {
           "count": 2
         },
         {
-          "key": "seol-in-ah/office",
-          "label": "Seol In-ah · Office",
-          "url": "celebs/seol-in-ah/office.html",
+          "key": "go-youn-jung/old-money",
+          "label": "Go Youn-jung · Old Money",
+          "url": "celebs/go-youn-jung/old-money.html",
           "count": 2
         },
         {
-          "key": "illit/glam",
-          "label": "ILLIT · Stage & Red Carpet",
-          "url": "celebs/illit/glam.html",
-          "count": 2
-        },
-        {
-          "key": "ive/street",
-          "label": "IVE · Seoul Street",
-          "url": "celebs/ive/street.html",
+          "key": "ahn-eun-jin/cozy",
+          "label": "Ahn Eun-jin · Cozy Winter",
+          "url": "celebs/ahn-eun-jin/cozy.html",
           "count": 2
         }
       ]
@@ -145,7 +145,7 @@ window.SEOUL_EDIT_FACETS = {
     {
       "a": "street",
       "b": "cozy",
-      "count": 18,
+      "count": 19,
       "label": "Seoul Street × Cozy Winter",
       "url": "style/street.html"
     },
@@ -159,7 +159,7 @@ window.SEOUL_EDIT_FACETS = {
     {
       "a": "old-money",
       "b": "office",
-      "count": 11,
+      "count": 12,
       "label": "Old Money × Office",
       "url": "style/old-money.html"
     },
@@ -186,16 +186,16 @@ window.SEOUL_EDIT_FACETS = {
     },
     {
       "a": "old-money",
-      "b": "date-night",
-      "count": 5,
-      "label": "Old Money × Date Night",
+      "b": "glam",
+      "count": 6,
+      "label": "Old Money × Stage & Red Carpet",
       "url": "style/old-money.html"
     },
     {
       "a": "old-money",
-      "b": "glam",
+      "b": "date-night",
       "count": 5,
-      "label": "Old Money × Stage & Red Carpet",
+      "label": "Old Money × Date Night",
       "url": "style/old-money.html"
     }
   ],
