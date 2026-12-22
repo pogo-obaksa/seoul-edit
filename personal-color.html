@@ -11,7 +11,7 @@
   gtag('js', new Date());
   gtag('config', 'G-4TM4RSFZNZ');
 </script>
-<script src="assets/ga-events.js?v=20261222d" defer></script>
+<script src="assets/ga-events.js?v=20261222e" defer></script>
 <title>Korean Personal Color Analysis &amp; K-Beauty Shade Finder — COLOR QUIZ | SEOUL EDIT</title>
 <meta name="description" content="Free Korean personal color analysis in your browser: upload a selfie for a Lab-space skin read, answer 3 quick questions, and get your Spring Warm, Summer Cool, Autumn Warm or Winter Cool tone — palette, best shades and matched K-beauty lip and blush dupes. Your photo stays in your browser.">
 <meta name="keywords" content="Korean personal color analysis, personal color quiz, K-beauty shade finder, warm vs cool undertone, Spring Warm, Summer Cool, Autumn Warm, Winter Cool, Korean lip tint shade">
@@ -34,8 +34,8 @@
 <meta name="twitter:image" content="https://unsegol.com/assets/img/og-seoul-edit-20261219.jpg">
 <meta name="twitter:image:alt" content="SEOUL EDIT editorial card: Wonyoung for Amuse, Jennie for Chanel and Karina for Chanel beside the masthead SEOUL EDIT — K-Beauty Dupes &amp; Korean Celebrity Style">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/fonts.css?v=20261222d">
-<link rel="stylesheet" href="assets/style.css?v=20261222d">
+<link rel="stylesheet" href="assets/fonts.css?v=20261222e">
+<link rel="stylesheet" href="assets/style.css?v=20261222e">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -314,7 +314,7 @@
 
   var AMAZON_TAG = "kim09f4-20";
   var PRICE_CHECKED = "18 December 2026";
-  var ASSET_V = "20261222d";
+  var ASSET_V = "20261222e";
 
   function amazon(query) {
     return "https://www.amazon.com/s?k=" + encodeURIComponent(query) + "&tag=" + AMAZON_TAG;
@@ -391,7 +391,29 @@
           image: "assets/img/look-clean-girl.jpg",
           alt: "Close-up still of a model's cheek and lips with the CLIO Kill Cover cushion held beside her face"
         }
-      ]
+      ],
+      fabric: {
+        lede: "Spring Warm colour is light, warm and clear, so the cloth has to keep that air. Crisp weaves and a soft sheen throw daylight back up to the face; heavy, chalky surfaces swallow it and turn peach and coral muddy.",
+        best: [
+          { name: "Crisp cotton", note: "Poplin and shirting hold a clean edge and keep coral and peach bright." },
+          { name: "Fine linen", note: "Smooth, fine-gauge linen rather than slubby; light enough for apricot and cream." },
+          { name: "Chiffon", note: "Airy and half-sheer, the easiest way to float a warm pastel near the face." },
+          { name: "Sheer silk", note: "A soft glow rather than a mirror shine; lifts golden honey and tomato red." },
+          { name: "Lightweight cashmere", note: "Plied fine so it warms without weight, in cream, camel and coral knits." },
+          { name: "Smooth cotton twill", note: "A clean diagonal weave that gives a trench or trousers a crisp, lively line." }
+        ],
+        skip: [
+          { name: "Heavy, chalky matte wool", note: "Dusty, dry surfaces dull bright warm colour and weigh down a light season." },
+          { name: "Thick distressed denim", note: "The rough, faded grain fights the clarity Spring looks best in." }
+        ],
+        tip: {
+          color: "Peach / coral pink",
+          hex: "#F58E7C",
+          wear: "a lightweight silk blouse or a smooth cotton trench",
+          why: "Both bounce light back up to the face, so peach and coral stay bright instead of sinking into beige."
+        },
+        hub: { href: "style/spring.html", label: "Spring looks" }
+      }
     },
     summer: {
       name: "Summer Cool",
@@ -449,7 +471,30 @@
           image: "assets/img/look-winter-espoir.jpg",
           alt: "Still of Winter of aespa holding the red espoir Be Velvet cushion beside her face against a soft beige backdrop"
         }
-      ]
+      ],
+      fabric: {
+        lede: "Summer Cool colour is cool, light and softly muted, so the cloth should be soft and a little powdery. Brushed, finely woven matte surfaces haze the edge of a colour the way dusty rose and lavender want to be seen; hard gloss is too loud for that softness.",
+        best: [
+          { name: "Powdery brushed wool coat", note: "A milky, low-sheen nap that softens dusty pink and mauve." },
+          { name: "Airy chiffon", note: "Cool and floaty; in lavender or soft blue it reads like watercolour." },
+          { name: "Modal or cotton jersey", note: "Smooth and easy, holding muted cool tones without any shine." },
+          { name: "Fine lace", note: "Detail without weight, good under a plain cardigan or blazer." },
+          { name: "Soft linen blend", note: "Cool to wear, but blended so it stays smooth instead of slubby." },
+          { name: "Muted cashmere", note: "Powdery and quiet in cool taupe, rose and mist." }
+        ],
+        skip: [
+          { name: "High-gloss patent leather", note: "Too hard and reflective; it turns sharp and plastic against powdery tones." },
+          { name: "Harsh chunky tweed", note: "The heavy, rough fleck overwhelms a light cool face." },
+          { name: "Shiny metallic satin", note: "Mirror shine reads harsh where Summer wants a soft blur." }
+        ],
+        tip: {
+          color: "Dusty / soft pink",
+          hex: "#D8A4AE",
+          wear: "a brushed wool coat or a powdery cashmere knit",
+          why: "The nap gives pink a clouded, greyed finish instead of bubblegum."
+        },
+        hub: { href: "style/summer.html", label: "Summer looks" }
+      }
     },
     autumn: {
       name: "Autumn Warm",
@@ -507,7 +552,29 @@
           image: "assets/img/look-beauty-of-joseon-tiffany.jpg",
           alt: "Still of Tiffany Young in a pale pink hanbok with a deep red lip in an autumn courtyard, from Beauty of Joseon's Hanbang film"
         }
-      ]
+      ],
+      fabric: {
+        lede: "Autumn Warm colour is deep, warm and muted, so fabric with visible grain suits it. Texture gives terracotta, camel and olive somewhere to settle; thin, glossy surfaces look cold against that depth.",
+        best: [
+          { name: "Suede", note: "A velvety nap that deepens camel and rust rather than shining." },
+          { name: "Corduroy", note: "Ridges that give wine, olive and brown real depth." },
+          { name: "Heritage tweed", note: "Warm flecks of brown and gold; the classic Autumn surface." },
+          { name: "Heavy brushed wool / camel coat", note: "Dense, soft and matte, it carries the whole palette through winter." },
+          { name: "Matte leather", note: "Holds brick and dark brown with a soft finish instead of a patent glare." },
+          { name: "Chunky cable knit", note: "Bold texture in cream, mustard or olive." }
+        ],
+        skip: [
+          { name: "Thin glossy nylon", note: "Slippery and cold; it flattens earth tones." },
+          { name: "Icy mirror satin", note: "Too cool and reflective, it reads costume-like beside warm depth." }
+        ],
+        tip: {
+          color: "Salmon / terracotta pink",
+          hex: "#C97B62",
+          wear: "a suede jacket or a textured wool-blend coat",
+          why: "The grain pulls the colour toward brick instead of bubblegum."
+        },
+        hub: { href: "style/fall.html", label: "Fall looks" }
+      }
     },
     winter: {
       name: "Winter Cool",
@@ -565,7 +632,30 @@
           image: "assets/img/look-amuse-wonyoung.jpg",
           alt: "Still of Wonyoung in a red strapless top with silver hair clips, holding an Amuse ring lip balm, against a pale grey backdrop"
         }
-      ]
+      ],
+      fabric: {
+        lede: "Winter Cool colour is deep, cool and clear, so the cloth should be sharp and smooth. Tight weaves and liquid shine make berry, true black and royal blue read crisp; loose, fuzzy or washed-out textures blunt the contrast.",
+        best: [
+          { name: "Smooth melton wool coat", note: "A dense, tight surface that holds pure white and true black sharply." },
+          { name: "Sleek leather", note: "Clean and polished for berry, black and emerald." },
+          { name: "Liquid satin", note: "High shine at the right depth: icy pink, fuchsia, royal blue." },
+          { name: "Crisp gabardine", note: "Tight twill with a clean line for sharp tailoring." },
+          { name: "Tightly woven silk", note: "A cool, even sheen that sits well under a structured blazer." },
+          { name: "Structured twill", note: "Holds its shape in trousers and suits." }
+        ],
+        skip: [
+          { name: "Slubbed raw linen", note: "Rough and uneven; it blurs the crisp contrast." },
+          { name: "Overly distressed vintage cotton", note: "Washed-out surfaces weaken pure black and white." },
+          { name: "Fuzzy boho knits", note: "A soft halo blurs sharp colour and structure." }
+        ],
+        tip: {
+          color: "Magenta / berry pink",
+          hex: "#B0215B",
+          wear: "a crisp structured melton coat or a sleek satin blouse",
+          why: "Smooth, saturated surfaces keep berry sharp instead of turning it dull plum."
+        },
+        hub: { href: "style/winter.html", label: "Winter looks" }
+      }
     }
   };
 
@@ -695,6 +785,48 @@
     );
   }
 
+  function fabricMarkup(seasonKey) {
+    var s = SEASONS[seasonKey];
+    var f = s.fabric;
+    if (!f) return "";
+    function rows(list) {
+      return list
+        .map(function (b) {
+          return "<li><strong>" + esc(b.name) + "</strong><span>" + esc(b.note) + "</span></li>";
+        })
+        .join("");
+    }
+    return (
+      '<section class="cq-fabric" aria-labelledby="cq-fabric-title">' +
+        '<div class="cq-fabric-head">' +
+          '<p class="cq-step-label">Wardrobe · Fabrics &amp; textures</p>' +
+          '<h3 id="cq-fabric-title">What ' + esc(s.name) + " looks best in</h3>" +
+          '<p class="cq-fabric-lede">' + esc(f.lede) + "</p>" +
+        "</div>" +
+        '<div class="cq-fabric-grid">' +
+          '<div class="cq-fabric-col">' +
+            "<h4>Best fabrics &amp; textures</h4>" +
+            '<ul class="cq-fabric-list">' + rows(f.best) + "</ul>" +
+          "</div>" +
+          '<div class="cq-fabric-side">' +
+            '<div class="cq-fabric-col cq-fabric-skip">' +
+              "<h4>Fabrics to skip</h4>" +
+              '<ul class="cq-fabric-list">' + rows(f.skip) + "</ul>" +
+            "</div>" +
+            '<div class="cq-fabric-tip">' +
+              "<h4>Color × texture</h4>" +
+              '<p class="cq-fabric-tip-color"><i style="background:' + f.tip.hex + '" aria-hidden="true"></i><span>' + esc(f.tip.color) + "</span></p>" +
+              '<p class="cq-fabric-tip-wear">Wear it in ' + esc(f.tip.wear) + ".</p>" +
+              '<p class="cq-fabric-tip-why">' + esc(f.tip.why) + "</p>" +
+            "</div>" +
+          "</div>" +
+        "</div>" +
+        '<p class="cq-fabric-more"><span>Keep building the outfit</span>' +
+          '<a href="' + f.hub.href + '">' + esc(f.hub.label) + ' <span aria-hidden="true">→</span></a></p>' +
+      "</section>"
+    );
+  }
+
   function resultMarkup(seasonKey, scores) {
     var s = SEASONS[seasonKey];
     var usedPhoto = !!photo;
@@ -731,6 +863,7 @@
           '<span class="cq-copy-status" id="cq-copy-status" role="status" aria-live="polite"></span>' +
         "</div>" +
       "</div>" +
+      fabricMarkup(seasonKey) +
       '<div class="cq-picks-head">' +
         "<h3>Shop this tone from the edit</h3>" +
         "<p>" + esc(s.name) + "-matched looks by undertone tag · price-checked " + PRICE_CHECKED + "</p>" +
@@ -750,6 +883,9 @@
       "Skip near my face: " + s.worst,
       s.shade,
       "Palette: " + s.palette.map(function (c) { return c.name + " " + c.hex; }).join(", "),
+      "Best fabrics & textures: " + s.fabric.best.map(function (b) { return b.name; }).join(", "),
+      "Fabrics to skip: " + s.fabric.skip.map(function (b) { return b.name; }).join(", "),
+      "Color × texture: " + s.fabric.tip.color + " → " + s.fabric.tip.wear,
       "Matched looks:",
       s.picks.map(function (p) {
         return "· " + p.title + " — " + p.dupeName + " " + fmtUSD(p.dupePrice) + " → https://unsegol.com/looks/" + p.slug + ".html";

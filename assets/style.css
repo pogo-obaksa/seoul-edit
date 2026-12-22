@@ -3319,6 +3319,64 @@ body.cq-cam-open { overflow: hidden; }
 .cq-result-fine a { border-bottom: 1px solid var(--rule-2); }
 .cq-result-fine a:hover { border-color: var(--ink); }
 
+/* wardrobe — fabrics & textures inside the season result */
+.cq-fabric { margin-top: clamp(26px, 3vw, 40px); padding-top: clamp(18px, 2.2vw, 28px); border-top: 1px solid var(--ink); }
+.cq-fabric-head { max-width: 66ch; margin-bottom: clamp(16px, 2vw, 24px); }
+.cq-fabric-head .cq-step-label { margin-bottom: 8px; }
+.cq-fabric h3#cq-fabric-title {
+  margin: 0 0 10px;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.02;
+  letter-spacing: -0.015em;
+}
+.cq-fabric-lede { margin: 0; font-size: 14px; line-height: 1.75; color: var(--muted); }
+.cq-fabric-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(18px, 2.6vw, 40px); align-items: start; }
+.cq-fabric-col { min-width: 0; border-top: 1px solid var(--rule-2); padding-top: 12px; }
+.cq-fabric h4 {
+  margin: 0 0 6px;
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+}
+.cq-fabric-list { list-style: none; margin: 0; padding: 0; }
+.cq-fabric-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 2px 16px;
+  align-items: baseline;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.cq-fabric-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+.cq-fabric-list strong { font-family: var(--display); font-weight: 400; font-size: 19px; line-height: 1.15; letter-spacing: -0.005em; color: var(--ink); }
+.cq-fabric-list span { font-size: 12.5px; line-height: 1.55; color: var(--muted); }
+.cq-fabric-side { display: flex; flex-direction: column; gap: clamp(16px, 2vw, 24px); min-width: 0; }
+.cq-fabric-skip .cq-fabric-list li { grid-template-columns: 1fr; gap: 1px; }
+.cq-fabric-skip .cq-fabric-list strong { color: var(--muted); font-size: 17px; }
+.cq-fabric-skip .cq-fabric-list span { color: var(--muted-2); }
+.cq-fabric-tip { border-top: 1px solid var(--rule-2); padding-top: 12px; }
+.cq-fabric-tip-color { display: flex; align-items: center; gap: 9px; margin: 8px 0 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em; color: var(--ink); }
+.cq-fabric-tip-color i { flex: 0 0 auto; width: 22px; height: 22px; border: 1px solid var(--rule-2); }
+.cq-fabric-tip-wear { margin: 0 0 6px; font-size: 13.5px; line-height: 1.6; color: var(--ink-2); }
+.cq-fabric-tip-why { margin: 0; font-size: 12px; line-height: 1.6; color: var(--muted); }
+.cq-fabric-more {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin: clamp(16px, 2vw, 22px) 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+}
+.cq-fabric-more span { font-size: 9px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted-2); }
+.cq-fabric-more a { font-size: 13px; color: var(--ink); border-bottom: 1px solid var(--ink); padding-bottom: 1px; }
+.cq-fabric-more a:hover { color: var(--accent); border-color: var(--accent); }
+
 .cq-notes { padding: clamp(34px, 4vw, 56px) 0 0; margin-top: clamp(34px, 4vw, 56px); border-top: 1px solid var(--rule); }
 .cq-notes h2 {
   font-family: var(--display);
@@ -3350,6 +3408,8 @@ body.cq-cam-open { overflow: hidden; }
   .cq-swatch:nth-child(4n + 1) { border-left: 0; }
   .cq-swatch:nth-child(n + 5) { border-top: 1px solid var(--rule); }
   .cq-guides { grid-template-columns: 1fr; }
+  .cq-fabric-grid { grid-template-columns: 1fr; }
+  .cq-fabric-list li { grid-template-columns: 1fr; gap: 1px; }
   .cq-picks { grid-template-columns: 1fr; }
   .cq-opt { flex: 1 1 100%; }
   .cq-season-name { font-size: clamp(38px, 12vw, 52px); }
