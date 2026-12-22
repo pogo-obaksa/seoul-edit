@@ -11,7 +11,7 @@
   gtag('js', new Date());
   gtag('config', 'G-4TM4RSFZNZ');
 </script>
-<script src="assets/ga-events.js?v=20261222b" defer></script>
+<script src="assets/ga-events.js?v=20261222c" defer></script>
 <title>SEOUL EDIT — K-Drama Outfit Finder, K-Beauty Dupes &amp; Korean Celebrity Fashion</title>
 <meta name="description" content="Korean celebrity fashion and K-drama outfit finder, priced twice: K-beauty dupes, Olive Young alternatives and luxury look-alikes — save up to 99% on every look. Search by celebrity, show, brand or item.">
 <meta name="keywords" content="K-drama outfit finder, K-beauty dupes, Korean celebrity fashion, Olive Young alternatives">
@@ -35,8 +35,8 @@
 <meta name="twitter:image" content="https://unsegol.com/assets/img/og-seoul-edit-20261219.jpg">
 <meta name="twitter:image:alt" content="SEOUL EDIT editorial card: Wonyoung for Amuse, Jennie for Chanel and Karina for Chanel beside the masthead SEOUL EDIT — K-Beauty Dupes &amp; Korean Celebrity Style">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/fonts.css?v=20261222b">
-<link rel="stylesheet" href="assets/style.css?v=20261222b">
+<link rel="stylesheet" href="assets/fonts.css?v=20261222c">
+<link rel="stylesheet" href="assets/style.css?v=20261222c">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -111,30 +111,36 @@
       </div>
 
       <div class="hero-strip" aria-label="Three looks from the winter edit">
-        <figure><img src="assets/img/look-song-hye-kyo.jpg?v=20261222b" alt="Still of Song Hye-kyo with dewy bare skin beside the Sulwhasoo wordmark, from Sulwhasoo's First Care Activating Serum film" width="895" height="1120" loading="lazy" decoding="async"></figure>
-        <figure><img src="assets/img/look-jennie-chanel.jpg?v=20261222b" alt="Still of Jennie in a cream textured jacket on a blue-sky New York street, from the CHANEL 25 handbag campaign" width="895" height="1120" loading="lazy" decoding="async"></figure>
-        <figure><img src="assets/img/look-kim-jiwon.jpg?v=20261222b" alt="Still of Kim Ji-won in a white square-neck top with a gold pendant, smiling beside a Bvlgari display" width="895" height="1120" loading="lazy" decoding="async"></figure>
+        <figure><img src="assets/img/look-song-hye-kyo.jpg?v=20261222c" alt="Still of Song Hye-kyo with dewy bare skin beside the Sulwhasoo wordmark, from Sulwhasoo's First Care Activating Serum film" width="895" height="1120" loading="lazy" decoding="async"></figure>
+        <figure><img src="assets/img/look-jennie-chanel.jpg?v=20261222c" alt="Still of Jennie in a cream textured jacket on a blue-sky New York street, from the CHANEL 25 handbag campaign" width="895" height="1120" loading="lazy" decoding="async"></figure>
+        <figure><img src="assets/img/look-kim-jiwon.jpg?v=20261222c" alt="Still of Kim Ji-won in a white square-neck top with a gold pendant, smiling beside a Bvlgari display" width="895" height="1120" loading="lazy" decoding="async"></figure>
       </div>
     </div>
   </section>
 
-  <section class="toolbar" aria-label="Filter the lookbooks">
+  <section class="toolbar" id="filter-toolbar" aria-label="Filter the lookbooks">
     <div class="wrap toolbar-inner">
       <div class="v-switch" role="tablist" aria-label="Edit — All, K-Beauty or K-Fashion">
         <button class="v-tab" role="tab" type="button" data-vertical="all" aria-selected="true">All</button>
         <button class="v-tab" role="tab" type="button" data-vertical="beauty" aria-selected="false" tabindex="-1">K-Beauty</button>
         <button class="v-tab" role="tab" type="button" data-vertical="fashion" aria-selected="false" tabindex="-1">K-Fashion</button>
       </div>
+      <div class="active-filters" id="active-filters" aria-label="Active filters" hidden></div>
       <form class="search-box" action="search.html" method="get" role="search">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
         <input id="search" name="q" type="search" placeholder="Search a look, celebrity, show, character…" aria-label="Search looks by celebrity, show, character, episode, brand or dupe" autocomplete="off">
       </form>
-      <button class="filters-toggle" type="button" id="filters-toggle" aria-expanded="false" aria-controls="toolbar-filters" aria-label="Filters">
+      <button class="filters-toggle" type="button" id="filters-toggle" aria-expanded="true" aria-controls="toolbar-filters" aria-label="Filters">
         <span>Filters</span>
         <span class="filters-count" id="filters-count" hidden></span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
       </button>
-      <div class="toolbar-filters" id="toolbar-filters">
+    </div>
+  </section>
+
+  <div class="toolbar-filters" id="toolbar-filters">
+    <div class="toolbar-filters-clip">
+      <div class="wrap toolbar-filters-inner">
         <div class="filter-group is-wide" role="group" aria-label="Celebrity filter">
           <span class="filter-label">Celebrity</span>
           <button class="chip" type="button" data-celebrity="any" aria-pressed="true">All</button>
@@ -227,7 +233,7 @@
         </div>
       </div>
     </div>
-  </section>
+  </div>
 
   <section class="grid-section" id="looks">
     <div class="wrap">
@@ -1076,7 +1082,7 @@
   <!-- SEO:LOOKS-NOSCRIPT:END -->
 </noscript>
 
-<script src="assets/facets.js?v=20261222b" defer></script>
-<script src="assets/app.js?v=20261222b" defer></script>
+<script src="assets/facets.js?v=20261222c" defer></script>
+<script src="assets/app.js?v=20261222c" defer></script>
 </body>
 </html>

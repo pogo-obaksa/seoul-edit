@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261222b";
+const ASSET_V = "20261222c";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -16002,6 +16002,9 @@ const toast = document.getElementById("toast");
 const toolbar = document.querySelector(".toolbar");
 const filtersToggle = document.getElementById("filters-toggle");
 const filtersCount = document.getElementById("filters-count");
+const filterPanel = document.getElementById("toolbar-filters");
+const activeFiltersEl = document.getElementById("active-filters");
+const mobileFilterMq = window.matchMedia("(max-width: 900px)");
 
 function matches(look) {
   if (state.vertical !== "all" && look.vertical !== state.vertical) return false;
@@ -16529,6 +16532,11 @@ function paintChipCounts() {
       const n = counts[group] && Object.prototype.hasOwnProperty.call(counts[group], v) ? counts[group][v] : null;
       span.textContent = n == null ? "" : String(n);
       span.hidden = n == null;
+      /* a chip that would return 0 looks with the other filters applied is dimmed */
+      const zero = n === 0;
+      chip.classList.toggle("is-zero", zero);
+      if (zero) chip.title = "No looks match the other filters";
+      else if (chip.title === "No looks match the other filters") chip.removeAttribute("title");
     });
   };
   paint("[data-celebrity]", "celebrity", "celebrity");
@@ -16571,7 +16579,7 @@ function render() {
     grid.classList.remove("is-sectioned");
     grid.innerHTML = shown.length
       ? shown.map((look) => cardMarkup(look)).join("")
-      : `<div class="empty"><strong>No looks match that combo</strong>Try clearing the skin type or undertone filter — the full edit has ${LOOKS.length} looks.</div>`;
+      : `<div class="empty"><strong>No looks match that combo</strong><p class="empty-copy">Try clearing the skin type or undertone filter — the full edit has ${LOOKS.length} looks.</p><button class="btn btn-primary empty-reset" type="button" data-empty-reset>Reset all filters</button></div>`;
   }
 
   resultCount.textContent = shown.length;
@@ -16602,8 +16610,8 @@ function render() {
     state.q
   );
 
-  /* mobile Filters toggle: count the chip filters that are not on "any" */
-  const activeFilters = ["celebrity", "show", "style", "skin", "undertone", "budget"]
+  /* slim-bar Filters toggle: count the chip filters that are not on "any" */
+  const activeFilters = ["celebrity", "show", "style", "skin", "undertone", "budget", "item"]
     .filter((key) => state[key] !== "any").length;
   if (filtersCount) {
     filtersCount.textContent = activeFilters ? `(${activeFilters})` : "";
@@ -16612,6 +16620,7 @@ function render() {
   if (filtersToggle) {
     filtersToggle.setAttribute("aria-label", activeFilters ? `Filters, ${activeFilters} active` : "Filters");
   }
+  renderActiveFilters();
 
   document.querySelectorAll("[data-vertical]").forEach((tab) => {
     tab.setAttribute("aria-selected", tab.dataset.vertical === state.vertical ? "true" : "false");
@@ -16642,6 +16651,42 @@ function render() {
     tile.setAttribute("aria-pressed", state.brand && tile.dataset.brandKey === state.brand ? "true" : "false");
   });
   paintChipCounts();
+}
+
+/* active filter chips shown in the slim sticky bar — one tap removes that filter */
+function renderActiveFilters() {
+  if (!activeFiltersEl) return;
+  const items = [];
+  if (state.celebrity !== "any") items.push({ key: "celebrity", label: state.celebrity });
+  if (state.show !== "any") items.push({ key: "show", label: state.show });
+  if (state.style !== "any") items.push({ key: "style", label: STYLE_LABELS[state.style] || state.style });
+  if (state.skin !== "any") items.push({ key: "skin", label: SKIN_LABELS[state.skin] || state.skin });
+  if (state.undertone !== "any")
+    items.push({ key: "undertone", label: (UNDERTONE_LABELS[state.undertone] || state.undertone) + " undertone" });
+  if (state.item !== "any") {
+    const cat = ITEM_FILTERS.find((entry) => entry.key === state.item);
+    items.push({ key: "item", label: cat ? cat.label : state.item });
+  }
+  if (state.budget !== "any") items.push({ key: "budget", label: `dupe ≤ $${state.budget}` });
+  if (!items.length) {
+    activeFiltersEl.hidden = true;
+    activeFiltersEl.innerHTML = "";
+    return;
+  }
+  activeFiltersEl.hidden = false;
+  activeFiltersEl.innerHTML =
+    items
+      .map(
+        (it) =>
+          `<button class="active-chip" type="button" data-clear-filter="${it.key}" aria-label="Remove filter: ${htmlEsc(it.label)}"><span>${htmlEsc(it.label)}</span><span class="active-chip-x" aria-hidden="true">×</span></button>`
+      )
+      .join("") + `<button class="active-clear" type="button" data-clear-all>Clear</button>`;
+}
+
+function clearOneFilter(key) {
+  if (key === "brand") { state.brand = ""; return; }
+  if (key === "q") { state.q = ""; searchInput.value = ""; return; }
+  if (Object.prototype.hasOwnProperty.call(state, key)) state[key] = "any";
 }
 
 /* ------------------------------------------------ discovery sections
@@ -17412,14 +17457,122 @@ grid.addEventListener("click", (event) => {
     if (label) label.textContent = expanded ? "Show less" : "View all";
     return;
   }
+  const emptyReset = event.target.closest("[data-empty-reset]");
+  if (emptyReset) {
+    resetDiscoveryFilters();
+    render();
+    return;
+  }
   const card = event.target.closest(".card");
   if (card) openLook(card.dataset.slug);
 });
 
+/* ------------------------------------------- filter panel / slim sticky bar
+   Desktop: the detail filter panel sits in natural flow under the slim sticky
+   bar at the top of the page. Scrolling down into the lookbook folds it away
+   smoothly (grid-template-rows 1fr → 0fr + fade/slide), scrolling back to the
+   top brings it back. The Filters button in the slim bar toggles it anywhere.
+   Phones (≤900px): the panel stays display:none until the Filters button opens
+   it in flow, as before.
+   ------------------------------------------------------------------------- */
+let filterPanelOpen = !mobileFilterMq.matches;
+let filterPanelHeight = 0;
+
+function measureFilterPanelHeight() {
+  if (!filterPanel) return 0;
+  const inner = filterPanel.querySelector(".toolbar-filters-inner");
+  const h = inner ? inner.scrollHeight : filterPanel.scrollHeight;
+  if (h > 0) filterPanelHeight = h;
+  return filterPanelHeight;
+}
+
+function syncFilterPanelMeta() {
+  const open = filterPanelOpen && !mobileFilterMq.matches;
+  document.documentElement.style.setProperty("--panel-h", (open ? filterPanelHeight : 0) + "px");
+  if (filtersToggle) filtersToggle.setAttribute("aria-expanded", filterPanelOpen ? "true" : "false");
+  if (filterPanel) {
+    filterPanel.classList.toggle("is-open", filterPanelOpen);
+    filterPanel.classList.toggle("is-collapsed", !filterPanelOpen);
+    try { filterPanel.inert = !filterPanelOpen; } catch (err) {}
+  }
+}
+
+function setFilterPanel(open) {
+  filterPanelOpen = !!open;
+  if (open && !mobileFilterMq.matches) measureFilterPanelHeight();
+  syncFilterPanelMeta();
+}
+
+
+let manualOpenY = -1;           // scrollY where the reader last opened the panel with the Filters button
+let autoFoldSuppressUntil = 0;  // ignore scroll folding while a programmatic scroll is settling
+
+function toggleFilterPanel() {
+  const next = !filterPanelOpen;
+  setFilterPanel(next);
+  if (!next || mobileFilterMq.matches || !filterPanel) {
+    manualOpenY = -1;
+    return;
+  }
+  /* if the panel scrolled above the sticky bar, bring it back into view under it.
+     offsetTop (not getBoundingClientRect) so the fold transition's translateY doesn't skew it. */
+  const header = document.querySelector(".site-header");
+  const stickyBottom = (header ? header.offsetHeight : 0) + (toolbar ? toolbar.offsetHeight : 0);
+  const rect = filterPanel.getBoundingClientRect();
+  if (rect.top < stickyBottom + 4) {
+    let panelDocTop = 0;
+    for (let node = filterPanel; node; node = node.offsetParent) panelDocTop += node.offsetTop;
+    manualOpenY = Math.max(0, panelDocTop - stickyBottom - 2);
+    autoFoldSuppressUntil = Date.now() + 900;
+    window.scrollTo({ top: manualOpenY, behavior: "smooth" });
+  } else {
+    manualOpenY = window.scrollY;
+  }
+}
+
+let lastFilterScrollY = window.scrollY;
+window.addEventListener("scroll", () => {
+  const y = window.scrollY;
+  const dy = y - lastFilterScrollY;
+  lastFilterScrollY = y;
+  if (!filterPanel || mobileFilterMq.matches) return;
+  if (Date.now() < autoFoldSuppressUntil) return;
+  if (!filterPanelOpen) {
+    /* scrolled back up to the top: the filter panel unfurls again */
+    if (y <= 80 && dy < 0) setFilterPanel(true);
+    return;
+  }
+  if (y <= 80) { manualOpenY = -1; return; }
+  /* reading down into the lookbook: let the filter panel glide away */
+  const foldAt = manualOpenY >= 0 ? Math.max(120, manualOpenY + 100) : 120;
+  if (y > foldAt && dy > 0) {
+    manualOpenY = -1;
+    setFilterPanel(false);
+  }
+}, { passive: true });
+
 if (filtersToggle) {
-  filtersToggle.addEventListener("click", () => {
-    const open = toolbar.classList.toggle("is-filters-open");
-    filtersToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  filtersToggle.addEventListener("click", toggleFilterPanel);
+}
+
+mobileFilterMq.addEventListener("change", () => {
+  lastFilterScrollY = window.scrollY;
+  manualOpenY = -1;
+  setFilterPanel(!mobileFilterMq.matches && window.scrollY <= 120);
+});
+
+if (activeFiltersEl) {
+  activeFiltersEl.addEventListener("click", (event) => {
+    const chip = event.target.closest("[data-clear-filter]");
+    if (chip) {
+      clearOneFilter(chip.dataset.clearFilter);
+      render();
+      return;
+    }
+    if (event.target.closest("[data-clear-all]")) {
+      resetDiscoveryFilters();
+      render();
+    }
   });
 }
 
@@ -17482,10 +17635,14 @@ function syncHeaderOffset() {
   if (!header) return;
   const headerH = header.offsetHeight;
   document.documentElement.style.setProperty("--header-h", headerH + "px");
-  /* the filter bar sticks under the masthead on desktop; anchors must clear both */
+  /* the slim filter bar sticks under the masthead on desktop; anchors must clear both,
+     plus the open detail panel that folds away when the page scrolls */
   const toolbarSticky = toolbar && getComputedStyle(toolbar).position === "sticky";
   const stickyH = headerH + (toolbarSticky ? toolbar.offsetHeight : 0);
   document.documentElement.style.setProperty("--sticky-h", stickyH + "px");
+  const panelOpen = filterPanel && filterPanelOpen && !mobileFilterMq.matches;
+  if (panelOpen) measureFilterPanelHeight();
+  document.documentElement.style.setProperty("--panel-h", (panelOpen ? filterPanelHeight : 0) + "px");
 }
 
 function fillStats() {
@@ -17533,6 +17690,12 @@ const verticalParam = new URLSearchParams(location.search).get("vertical");
 if (verticalParam && VERTICAL_LABELS[verticalParam]) {
   state.vertical = verticalParam;
 }
+
+/* filter panel initial state: open at the very top on desktop, folded on phones */
+filterPanelOpen = !mobileFilterMq.matches && window.scrollY <= 120;
+if (filterPanelOpen) measureFilterPanelHeight();
+syncFilterPanelMeta();
+lastFilterScrollY = window.scrollY;
 
 syncHeaderOffset();
 fillStats();
