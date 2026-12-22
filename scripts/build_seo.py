@@ -4693,6 +4693,32 @@ def update_index_noscript(index_path: Path, site: Site) -> bool:
     return False
 
 
+LOOK_COUNT_INLINE_RE = re.compile(
+    r"(<(?:span|b)\b[^>]*\bdata-look-count\b[^>]*>)\s*\d+\s*(</(?:span|b)>)")
+LOOK_COUNT_META_RE = re.compile(
+    r'(<meta\b[^>]*\bdata-look-count\b[^>]*\bcontent="[^"]*?)\b\d+( Seoul looks)')
+
+
+def update_look_count(page_paths, n: int) -> list:
+    """Sync hard-coded archive totals in hand-maintained pages with len(LOOKS).
+
+    Marked elements only:
+      <span data-look-count>129</span>  /  <b id="result-count" data-look-count>129</b>
+      <meta ... data-look-count content="... 129 Seoul looks ...">
+    """
+    updated = []
+    for path in page_paths:
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        new_text = LOOK_COUNT_INLINE_RE.sub(lambda m: f"{m.group(1)}{n}{m.group(2)}", text)
+        new_text = LOOK_COUNT_META_RE.sub(lambda m: f"{m.group(1)}{n}{m.group(2)}", new_text)
+        if new_text != text:
+            path.write_text(new_text, encoding="utf-8")
+            updated.append(path.name)
+    return updated
+
+
 # --------------------------------------------------------------------------
 # main
 # --------------------------------------------------------------------------
@@ -4808,6 +4834,8 @@ def main() -> int:
 
     changed_index = update_index_noscript(root / "index.html", site)
     hub_updated, hub_missing = update_index_hub_links(root / "index.html", hub, facets=facets)
+    count_updated = update_look_count(
+        [root / "index.html", root / "guides" / "index.html"], len(site.looks))
 
     canon_problems = audit_canonicals(root)
     for problem in canon_problems:
@@ -4826,6 +4854,7 @@ def main() -> int:
     print(f"index noscript: {'updated' if changed_index else 'unchanged'}")
     print(f"index hub links: {', '.join(hub_updated) if hub_updated else 'unchanged'}"
           + (f" (missing markers: {', '.join(hub_missing)})" if hub_missing else ""))
+    print(f"look count ({len(site.looks)}): {', '.join(count_updated) if count_updated else 'unchanged'}")
     print(f"canonical audit: {'OK' if not canon_problems else str(len(canon_problems)) + ' problem(s)'}")
     return 1 if canon_problems else 0
 

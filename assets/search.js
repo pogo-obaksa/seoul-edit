@@ -197,8 +197,9 @@
     var query = String(q || "").trim();
     if (!query) {
       if (statusEl) statusEl.textContent = "Type a celebrity, brand, show, style or product — or start from a popular search.";
+      var lookTotal = (typeof LOOKS !== "undefined" && LOOKS.length) ? LOOKS.length : 0;
       var browse = [
-        { label: "The lookbook — all 109 looks", url: "#looks" },
+        { label: lookTotal ? "The lookbook — all " + lookTotal + " looks" : "The lookbook", url: "#looks" },
         { label: "Celebrities", url: "celebs/" },
         { label: "Shows & scenes", url: "shows/" },
         { label: "Brands", url: "brands/" },
