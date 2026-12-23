@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261223c";
+const ASSET_V = "20261223d";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -21177,3 +21177,74 @@ renderComparisons();
 openFromHash();
 
 } /* end DOM guard */
+
+/* -------------------------------------------- GA4 affiliate_click fallback
+   The shared listener lives in assets/ga-events.js (loaded on every static
+   page: looks/, products/, guides/, home). This copy only installs when that
+   file was not loaded; the shared guard keeps it at one event per click.
+   Capture phase only — never prevents or delays the link or its new tab. */
+(function () {
+  if (window.__seoulEditAffiliateClickBound || typeof document === "undefined") return;
+  var SHOP_HOST_RE = /(^|\.)(amzn\.to|amazon\.[a-z.]+|awin1\.com|stylevana\.com|yesstyle\.com|oliveyoung\.co\.kr|medicube\.us|medicube\.co\.kr|elfcosmetics\.com)$/i;
+  function hostOf(href) {
+    try { return new URL(href, location.href).hostname.replace(/^www\./, "").toLowerCase(); } catch (e) { return ""; }
+  }
+  function merchantOf(a, href) {
+    var tagged = String(a.getAttribute("data-affiliate") || "").trim().toLowerCase();
+    if (tagged) return tagged;
+    var host = hostOf(href);
+    if (/(^|\.)amzn\.to$/.test(host) || /(^|\.)amazon\./i.test(host)) return "amazon";
+    if (/(^|\.)awin1\.com$/.test(host)) {
+      var ued = "";
+      try { ued = new URL(href, location.href).searchParams.get("ued") || ""; } catch (e) {}
+      if (/stylevana/i.test(ued)) return "stylevana";
+      if (/yesstyle/i.test(ued)) return "yesstyle";
+      return "awin";
+    }
+    if (/stylevana/i.test(host)) return "stylevana";
+    if (/yesstyle/i.test(host)) return "yesstyle";
+    if (/oliveyoung/i.test(host)) return "oliveyoung";
+    if (/medicube/i.test(host)) return "medicube";
+    if (/elfcosmetics/i.test(host)) return "elfcosmetics";
+    return host || "unknown";
+  }
+  function eligible(a) {
+    if (a.hasAttribute("data-affiliate")) return true;
+    var href = a.getAttribute("href") || "";
+    if (!/^https?:\/\//i.test(href)) return false;
+    if (SHOP_HOST_RE.test(hostOf(href))) return true;
+    return a.getAttribute("target") === "_blank" && /\b(btn|button|shop|buy|offer|cmp-link|hub-shop-link|store|item-buy)\b/i.test(a.className || "");
+  }
+  function sideOf(a) {
+    var shop = String(a.getAttribute("data-shop") || "").trim().toLowerCase();
+    if (shop === "original" || shop === "dupe") return shop;
+    if (a.classList.contains("is-orig")) return "original";
+    if (a.classList.contains("is-dupe") || a.classList.contains("cmp-link")) return "dupe";
+    return /\/guides\//.test(location.pathname || "") ? "guide" : "";
+  }
+  window.__seoulEditAffiliateClickBound = true;
+  document.addEventListener("click", function (event) {
+    var t = event.target;
+    var a = t && t.closest ? t.closest("a[href]") : null;
+    if (!a || !eligible(a) || typeof window.gtag !== "function") return;
+    var href = a.href || a.getAttribute("href") || "";
+    var merchant = merchantOf(a, href);
+    var side = sideOf(a);
+    var slug = a.getAttribute("data-look-slug") || (
+      (location.pathname.match(/\/looks\/([^\/]+)\.html$/) || [])[1] ||
+      (location.pathname.match(/\/products\/([^\/]+)\.html$/) || [])[1] ||
+      (location.hash.match(/^#look-(.+)$/) || [])[1] ||
+      (location.pathname.split("/").pop() || "home").replace(/\.html$/, "")
+    );
+    try {
+      window.gtag("event", "affiliate_click", {
+        merchant: merchant, look_slug: slug, side: side, link_url: href,
+        item_brand: a.getAttribute("data-brand-name") || "",
+        item_name: a.getAttribute("data-item") || "",
+        button_type: side || "dupe",
+        retail_site: merchant,
+        link_query: a.getAttribute("data-query") || ""
+      });
+    } catch (err) { /* analytics must never block the shop link */ }
+  }, true);
+})();
