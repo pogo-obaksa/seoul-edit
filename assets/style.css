@@ -504,6 +504,83 @@ button { font: inherit; color: inherit; }
 .filters-count { color: var(--accent); font-weight: 700; letter-spacing: 0.06em; }
 .filters-count[hidden] { display: none; }
 
+/* ---------- quick filter strip (horizontal 1 line, under the toolbar) ------ */
+.quick-strip {
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+}
+.quick-strip-inner {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  width: 100%;
+  max-width: var(--wrap);
+  margin-inline: auto;
+  padding: 11px var(--gutter) 10px;
+  box-sizing: border-box;
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+}
+.quick-strip-inner::-webkit-scrollbar { display: none; }
+.qchip {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  padding: 2px 0 4px;
+  font-family: var(--sans);
+  font-size: 12.5px;
+  letter-spacing: 0.01em;
+  color: var(--muted);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.16s ease, border-color 0.16s ease;
+}
+.qchip:hover { color: var(--ink); }
+.qchip[aria-pressed="true"] {
+  color: var(--ink);
+  font-weight: 600;
+  border-bottom-color: var(--accent);
+}
+.qcount {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: var(--muted-2);
+}
+.qchip[aria-pressed="true"] .qcount { color: var(--accent); }
+.qchip-more {
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  border-bottom-color: transparent;
+}
+.qchip-more:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.qchip-more svg { width: 10px; height: 10px; transition: transform 0.18s ease; }
+.qchip-more[aria-expanded="true"] svg { transform: rotate(180deg); }
+
+/* celebrity / show chips beyond the first 8 wait behind a "+ N more" toggle */
+.filter-group .chip.is-extra { display: none; }
+.filter-group.is-expanded .chip.is-extra { display: inline-flex; }
+.chip-more {
+  border: 0;
+  background: none;
+  padding: 0 0 2px;
+  font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.chip-more:hover { text-decoration: underline; }
+
 /* active filter chips + Clear, shown inline in the slim bar */
 .active-filters {
   display: flex;
