@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261223b";
+const ASSET_V = "20261223c";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -952,7 +952,7 @@ const LOOKS = [
           src: "macys.com US$53"
         },
         dupe: {
-          brand: "Rom&nd",
+          brand: "rom&nd",
           name: "Glasting Melting Balm 3.5 g",
           price: 14,
           retailer: "amazon",
@@ -2325,7 +2325,7 @@ const LOOKS = [
       {
         role: "Glossy jelly lip",
         original: { brand: "YSL", name: "Candy Glaze Lip Gloss Stick", query: "ysl candy glaze lip gloss stick", price: 45, src: "yslbeautyus.com US$45" },
-        dupe: { brand: "Rom&nd", name: "Glasting Melting Balm", price: 14, retailer: "amazon", query: "romand glasting melting balm", src: "yesstyle.com US$14.00 (list)" },
+        dupe: { brand: "rom&nd", name: "Glasting Melting Balm", price: 14, retailer: "amazon", query: "romand glasting melting balm", src: "yesstyle.com US$14.00 (list)" },
         note: "Swipe twice on the centre of the lip and press out with a finger for the blurred edge. The balm version is a touch warmer; the YSL stick is glossier in daylight.",
         matchScore: "84% Shade Match",
         compareNote: "Same: glossy jelly balm, blurred centre swipe · Diff: warmer tone, slightly less mirror shine",
@@ -3339,7 +3339,7 @@ const LOOKS = [
       {
         role: "Volume mascara",
         original: {
-          brand: "PERIPERA",
+          brand: "Peripera",
           name: "Ink Black Cara 02 Volume Curling",
           query: "peripera ink black cara mascara",
           price: 10.08,
@@ -3472,7 +3472,7 @@ const LOOKS = [
       {
         role: "Waterproof mascara",
         original: {
-          brand: "ESPOIR",
+          brand: "espoir",
           name: "Nomudging Mascara Waterproof XP",
           query: "espoir nomudging mascara",
           retailer: "stylevana",
@@ -3880,7 +3880,7 @@ const LOOKS = [
       {
         role: "Crimson velvet lip",
         original: { brand: "YSL", name: "The Slim Velvet Radical", query: "ysl the slim velvet radical", price: 45, src: "yslbeautyus.com US$45" },
-        dupe: { brand: "Rom&nd", name: "Zero Velvet Tint", price: 12.6, retailer: "stylevana", query: "romand zero velvet tint", src: "yesstyle.com US$12.60 (list)" },
+        dupe: { brand: "rom&nd", name: "Zero Velvet Tint", price: 12.6, retailer: "stylevana", query: "romand zero velvet tint", src: "yesstyle.com US$12.60 (list)" },
         note: "Blot the first layer, then build the colour in the centre. A pointed bullet lets you draw the small, rounded shape the era asks for.",
         matchScore: "84% Shade Match",
         compareNote: "Same: deep crimson, soft-matte bullet shape · Diff: tint texture, slightly cooler red",
@@ -5244,7 +5244,7 @@ const LOOKS = [
       {
         role: "Lip liner",
         original: {
-          brand: "Dasique",
+          brand: "dasique",
           name: "Lip Liner Pencil",
           query: "dasique lip liner",
           price: 12,
@@ -5268,7 +5268,7 @@ const LOOKS = [
       {
         role: "Cream blush",
         original: {
-          brand: "Dasique",
+          brand: "dasique",
           name: "Blending Mood Cheek",
           query: "dasique blending mood cheek",
           price: 22,
@@ -6008,7 +6008,7 @@ const LOOKS = [
       },
       {
         role: "Glaze lip tint",
-        original: { brand: "ESPOIR", name: "Couture Lip Tint Glaze 5.5 g", query: "espoir couture lip tint glaze", price: 21.99, src: "espoir.com US$21.99" },
+        original: { brand: "espoir", name: "Couture Lip Tint Glaze 5.5 g", query: "espoir couture lip tint glaze", price: 21.99, src: "espoir.com US$21.99" },
         dupe: { brand: "Peripera", name: "Ink Mood Glowy Tint 4 g", price: 9.7, retailer: "amazon", query: "peripera ink mood glowy tint", src: "Amazon list price, Dec 2026" },
         note: "The soft glaze layered under the gloss. Peripera is the budget dupe: slightly more pigmented and thinner, but the same watery gleam.",
         matchScore: "86% Shade Match",
@@ -6081,7 +6081,7 @@ const LOOKS = [
       },
       {
         role: "Glow base",
-        original: { brand: "ESPOIR", name: "Pro Tailor Be Glow Foundation New Class SPF27 30 g", query: "espoir pro tailor be glow foundation", price: 38, src: "espoir.com US$38" },
+        original: { brand: "espoir", name: "Pro Tailor Be Glow Foundation New Class SPF27 30 g", query: "espoir pro tailor be glow foundation", price: 38, src: "espoir.com US$38" },
         dupe: { brand: "CLIO", name: "Kill Cover Mesh Glow Cushion Set", query: "clio kill cover mesh glow cushion", price: 27.7, retailer: "amazon", query: "clio kill cover mesh glow cushion", src: "yesstyle.com US$27.70 (list)" },
         note: "A light second layer only where it is needed. The CLIO mesh glow cushion is easier to tap on in 30 seconds and costs less than espoir's glass bottle.",
         matchScore: "84% Formula Match",
@@ -6959,7 +6959,7 @@ const LOOKS = [
       {
         role: "Barrier glow cream",
         original: { brand: "d'Alba", name: "Vita Capsule Cream — Niacinamide 5%", query: "dalba vita capsule cream", price: 22.79, src: "amazon.com US$22.79 (KRW 58,000 at Olive Young)" },
-        dupe: { brand: "medicube", name: "PDRN Pink Collagen Capsule Cream", price: 16.1, retailer: "amazon", query: "pdrn collagen capsule cream", src: "amazon.com US$16.10" },
+        dupe: { brand: "Medicube", name: "PDRN Pink Collagen Capsule Cream", price: 16.1, retailer: "amazon", query: "pdrn collagen capsule cream", src: "amazon.com US$16.10" },
         note: "The d'Alba manager's own night cream — yellow capsules of vitamin that burst into a rich pink base. medicube's salmon-DNA capsule cream has the same slip for $6 less.",
         matchScore: "82% Formula Match",
         compareNote: "Same: capsule-loaded glow cream for dry, dull skin · Diff: d'Alba leans vitamin C and niacinamide, medicube leans PDRN and collagen",
@@ -6977,7 +6977,7 @@ const LOOKS = [
       {
         role: "Trouble serum",
         original: { brand: "Bringgreen", name: "Zincteca Trouble Serum", query: "bringgreen zincteca trouble serum", price: 21.32, src: "amazon.com US$21.32 (KRW 39,600 at Olive Young)" },
-        dupe: { brand: "medicube", name: "TXA Niacinamide Serum", price: 14.6, retailer: "amazon", query: "medicube txa niacinamide serum", src: "amazon.com US$14.60" },
+        dupe: { brand: "Medicube", name: "TXA Niacinamide Serum", price: 14.6, retailer: "amazon", query: "medicube txa niacinamide serum", src: "amazon.com US$14.60" },
         note: "The zinc-and-tea-tree serum Bringgreen's manager keeps for flare-ups. medicube's TXA serum is the brightening swap that also calms redness.",
         matchScore: "80% Formula Match",
         compareNote: "Same: lightweight serum for oily, blemish-prone skin · Diff: Bringgreen targets acne bacteria, medicube targets dark spots",
@@ -7037,8 +7037,8 @@ const LOOKS = [
     items: [
       {
         role: "PDRN glow jelly serum",
-        original: { brand: "medicube", name: "PDRN Pink Collagen Glow Jelly Serum", query: "medicube pdrn pink collagen jelly serum", price: 24, src: "medicube.us US$24.00 (Amazon US$14.60)" },
-        dupe: { brand: "medicube", name: "PDRN Pink Peptide Serum with Salmon DNA", price: 14.6, retailer: "amazon", query: "korean pdrn serum", src: "amazon.com US$14.60" },
+        original: { brand: "Medicube", name: "PDRN Pink Collagen Glow Jelly Serum", query: "medicube pdrn pink collagen jelly serum", price: 24, src: "medicube.us US$24.00 (Amazon US$14.60)" },
+        dupe: { brand: "Medicube", name: "PDRN Pink Peptide Serum with Salmon DNA", price: 14.6, retailer: "amazon", query: "korean pdrn serum", src: "amazon.com US$14.60" },
         note: "The jelly serum that leaves the wet pink film in every Medicube video. The older Pink Peptide serum is the same salmon-DNA idea for $10 less on Amazon.",
         matchScore: "88% Formula Match",
         compareNote: "Same: salmon-DNA PDRN serum that boosts glow and bounce · Diff: the jelly is thicker and pinker; the peptide serum absorbs faster",
@@ -7046,7 +7046,7 @@ const LOOKS = [
       },
       {
         role: "PDRN bubble serum",
-        original: { brand: "medicube", name: "PDRN Pink Collagen Bubble Serum", query: "medicube pdrn bubble serum", price: 24, src: "medicube.us US$24.00 (Amazon US$14.60)" },
+        original: { brand: "Medicube", name: "PDRN Pink Collagen Bubble Serum", query: "medicube pdrn bubble serum", price: 24, src: "medicube.us US$24.00 (Amazon US$14.60)" },
         dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 14.7, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "amazon.com US$14.70" },
         note: "A foaming bubble texture that goes on after the jelly serum. COSRX's six-peptide booster is the sober alternative if bubbles feel gimmicky.",
         matchScore: "82% Formula Match",
@@ -7055,8 +7055,8 @@ const LOOKS = [
       },
       {
         role: "PDRN exosome shot",
-        original: { brand: "medicube", name: "PDRN Pink Collagen Exosome Shot — MILD (2000)", query: "medicube pdrn exosome shot", price: 22, src: "medicube.us US$22.00 (Amazon US$14.20)" },
-        dupe: { brand: "medicube", name: "PDRN Pink Peptide Serum with Salmon DNA", price: 14.6, retailer: "amazon", query: "korean pdrn serum", src: "amazon.com US$14.60" },
+        original: { brand: "Medicube", name: "PDRN Pink Collagen Exosome Shot — MILD (2000)", query: "medicube pdrn exosome shot", price: 22, src: "medicube.us US$22.00 (Amazon US$14.20)" },
+        dupe: { brand: "Medicube", name: "PDRN Pink Peptide Serum with Salmon DNA", price: 14.6, retailer: "amazon", query: "korean pdrn serum", src: "amazon.com US$14.60" },
         note: "The strongest step in the range: a spiky exosome shot that tingles. If the 2000 shot is too much, the plain PDRN peptide serum gives the glow without the sting.",
         matchScore: "78% Formula Match",
         compareNote: "Same: PDRN-focused serum for firmness and glow · Diff: the Exosome Shot is a tingling booster; the peptide serum is a daily moisturising serum",
@@ -7064,8 +7064,8 @@ const LOOKS = [
       },
       {
         role: "PDRN gel toner pad",
-        original: { brand: "medicube", name: "PDRN Pink Collagen Gel Toner Pad", query: "medicube pdrn toner pad", price: 26, src: "medicube.us US$26.00 (Amazon US$15.30)" },
-        dupe: { brand: "medicube", name: "PDRN Toner Salmon DNA Milky Toner", price: 14.9, retailer: "amazon", query: "hydrating toner korean", src: "amazon.com US$14.90" },
+        original: { brand: "Medicube", name: "PDRN Pink Collagen Gel Toner Pad", query: "medicube pdrn toner pad", price: 26, src: "medicube.us US$26.00 (Amazon US$15.30)" },
+        dupe: { brand: "Medicube", name: "PDRN Toner Salmon DNA Milky Toner", price: 14.9, retailer: "amazon", query: "hydrating toner korean", src: "amazon.com US$14.90" },
         note: "A gel pad that doubles as a ten-minute mask on the cheeks. The milky PDRN toner is the bottle version and costs about $11 less.",
         matchScore: "84% Formula Match",
         compareNote: "Same: PDRN toner step before the serum · Diff: the pad is a gel sheet you leave on; the toner is a liquid you pat in",
@@ -7073,7 +7073,7 @@ const LOOKS = [
       },
       {
         role: "TXA niacinamide serum",
-        original: { brand: "medicube", name: "TXA Niacinamide Serum", query: "medicube txa niacinamide serum", price: 24, src: "medicube.us US$24.00 (Amazon US$14.60)" },
+        original: { brand: "Medicube", name: "TXA Niacinamide Serum", query: "medicube txa niacinamide serum", price: 24, src: "medicube.us US$24.00 (Amazon US$14.60)" },
         dupe: { brand: "The Ordinary", name: "Niacinamide 10% + Zinc 1%", price: 6.0, retailer: "amazon", query: "niacinamide serum", src: "amazon.com US$6.00" },
         note: "The brightening partner for the PDRN steps — tranexamic acid plus niacinamide for the dark spots PDRN does not touch. The Ordinary's classic is $18 cheaper.",
         matchScore: "80% Formula Match",
@@ -7116,8 +7116,8 @@ const LOOKS = [
     items: [
       {
         role: "Collagen peptide gua sha cream",
-        original: { brand: "BIODANCE", name: "Collagen Peptide Gua Sha Cream", query: "biodance collagen peptide gua sha cream", price: 26.99, src: "biodance.com US$26.99 (list US$32.00)" },
-        dupe: { brand: "medicube", name: "PDRN Collagen Gua Sha Neck Wrinkle Cream", price: 23.1, retailer: "amazon", query: "gua sha cream", src: "amazon.com US$23.10" },
+        original: { brand: "Biodance", name: "Collagen Peptide Gua Sha Cream", query: "biodance collagen peptide gua sha cream", price: 26.99, src: "biodance.com US$26.99 (list US$32.00)" },
+        dupe: { brand: "Medicube", name: "PDRN Collagen Gua Sha Neck Wrinkle Cream", price: 23.1, retailer: "amazon", query: "gua sha cream", src: "amazon.com US$23.10" },
         note: "The pink jar WONI keeps on her desk — a thick cream built to be dragged with a gua sha stone. medicube's PDRN version is the closest formula at $4 less.",
         matchScore: "86% Formula Match",
         compareNote: "Same: firming gua sha cream with collagen peptides · Diff: Biodance is peptide-led and slightly pinker; medicube adds PDRN",
@@ -7125,7 +7125,7 @@ const LOOKS = [
       },
       {
         role: "Caviar PDRN gua sha cream",
-        original: { brand: "BIODANCE", name: "Caviar PDRN Gua Sha Cream", query: "biodance caviar pdrn gua sha cream", price: 26.99, src: "biodance.com US$26.99 (list US$32.00)" },
+        original: { brand: "Biodance", name: "Caviar PDRN Gua Sha Cream", query: "biodance caviar pdrn gua sha cream", price: 26.99, src: "biodance.com US$26.99 (list US$32.00)" },
         dupe: { brand: "Anua", name: "Collagen Retinol Refining Gua Sha Cream", price: 25.5, retailer: "amazon", query: "gua sha cream", src: "amazon.com US$25.50" },
         note: "The richer night version with caviar extract and PDRN for the jawline. Anua's refiner is the retinol alternative if you want smoothing too.",
         matchScore: "82% Formula Match",
@@ -7134,7 +7134,7 @@ const LOOKS = [
       },
       {
         role: "Caviar PDRN eye cream",
-        original: { brand: "BIODANCE", name: "PDRN Caviar Eye Cream", query: "biodance caviar pdrn eye cream", price: 16.99, src: "amazon.com US$16.99" },
+        original: { brand: "Biodance", name: "PDRN Caviar Eye Cream", query: "biodance caviar pdrn eye cream", price: 16.99, src: "amazon.com US$16.99" },
         dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30" },
         note: "The cream WONI taps under the eye before the gua sha stroke. COSRX's hydrogel patches are the quicker fix for morning puffiness.",
         matchScore: "80% Formula Match",
@@ -7143,8 +7143,8 @@ const LOOKS = [
       },
       {
         role: "Collagen hydrogel eye patches",
-        original: { brand: "BIODANCE", name: "Collagen Eye Patches (60 count)", query: "biodance eye patches", price: 19.0, src: "amazon.com US$19.00" },
-        dupe: { brand: "medicube", name: "Hydrogel Eye Patches with PDRN, Caffeine & Collagen (60 count)", price: 16.9, retailer: "amazon", query: "collagen eye patches", src: "amazon.com US$16.90" },
+        original: { brand: "Biodance", name: "Collagen Eye Patches (60 count)", query: "biodance eye patches", price: 19.0, src: "amazon.com US$19.00" },
+        dupe: { brand: "Medicube", name: "Hydrogel Eye Patches with PDRN, Caffeine & Collagen (60 count)", price: 16.9, retailer: "amazon", query: "collagen eye patches", src: "amazon.com US$16.90" },
         note: "The hydrogel eye patches that made Biodance famous in the US, now in a 60-count jar. medicube's PDRN patches are $2 cheaper and more cooling.",
         matchScore: "86% Formula Match",
         compareNote: "Same: 60-count collagen hydrogel under-eye patches · Diff: Biodance gel is thicker; medicube has caffeine and PDRN",
@@ -7214,7 +7214,7 @@ const LOOKS = [
       {
         role: "TXA brightening pad",
         original: { brand: "Anua", name: "Niacinamide 5 TXA Brightening Pad", query: "anua niacinamide txa pad", price: 23, src: "anua.com US$23.00 (Amazon US$17.60)" },
-        dupe: { brand: "medicube", name: "PDRN Toner Salmon DNA Milky Toner", price: 14.9, retailer: "amazon", query: "hydrating toner korean", src: "amazon.com US$14.90" },
+        dupe: { brand: "Medicube", name: "PDRN Toner Salmon DNA Milky Toner", price: 14.9, retailer: "amazon", query: "hydrating toner korean", src: "amazon.com US$14.90" },
         note: "A gentle morning pad to wipe the T-zone before the serum. medicube's milky toner is the bottle swap if you prefer to pat.",
         matchScore: "78% Formula Match",
         compareNote: "Same: first-step brightening toner · Diff: Anua is a soaked pad with TXA; medicube is a creamy PDRN toner",
@@ -7257,7 +7257,7 @@ const LOOKS = [
       {
         role: "Peptide face mist",
         original: { brand: "COSRX", name: "The Blue Peptide Bakuchiol Hydra Plump Boosting Mist", query: "cosrx blue peptide mist", price: 24, src: "cosrx.com US$24.00 (Amazon US$16.80)" },
-        dupe: { brand: "BIODANCE", name: "Collagen Peptides Jelly Serum Mist", price: 16.99, retailer: "amazon", query: "peptide mist face", src: "amazon.com US$16.99" },
+        dupe: { brand: "Biodance", name: "Collagen Peptides Jelly Serum Mist", price: 16.99, retailer: "amazon", query: "peptide mist face", src: "amazon.com US$16.99" },
         note: "The blue mist from the film — copper peptide and bakuchiol in a fine spray that goes over makeup at 3pm. Biodance's jelly mist is the $17 glow swap.",
         matchScore: "84% Formula Match",
         compareNote: "Same: peptide mist that plumps and hydrates on the go · Diff: COSRX is a watery spray with bakuchiol; Biodance is a thicker jelly-serum mist",
@@ -7266,7 +7266,7 @@ const LOOKS = [
       {
         role: "Peptide booster serum",
         original: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", query: "cosrx 6 peptide skin booster serum", retailer: "stylevana", price: 25, src: "cosrx.com US$25.00 (Amazon US$14.70)" },
-        dupe: { brand: "medicube", name: "PDRN Pink Peptide Serum with Salmon DNA", price: 14.6, retailer: "amazon", query: "korean pdrn serum", src: "amazon.com US$14.60" },
+        dupe: { brand: "Medicube", name: "PDRN Pink Peptide Serum with Salmon DNA", price: 14.6, retailer: "amazon", query: "korean pdrn serum", src: "amazon.com US$14.60" },
         note: "The first-step peptide serum COSRX pairs with the mist. medicube's PDRN peptide serum is the same first-step idea for $10 less.",
         matchScore: "84% Formula Match",
         compareNote: "Same: first-step peptide booster before moisturiser · Diff: COSRX is a clear 6-peptide serum; medicube is pink salmon-DNA PDRN",
@@ -7275,7 +7275,7 @@ const LOOKS = [
       {
         role: "PDRN repair cream",
         original: { brand: "COSRX", name: "5 PDRN NAD+ Multi Repair Cream", query: "cosrx pdrn nad cream", retailer: "stylevana", price: 25, src: "cosrx.com US$25.00 (Amazon US$17.50)" },
-        dupe: { brand: "medicube", name: "PDRN Pink Collagen Capsule Cream", price: 16.1, retailer: "amazon", query: "pdrn collagen capsule cream", src: "amazon.com US$16.10" },
+        dupe: { brand: "Medicube", name: "PDRN Pink Collagen Capsule Cream", price: 16.1, retailer: "amazon", query: "pdrn collagen capsule cream", src: "amazon.com US$16.10" },
         note: "A barrier cream that seals the peptides in. medicube's capsule cream is the cheaper PDRN moisturiser with a similar finish.",
         matchScore: "80% Formula Match",
         compareNote: "Same: PDRN repair moisturiser for a plumped barrier · Diff: COSRX adds NAD+; medicube uses collagen capsules for glow",
@@ -7283,7 +7283,7 @@ const LOOKS = [
       },
       {
         role: "Peptide eye patches",
-        original: { brand: "BIODANCE", name: "Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 count)", query: "biodance collagen eye patches", retailer: "stylevana", price: 19.0, src: "amazon.com US$19.00" },
+        original: { brand: "Biodance", name: "Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 count)", query: "biodance collagen eye patches", retailer: "stylevana", price: 19.0, src: "amazon.com US$19.00" },
         dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30" },
         note: "The under-eye step COSRX pairs with the peptides. COSRX's own peptide eye patch is $3.70 cheaper than Biodance's jar.",
         matchScore: "84% Formula Match",
@@ -7326,7 +7326,7 @@ const LOOKS = [
     items: [
       {
         role: "Hydrogel eye patches",
-        original: { brand: "LANEIGE", name: "Bouncy & Firm Hydrogel Eye Patches", query: "laneige bouncy firm eye patches", price: 27, src: "us.laneige.com US$27.00" },
+        original: { brand: "Laneige", name: "Bouncy & Firm Hydrogel Eye Patches", query: "laneige bouncy firm eye patches", price: 27, src: "us.laneige.com US$27.00" },
         dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30" },
         note: "The patch from Jin's film — a thick pink hydrogel that stays put for 15 minutes. COSRX's peptide patch is $11.70 cheaper with a similar snap.",
         matchScore: "84% Formula Match",
@@ -7335,7 +7335,7 @@ const LOOKS = [
       },
       {
         role: "Bouncy firm serum",
-        original: { brand: "LANEIGE", name: "Bouncy & Firm Serum", query: "laneige bouncy firm serum", price: 45, src: "us.laneige.com US$45.00" },
+        original: { brand: "Laneige", name: "Bouncy & Firm Serum", query: "laneige bouncy firm serum", price: 45, src: "us.laneige.com US$45.00" },
         dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 14.7, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "amazon.com US$14.70" },
         note: "The serum that turns the patch results into a routine — a bouncy, slightly tacky layer. COSRX's peptide booster is the $30-cheaper step-in.",
         matchScore: "82% Formula Match",
@@ -7344,7 +7344,7 @@ const LOOKS = [
       },
       {
         role: "Lip sleeping mask",
-        original: { brand: "LANEIGE", name: "Lip Sleeping Mask — Berry", query: "laneige lip sleeping mask", price: 25, src: "us.laneige.com US$25.00 (Amazon US$24.00)" },
+        original: { brand: "Laneige", name: "Lip Sleeping Mask — Berry", query: "laneige lip sleeping mask", price: 25, src: "us.laneige.com US$25.00 (Amazon US$24.00)" },
         dupe: { brand: "Amazon", name: "Sleeping Lip Mask with Vitamin C", price: 4.99, retailer: "amazon", query: "lip sleeping mask", src: "amazon.com US$4.99" },
         note: "The original overnight lip mask that has stayed a bestseller for a decade. The $5 Amazon mask smells sweeter but is thinner.",
         matchScore: "80% Formula Match",
@@ -7353,8 +7353,8 @@ const LOOKS = [
       },
       {
         role: "Water bank cream",
-        original: { brand: "LANEIGE", name: "Water Bank Blue Hyaluronic Moisturizer", query: "laneige water bank blue hyaluronic cream", price: 38, src: "us.laneige.com US$38.00" },
-        dupe: { brand: "medicube", name: "PDRN Pink Collagen Capsule Cream", price: 16.1, retailer: "amazon", query: "pdrn collagen capsule cream", src: "amazon.com US$16.10" },
+        original: { brand: "Laneige", name: "Water Bank Blue Hyaluronic Moisturizer", query: "laneige water bank blue hyaluronic cream", price: 38, src: "us.laneige.com US$38.00" },
+        dupe: { brand: "Medicube", name: "PDRN Pink Collagen Capsule Cream", price: 16.1, retailer: "amazon", query: "pdrn collagen capsule cream", src: "amazon.com US$16.10" },
         note: "The blue hyaluronic moisturiser that closes the routine. medicube's capsule cream is the $22-cheaper barrier alternative.",
         matchScore: "80% Formula Match",
         compareNote: "Same: lightweight moisture that locks in hydration · Diff: Laneige is a hyaluronic gel-cream; medicube is a denser PDRN capsule cream",
@@ -7616,7 +7616,7 @@ const LOOKS = [
       {
         role: "Collagen eye patch",
         original: { brand: "Abib", name: "Collagen Eye Patch Jericho Rose Jelly (60 count)", query: "abib collagen eye patch", price: 16.1, src: "amazon.com US$16.10" },
-        dupe: { brand: "medicube", name: "Hydrogel Eye Patches with PDRN, Caffeine & Collagen (60 count)", price: 16.9, retailer: "amazon", query: "collagen eye patches", src: "amazon.com US$16.90" },
+        dupe: { brand: "Medicube", name: "Hydrogel Eye Patches with PDRN, Caffeine & Collagen (60 count)", price: 16.9, retailer: "amazon", query: "collagen eye patches", src: "amazon.com US$16.90" },
         note: "The original Jericho Rose jelly patch that made Abib a name. medicube's is a cent more and adds caffeine for puffiness.",
         matchScore: "84% Formula Match",
         compareNote: "Same: collagen hydrogel eye patch with a cooling gel · Diff: Abib is rose-jelly scented; medicube adds PDRN and caffeine",
@@ -8021,7 +8021,7 @@ const LOOKS = [
     items: [
       {
         role: "White knit top",
-        original: { brand: "SELF-PORTRAIT", name: "Cream Pointelle Peplum Knit Top", query: "white short sleeve blouse", price: 327, src: "theworne.com / Self-Portrait, KRW 447,000" },
+        original: { brand: "Self-Portrait", name: "Cream Pointelle Peplum Knit Top", query: "white short sleeve blouse", price: 327, src: "theworne.com / Self-Portrait, KRW 447,000" },
         dupe: { brand: "Amazon", name: "White Short Sleeve Blouse", price: 14.99, retailer: "amazon", query: "white short sleeve blouse", src: "amazon.com US$14.99" },
         note: "A neat white short-sleeved blouse tucked into the skirt — the 1970s singer uniform. The Amazon blouse is a simple button-front in the same shape.",
         matchScore: "80% Silhouette Match",
@@ -8030,7 +8030,7 @@ const LOOKS = [
       },
       {
         role: "Black mini skirt",
-        original: { brand: "SELF-PORTRAIT", name: "Black Boucle Mini Skirt", query: "black mini skirt", price: 323, src: "theworne.com / Self-Portrait, KRW 446,000" },
+        original: { brand: "Self-Portrait", name: "Black Boucle Mini Skirt", query: "black mini skirt", price: 323, src: "theworne.com / Self-Portrait, KRW 446,000" },
         dupe: { brand: "Amazon", name: "Black Mini Skirt", price: 19.99, retailer: "amazon", query: "black mini skirt", src: "amazon.com US$19.99" },
         note: "A short black skirt that keeps the silhouette 1970s. The Amazon mini skirt is the plain version at $20.",
         matchScore: "80% Silhouette Match",
@@ -9096,7 +9096,7 @@ const LOOKS = [
         "src": "amazon.com US$17.99"
       },
       "dupe": {
-        "brand": "medicube",
+        "brand": "Medicube",
         "name": "Jelly Mist Serum with PDRN Collagen",
         "price": 9.9,
         "retailer": "amazon",
@@ -9118,7 +9118,7 @@ const LOOKS = [
         "src": "amazon.com US$6.50"
       },
       "dupe": {
-        "brand": "BIODANCE",
+        "brand": "Biodance",
         "name": "Bio-Collagen Real Deep Mask (4 sheets)",
         "price": 16.0,
         "retailer": "amazon",
@@ -9140,7 +9140,7 @@ const LOOKS = [
         "src": "amazon.com US$17.64"
       },
       "dupe": {
-        "brand": "medicube",
+        "brand": "Medicube",
         "name": "Zero Pore Pad 2.0",
         "price": 14.6,
         "retailer": "amazon",
@@ -9614,7 +9614,7 @@ const LOOKS = [
         "src": "amazon.com US$19.20"
       },
       "dupe": {
-        "brand": "LANEIGE",
+        "brand": "Laneige",
         "name": "Cream Skin Refiner",
         "price": 16.0,
         "retailer": "amazon",
@@ -9636,7 +9636,7 @@ const LOOKS = [
         "src": "amazon.com US$24.00"
       },
       "dupe": {
-        "brand": "medicube",
+        "brand": "Medicube",
         "name": "Jelly Mist Serum with PDRN Collagen",
         "price": 9.9,
         "retailer": "amazon",
@@ -9718,7 +9718,7 @@ const LOOKS = [
         "src": "amazon.com US$17.64"
       },
       "dupe": {
-        "brand": "medicube",
+        "brand": "Medicube",
         "name": "Zero Pore Pad 2.0",
         "price": 14.6,
         "retailer": "amazon",
@@ -9740,7 +9740,7 @@ const LOOKS = [
         "src": "amazon.com US$17.64"
       },
       "dupe": {
-        "brand": "medicube",
+        "brand": "Medicube",
         "name": "Zero Pore Pad 2.0",
         "price": 14.6,
         "retailer": "amazon",
@@ -9762,7 +9762,7 @@ const LOOKS = [
         "src": "amazon.com US$17.64"
       },
       "dupe": {
-        "brand": "medicube",
+        "brand": "Medicube",
         "name": "Zero Pore Pad 2.0",
         "price": 14.6,
         "retailer": "amazon",
@@ -9784,7 +9784,7 @@ const LOOKS = [
         "src": "amazon.com US$17.64"
       },
       "dupe": {
-        "brand": "medicube",
+        "brand": "Medicube",
         "name": "Zero Pore Pad 2.0",
         "price": 14.6,
         "retailer": "amazon",
@@ -9806,7 +9806,7 @@ const LOOKS = [
         "src": "amazon.com US$6.50"
       },
       "dupe": {
-        "brand": "BIODANCE",
+        "brand": "Biodance",
         "name": "Bio-Collagen Real Deep Mask (4 sheets)",
         "price": 16.0,
         "retailer": "amazon",
@@ -9932,7 +9932,7 @@ const LOOKS = [
         "src": "amazon.com US$19.20"
       },
       "dupe": {
-        "brand": "medicube",
+        "brand": "Medicube",
         "name": "Zero Pore Pad 2.0",
         "price": 14.6,
         "retailer": "amazon",
@@ -10079,7 +10079,7 @@ const LOOKS = [
         "src": "amazon.com US$25.47"
       },
       "dupe": {
-        "brand": "medicube",
+        "brand": "Medicube",
         "name": "PDRN Pink Peptide Serum with Salmon DNA",
         "price": 14.6,
         "retailer": "amazon",
@@ -10123,7 +10123,7 @@ const LOOKS = [
         "src": "amazon.com US$22.00"
       },
       "dupe": {
-        "brand": "medicube",
+        "brand": "Medicube",
         "name": "PDRN Pink Peptide Serum with Salmon DNA",
         "price": 14.6,
         "retailer": "amazon",
@@ -10145,7 +10145,7 @@ const LOOKS = [
         "src": "amazon.com US$18.00"
       },
       "dupe": {
-        "brand": "medicube",
+        "brand": "Medicube",
         "name": "PDRN Pink Collagen Capsule Cream",
         "price": 16.1,
         "retailer": "amazon",
@@ -10625,7 +10625,7 @@ const LOOKS = [
         "src": "amazon.com US$11.70"
       },
       "dupe": {
-        "brand": "LANEIGE",
+        "brand": "Laneige",
         "name": "Cream Skin Refiner",
         "price": 16.0,
         "retailer": "amazon",
@@ -12289,7 +12289,7 @@ const LOOKS = [
     {
       "role": "Brow mascara",
       "original": {
-        "brand": "PERIPERA",
+        "brand": "Peripera",
         "name": "Speedy Skinny Brow Mascara — #006 Beige Ash",
         "query": "peripera speedy skinny brow",
         "price": 9.09,
@@ -12981,7 +12981,7 @@ const LOOKS = [
     {
       "role": "Overnight wrapping mask",
       "original": {
-        "brand": "medicube",
+        "brand": "Medicube",
         "name": "Collagen Night Wrapping Mask",
         "query": "medicube collagen night wrapping mask",
         "price": 14.6,
@@ -13003,7 +13003,7 @@ const LOOKS = [
     {
       "role": "Pore toner pad",
       "original": {
-        "brand": "medicube",
+        "brand": "Medicube",
         "name": "Zero Pore Pad 2.0",
         "query": "medicube zero pore pad",
         "price": 14.6,
@@ -13025,7 +13025,7 @@ const LOOKS = [
     {
       "role": "Collagen jelly cream",
       "original": {
-        "brand": "medicube",
+        "brand": "Medicube",
         "name": "Collagen Jelly Cream",
         "query": "medicube collagen jelly cream",
         "price": 15.4,
@@ -13047,7 +13047,7 @@ const LOOKS = [
     {
       "role": "Vitamin C capsule cream",
       "original": {
-        "brand": "medicube",
+        "brand": "Medicube",
         "name": "Deep Vita C Capsule Cream",
         "query": "medicube deep vita c capsule cream",
         "price": 16.1,
@@ -13287,7 +13287,7 @@ const LOOKS = [
         "src": "amazon.com US$11.90"
       },
       "dupe": {
-        "brand": "medicube",
+        "brand": "Medicube",
         "name": "Eye Serum with Salmon DNA PDRN",
         "price": 14.6,
         "retailer": "amazon",
@@ -15963,7 +15963,7 @@ const LOOKS = [
       {
         "role": "Overnight firming mask",
         "original": {
-          "brand": "BIODANCE",
+          "brand": "Biodance",
           "name": "Caviar PDRN Real Deep Mask (4ea)",
           "query": "biodance caviar pdrn mask",
           "price": 19.0,
@@ -15985,14 +15985,14 @@ const LOOKS = [
       {
         "role": "PDRN glow mist",
         "original": {
-          "brand": "BIODANCE",
+          "brand": "Biodance",
           "name": "Caviar PDRN Jelly Serum Mist — 1.69 fl.oz",
           "query": "biodance jelly serum mist",
           "price": 16.99,
           "src": "amazon.com US$16.99"
         },
         "dupe": {
-          "brand": "medicube",
+          "brand": "Medicube",
           "name": "Jelly Mist Serum with PDRN Collagen — 2.02 fl.oz",
           "price": 14.9,
           "retailer": "amazon",
@@ -16007,14 +16007,14 @@ const LOOKS = [
       {
         "role": "PDRN capsule cream",
         "original": {
-          "brand": "BIODANCE",
+          "brand": "Biodance",
           "name": "Caviar PDRN Jelly Capsule Cream — 1.58 oz",
           "query": "biodance toning capsule cream",
           "price": 25.99,
           "src": "amazon.com US$25.99"
         },
         "dupe": {
-          "brand": "medicube",
+          "brand": "Medicube",
           "name": "PDRN Pink Collagen Capsule Cream with Salmon DNA",
           "price": 12.99,
           "retailer": "amazon",
@@ -16029,7 +16029,7 @@ const LOOKS = [
       {
         "role": "Hydrogel eye patches",
         "original": {
-          "brand": "BIODANCE",
+          "brand": "Biodance",
           "name": "Caviar PDRN Hydrogel Eye Patches — 60 Count",
           "query": "biodance collagen eye patches",
           "price": 23.0,
@@ -16114,7 +16114,7 @@ const LOOKS = [
       {
         "role": "PDRN gift set",
         "original": {
-          "brand": "medicube",
+          "brand": "Medicube",
           "name": "PDRN Glow Ritual Gift Set — 4 PC full & mini skincare",
           "query": "medicube pdrn glow ritual gift set",
           "price": 34.9,
@@ -16136,7 +16136,7 @@ const LOOKS = [
       {
         "role": "PDRN multi balm stick",
         "original": {
-          "brand": "medicube",
+          "brand": "Medicube",
           "name": "Multi Balm Stick PDRN Collagen Volume — Firming Face & Body Balm",
           "query": "medicube multi balm stick pdrn",
           "price": 19.9,
@@ -16158,7 +16158,7 @@ const LOOKS = [
       {
         "role": "Pore peptide serum",
         "original": {
-          "brand": "medicube",
+          "brand": "Medicube",
           "name": "Zero Pore One Day 10 Peptide Serum",
           "query": "medicube zero pore one day serum",
           "price": 19.8,
@@ -16180,7 +16180,7 @@ const LOOKS = [
       {
         "role": "Vitamin C capsule cream",
         "original": {
-          "brand": "medicube",
+          "brand": "Medicube",
           "name": "Capsule Cream with Deep Vitamin C — Uneven Skin Tone & Texture",
           "query": "medicube deep vita c capsule cream",
           "price": 19.9,
@@ -16295,7 +16295,7 @@ const LOOKS = [
           "src": "amazon.com US$21.00"
         },
         "dupe": {
-          "brand": "medicube",
+          "brand": "Medicube",
           "name": "Jelly Mist Serum with PDRN Collagen — 2.02 fl.oz",
           "price": 14.9,
           "retailer": "amazon",
@@ -16568,7 +16568,7 @@ const LOOKS = [
       {
         "role": "Milky toner",
         "original": {
-          "brand": "LANEIGE",
+          "brand": "Laneige",
           "name": "Cream Skin Korean Milky Toner & Moisturizer — Ceramides & Peptides",
           "query": "laneige cream skin milky toner",
           "price": 31.58,
@@ -16590,7 +16590,7 @@ const LOOKS = [
       {
         "role": "Water bank gel",
         "original": {
-          "brand": "LANEIGE",
+          "brand": "Laneige",
           "name": "Water Bank Blue Hyaluronic Gel Moisturizer",
           "query": "laneige water bank blue hyaluronic gel moisturizer",
           "price": 22.0,
@@ -16612,7 +16612,7 @@ const LOOKS = [
       {
         "role": "Overnight firming mask",
         "original": {
-          "brand": "LANEIGE",
+          "brand": "Laneige",
           "name": "Bouncy & Firm Sleeping Mask — Korean Overnight Face Mask",
           "query": "laneige bouncy firm sleeping mask",
           "price": 36.0,
@@ -16634,7 +16634,7 @@ const LOOKS = [
       {
         "role": "Blurring powder",
         "original": {
-          "brand": "LANEIGE",
+          "brand": "Laneige",
           "name": "Neo Blurring Powder — 7g, Blur Semi-Matte Finish",
           "query": "laneige neo blur cushion",
           "price": 25.0,
@@ -16656,7 +16656,7 @@ const LOOKS = [
       {
         "role": "Daily sunscreen",
         "original": {
-          "brand": "LANEIGE",
+          "brand": "Laneige",
           "name": "Hydro UV Defense Sunscreen SPF 50+",
           "query": "laneige hydro uv defense sunscreen",
           "price": 30.0,
@@ -16793,7 +16793,7 @@ const LOOKS = [
           "src": "amazon.com US$18.90"
         },
         "dupe": {
-          "brand": "medicube",
+          "brand": "Medicube",
           "name": "PDRN Pink Peptide Serum with Salmon DNA",
           "price": 18.9,
           "retailer": "amazon",
@@ -17397,7 +17397,7 @@ const LOOKS = [
           "src": "amazon.com US$14.00"
         },
         "dupe": {
-          "brand": "medicube",
+          "brand": "Medicube",
           "name": "PDRN Pink Collagen Capsule Cream with Salmon DNA",
           "price": 12.99,
           "retailer": "amazon",
@@ -17526,7 +17526,7 @@ const LOOKS = [
           "src": "amazon.com US$21.00"
         },
         "dupe": {
-          "brand": "medicube",
+          "brand": "Medicube",
           "name": "NAD EGF Firming Serum for Face & Body — 21.8",
           "price": 21.8,
           "retailer": "amazon",
@@ -17570,7 +17570,7 @@ const LOOKS = [
           "src": "amazon.com US$24.80"
         },
         "dupe": {
-          "brand": "medicube",
+          "brand": "Medicube",
           "name": "Collagen Jelly Cream — 3.71 fl.oz",
           "price": 19.98,
           "retailer": "amazon",
@@ -18851,6 +18851,24 @@ const LOOKS = [
   }
 ];
 
+/* --------------------------------------------------------------------------
+   Brand display casing — case variants in LOOKS collapse to one spelling.
+   Mirrored by BRAND_DISPLAY / canonical_brand() in scripts/build_seo.py.
+   -------------------------------------------------------------------------- */
+const BRAND_CANON = {
+  "rom&nd": "rom&nd", "espoir": "espoir", "peripera": "Peripera", "medicube": "Medicube",
+  "biodance": "Biodance", "dasique": "dasique", "laneige": "Laneige", "self-portrait": "Self-Portrait"
+};
+for (const look of LOOKS) {
+  for (const item of look.items || []) {
+    for (const side of ["original", "dupe"]) {
+      const raw = item[side] && item[side].brand;
+      const key = raw ? String(raw).trim().toLowerCase().replace(/\u2019/g, "'") : "";
+      if (BRAND_CANON[key]) item[side].brand = BRAND_CANON[key];
+    }
+  }
+}
+
 /* ==========================================================================
    COMPARISONS — the High-End vs. K-Beauty dupe table.
    Every row is also printed statically in the guide pages so the numbers are
@@ -18861,7 +18879,7 @@ const COMPARISONS = [
   {
     category: "Lips",
     highEnd: { brand: "Dior", name: "Addict Lip Glow Oil", price: 40, src: "dior.com, Dec 2026" },
-    dupe: { brand: "Rom&nd", name: "The Juicy Lasting Tint", price: 15, retailer: "stylevana", query: "romand the juicy lasting tint" },
+    dupe: { brand: "rom&nd", name: "The Juicy Lasting Tint", price: 15, retailer: "stylevana", query: "romand the juicy lasting tint" },
     difference: "Cherry oil that sits on the lip versus a water tint that stains. Identical wet shine in a photo; the tint is still there two coffees later, the oil is not.",
     matchScore: "82% Formula Match",
     checkedAt: "Checked Dec 2026",

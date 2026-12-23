@@ -99,8 +99,28 @@ BRAND_SLUG_OVERRIDE = {
     "i'm from": "im-from",
     "l'oréal paris": "loreal-paris",
 }
-BRAND_DISPLAY = {"chanel": "Chanel", "low classic": "Low Classic"}
+BRAND_CANON = {
+    "rom&nd": "rom&nd",
+    "espoir": "espoir",
+    "peripera": "Peripera",
+    "medicube": "Medicube",
+    "biodance": "Biodance",
+    "dasique": "dasique",
+    "laneige": "Laneige",
+    "self-portrait": "Self-Portrait",
+}
+BRAND_DISPLAY = {"chanel": "Chanel", "low classic": "Low Classic", **BRAND_CANON}
 BRAND_EXCLUDE = {"amazon", "yesstyle", "stylevana", "vintage"}
+
+# Thin hub rule: a brand / celebrity / show hub that links to only one look is
+# kept crawlable via internal links (follow) but kept out of the index and the
+# sitemap, so the index budget stays on pages with real depth. /products/ is
+# deliberately NOT covered — long-tail product pages are intended assets.
+THIN_HUB_MAX_LOOKS = 1
+
+
+def is_thin_hub(look_count: int) -> bool:
+    return look_count <= THIN_HUB_MAX_LOOKS
 
 SHOW_ORDER = [
     "Doctor X: Mafia in White",
@@ -855,6 +875,17 @@ def jsonld_block(obj) -> str:
 class Site:
     def __init__(self, app_src: str):
         self.looks = extract_array(app_src, "LOOKS")
+        for look in self.looks:
+            for item in look.get("items", []):
+                for side in ("original", "dupe"):
+                    d = item.get(side) or {}
+                    key = norm_brand_key(d.get("brand"))
+                    if key in BRAND_CANON:
+                        d["brand"] = BRAND_CANON[key]
+        try:
+            self.comparisons = extract_array(app_src, "COMPARISONS")
+        except ValueError:
+            self.comparisons = []
         self.asset_v = self._string_const(app_src, "ASSET_V") or "20261218k"
         self.price_checked = self._string_const(app_src, "PRICE_CHECKED") or "18 December 2026"
         self.amazon_tag = self._string_const(app_src, "amazonTag") or "kim09f4-20"
@@ -903,7 +934,7 @@ class Site:
         return self.brand_slug_map.get(norm_brand_key(brand))
 
     def brand_link(self, brand, prefix="../"):
-        text = esc(brand)
+        text = esc(brand_display(brand))
         slug = self.brand_slug_for(brand)
         if not slug:
             return text
@@ -2042,8 +2073,8 @@ def build_report_page(site: Site, today: str) -> str:
                 continue
             for it in l["items"]:
                 b = it[side]["brand"]
-                key = b.lower()  # merge case variants such as "Dasique" / "dasique"
-                st = stats.setdefault(key, {"pieces": 0, "looks": [], "brand": b})
+                key = norm_brand_key(b)  # merge case variants such as "Dasique" / "dasique"
+                st = stats.setdefault(key, {"pieces": 0, "looks": [], "brand": brand_display(b)})
                 st["pieces"] += 1
                 if l["slug"] not in [x["slug"] for x in st["looks"]]:
                     st["looks"].append(l)
@@ -2063,6 +2094,31 @@ def build_report_page(site: Site, today: str) -> str:
             out += f" · +{extra} more"
         return out
 
+    def brand_shop_cell(st):
+        """Tracked shop links for one report brand row (official / Stylevana / Amazon)."""
+        name = st["brand"]
+        key = norm_brand_key(name)
+        if key in BRAND_EXCLUDE:
+            return '<a class="hub-shop-link" href="where-to-buy-k-beauty.html">Where to buy →</a>'
+        bits = []
+        store = site.brand_store(name) or site.brand_store(key)
+        if store:
+            bits.append(
+                f'<a class="hub-shop-link" href="{attr(store["url"])}"{site.link_attrs(bool(store.get("sponsored")))} '
+                f'data-affiliate="official" data-shop="original" data-brand-name="{attr(name)}">{esc(store["name"])} →</a>'
+            )
+        sv_query = site.stylevana_brand_query(key, name)
+        if sv_query:
+            bits.append(
+                f'<a class="hub-shop-link" href="{attr(site.stylevana_awin_url(sv_query))}"{site.affiliate_attrs("stylevana")} '
+                f'data-affiliate="stylevana" data-shop="original" data-brand-name="{attr(name)}" data-query="{attr(sv_query)}">Stylevana →</a>'
+            )
+        bits.append(
+            f'<a class="hub-shop-link" href="{attr(site.amazon_search_url(name))}"{site.affiliate_attrs("amazon")} '
+            f'data-affiliate="amazon" data-shop="original" data-brand-name="{attr(name)}" data-query="{attr(name)}">Amazon →</a>'
+        )
+        return '<span class="hub-shop-cell">' + '<span class="sep">·</span>'.join(bits) + '</span>'
+
     def brand_table(stats, limit=12):
         rows = []
         for i, st in enumerate(stats[:limit], 1):
@@ -2073,6 +2129,7 @@ def build_report_page(site: Site, today: str) -> str:
                 f"<td>{st['pieces']}</td>"
                 f"<td>{len(st['looks'])}</td>"
                 f"<td>{seen_in(st)}</td>"
+                f"<td>{brand_shop_cell(st)}</td>"
                 "</tr>"
             )
         return "\n".join(rows)
@@ -2255,7 +2312,7 @@ def build_report_page(site: Site, today: str) -> str:
         <div class="guide-table-wrap">
           <table class="guide-table">
             <caption class="sr-only">Most-worn luxury and K-fashion brands in the archive</caption>
-            <thead><tr><th scope="col">Rank</th><th scope="col">Brand</th><th scope="col">Pieces (original)</th><th scope="col">Looks</th><th scope="col">Seen in</th></tr></thead>
+            <thead><tr><th scope="col">Rank</th><th scope="col">Brand</th><th scope="col">Pieces (original)</th><th scope="col">Looks</th><th scope="col">Seen in</th><th scope="col">Shop</th></tr></thead>
             <tbody>
 {brand_table(fashion_brands, 12)}
             </tbody>
@@ -2272,7 +2329,7 @@ def build_report_page(site: Site, today: str) -> str:
         <div class="guide-table-wrap">
           <table class="guide-table">
             <caption class="sr-only">Most-worn K-beauty brands in the archive</caption>
-            <thead><tr><th scope="col">Rank</th><th scope="col">Brand</th><th scope="col">Pieces (original)</th><th scope="col">Looks</th><th scope="col">Seen in</th></tr></thead>
+            <thead><tr><th scope="col">Rank</th><th scope="col">Brand</th><th scope="col">Pieces (original)</th><th scope="col">Looks</th><th scope="col">Seen in</th><th scope="col">Shop</th></tr></thead>
             <tbody>
 {brand_table(beauty_brands, 12)}
             </tbody>
@@ -2290,7 +2347,7 @@ def build_report_page(site: Site, today: str) -> str:
         <div class="guide-table-wrap">
           <table class="guide-table">
             <caption class="sr-only">Most-used dupe sources in the archive</caption>
-            <thead><tr><th scope="col">Rank</th><th scope="col">Dupe brand / retailer</th><th scope="col">Pieces (dupe)</th><th scope="col">Looks</th><th scope="col">Seen in</th></tr></thead>
+            <thead><tr><th scope="col">Rank</th><th scope="col">Dupe brand / retailer</th><th scope="col">Pieces (dupe)</th><th scope="col">Looks</th><th scope="col">Seen in</th><th scope="col">Shop</th></tr></thead>
             <tbody>
 {brand_table(dupe_brands, 12)}
             </tbody>
@@ -2762,8 +2819,9 @@ def breadcrumb_jsonld(crumbs):
     }
 
 
-def render_hub_page(site: Site, *, title_tag, desc, canonical, abs_img, blocks, crumbs, eyebrow, h1, lede, body, prefix="../"):
+def render_hub_page(site: Site, *, title_tag, desc, canonical, abs_img, blocks, crumbs, eyebrow, h1, lede, body, prefix="../", noindex=False):
     jsonld = "\n".join(jsonld_block(b) for b in blocks)
+    robots = '\n<meta name="robots" content="noindex, follow">' if noindex else ""
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -2771,7 +2829,7 @@ def render_hub_page(site: Site, *, title_tag, desc, canonical, abs_img, blocks, 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title_tag)}</title>
 <meta name="description" content="{attr(desc)}">
-<link rel="canonical" href="{canonical}">
+<link rel="canonical" href="{canonical}">{robots}
 <meta name="theme-color" content="#faf7f2">
 {ga_head(prefix, site.asset_v)}
 <meta property="og:type" content="website">
@@ -2980,6 +3038,7 @@ def build_celeb_page(site: Site, hub: HubIndex, entry, today: str) -> str:
         site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]),
         blocks=blocks, crumbs=crumbs, eyebrow=f"Celebrity edit · {n} look{pl} · {pieces} pieces",
         h1=esc(f"{name} looks, outfits & beauty dupes"), lede=lede, body=body,
+        noindex=is_thin_hub(n),
     )
 
 
@@ -3110,6 +3169,7 @@ def build_show_page(site: Site, hub: HubIndex, entry, today: str) -> str:
         site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]),
         blocks=blocks, crumbs=crumbs, eyebrow=f"Show & scene · {n} look{pl} · {pieces} pieces",
         h1=esc(f"{show} looks, outfits & beauty dupes"), lede=lede, body=body,
+        noindex=is_thin_hub(n),
     )
 
 
@@ -3227,6 +3287,7 @@ def build_brand_page(site: Site, hub: HubIndex, entry, today: str) -> str:
         blocks=blocks, crumbs=crumbs,
         eyebrow=f"Brand edit · {total} piece{"s" if total != 1 else ""} · {n_looks} look{pl_l}",
         h1=esc(f"{name} looks, dupes & where to buy"), lede=lede, body=body,
+        noindex=is_thin_hub(n_looks),
     )
 
 
@@ -4553,12 +4614,18 @@ def build_sitemap(site: Site, hub: HubIndex, today: str, products: "ProductIndex
         add(f"{SITE}/looks/{look['slug']}.html", "monthly", "0.8")
     add(f"{SITE}/celebs/", "weekly", "0.7")
     for e in hub.celeb_entries:
+        if is_thin_hub(len(e["looks"])):
+            continue
         add(f"{SITE}/celebs/{e['slug']}.html", "monthly", "0.7")
     add(f"{SITE}/shows/", "weekly", "0.7")
     for e in hub.show_entries:
+        if is_thin_hub(len(e["looks"])):
+            continue
         add(f"{SITE}/shows/{e['slug']}.html", "monthly", "0.7")
     add(f"{SITE}/brands/", "weekly", "0.7")
     for e in hub.brand_entries:
+        if is_thin_hub(len(e["looks"])):
+            continue
         add(f"{SITE}/brands/{e['slug']}.html", "monthly", "0.6")
     add(f"{SITE}/items/", "weekly", "0.7")
     for e in hub.item_entries:
@@ -4606,6 +4673,7 @@ def _write_pages(dir_path: Path, pages: dict):
 
 
 CANONICAL_RE = re.compile(r'<link rel="canonical" href="([^"]+)"')
+NOINDEX_RE = re.compile(r'<meta\s+name="robots"\s+content="[^"]*noindex', re.I)
 # Root files that intentionally carry no canonical: the GitHub Pages 404 page
 # (noindex), the Search page (noindex, follow — search results are not indexable)
 # and the Google Search Console HTML verification file.
@@ -4631,11 +4699,14 @@ def audit_canonicals(root: Path) -> list:
     """
     problems: list = []
     seen: dict = {}
+    noindex_rels: set = set()
     for page in sorted(root.rglob("*.html")):
         rel = page.relative_to(root).as_posix()
         if rel.startswith(".git/") or rel in NO_CANONICAL_FILES:
             continue
         html_text = page.read_text(encoding="utf-8")
+        if NOINDEX_RE.search(html_text):
+            noindex_rels.add(rel)
         found = CANONICAL_RE.findall(html_text)
         expected = expected_canonical(root, page)
         if len(found) != 1:
@@ -4650,7 +4721,7 @@ def audit_canonicals(root: Path) -> list:
     if sitemap.exists():
         locs = set(re.findall(r"<loc>([^<]+)</loc>", sitemap.read_text(encoding="utf-8")))
         for url, rel in seen.items():
-            if rel == "404.html":
+            if rel == "404.html" or rel in noindex_rels:
                 continue
             if url not in locs:
                 problems.append(f"{rel}: canonical {url} missing from sitemap.xml")
@@ -4720,6 +4791,87 @@ def update_index_hub_links(index_path: Path, hub: HubIndex, facets: "FacetIndex"
     if text != original:
         index_path.write_text(text, encoding="utf-8")
     return updated, missing
+
+
+COMPARE_MARK_START = "<!-- SEO:COMPARE:START -->"
+COMPARE_MARK_END = "<!-- SEO:COMPARE:END -->"
+
+
+def comparison_static_rows(site: Site) -> str:
+    """Print the home dupe ledger (COMPARISONS) as crawlable static <tr> rows.
+
+    Mirrors comparisonMarkup() in assets/app.js. When JS boots, renderComparisons()
+    replaces the tbody with the same rows (plus the #look modal anchors), so the
+    static copy is what crawlers see and the interactive copy stays as before.
+    """
+    if not site.comparisons:
+        return ""
+    index_by_slug = {l["slug"]: i for i, l in enumerate(site.looks, 1)}
+    rows = []
+    for row in site.comparisons:
+        hi = row.get("highEnd") or {}
+        du = row.get("dupe") or {}
+        if not hi or not du:
+            continue
+        save = js_round((1 - float(du["price"]) / float(hi["price"])) * 100)
+        look_slug = row.get("look") or ""
+        look_idx = index_by_slug.get(look_slug)
+        retailer = du.get("retailer", "amazon")
+        item_name = f'{du.get("brand", "")} {du.get("name", "")}'
+        query = du.get("query") or item_name
+        href = site.affiliate_url(retailer, query)
+        attrs = site.link_attrs(site.is_live(retailer))
+        look_link = ""
+        if look_slug and look_idx:
+            look_link = (f'<a class="cmp-link is-look" href="looks/{attr(look_slug)}.html">'
+                         f'Styled in Look {look_idx:02d} <span aria-hidden="true">→</span></a>')
+        match = f'<span class="cmp-match">{esc(row["matchScore"])}</span>' if row.get("matchScore") else ""
+        checked = f'<span class="cmp-checked">{esc(row["checkedAt"])}</span>' if row.get("checkedAt") else ""
+        rows.append("\n".join([
+            '            <tr>',
+            f'              <th scope="row" data-label="Category"><span class="cmp-cat">{esc(row.get("category", ""))}</span></th>',
+            '              <td data-label="High-end">',
+            f'                <span class="cmp-brand">{esc(hi.get("brand", ""))}</span>',
+            f'                <span class="cmp-name">{esc(hi.get("name", ""))}</span>',
+            f'                <span class="cmp-price">{fmt_usd(hi["price"])}</span>',
+            '              </td>',
+            '              <td data-label="K-beauty dupe">',
+            f'                <span class="cmp-brand">{esc(du.get("brand", ""))}</span>',
+            f'                <span class="cmp-name">{esc(du.get("name", ""))}</span>',
+            f'                <span class="cmp-price is-dupe">{fmt_usd(du["price"])}</span>',
+            '              </td>',
+            f'              <td data-label="What changes"><p class="cmp-diff">{match}{esc(row.get("difference", ""))}</p>{checked}</td>',
+            f'              <td data-label="You save"><span class="cmp-save">{save}%</span></td>',
+            '              <td data-label="Shop">',
+            '                <span class="cmp-links">',
+            f'                  <a class="cmp-link" href="{attr(href)}"{attrs} data-affiliate="{attr(retailer)}" data-shop="dupe" data-look-slug="{attr(look_slug or "dupe-table")}" data-brand-name="{attr(du.get("brand", ""))}" data-item="{attr(item_name)}" data-query="{attr(query)}">{esc(site.retailer_label(retailer))} <span aria-hidden="true">→</span></a>',
+            f'                  {look_link}',
+            '                </span>',
+            '              </td>',
+            '            </tr>',
+        ]))
+    return "\n".join(rows)
+
+
+def update_index_compare(index_path: Path, site: Site) -> bool:
+    """Keep static COMPARISONS rows inside index.html's #compare-body tbody."""
+    if not site.comparisons:
+        return False
+    text = index_path.read_text(encoding="utf-8")
+    block = (f"{COMPARE_MARK_START}\n" + comparison_static_rows(site) + f"\n            {COMPARE_MARK_END}")
+    pattern = re.compile(r"<!-- SEO:COMPARE:START -->.*?<!-- SEO:COMPARE:END -->", re.S)
+    if pattern.search(text):
+        new_text = pattern.sub(lambda m: block, text, count=1)
+    else:
+        tbody = re.compile(r'(<tbody id="compare-body">)(.*?)(</tbody>)', re.S)
+        if not tbody.search(text):
+            print("[warn] compare-body tbody not found in index.html; static ledger skipped", file=sys.stderr)
+            return False
+        new_text = tbody.sub(lambda m: m.group(1) + "\n            " + block + "\n          " + m.group(3), text, count=1)
+    if new_text != text:
+        index_path.write_text(new_text, encoding="utf-8")
+        return True
+    return False
 
 
 def noscript_block(site: Site) -> str:
@@ -4913,6 +5065,7 @@ def main() -> int:
 
     changed_index = update_index_noscript(root / "index.html", site)
     hub_updated, hub_missing = update_index_hub_links(root / "index.html", hub, facets=facets)
+    compare_updated = update_index_compare(root / "index.html", site)
     count_updated = update_look_count(
         [root / "index.html", root / "guides" / "index.html"], len(site.looks))
 
@@ -4933,6 +5086,7 @@ def main() -> int:
     print(f"index noscript: {'updated' if changed_index else 'unchanged'}")
     print(f"index hub links: {', '.join(hub_updated) if hub_updated else 'unchanged'}"
           + (f" (missing markers: {', '.join(hub_missing)})" if hub_missing else ""))
+    print(f"index dupe ledger: {'updated' if compare_updated else 'unchanged'} ({len(site.comparisons)} static rows)")
     print(f"look count ({len(site.looks)}): {', '.join(count_updated) if count_updated else 'unchanged'}")
     print(f"canonical audit: {'OK' if not canon_problems else str(len(canon_problems)) + ' problem(s)'}")
     return 1 if canon_problems else 0
