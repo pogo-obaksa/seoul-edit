@@ -272,7 +272,6 @@ button { font: inherit; color: inherit; }
   color: var(--ink-2);
 }
 
-.hero .lede-short { display: none; }
 
 .hero-actions {
   display: flex;
@@ -1986,6 +1985,68 @@ button { font: inherit; color: inherit; }
   background: var(--ink);
   color: var(--paper);
 }
+/* match confidence labels: EXACT MATCH / SIMILAR / INSPIRED — square hairline
+   tags, monochrome editorial (no pills) */
+.item-col-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 4px;
+}
+.item-col-tags .item-badge { margin-bottom: 0; }
+.match-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 6px;
+  border: 1px solid var(--rule-2);
+  background: var(--paper);
+  color: var(--ink-2);
+  font-family: var(--sans);
+  font-size: 8.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.match-tag.match-exact {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+.match-tag.match-similar {
+  border-color: var(--muted);
+  background: transparent;
+  color: var(--ink);
+}
+.match-tag.match-inspired {
+  border-style: dashed;
+  border-color: var(--muted-2);
+  background: transparent;
+  color: var(--muted);
+}
+.match-key {
+  margin: 12px 0 0;
+  padding: 0 0 12px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 11px;
+  line-height: 1.9;
+  color: var(--muted);
+}
+.match-key b {
+  margin-right: 4px;
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.match-key .match-tag { vertical-align: 1px; margin: 0 2px 0 6px; }
+.match-key b + .match-tag { margin-left: 4px; }
+.look-compare-table .match-tag,
+.product-used-meta .match-tag { margin-left: 4px; vertical-align: 1px; }
+.product-used-meta .match-tag { margin: 0 0 0 2px; }
 .item-col .brand { color: var(--muted); font-size: 11.5px; letter-spacing: 0.04em; }
 .item-col .name { color: var(--muted); font-size: 13px; line-height: 1.4; }
 .item-col.dupe .name { color: var(--ink); font-weight: 500; }
@@ -2657,12 +2718,12 @@ button { font: inherit; color: inherit; }
     margin-top: 10px;
     font-size: 13px;
     line-height: 1.5;
-    display: block;
-    overflow: visible;
     max-width: none;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
   }
-  .hero-copy .lede-long { display: none; }
-  .hero-copy .lede-short { display: inline; }
   .hero-actions { margin-top: 12px; gap: 8px 10px; }
   .hero-actions .btn { padding: 0 16px; font-size: 10px; }
   .hero-strip { display: none; }
@@ -3897,6 +3958,7 @@ a.brand-link:hover { border-color: currentColor; color: var(--ink); }
 .product-price { margin: 0 0 18px; font-size: 14px; color: var(--muted); }
 .product-price b { font-family: var(--display); font-weight: 400; font-size: 26px; color: var(--ink); letter-spacing: -0.01em; margin-right: 6px; font-variant-numeric: tabular-nums; }
 .product-match { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; margin: 0 0 18px; }
+.product-match + .match-key { margin-top: -8px; }
 .product-compare { font-size: 12px; line-height: 1.55; color: var(--ink-2); }
 .product-body .hub-stats { margin: 22px 0 30px; }
 .product-subhead { margin: 34px 0 4px; padding-top: 16px; border-top: 1px solid var(--rule); font-family: var(--display); font-weight: 400; font-size: 24px; letter-spacing: -0.01em; }

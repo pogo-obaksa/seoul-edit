@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261223a";
+const ASSET_V = "20261223b";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -280,6 +280,56 @@ const linkAttrs = (sponsored) =>
     : ' target="_blank" rel="noopener noreferrer"';
 
 const affiliateLinkAttrs = (retailer) => linkAttrs(isLive(retailer));
+
+/* ------------------------------------------------ match confidence labels
+   EXACT MATCH / SIMILAR / INSPIRED (WornOnTV-style). Derived from the data,
+   never guessed upward:
+     EXACT     brand is named in this look's own title, credit or episode
+               (the credited campaign brand). A dupe side is only EXACT when
+               the same brand is credited AND its product name is spelled out
+               in the reference (4+ distinctive name words).
+     SIMILAR   the original side when its brand is not credited (a look-alike
+               reference piece, not a confirmed ID); or a dupe rated 80%+.
+     INSPIRED  a dupe rated under 80% — same role, changed formula or shade.
+   Optional per-side override: original.match / dupe.match = "EXACT" |
+   "SIMILAR" | "INSPIRED" (use only with a source that confirms it).
+   scripts/build_seo.py mirrors this function exactly.
+   ------------------------------------------------------------------------- */
+const MATCH_TEXT = { EXACT: "Exact match", SIMILAR: "Similar", INSPIRED: "Inspired" };
+const _MATCH_RETAILERS = new Set(["amazon", "yesstyle", "stylevana"]);
+const _MATCH_STOP = new Set("for the and with ml oz gr spf set pack count sheets ea amazon listing official version women men unisex korean k beauty skincare face facial care size refill new free plus".split(" "));
+const matchWords = (value) => ` ${String(value || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()} `;
+const matchTokens = (value) => {
+  const out = new Set();
+  String(value || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").split(" ").forEach((t) => {
+    if (t.length >= 2 && !_MATCH_STOP.has(t)) out.add(t);
+  });
+  return out;
+};
+function matchLabel(look, item, side) {
+  const d = (item && item[side]) || {};
+  const explicit = String(d.match || "").trim().toUpperCase();
+  if (MATCH_TEXT[explicit]) return explicit;
+  const refRaw = [look.title, look.credit, look.episode].map((v) => v || "").join(" ");
+  const ref = matchWords(refRaw);
+  const brand = matchWords(d.brand).trim();
+  if (brand && !_MATCH_RETAILERS.has(brand) && ref.includes(` ${brand} `)) {
+    if (side === "original") return "EXACT";
+    const refTokens = matchTokens(refRaw);
+    let overlap = 0;
+    matchTokens(d.name).forEach((t) => { if (refTokens.has(t)) overlap += 1; });
+    if (overlap >= 4) return "EXACT";
+  }
+  if (side === "original") return "SIMILAR";
+  const m = String(item.matchScore || "").match(/(\d+)\s*%/);
+  const score = m ? Number(m[1]) : 80;
+  return score >= 80 ? "SIMILAR" : "INSPIRED";
+}
+function matchTagMarkup(label) {
+  const text = MATCH_TEXT[label] || label;
+  return `<span class="match-tag match-${String(label || "").toLowerCase()}">${text}</span>`;
+}
+const MATCH_KEY_HTML = `<p class="match-key"><b>Match key</b> ${matchTagMarkup("EXACT")} brand named in the look’s credited film or campaign · ${matchTagMarkup("SIMILAR")} different piece, same silhouette or formula (80%+ match) · ${matchTagMarkup("INSPIRED")} same role, but formula, shade or finish changed.</p>`;
 
 /* ==========================================================================
    LOOKS
@@ -20595,6 +20645,10 @@ function itemMarkup(item, look, index) {
   const origShop = orig.store ? orig.store.name : retailerLabel(orig.retailer);
   const itemSave = Math.min(99, Math.max(0, Math.round((1 - item.dupe.price / item.original.price) * 100)));
   const match = item.matchScore ? `<span class="item-match">${item.matchScore}</span>` : "";
+  const origLabel = matchLabel(look, item, "original");
+  const dupeLabel = matchLabel(look, item, "dupe");
+  const origTag = matchTagMarkup(origLabel);
+  const dupeTag = matchTagMarkup(dupeLabel);
   const compare = compareNoteMarkup(item.compareNote);
   const checked = item.checkedAt ? `<p class="item-checked">${item.checkedAt}</p>` : "";
   const swatch = swatchMarkup(item);
@@ -20612,14 +20666,14 @@ function itemMarkup(item, look, index) {
       ${swatch}
       <div class="item-cols">
         <div class="item-col orig">
-          <span class="item-badge">Original</span>
+          <span class="item-col-tags"><span class="item-badge">Original</span>${origTag}</span>
           ${brandMarkup(item.original.brand)}
           <a class="name item-product-link" href="products/${origSlug}.html" title="View product page">${item.original.name}</a>
           <span class="amt">${fmtUSD(item.original.price)}</span>
           ${koreaTipMarkup(origTip)}
         </div>
         <div class="item-col dupe">
-          <span class="item-badge">Dupe · Save ${itemSave}%</span>
+          <span class="item-col-tags"><span class="item-badge">Dupe · Save ${itemSave}%</span>${dupeTag}</span>
           ${brandMarkup(item.dupe.brand)}
           <a class="name item-product-link" href="products/${dupeSlug}.html" title="View product page">${item.dupe.name}</a>
           <span class="amt">${fmtUSD(item.dupe.price)}</span>
@@ -20672,6 +20726,7 @@ function openLook(slug) {
         ${referenceMarkup(look)}
 
         <div class="items-head"><h3>The breakdown</h3><span>${look.items.length} pieces</span></div>
+        ${MATCH_KEY_HTML}
         ${look.items.map((item, i) => itemMarkup(item, look, i)).join("")}
 
         <div class="modal-cta">

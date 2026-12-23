@@ -1287,6 +1287,72 @@ def swatch_html(item) -> str:
           </div>'''
 
 
+# --------------------------------------------------------------------------
+# Match confidence labels — EXACT / SIMILAR / INSPIRED (mirrors assets/app.js)
+# --------------------------------------------------------------------------
+
+MATCH_TEXT = {"EXACT": "Exact match", "SIMILAR": "Similar", "INSPIRED": "Inspired"}
+_MATCH_RETAILERS = {"amazon", "yesstyle", "stylevana"}
+_MATCH_STOP = set(
+    "for the and with ml oz gr spf set pack count sheets ea amazon listing official version "
+    "women men unisex korean k beauty skincare face facial care size refill new free plus".split()
+)
+
+
+def _match_words(value) -> str:
+    return " " + " ".join(re.sub(r"[^a-z0-9]+", " ", str(value or "").lower()).split()) + " "
+
+
+def _match_tokens(value) -> set:
+    return {t for t in re.findall(r"[a-z0-9]+", str(value or "").lower())
+            if len(t) >= 2 and t not in _MATCH_STOP}
+
+
+def match_label(look, item, side) -> str:
+    """EXACT / SIMILAR / INSPIRED for one side of one item, derived from the data.
+
+    EXACT     brand is named in the look's own title, credit or episode (the
+              credited campaign brand). A dupe side is EXACT only when the same
+              brand is credited AND its product name is spelled out in the
+              reference (4+ distinctive name words).
+    SIMILAR   the original side when its brand is not credited (a look-alike
+              reference piece, not a confirmed ID); or a dupe rated 80%+.
+    INSPIRED  a dupe rated under 80% (same role, formula/shade changed).
+    Optional per-side override: item[side]['match'] = EXACT | SIMILAR | INSPIRED.
+    """
+    d = item.get(side) or {}
+    explicit = str(d.get("match") or "").strip().upper()
+    if explicit in MATCH_TEXT:
+        return explicit
+    ref_raw = " ".join(str(look.get(k) or "") for k in ("title", "credit", "episode"))
+    ref = _match_words(ref_raw)
+    brand = _match_words(d.get("brand")).strip()
+    if brand and brand not in _MATCH_RETAILERS and f" {brand} " in ref:
+        if side == "original":
+            return "EXACT"
+        if len(_match_tokens(d.get("name")) & _match_tokens(ref_raw)) >= 4:
+            return "EXACT"
+    if side == "original":
+        return "SIMILAR"
+    m = re.search(r"(\d+)\s*%", str(item.get("matchScore") or ""))
+    score = int(m.group(1)) if m else 80
+    return "SIMILAR" if score >= 80 else "INSPIRED"
+
+
+def match_tag_html(label: str) -> str:
+    text = MATCH_TEXT.get(label, label)
+    return f'<span class="match-tag match-{esc(str(label).lower())}">{esc(text)}</span>'
+
+
+def match_key_html() -> str:
+    return (
+        '<p class="match-key"><b>Match key</b> '
+        f'{match_tag_html("EXACT")} brand named in the look’s credited film or campaign · '
+        f'{match_tag_html("SIMILAR")} different piece, same silhouette or formula (80%+ match) · '
+        f'{match_tag_html("INSPIRED")} same role, but formula, shade or finish changed.</p>'
+    )
+
+
 def compare_note_html(note) -> str:
     """"Same: … · Diff: …" one-liner, each half toned separately."""
     if not note:
@@ -1379,6 +1445,8 @@ def item_markup(site: Site, item, look, index: int = 0, prefix: str = "../") -> 
     dupe_slug = product_slug(item["dupe"]["brand"], item["dupe"]["name"])
     match = (f'<span class="item-match">{esc(item["matchScore"])}</span>'
              if item.get("matchScore") else "")
+    orig_tag = match_tag_html(match_label(look, item, "original"))
+    dupe_tag = match_tag_html(match_label(look, item, "dupe"))
     compare = compare_note_html(item.get("compareNote"))
     checked = (f'<p class="item-checked">{esc(item["checkedAt"])}</p>'
                if item.get("checkedAt") else "")
@@ -1395,14 +1463,14 @@ def item_markup(site: Site, item, look, index: int = 0, prefix: str = "../") -> 
           {swatch}
           <div class="item-cols">
             <div class="item-col orig">
-              <span class="item-badge">Original</span>
+              <span class="item-col-tags"><span class="item-badge">Original</span>{orig_tag}</span>
               {site.brand_link(item["original"]["brand"])}
               <a class="name item-product-link" href="{prefix}products/{orig_slug}.html" title="View product page">{esc(item["original"]["name"])}</a>
               <span class="amt">{fmt_usd(item["original"]["price"])}</span>
               {orig_tip}
             </div>
             <div class="item-col dupe">
-              <span class="item-badge">Dupe · Save {save}%</span>
+              <span class="item-col-tags"><span class="item-badge">Dupe · Save {save}%</span>{dupe_tag}</span>
               {site.brand_link(item["dupe"]["brand"])}
               <a class="name item-product-link" href="{prefix}products/{dupe_slug}.html" title="View product page">{esc(item["dupe"]["name"])}</a>
               <span class="amt">{fmt_usd(item["dupe"]["price"])}</span>
@@ -1426,6 +1494,8 @@ def comparison_table(look, t) -> str:
     rows = []
     for item in look["items"]:
         save = item_save_pct(item)
+        orig_tag = match_tag_html(match_label(look, item, "original"))
+        dupe_tag = match_tag_html(match_label(look, item, "dupe"))
         match_score = esc(item.get("matchScore", ""))
         compare = esc(item.get("compareNote", ""))
         checked = esc(item.get("checkedAt", ""))
@@ -1445,9 +1515,9 @@ def comparison_table(look, t) -> str:
             "          <tr>"
             f"<td>{esc(item['role'])}</td>"
             f"<td class=\"tbl-match-cell\">{match_cell}</td>"
-            f"<td><b>{esc(item['original']['brand'])}</b> {esc(item['original']['name'])}</td>"
+            f"<td><b>{esc(item['original']['brand'])}</b> {esc(item['original']['name'])} {orig_tag}</td>"
             f"<td>{fmt_usd(item['original']['price'])}</td>"
-            f"<td><b>{esc(item['dupe']['brand'])}</b> {esc(item['dupe']['name'])}</td>"
+            f"<td><b>{esc(item['dupe']['brand'])}</b> {esc(item['dupe']['name'])} {dupe_tag}</td>"
             f"<td>{fmt_usd(item['dupe']['price'])}</td>"
             f"<td class=\"save\">{save}%</td>"
             "</tr>"
@@ -1908,6 +1978,7 @@ def build_look_page(site: Site, look, idx, looks) -> str:
 {ref_html}
 
           <div class="items-head"><h3>Original vs. dupe comparison</h3><span>{len(look["items"])} pieces</span></div>
+          {match_key_html()}
 {comparison_table(look, t)}
 
           <h2 class="look-subhead">The breakdown, piece by piece</h2>
@@ -2490,6 +2561,7 @@ class ProductIndex:
                         "look": look, "look_slug": look["slug"], "look_index": li + 1, "item_index": ii,
                         "side": side, "role": item["role"], "price": price,
                         "matchScore": item.get("matchScore", ""), "compareNote": item.get("compareNote", ""),
+                        "match": match_label(look, item, side),
                         "note": item.get("note", ""), "checkedAt": item.get("checkedAt", ""),
                         "src": d.get("src", ""), "retailer": d.get("retailer") or ("amazon" if side == "original" else ""),
                     })
@@ -2549,7 +2621,7 @@ class ProductIndex:
             {
                 "look_slug": occ["look_slug"], "look_title": occ["look"]["title"],
                 "look_index": occ["look_index"], "side": occ["side"], "role": occ["role"],
-                "price": occ["price"], "matchScore": occ["matchScore"],
+                "price": occ["price"], "matchScore": occ["matchScore"], "match": occ["match"],
                 "compareNote": occ["compareNote"], "note": occ["note"],
             }
             for occ in p["occurrences"]
@@ -3516,11 +3588,13 @@ def product_looks_block(site: Site, p) -> str:
     for d in p["usedInDetail"]:
         side_label = "Original" if d["side"] == "original" else "Dupe"
         match = f' <span class="offer-note">{esc(d["matchScore"])}</span>' if d.get("matchScore") else ""
+        label = match_tag_html(d["match"]) if d.get("match") else ""
         note = f'<p class="product-used-note">{esc(d["note"])}</p>' if d.get("note") else ""
+        label_bit = f' · <span class="product-used-label">{label}</span>' if label else ""
         rows.append(
             f'''        <li class="product-used-item">
           <a class="product-used-look" href="../looks/{d['look_slug']}.html"><strong>{esc(d["look_title"])}</strong> <span aria-hidden="true">→</span></a>
-          <span class="product-used-meta">Look {d['look_index']:02d} · {side_label} · {esc(d["role"])} · {fmt_usd(d["price"])}{match}</span>
+          <span class="product-used-meta">Look {d['look_index']:02d} · {side_label} · {esc(d["role"])} · {fmt_usd(d["price"])}{match}{label_bit}</span>
           {note}
         </li>'''
         )
@@ -3615,11 +3689,16 @@ def build_product_page(site: Site, products: "ProductIndex", p, today: str) -> s
     match_line = ""
     if p["matchScores"] or p["compareNotes"]:
         bits = []
+        occ_labels = [o["match"] for o in p["occurrences"] if o.get("match")]
+        if occ_labels:
+            dominant = max(sorted(set(occ_labels)), key=occ_labels.count)
+            bits.append(match_tag_html(dominant))
         if p["matchScores"]:
             bits.append(f'<span class="item-match">{esc(" / ".join(p["matchScores"][:2]))}</span>')
         if p["compareNotes"]:
             bits.append(f'<span class="product-compare">{" · ".join(esc(c) for c in p["compareNotes"][:2])}</span>')
         match_line = f'<div class="product-match">{" ".join(bits)}</div>'
+        match_line += "\n        " + match_key_html()
 
     facts = hub_stats_html([
         ("Price", fmt_usd(p["priceUSD"]) if p["priceLow"] == p["priceHigh"] else price_line),
@@ -3650,7 +3729,7 @@ def build_product_page(site: Site, products: "ProductIndex", p, today: str) -> s
         </section>
         <section class="product-looks" aria-labelledby="product-looks-title">
           <h2 class="product-subhead" id="product-looks-title">Also worn / used in</h2>
-          <p class="hub-section-note">The {n_looks} look{'s' if n_looks != 1 else ''} in the archive that list {esc(p["brand"])} {esc(p["name"])} — open a look for the full breakdown, official film and dupe swap.</p>
+          <p class="hub-section-note">The {n_looks} look{'s' if n_looks != 1 else ''} in the archive that list {esc(p["brand"])} {esc(p["name"])} — open a look for the full breakdown, official film and dupe swap. The label beside each look is the match confidence for that side of the swap.</p>
           <ul class="product-used-list">
 {product_looks_block(site, p)}
           </ul>
