@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261223e";
+const ASSET_V = "20261224a";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -18845,6 +18845,3533 @@ const LOOKS = [
         "note": "The charcoal puffer jacket that keeps his episode 5 silhouette sharp and structured outdoors. The $40 waterproof puffer is the $145-cheaper winter coat.",
         "matchScore": "80% Silhouette Match",
         "compareNote": "Same: charcoal padded puffer jacket with a stand collar · Diff: INSILENCE's M69 is a matte technical shell with a boxy cut, the dupe is a classic quilted nylon puffer",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "Haeni (haeni beauty)",
+    "show": "Creator Video",
+    "episode": "해니 haeni beauty — 뭔가 남다른 고급스러운 느낌✨우아하고 지적인 어른여자 메이크업 (YouTube, Dec 2026)",
+    "shopQuery": {
+      "amazon": "korean makeup",
+      "yesstyle": "korean makeup",
+      "stylevana": "korean makeup"
+    },
+    "eyebrow": "Creator Picks",
+    "cat": "creator",
+    "tags": [
+      "creator",
+      "kbeauty",
+      "elegant",
+      "winter",
+      "makeup"
+    ],
+    "styles": [
+      "clean-girl",
+      "office-chic"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "date"
+    ],
+    "concern": [
+      "dryness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "creator-haeni-elegant-expensive-makeup",
+    "section": "creator",
+    "title": "Haeni's Elegant Expensive-Looking Makeup: The Polished Adult-Woman Routine",
+    "cardLabel": "Haeni",
+    "image": "assets/img/look-creator-haeni-elegant-expensive-makeup.jpg",
+    "alt": "Haeni showing her elegant, sophisticated makeup look in her December 2026 video",
+    "credit": "해니 haeni beauty — 뭔가 남다른 고급스러운 느낌 우아하고 지적인 어른여자 메이크업 (YouTube)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@haenibeauty",
+      "caption": "Haeni builds a quiet, polished winter face — glow base, skin-like foundation, grey-cool contour, thin brows and a syrupy nude lip — in her elegant December tutorial.",
+      "embedUrl": "https://www.youtube.com/embed/A2lyNzbXxaI",
+      "postUrl": "https://www.youtube.com/watch?v=A2lyNzbXxaI"
+    },
+    "blurb": "Haeni's December tutorial is the grown-up counterpart to her glitter look: it goes for a calm, expensive face built on a glow base (ABOUT TONE Blending Glow Base, $15.71), a skin-like foundation (ABOUT TONE Skin Layer Fit $20.00) and a full-cover layer (MAKE UP FOR EVER HD Skin Full Cover $37.14), then sculpts with a grey-cool contour (rom&nd Better Than Contour $17.14) and a fine-wire brow (Entropy Tough Brow Sculpturer $12.86). Thirteen of the products she lists come to about $209 at list and $115 with the dupes below.",
+    "items": [
+      {
+        "role": "Glow base",
+        "original": {
+          "brand": "ABOUT TONE",
+          "name": "Blending Glow Base — 04 Warm Beige",
+          "query": "about tone blending glow base",
+          "price": 15.71,
+          "src": "Haeni video description, KRW 22,000"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Halo Glow Beauty Wand",
+          "price": 10.0,
+          "retailer": "amazon",
+          "query": "elf halo glow beauty wand",
+          "src": "amazon.com US$10.00"
+        },
+        "note": "The luminous beige base Haeni taps over the high points before foundation so the face reads lit from within, not shiny. e.l.f.'s Halo Glow wand is the $6-cheaper liquid glow that does the same job.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: sheer liquid glow base dabbed on the cheekbones and nose bridge · Diff: ABOUT TONE is a pale beige tone-up base for the whole face, e.l.f. is a champagne highlighter wand",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Skin-like foundation",
+        "original": {
+          "brand": "ABOUT TONE",
+          "name": "Skin Layer Fit Foundation — 21.5 Warm Beige",
+          "query": "about tone skin layer fit foundation",
+          "price": 20.0,
+          "src": "Haeni video description, KRW 28,000"
+        },
+        "dupe": {
+          "brand": "Maybelline",
+          "name": "Fit Me Matte + Poreless Foundation",
+          "price": 8.98,
+          "retailer": "amazon",
+          "query": "maybelline fit me foundation",
+          "src": "amazon.com US$8.98"
+        },
+        "note": "The thin, second-skin foundation she builds in a warm beige — enough coverage to blur, light enough to look like bare skin. Maybelline Fit Me is the $11-cheaper everyday base.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: medium-coverage liquid foundation with a natural satin finish · Diff: ABOUT TONE is a lighter Korean water-silicone formula, Fit Me sets to a more matte finish",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Full-cover base layer",
+        "original": {
+          "brand": "MAKE UP FOR EVER",
+          "name": "HD Skin Full Cover Foundation — 1B00",
+          "query": "make up for ever hd skin full cover",
+          "price": 37.14,
+          "src": "Haeni video description, KRW 52,000"
+        },
+        "dupe": {
+          "brand": "MISSHA",
+          "name": "Magic Cushion Foundation — No.21 Light Beige",
+          "price": 12.1,
+          "retailer": "amazon",
+          "query": "korean cushion foundation",
+          "src": "amazon.com US$12.10"
+        },
+        "note": "The heavier full-cover formula Haeni dabs only where the skin needs it, so the finish stays natural. MISSHA's Magic Cushion is the $25-cheaper Korean base with the same light-beige tone.",
+        "matchScore": "78% Finish Match",
+        "compareNote": "Same: buildable full-coverage Korean base in a light beige · Diff: MUFE is a liquid HD formula, MISSHA is a dewy cushion compact with a refill",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Full-cover concealer",
+        "original": {
+          "brand": "Malu Wilz",
+          "name": "Camouflage Cream Waterproof Concealer — No.1 / No.13",
+          "query": "malu wilz camouflage concealer",
+          "price": 27.14,
+          "src": "Haeni video description, KRW 38,000"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Hydrating Camo Concealer",
+          "price": 8.0,
+          "retailer": "amazon",
+          "query": "elf hydrating camo concealer",
+          "src": "amazon.com US$8.00"
+        },
+        "note": "The creamy, waterproof pot concealer she pinches on with a tiny brush for blemishes and dark circles. e.l.f.'s Hydrating Camo is the $19-cheaper full-cover liquid.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: high-coverage concealer that sits on blemishes without sliding · Diff: Malu Wilz is a thick wax-based cream pot, e.l.f. is a lighter hydrating liquid",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Setting powder",
+        "original": {
+          "brand": "CANMAKE",
+          "name": "Secret Beauty Powder — 02 Natural",
+          "query": "canmake secret beauty powder",
+          "price": 12.14,
+          "src": "Haeni video description, KRW 17,000"
+        },
+        "dupe": {
+          "brand": "Maybelline",
+          "name": "Fit Me Matte + Poreless Loose Powder",
+          "price": 8.98,
+          "retailer": "amazon",
+          "query": "maybelline fit me loose powder",
+          "src": "amazon.com US$8.98"
+        },
+        "note": "The fine Japanese pressed powder she presses into the T-zone and under-eye to blur pores without chalk. Fit Me loose powder is the $3-cheaper translucent set.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: finely milled translucent setting powder for the T-zone · Diff: CANMAKE is a pressed silky powder with a slight beige cast, Fit Me is a loose translucent powder",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Grey-cool contour",
+        "original": {
+          "brand": "rom&nd",
+          "name": "Better Than Contour — 02 Gray Cool 20.5g",
+          "query": "romand better than contour gray cool",
+          "price": 17.14,
+          "src": "Haeni video description, KRW 24,000"
+        },
+        "dupe": {
+          "brand": "ETUDE",
+          "name": "Reborn Maker Cream Contour Stick — Cool Toned",
+          "price": 15.99,
+          "retailer": "amazon",
+          "query": "etude reborn maker contour stick",
+          "src": "amazon.com US$15.99"
+        },
+        "note": "The grey-cool contour she sweeps under the cheekbone and along the nose bridge — the key to the sculpted, expensive-looking face. ETUDE's cool-toned contour stick is the $1-cheaper swap.",
+        "matchScore": "82% Shade Match",
+        "compareNote": "Same: cool-toned Korean contour for cheekbone and nose shading · Diff: rom&nd is a pressed powder palette, ETUDE is a cream stick that blends with a finger",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Fine-wire eyebrow",
+        "original": {
+          "brand": "Entropy",
+          "name": "Tough Brow Sculpturer — S2 Walnut 0.18g",
+          "query": "entropy tough brow sculpturer",
+          "price": 12.86,
+          "src": "Haeni video description, KRW 18,000"
+        },
+        "dupe": {
+          "brand": "ETUDE",
+          "name": "Drawing Eye Brow Pro — Dark Brown",
+          "price": 8.99,
+          "retailer": "amazon",
+          "query": "korean brow pencil",
+          "src": "amazon.com US$8.99"
+        },
+        "note": "The hard, hair-thin brow pencil Haeni draws a soft walnut arch with for the intellectual look. ETUDE's Drawing Eye Brow Pro is the $4-cheaper fine-tip pencil.",
+        "matchScore": "82% Shade Match",
+        "compareNote": "Same: fine-tip Korean brow pencil for natural hair strokes · Diff: Entropy is a firmer defining pencil in a cooler walnut, ETUDE is softer and more forgiving",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Rose-brown eyeshadow",
+        "original": {
+          "brand": "Cezanne",
+          "name": "Bitter Tone Eye Shadow — 02 Dry Rose",
+          "query": "cezanne bitter tone eyeshadow",
+          "price": 10.71,
+          "src": "Haeni video description, KRW 15,000"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Bite-Size Eyeshadow Palette — Berry Bad",
+          "price": 7.76,
+          "retailer": "amazon",
+          "query": "elf bite size eyeshadow palette",
+          "src": "amazon.com US$7.76"
+        },
+        "note": "A single dry-rose shade she washes over the lid for depth that reads expensive instead of loud. e.l.f.'s Bite-Size palette is the $3-cheaper matte-rose mini.",
+        "matchScore": "80% Shade Match",
+        "compareNote": "Same: muted rose matte that builds a soft depth on the lid · Diff: Cezanne is a sheer Japanese pressed shadow, e.l.f. is a creamier four-pan palette",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Grey eyeliner",
+        "original": {
+          "brand": "CANMAKE",
+          "name": "Creamy Touch Liner — 11 Cloudy Gray",
+          "query": "canmake creamy touch liner",
+          "price": 9.29,
+          "src": "Haeni video description, KRW 13,000"
+        },
+        "dupe": {
+          "brand": "wet n wild",
+          "name": "Mega Last Breakup Proof Retractable Gel Eyeliner",
+          "price": 2.28,
+          "retailer": "amazon",
+          "query": "nauet eyeliner",
+          "src": "amazon.com US$2.28"
+        },
+        "note": "The soft cloudy-grey liner she smudges into the lash line — softer than black, and the reason the eyes look smoky without effort. wet n wild's gel pencil is the $7-cheaper line.",
+        "matchScore": "80% Shade Match",
+        "compareNote": "Same: slim retractable pencil for a smudged lash line · Diff: CANMAKE is a creamy grey-brown gel, wet n wild is a deeper black-brown",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Skinny curl mascara",
+        "original": {
+          "brand": "Mude",
+          "name": "Inspire Skinny Curling Mascara — 05 Mute Brown 3ml",
+          "query": "mude mascara",
+          "price": 10.0,
+          "src": "Haeni video description, KRW 14,000"
+        },
+        "dupe": {
+          "brand": "CLIO",
+          "name": "Kill Lash Superproof Mascara",
+          "price": 9.39,
+          "retailer": "amazon",
+          "query": "korean mascara",
+          "src": "amazon.com US$9.39"
+        },
+        "note": "The tiny-wand brown mascara she uses to lift lashes without clumping. CLIO's Kill Lash is the $1-cheaper Korean fibre mascara that holds a curl all day.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: curl-holding, smudge-proof Korean mascara · Diff: Mude has a micro brush for a sheer muted-brown finish, CLIO is a fuller black fibre",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Lash clusters",
+        "original": {
+          "brand": "The Tool Lab",
+          "name": "Happy Rim Eyelash Natural — 9.3I (3-pack)",
+          "query": "the tool lab happy rim eyelashes",
+          "price": 10.93,
+          "src": "Haeni video description, KRW 15,300"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Natural Lash Clusters Kit — Short Wispy",
+          "price": 8.99,
+          "retailer": "amazon",
+          "query": "cluster lashes natural",
+          "src": "amazon.com US$8.99"
+        },
+        "note": "The wispy natural cluster lashes she adds only to the outer corner for a softly elongated eye. The Amazon cluster kit is the $2-cheaper pre-glued set.",
+        "matchScore": "80% Match",
+        "compareNote": "Same: wispy natural cluster lashes for a daily doll eye · Diff: The Tool Lab is a Korean lash-pack for the Happy Rim style, the Amazon kit is a multi-style DIY box",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Syrup lip gloss",
+        "original": {
+          "brand": "BBIA",
+          "name": "Over Glaze — 25 Dolce Latte 4.5g",
+          "query": "bbia over glaze",
+          "price": 11.43,
+          "src": "Haeni video description, KRW 16,000"
+        },
+        "dupe": {
+          "brand": "NYX",
+          "name": "Butter Gloss — Praline",
+          "price": 5.97,
+          "retailer": "amazon",
+          "query": "nyx butter gloss",
+          "src": "amazon.com US$5.97"
+        },
+        "note": "The syrupy latte-nude gloss she layers on the centre of the lip for a plush, expensive finish. NYX Butter Gloss in Praline is the $5-cheaper warm nude.",
+        "matchScore": "82% Shade Match",
+        "compareNote": "Same: glossy warm nude-brown lip gloss · Diff: BBIA is a thick plumping glaze with a milky-latte tone, Butter Gloss is lighter and sweeter",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Baked highlighter",
+        "original": {
+          "brand": "The Saem",
+          "name": "Glam Perfection Baked Highlighter — WH01 Frosty Shell",
+          "query": "the saem glam perfection highlighter",
+          "price": 14.29,
+          "src": "Haeni video description, KRW 20,000"
+        },
+        "dupe": {
+          "brand": "COLORGRAM",
+          "name": "Milk Bling Heartlighter — 02 Pink Heart",
+          "price": 7.5,
+          "retailer": "amazon",
+          "query": "korean highlighter",
+          "src": "amazon.com US$7.50"
+        },
+        "note": "The pearl-white baked highlighter she taps on the cheekbone and nose tip for a cold, shell-like glow. COLORGRAM's heartlighter is the $7-cheaper pearly cream.",
+        "matchScore": "78% Finish Match",
+        "compareNote": "Same: icy pearl highlighter for the cheekbone and nose tip · Diff: The Saem is a dry baked powder in a frosty white, COLORGRAM is a creamier pink-tinted balm",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "Hyojin Cho",
+    "show": "Creator Video",
+    "episode": "조효진 Hyojin Cho — 화려한데 절대 안 촌스러운 메이크업｜눈에만 힘주는 고급 밸런스 (YouTube, Dec 2026)",
+    "shopQuery": {
+      "amazon": "korean eye makeup",
+      "yesstyle": "korean makeup",
+      "stylevana": "korean makeup"
+    },
+    "eyebrow": "Creator Picks",
+    "cat": "creator",
+    "tags": [
+      "creator",
+      "kbeauty",
+      "holiday",
+      "eye-makeup",
+      "party"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "party"
+    ],
+    "concern": [
+      "dryness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "creator-hyojin-cho-eye-focused-year-end-glam",
+    "section": "creator",
+    "title": "Hyojin Cho's Eye-Focused Year-End Glam: Holiday Party Makeup Without the Costume Look",
+    "cardLabel": "Hyojin Cho",
+    "image": "assets/img/look-creator-hyojin-cho-eye-focused-year-end-glam.jpg",
+    "alt": "Hyojin Cho in her eye-focused year-end glam makeup video from December 2026",
+    "credit": "조효진 Hyojin Cho — 화려한데 절대 안 촌스러운 메이크업 눈에만 힘주는 고급 밸런스 (YouTube)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@hyojin94517",
+      "caption": "Hyojin Cho shows how to put all the glam on the eyes — a poreless prep, a tone-up base, layered ginger-brown shading, fine brows, lashes and a glossy chestnut lip — for year-end parties.",
+      "embedUrl": "https://www.youtube.com/embed/YtMq9gQPz6E",
+      "postUrl": "https://www.youtube.com/watch?v=YtMq9gQPz6E"
+    },
+    "blurb": "Hyojin Cho's December party tutorial keeps the base matte and clean, then spends everything on the eyes: a pore-blurring primer prep (TOUCH IN SOL No Poreblem Primer Prep, $17.86), a tone-up base (AOU Tone Up Ppo-yong Cream $13.57), a soft-focus powder (Laura Mercier Ultra-Blur $63.57), a ginger-sugar palette (ETUDE My Petit Palette $18.57) and a glossy chestnut tint (CLIO Crystal Glam Tint $12.86). Twelve of the products she lists come to about $201 at list and $93 with the dupes below.",
+    "items": [
+      {
+        "role": "Pore primer prep",
+        "original": {
+          "brand": "TOUCH IN SOL",
+          "name": "No Poreblem Primer Prep — 30ml",
+          "query": "touch in sol no poreblem primer prep",
+          "price": 17.86,
+          "src": "Hyojin Cho video description, KRW 25,000"
+        },
+        "dupe": {
+          "brand": "MISSHA",
+          "name": "M BB Boomer Face Primer",
+          "price": 11.5,
+          "retailer": "amazon",
+          "query": "korean primer",
+          "src": "amazon.com US$11.50"
+        },
+        "note": "The pore-filling primer prep she uses in place of a separate primer and prep before the base. MISSHA's BB Boomer is the $6-cheaper Korean glow base.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: silicone Korean primer that smooths pores and grips makeup · Diff: TOUCH IN SOL is a matte blurring prep, MISSHA is a dewy pink glow primer",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Tone-up base",
+        "original": {
+          "brand": "AOU",
+          "name": "Tone Up Ppo-yong Cream — #01 White 100ml",
+          "query": "aou tone up cream",
+          "price": 13.57,
+          "src": "Hyojin Cho video description, KRW 19,000"
+        },
+        "dupe": {
+          "brand": "Sakura",
+          "name": "Tone-Up Cream — Quick Skin Tone Balancer",
+          "price": 6.39,
+          "retailer": "amazon",
+          "query": "aou tone up cream",
+          "src": "amazon.com US$6.39"
+        },
+        "note": "The white tone-up cream she mixes into the foundation to lift the skin without a white cast. The Sakura tone-up cream is the $7-cheaper brightening base.",
+        "matchScore": "80% Effect Match",
+        "compareNote": "Same: white tone-up cream for an even, bright base · Diff: AOU is a thick moisturising tone-up cream, Sakura is a lighter watery balancer",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Soft-focus setting powder",
+        "original": {
+          "brand": "Laura Mercier",
+          "name": "Translucent Pressed Setting Powder Ultra-Blur — #Townhouse Tan 6.5g",
+          "query": "laura mercier ultra blur setting powder",
+          "price": 63.57,
+          "src": "Hyojin Cho video description, KRW 89,000"
+        },
+        "dupe": {
+          "brand": "Maybelline",
+          "name": "Fit Me Matte + Poreless Loose Powder",
+          "price": 8.98,
+          "retailer": "amazon",
+          "query": "maybelline fit me loose powder",
+          "src": "amazon.com US$8.98"
+        },
+        "note": "The ultra-blur pressed powder she dusts over the base to mattify the T-zone before the glittery eye work. Fit Me loose powder is the $55-cheaper translucent set.",
+        "matchScore": "78% Finish Match",
+        "compareNote": "Same: finely milled translucent powder that blurs pores and shine · Diff: Laura Mercier is a pressed talc-free blur powder in a tinted tone, Fit Me is a loose translucent powder",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Cool shading stick",
+        "original": {
+          "brand": "ETUDE",
+          "name": "Reborn Maker — #Cool Shading 1g",
+          "query": "etude reborn maker cool shading",
+          "price": 10.0,
+          "src": "Hyojin Cho video description, KRW 14,000"
+        },
+        "dupe": {
+          "brand": "BBIA",
+          "name": "Last Blush — 13 Toffee",
+          "price": 9.9,
+          "retailer": "amazon",
+          "query": "korean contour shading",
+          "src": "amazon.com US$9.90"
+        },
+        "note": "The cool-toned shading stick she draws along the jaw and nose bridge for a clean shadow. BBIA's toffee powder is the $0.10-cheaper cool-neutral shade for the same job.",
+        "matchScore": "76% Shade Match",
+        "compareNote": "Same: cool-neutral shadow tone for nose and jaw shading · Diff: ETUDE is a cream contour stick, BBIA Last Blush is a soft-blurring powder",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Fine brow pencil",
+        "original": {
+          "brand": "KATE",
+          "name": "Designing Eyebrow 3D — EX-13 Greige Brown 2.2g",
+          "query": "kate designing eyebrow 3d",
+          "price": 12.86,
+          "src": "Hyojin Cho video description, KRW 18,000"
+        },
+        "dupe": {
+          "brand": "ETUDE",
+          "name": "Drawing Eye Brow Pro — Ash Brown",
+          "price": 8.99,
+          "retailer": "amazon",
+          "query": "korean brow pencil",
+          "src": "amazon.com US$8.99"
+        },
+        "note": "The hard Japanese brow pencil she uses for hair-thin strokes at the front of a greige-brown brow. ETUDE's Drawing Eye Brow Pro is the $4-cheaper ash-brown pencil.",
+        "matchScore": "82% Shade Match",
+        "compareNote": "Same: fine Korean brow pencil for natural hair strokes · Diff: KATE is a flat, hard Japanese wax pencil, ETUDE is softer and rounder",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Brow setting gel",
+        "original": {
+          "brand": "ETUDE",
+          "name": "Bare Edge Multi Sealer — 8g",
+          "query": "etude bare edge multi sealer",
+          "price": 10.71,
+          "src": "Hyojin Cho video description, KRW 15,000"
+        },
+        "dupe": {
+          "brand": "NYX",
+          "name": "The Brow Glue — Extreme Hold Eyebrow Gel",
+          "price": 9.49,
+          "retailer": "amazon",
+          "query": "brow gel",
+          "src": "amazon.com US$9.49"
+        },
+        "note": "The clear sealer she brushes through the brow to lock every hair upward before the eye makeup. NYX The Brow Glue is the $1-cheaper extreme-hold gel.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: clear brow gel that sets and lifts brows all day · Diff: ETUDE is a versatile multi-sealer for brows and edges, NYX is a dedicated strong-hold brow glue",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Ginger eyeshadow palette",
+        "original": {
+          "brand": "ETUDE",
+          "name": "My Petit Palette — #10 Ginger Sugar Wish",
+          "query": "etude my petit palette ginger sugar wish",
+          "price": 18.57,
+          "src": "Hyojin Cho video description, KRW 26,000"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Bite-Size Eyeshadow Palette — Berry Bad",
+          "price": 7.76,
+          "retailer": "amazon",
+          "query": "elf bite size eyeshadow palette",
+          "src": "amazon.com US$7.76"
+        },
+        "note": "The warm ginger-brown nine-pan palette she layers for depth on the eye — the heart of the look. e.l.f.'s Bite-Size palette is the $11-cheaper warm shimmer mini.",
+        "matchScore": "78% Shade Match",
+        "compareNote": "Same: pocket-sized warm-toned palette with matte and shimmer pans · Diff: ETUDE is a full ginger-brown daily edit, e.l.f. is a small berry-warm quad",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Gel eyeliner",
+        "original": {
+          "brand": "HOLIKA HOLIKA",
+          "name": "My Fave Piece Geltail — #Molten Americano 2g",
+          "query": "holika holika my fave piece geltail",
+          "price": 4.29,
+          "src": "Hyojin Cho video description, KRW 6,000"
+        },
+        "dupe": {
+          "brand": "wet n wild",
+          "name": "Mega Last Breakup Proof Retractable Gel Eyeliner",
+          "price": 2.28,
+          "retailer": "amazon",
+          "query": "nauet eyeliner",
+          "src": "amazon.com US$2.28"
+        },
+        "note": "The creamy americano-brown gel pencil she tightlines with for a soft, expensive definition instead of a hard wing. wet n wild's retractable gel pencil is the $2-cheaper line.",
+        "matchScore": "80% Shade Match",
+        "compareNote": "Same: smooth gel eyeliner pencil for a tightline · Diff: HOLIKA HOLIKA is a creamy Korean brown gel, wet n wild is a deeper black-brown",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "No-glue lashes",
+        "original": {
+          "brand": "OLLIO",
+          "name": "No Glue Mix Pack — #Soft Brown 24pcs",
+          "query": "ollio no glue mix pack",
+          "price": 14.29,
+          "src": "Hyojin Cho video description, KRW 20,000"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Natural Lash Clusters Kit — Short Wispy",
+          "price": 8.99,
+          "retailer": "amazon",
+          "query": "cluster lashes natural",
+          "src": "amazon.com US$8.99"
+        },
+        "note": "The soft-brown self-adhesive lashes she places under the outer corner for a feathery party eye. The Amazon lash-cluster kit is the $5-cheaper DIY set that needs glue.",
+        "matchScore": "80% Match",
+        "compareNote": "Same: wispy natural cluster lashes for a soft evening eye · Diff: OLLIO is a no-glue Korean mix pack in brown, the Amazon kit is pre-glued black clusters",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Chestnut glow tint",
+        "original": {
+          "brand": "CLIO",
+          "name": "Crystal Glam Tint — #037 Seasonal Chestnut 3.4g",
+          "query": "clio crystal glam tint",
+          "price": 12.86,
+          "src": "Hyojin Cho video description, KRW 18,000"
+        },
+        "dupe": {
+          "brand": "Peripera",
+          "name": "Ink Mood Glowy Tint",
+          "price": 8.88,
+          "retailer": "amazon",
+          "query": "peripera ink mood glowy tint",
+          "src": "amazon.com US$8.88"
+        },
+        "note": "The glossy chestnut-rose tint she builds in two coats for a warm, expensive lip that echoes the ginger eye. Peripera's Ink Mood Glowy Tint is the $4-cheaper watery glow.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: glossy Korean water-gel lip tint with a warm brown-rose tone · Diff: CLIO is a thicker crystal syrup with a cool apricot light, Peripera is a sheerer watery tint",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Lip shaper",
+        "original": {
+          "brand": "Heart Percent",
+          "name": "Dote On Mood All Day Lip Shaper — #08 Mocha Bun 3g",
+          "query": "heart percent lip shaper",
+          "price": 12.14,
+          "src": "Hyojin Cho video description, KRW 17,000"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Cream Glide Lip Liner",
+          "price": 2.0,
+          "retailer": "amazon",
+          "query": "lip liner pencil",
+          "src": "amazon.com US$2.00"
+        },
+        "note": "The mocha-bun lip shaper she lines and overlines with before the tint, sharpening the cupid's bow. e.l.f.'s Cream Glide liner is the $10-cheaper creamy pencil.",
+        "matchScore": "80% Shade Match",
+        "compareNote": "Same: creamy nude-brown lip pencil for overhead shaping · Diff: Heart Percent is a soft Korean mocha shaper, e.l.f. is a lighter beige-nude liner",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Shell highlighter",
+        "original": {
+          "brand": "Peripera",
+          "name": "Moodlike Highlighter — #01 Shell Glaze 3.5g",
+          "query": "peripera moodlike highlighter",
+          "price": 10.0,
+          "src": "Hyojin Cho video description, KRW 14,000"
+        },
+        "dupe": {
+          "brand": "COLORGRAM",
+          "name": "Milk Bling Heartlighter — 02 Pink Heart",
+          "price": 7.5,
+          "retailer": "amazon",
+          "query": "korean highlighter",
+          "src": "amazon.com US$7.50"
+        },
+        "note": "The shell-ivory highlighter she pats on the inner eye corner and the cheekbone to bounce light off the dark holiday eye. COLORGRAM's heartlighter is the $2-cheaper pearly cream.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: pearly light-ivory highlighter for inner corner and cheekbone · Diff: Peripera is a compact pressed powder in a warm shell, COLORGRAM is a creamier pink-tinted balm",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "mixsoon — Bean Essence, Bifida Ferment Essence, Bean Cleansing Oil & Bean Toner Pad (Dec 2026)",
+    "shopQuery": {
+      "amazon": "mixsoon bean essence",
+      "yesstyle": "mixsoon",
+      "stylevana": "korean skincare"
+    },
+    "eyebrow": "K-Beauty Bean Glass Skin",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "mixsoon",
+      "bean-essence",
+      "glass-skin",
+      "aha"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "dryness",
+      "brightening",
+      "sensitive"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "mixsoon-bean-glass-skin-routine",
+    "title": "mixsoon Bean Essence & Bifida Routine: The Gentle AHA Glass-Skin Edit",
+    "cardLabel": "mixsoon",
+    "image": "assets/img/look-mixsoon-bean-glass-skin-routine.jpg",
+    "alt": "mixsoon Bean Essence bottle on its soft green backdrop",
+    "credit": "mixsoon — Bean Essence, Bifida Ferment Essence & Bean Ferment line (brand product line, amazon.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@skinzone",
+      "caption": "SkinZone walks through how to use mixsoon Bean Essence — the slippery fermented-bean essence K-beauty uses as a gentle AHA exfoliant and hydrating booster in one.",
+      "embedUrl": "https://www.youtube.com/embed/2Tfe5Dds_x4",
+      "postUrl": "https://www.youtube.com/watch?v=2Tfe5Dds_x4"
+    },
+    "blurb": "mixsoon's Bean line is the quiet Korean glass-skin routine: the Bean Essence ($21.99) is a slippery fermented-bean essence that gently exfoliates and hydrates at once, followed by the Bifida Ferment Essence ($14.50) for barrier care, the Bean Cleansing Oil ($17.90), the Bean Toner Pad ($23.20) and the Centella Asiatica Toner ($17.22). The five come to about $95 at list and $58 with the dupes below.",
+    "items": [
+      {
+        "role": "Bean essence",
+        "original": {
+          "brand": "mixsoon",
+          "name": "Bean Essence — 50ml / 1.69 fl.oz",
+          "query": "mixsoon bean essence",
+          "price": 21.99,
+          "src": "amazon.com US$21.99"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Hyaluronic Acid Serum — 2.5 fl oz",
+          "price": 11.97,
+          "retailer": "amazon",
+          "query": "good molecules hyaluronic acid serum",
+          "src": "amazon.com US$11.97"
+        },
+        "note": "The viral mixsoon essence: a thick, jelly-like fermented bean essence that sloughs dead skin and floods hydration in one step. Good Molecules' hyaluronic serum is the $10-cheaper hydrating slip.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: fragrance-free, slippery Korean-style essence that preps glass skin · Diff: mixsoon is a fermented soybean AHA essence that gently exfoliates, Good Molecules is a pure hyaluronic hydrator",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Bifida ferment essence",
+        "original": {
+          "brand": "mixsoon",
+          "name": "Bifida Ferment Essence — 30ml / 1.01 fl.oz",
+          "query": "mixsoon bifida ferment essence",
+          "price": 14.5,
+          "src": "amazon.com US$14.50"
+        },
+        "dupe": {
+          "brand": "Beauty of Joseon",
+          "name": "Glow Deep Serum — Rice + Alpha-Arbutin",
+          "price": 11.98,
+          "retailer": "amazon",
+          "query": "korean serum",
+          "src": "amazon.com US$11.98"
+        },
+        "note": "A watery fermented essence that strengthens the barrier after the bean exfoliation. Beauty of Joseon's Glow Deep Serum is the $2-cheaper brightening rice serum for the same step.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: light, quickly absorbed Korean essence-serum for barrier and glow · Diff: mixsoon is a fermented bifida essence, Beauty of Joseon is a niacinamide rice serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Bean cleansing oil",
+        "original": {
+          "brand": "mixsoon",
+          "name": "Bean Cleansing Oil — 195ml / 6.59 fl.oz",
+          "query": "mixsoon bean cleansing oil",
+          "price": 17.9,
+          "src": "amazon.com US$17.90"
+        },
+        "dupe": {
+          "brand": "The INKEY List",
+          "name": "Oat Cleansing Balm — 5% Oat Kernel Oil",
+          "price": 9.0,
+          "retailer": "amazon",
+          "query": "the inkey list oat cleansing balm",
+          "src": "amazon.com US$9.00"
+        },
+        "note": "A lightweight bean-oil cleanser that melts sunscreen and makeup without stripping. The INKEY List's oat cleansing balm is the $9-cheaper gentle first cleanser.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: gentle oil-based first cleanser for makeup and SPF removal · Diff: mixsoon is a pourable Korean bean cleansing oil, INKEY List is a thicker translucent oat balm",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Bean toner pad",
+        "original": {
+          "brand": "mixsoon",
+          "name": "Bean Toner Pad — 180ml / 70 sheets",
+          "query": "mixsoon bean toner pad",
+          "price": 23.2,
+          "src": "amazon.com US$23.20"
+        },
+        "dupe": {
+          "brand": "celimax",
+          "name": "Ji.Woo.Gae Heartleaf BHA Peeling Pad — 60 pads",
+          "price": 13.96,
+          "retailer": "amazon",
+          "query": "korean peeling pad",
+          "src": "amazon.com US$13.96"
+        },
+        "note": "The soft cotton pad soaked in bean extract for a quick gentle exfoliating toner step. celimax's heartleaf peeling pad is the $9-cheaper Korean pad with BHA.",
+        "matchScore": "80% Routine Match",
+        "compareNote": "Same: Korean toner pad for effortless exfoliation and hydration on the go · Diff: mixsoon is a nourishing bean pad, celimax is a leave-on BHA heartleaf peeling pad",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Centella toner",
+        "original": {
+          "brand": "mixsoon",
+          "name": "Centella Asiatica Toner — 300ml / 10.14 fl.oz",
+          "query": "mixsoon centella asiatica toner",
+          "price": 17.22,
+          "src": "amazon.com US$17.22"
+        },
+        "dupe": {
+          "brand": "Round Lab",
+          "name": "1025 Dokdo Toner — 6.76 fl oz",
+          "price": 11.19,
+          "retailer": "amazon",
+          "query": "round lab dokdo toner",
+          "src": "amazon.com US$11.19"
+        },
+        "note": "The cica toner mixsoon pairs with the bean line to calm skin after exfoliation. Round Lab's 1025 Dokdo Toner is the $6-cheaper Korean sea-water toner for the same calm step.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: watery Korean soothing toner for sensitive skin · Diff: mixsoon is a centella cica toner, Round Lab is a mineral sea-water toner with mild enzymes",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Some By Mi — AHA·BHA·PHA 30 Days Miracle Toner, Serum, Cream & Cleansing Bar (Dec 2026)",
+    "shopQuery": {
+      "amazon": "some by mi 30 days miracle",
+      "yesstyle": "some by mi",
+      "stylevana": "korean skincare"
+    },
+    "eyebrow": "K-Beauty Acne Routine",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "some-by-mi",
+      "aha-bha-pha",
+      "acne",
+      "pores"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "pores",
+      "sensitive"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "some-by-mi-30-days-miracle-routine",
+    "title": "Some By Mi AHA·BHA·PHA 30 Days Miracle: The Complete 4-Step Acne Routine",
+    "cardLabel": "Some By Mi",
+    "image": "assets/img/look-some-by-mi-30-days-miracle-routine.jpg",
+    "alt": "Some By Mi AHA BHA PHA 30 Days Miracle Toner bottle",
+    "credit": "Some By Mi — AHA·BHA·PHA 30 Days Miracle Toner, Serum, Cream & Cleansing Bar (brand product line, amazon.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@Hyram",
+      "caption": "Hyram puts the Some By Mi 30 Days Miracle line through its paces — what the AHA·BHA·PHA toner, serum and cream actually do for oily, textured skin.",
+      "embedUrl": "https://www.youtube.com/embed/ebsWxUlEYs4",
+      "postUrl": "https://www.youtube.com/watch?v=ebsWxUlEYs4"
+    },
+    "blurb": "Some By Mi's 30 Days Miracle is the budget K-beauty acne routine built on three acids: the AHA·BHA·PHA 30 Days Miracle Toner ($11.07) is the hero, followed by the Miracle Serum with centella ($13.76), the Miracle Cream ($10.35) and the Miracle Cleansing Bar ($8.52). The four come to about $44 at list and $37 with the dupes below.",
+    "items": [
+      {
+        "role": "AHA·BHA·PHA toner",
+        "original": {
+          "brand": "Some By Mi",
+          "name": "AHA·BHA·PHA 30 Days Miracle Toner — 150ml / 5.07 oz",
+          "query": "some by mi aha bha pha 30 days miracle toner",
+          "price": 11.07,
+          "src": "amazon.com US$11.07"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Glycolic Acid 7% Exfoliating Toner",
+          "price": 9.0,
+          "retailer": "amazon",
+          "query": "the ordinary glycolic acid 7% toner",
+          "src": "amazon.com US$9.00"
+        },
+        "note": "The famous gentle acid toner that tightens pores and calms breakouts over a month. The Ordinary's 7% glycolic toner is the $2-cheaper single-acid exfoliating toner.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: daily exfoliating toner for pores and texture · Diff: Some By Mi blends AHA, BHA and PHA with niacinamide, The Ordinary is a stronger straight glycolic acid",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Centella miracle serum",
+        "original": {
+          "brand": "Some By Mi",
+          "name": "AHA·BHA·PHA 30 Days Miracle Serum — 50ml / 1.69 oz",
+          "query": "some by mi 30 days miracle serum",
+          "price": 13.76,
+          "src": "amazon.com US$13.76"
+        },
+        "dupe": {
+          "brand": "Beauty of Joseon",
+          "name": "Glow Deep Serum — Rice + Alpha-Arbutin",
+          "price": 11.98,
+          "retailer": "amazon",
+          "query": "korean serum",
+          "src": "amazon.com US$11.98"
+        },
+        "note": "The centella-and-niacinamide serum that takes the sting out of the acids and fades marks. Beauty of Joseon's Glow Deep Serum is the $2-cheaper brightening Korean serum.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: lightweight Korean serum for clearing and calming skin · Diff: Some By Mi is a centella acid serum for acne, Beauty of Joseon is a rice alpha-arbutin serum for dark spots",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Miracle cream",
+        "original": {
+          "brand": "Some By Mi",
+          "name": "AHA·BHA·PHA 30 Days Miracle Cream — 60ml / 2.02 oz",
+          "query": "some by mi 30 days miracle cream",
+          "price": 10.35,
+          "src": "amazon.com US$10.35"
+        },
+        "dupe": {
+          "brand": "Nivea",
+          "name": "Soft Moisturizing Cream — 16 oz",
+          "price": 9.14,
+          "retailer": "amazon",
+          "query": "nivea soft moisturizing cream",
+          "src": "amazon.com US$9.14"
+        },
+        "note": "The lightweight finishing cream with centella that seals the routine without clogging pores. Nivea Soft is the $1-cheaper plain moisturizer for the same final step.",
+        "matchScore": "74% Formula Match",
+        "compareNote": "Same: light daily moisturizer that absorbs without heaviness · Diff: Some By Mi is a centella clarifying cream for oily skin, Nivea Soft is a jojoba and vitamin E face-and-body cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Miracle cleansing bar",
+        "original": {
+          "brand": "Some By Mi",
+          "name": "AHA·BHA·PHA 30 Days Miracle Cleansing Bar — 106g",
+          "query": "some by mi magic cleansing bar",
+          "price": 8.52,
+          "src": "amazon.com US$8.52"
+        },
+        "dupe": {
+          "brand": "Neutrogena",
+          "name": "Oil-Free Acne Wash — Salicylic Acid Cleanser",
+          "price": 6.67,
+          "retailer": "amazon",
+          "query": "salicylic acid cleanser",
+          "src": "amazon.com US$6.67"
+        },
+        "note": "The salicylic-acid tea tree soap bar for face and back — the cheapest way into the 30 Days Miracle line. Neutrogena's oil-free acne wash is the $2-cheaper salicylic cleanser.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: salicylic acid cleanser for acne-prone skin and back breakouts · Diff: Some By Mi is a low-pH Korean soap bar with tea tree, Neutrogena is a liquid gel cleanser",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Sungboon Editor — Green Tomato NMN Pore Ampoule, Pore Lifting Toner & Peeling Pads (Dec 2026)",
+    "shopQuery": {
+      "amazon": "sungboon editor green tomato",
+      "yesstyle": "sungboon editor",
+      "stylevana": "korean skincare"
+    },
+    "eyebrow": "K-Beauty Pore Tightening",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "sungboon-editor",
+      "green-tomato",
+      "pores",
+      "peeling-pads"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "pores",
+      "dryness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "sungboon-editor-green-tomato-pore-edit",
+    "title": "Sungboon Editor Green Tomato Pore Edit: Ampoule, Toner, Peeling Pads & Clay Mask",
+    "cardLabel": "Sungboon Editor",
+    "image": "assets/img/look-sungboon-editor-green-tomato-pore-edit.jpg",
+    "alt": "Sungboon Editor Green Tomato NMN Pore Minimizing Ampoule bottle",
+    "credit": "Sungboon Editor — Green Tomato Pore Lifting line (brand product line, amazon.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@rayliur",
+      "caption": "RAYLIUR reviews the Sungboon Editor Green Tomato Pore Lifting ampoule, toner and more — the Korean pore-care line built around unripe green tomato extract.",
+      "embedUrl": "https://www.youtube.com/embed/N9BJAJe2_dQ",
+      "postUrl": "https://www.youtube.com/watch?v=N9BJAJe2_dQ"
+    },
+    "blurb": "Sungboon Editor's Green Tomato line is Korea's pore-tightening secret: the Green Tomato NMN Pore Minimizing Ampoule ($26.00), the Pore Lifting Toner ($25.00), the PHA Peeling Pads ($14.99), the Pore Clay Mask Cleanser ($14.39) and the Glow PDRN B12 Ampoule ($23.90). The five come to about $104 at list and $65 with the dupes below.",
+    "items": [
+      {
+        "role": "Green tomato pore ampoule",
+        "original": {
+          "brand": "Sungboon Editor",
+          "name": "Green Tomato NMN Pore Minimizing Ampoule — 1.35 fl.oz",
+          "query": "sungboon editor green tomato pore pack",
+          "price": 26.0,
+          "src": "amazon.com US$26.00"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Poremizing Fresh Ampoule — 1.69 fl.oz",
+          "price": 11.19,
+          "retailer": "amazon",
+          "query": "skin1004 poremizing fresh ampoule",
+          "src": "amazon.com US$11.19"
+        },
+        "note": "The Green Tomato hero: an NMN ampoule that tightens enlarged pores and smooths texture. SKIN1004's Poremizing Fresh Ampoule is the $15-cheaper Korean pore serum.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: lightweight Korean pore-tightening ampoule for oily, textured skin · Diff: Sungboon Editor is a green-tomato NMN ampoule, SKIN1004 is a centella-and-salt pore ampoule",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Pore lifting toner",
+        "original": {
+          "brand": "Sungboon Editor",
+          "name": "Green Tomato Pore Lifting Toner — 350ml",
+          "query": "sungboon editor green tomato toner",
+          "price": 25.0,
+          "src": "amazon.com US$25.00"
+        },
+        "dupe": {
+          "brand": "Round Lab",
+          "name": "1025 Dokdo Toner — 6.76 fl oz",
+          "price": 11.19,
+          "retailer": "amazon",
+          "query": "round lab dokdo toner",
+          "src": "amazon.com US$11.19"
+        },
+        "note": "A big 350 ml toner that preps the pore with green tomato extract and niacinamide. Round Lab's 1025 Dokdo Toner is the $14-cheaper gentle exfoliating Korean toner.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: watery Korean toner for daily pore and texture care · Diff: Sungboon Editor is an acidic pore-lifting toner, Round Lab is a mineral sea-water toner",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "PHA peeling pads",
+        "original": {
+          "brand": "Sungboon Editor",
+          "name": "Green Tomato Pore Peeling Pads — 60 sheets",
+          "query": "sungboon editor green tomato pore mask",
+          "price": 14.99,
+          "src": "amazon.com US$14.99"
+        },
+        "dupe": {
+          "brand": "celimax",
+          "name": "Ji.Woo.Gae Heartleaf BHA Peeling Pad — 60 pads",
+          "price": 13.96,
+          "retailer": "amazon",
+          "query": "korean peeling pad",
+          "src": "amazon.com US$13.96"
+        },
+        "note": "The PHA-soaked pads that wipe away dead skin on the nose and chin in one swipe. celimax's heartleaf BHA pad is the $1-cheaper Korean peeling pad.",
+        "matchScore": "82% Routine Match",
+        "compareNote": "Same: jar of Korean exfoliating toner pads for pores and bumps · Diff: Sungboon Editor uses a mild PHA, celimax pairs BHA with heartleaf for calming",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Green tomato clay mask cleanser",
+        "original": {
+          "brand": "Sungboon Editor",
+          "name": "Green Tomato Pore Clay Mask Cleanser — 4.05 fl oz",
+          "query": "sungboon editor green tomato pore mask",
+          "price": 14.39,
+          "src": "amazon.com US$14.39"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Poremizing Clay Stick Mask — 0.95 oz",
+          "price": 13.99,
+          "retailer": "amazon",
+          "query": "korean pore mask",
+          "src": "amazon.com US$13.99"
+        },
+        "note": "A two-in-one clay mask cleanser she massages over the T-zone to pull out sebum. SKIN1004's poremizing clay stick is the $0.40-cheaper Korean clay mask for the same pore job.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: Korean clay mask for clearing pores and excess oil · Diff: Sungboon Editor is a wash-off cream-clay cleanser, SKIN1004 is a twist-up clay stick mask",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "PDRN vitamin ampoule",
+        "original": {
+          "brand": "Sungboon Editor",
+          "name": "Glow PDRN Vitamin B12 Ampoule — 1.35 fl oz",
+          "query": "sungboon editor melon pdrn serum",
+          "price": 23.9,
+          "src": "amazon.com US$23.90"
+        },
+        "dupe": {
+          "brand": "medicube",
+          "name": "PDRN Pink Peptide Serum with Salmon DNA",
+          "price": 14.6,
+          "retailer": "amazon",
+          "query": "korean serum",
+          "src": "amazon.com US$14.60"
+        },
+        "note": "The pink B12 PDRN ampoule that adds the glow after the pore steps. medicube's PDRN Pink Peptide Serum is the $9-cheaper Korean salmon-DNA glow serum.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: pink PDRN glow serum for plump, bouncy skin · Diff: Sungboon Editor pairs PDRN with vitamin B12, medicube pairs it with peptides for firming",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "ma:nyo — Galactomy Clear Skin Toner, Enzyme Peeling Gel, Bifida Night Serum & Bifida Biome Aqua Barrier Cream (Dec 2026)",
+    "shopQuery": {
+      "amazon": "manyo galactomy",
+      "yesstyle": "manyo",
+      "stylevana": "korean skincare"
+    },
+    "eyebrow": "K-Beauty Ferment Barrier",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "manyo",
+      "galactomy",
+      "bifida",
+      "ferment"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "dryness",
+      "pores",
+      "anti-aging"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "manyo-galactomy-bifida-routine",
+    "title": "ma:nyo Galactomy & Bifida Biome: The Korean Ferment Barrier Routine",
+    "cardLabel": "ma:nyo",
+    "image": "assets/img/look-manyo-galactomy-bifida-routine.jpg",
+    "alt": "MA:NYO Bifida Biome Aqua Barrier Cream jar",
+    "credit": "ma:nyo — Galactomy & Bifida Biome line (brand product line, amazon.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@luon",
+      "caption": "LUON breaks down ma:nyo's Bifida Biome Concentrate and Galactomy line — the fermented Korean barrier routine.",
+      "embedUrl": "https://www.youtube.com/embed/y3StIJ66-aQ",
+      "postUrl": "https://www.youtube.com/watch?v=y3StIJ66-aQ"
+    },
+    "blurb": "ma:nyo's ferment routine pairs Galactomy's gentle exfoliation with Bifida Biome's barrier repair: the Galactomy Clear Skin Toner ($14.60), the Galactomy Enzyme Peeling Gel ($14.00), the Bifida Night Serum ($17.80), the Bifida Biome Ampoule Toner ($10.10) and the Bifida Biome Aqua Barrier Cream ($15.70). The five come to about $72 at list and $55 with the dupes below.",
+    "items": [
+      {
+        "role": "Galactomy toner",
+        "original": {
+          "brand": "ma:nyo",
+          "name": "Galactomy Clear Skin Toner — 7.1 fl oz",
+          "query": "manyo galactomy toner",
+          "price": 14.6,
+          "src": "amazon.com US$14.60"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Glycolic Acid 7% Exfoliating Toner",
+          "price": 9.0,
+          "retailer": "amazon",
+          "query": "the ordinary glycolic acid 7% toner",
+          "src": "amazon.com US$9.00"
+        },
+        "note": "A galactomyces ferment toner that gently clears dead skin and keeps pores clean. The Ordinary's glycolic toner is the $5-cheaper exfoliating toner.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: daily exfoliating toner for a smoother, clearer surface · Diff: ma:nyo is a fermented galactomyces toner with trace acids, The Ordinary is a straight 7% glycolic acid",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Enzyme peeling gel",
+        "original": {
+          "brand": "ma:nyo",
+          "name": "Galactomy Enzyme Peeling Gel — 2.5 fl oz",
+          "query": "manyo galactomy enzyme peeling gel",
+          "price": 14.0,
+          "src": "amazon.com US$14.00"
+        },
+        "dupe": {
+          "brand": "Beauty of Joseon",
+          "name": "Apricot Blossom Peeling Gel — Soft Exfoliating",
+          "price": 13.0,
+          "retailer": "amazon",
+          "query": "korean peeling gel",
+          "src": "amazon.com US$13.00"
+        },
+        "note": "The gentle gel that balls up dead skin in the shower without any grit. Beauty of Joseon's apricot peeling gel is the $1-cheaper Korean peeling gel.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: Korean enzyme peeling gel that lifts dead skin with a rub · Diff: ma:nyo is a galactomyces ferment peeling gel, Beauty of Joseon is an apricot and plant-enzyme gel",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Bifida night serum",
+        "original": {
+          "brand": "ma:nyo",
+          "name": "Bifida Night Serum — 1.7 fl oz",
+          "query": "manyo bifida biome ampoule",
+          "price": 17.8,
+          "src": "amazon.com US$17.80"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Hyaluronic Acid Serum — 2.5 fl oz",
+          "price": 11.97,
+          "retailer": "amazon",
+          "query": "good molecules hyaluronic acid serum",
+          "src": "amazon.com US$11.97"
+        },
+        "note": "An overnight bifida ferment serum that repairs and plumps the barrier while you sleep. Good Molecules' hyaluronic serum is the $6-cheaper hydrating night serum.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: lightweight hydrating night serum that layers under moisturizer · Diff: ma:nyo is a bifida ferment barrier serum, Good Molecules is a pure hyaluronic acid serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Bifida ampoule toner",
+        "original": {
+          "brand": "ma:nyo",
+          "name": "Bifida Biome Ampoule Toner — 7.1 fl oz",
+          "query": "manyo bifida biome ampoule toner",
+          "price": 10.1,
+          "src": "amazon.com US$10.10"
+        },
+        "dupe": {
+          "brand": "Minimalist",
+          "name": "PHA 3% Face Toner for Hydration & Pore Tightening",
+          "price": 6.5,
+          "retailer": "amazon",
+          "query": "pha toner",
+          "src": "amazon.com US$6.50"
+        },
+        "note": "The milky ampoule toner that adds a layer of bifida biome and ceramides before the serum. Minimalist's 3% PHA toner is the $4-cheaper gentle hydrating toner.",
+        "matchScore": "76% Formula Match",
+        "compareNote": "Same: gentle Korean-style toner for hydration and smooth texture · Diff: ma:nyo is a bifida ampoule toner that feels milky, Minimalist is a clear PHA 3% toner",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Bifida barrier cream",
+        "original": {
+          "brand": "ma:nyo",
+          "name": "Bifida Biome Aqua Barrier Cream — 2.7 fl oz",
+          "query": "manyo bifida biome cream",
+          "price": 15.7,
+          "src": "amazon.com US$15.70"
+        },
+        "dupe": {
+          "brand": "IsNtree",
+          "name": "Hyaluronic Acid Aqua Gel Cream",
+          "price": 14.1,
+          "retailer": "amazon",
+          "query": "korean gel cream",
+          "src": "amazon.com US$14.10"
+        },
+        "note": "The watery gel-cream packed with bifida biome that seals in the ferment routine without heaviness. IsNtree's hyaluronic aqua gel cream is the $2-cheaper Korean gel moisturizer.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: light Korean aqua gel-cream for daily barrier hydration · Diff: ma:nyo is a bifida ferment barrier cream, IsNtree is a hyaluronic acid gel cream",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "i'm from — Rice Serum, Rice Cream, Mugwort Mask & Honey Mask (Dec 2026)",
+    "shopQuery": {
+      "amazon": "im from rice serum",
+      "yesstyle": "i'm from",
+      "stylevana": "korean skincare"
+    },
+    "eyebrow": "K-Beauty Rice & Herbs",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "im-from",
+      "rice",
+      "mugwort",
+      "honey-mask"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "brightening",
+      "dryness",
+      "sensitive"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "im-from-rice-mugwort-glow-routine",
+    "title": "i'm from Rice & Mugwort: The Glass-Dewy Rice Serum, Cream & Wash-Off Mask Edit",
+    "cardLabel": "i'm from",
+    "image": "assets/img/look-im-from-rice-mugwort-glow-routine.jpg",
+    "alt": "i'm from Rice Serum bottle on a warm cream backdrop",
+    "credit": "i'm from — Rice serum and wash-off mask line (brand product line, amazon.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@kellydriscoll",
+      "caption": "Kelly Driscoll reviews the i'm from Rice Serum and Cream alongside the updated Rice Toner — the glass-dewy rice routine.",
+      "embedUrl": "https://www.youtube.com/embed/46qRDF-Ovmo",
+      "postUrl": "https://www.youtube.com/watch?v=46qRDF-Ovmo"
+    },
+    "blurb": "i'm from builds its rice glow line around one fermented grain and two wash-off masks: the Rice Serum ($26.60), the Rice Cream ($26.97), the Mugwort Mask ($31.34) and the Honey Mask ($20.90) — four steps to a glass-dewy, calm complexion. The four come to about $106 at list and $60 with the dupes below.",
+    "items": [
+      {
+        "role": "Rice serum",
+        "original": {
+          "brand": "i'm from",
+          "name": "Rice Serum — Glow Deep Soothing Rice Serum 1.01 fl.oz",
+          "query": "i'm from rice serum",
+          "price": 26.6,
+          "src": "amazon.com US$26.60"
+        },
+        "dupe": {
+          "brand": "Beauty of Joseon",
+          "name": "Glow Deep Serum — Rice + Alpha-Arbutin",
+          "price": 11.98,
+          "retailer": "amazon",
+          "query": "korean serum",
+          "src": "amazon.com US$11.98"
+        },
+        "note": "The milky rice serum that gives the line its dewy, lit-from-within finish. Beauty of Joseon's Glow Deep Serum is the $15-cheaper Korean rice serum with alpha-arbutin.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: rice-extract Korean serum for a glassy, hydrated glow · Diff: i'm from is a pure fermented rice serum, Beauty of Joseon adds alpha-arbutin and niacinamide for dark spots",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Rice cream",
+        "original": {
+          "brand": "i'm from",
+          "name": "Rice Cream — 1.69 oz, 41% Rice Bran Essence",
+          "query": "i'm from rice cream",
+          "price": 26.97,
+          "src": "amazon.com US$26.97"
+        },
+        "dupe": {
+          "brand": "Illiyoon",
+          "name": "Ceramide Ato Concentrate Cream — 2.53 fl.oz",
+          "price": 17.99,
+          "retailer": "amazon",
+          "query": "illiyoon ceramide ato cream",
+          "src": "amazon.com US$17.99"
+        },
+        "note": "The thick rice-bran cream with ceramide that locks in the serum for a squishy glass finish. Illiyoon's Ceramide Ato cream is the $9-cheaper Korean barrier cream.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: rich Korean barrier cream that seals in hydration · Diff: i'm from is a rice-bran essence cream for glow, Illiyoon is a plain ceramide concentrate for sensitive skin",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Mugwort wash-off mask",
+        "original": {
+          "brand": "i'm from",
+          "name": "Mugwort Mask — 3.88 fl oz",
+          "query": "i'm from mugwort mask",
+          "price": 31.34,
+          "src": "amazon.com US$31.34"
+        },
+        "dupe": {
+          "brand": "Innisfree",
+          "name": "Super Volcanic Pore Clay Mask",
+          "price": 16.0,
+          "retailer": "amazon",
+          "query": "innisfree super volcanic pore clay mask",
+          "src": "amazon.com US$16.00"
+        },
+        "note": "The herbal mugwort wash-off mask that cools and soothes redness in ten minutes. Innisfree's volcanic clay mask is the $15-cheaper Korean wash-off mask.",
+        "matchScore": "74% Formula Match",
+        "compareNote": "Same: wash-off Korean mask for a quick skin reset · Diff: i'm from is a calming mugwort herb gel-mask for sensitivity, Innisfree is a purifying volcanic clay mask for pores",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Honey wash-off mask",
+        "original": {
+          "brand": "i'm from",
+          "name": "Honey Mask — 2.37 fl.oz",
+          "query": "i'm from honey mask",
+          "price": 20.9,
+          "src": "amazon.com US$20.90"
+        },
+        "dupe": {
+          "brand": "FULLY",
+          "name": "Green Tomato Pore Clay Mask Cleanser",
+          "price": 14.39,
+          "retailer": "amazon",
+          "query": "korean clay mask",
+          "src": "amazon.com US$14.39"
+        },
+        "note": "The sticky honey mask that leaves skin soft and glazed after a wash-off. FULLY's green tomato clay mask is the $6-cheaper Korean wash-off mask.",
+        "matchScore": "72% Formula Match",
+        "compareNote": "Same: wash-off Korean mask for soft, smooth skin · Diff: i'm from is a nourishing natural honey mask for glow, FULLY is a pore-clearing clay mask",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Etude SoonJung — 2x Barrier Repair Cream, pH 5.5 Foam Cleanser, Relief Toner & Hydro Barrier Gel Cream (Dec 2026)",
+    "shopQuery": {
+      "amazon": "etude soonjung",
+      "yesstyle": "etude soonjung",
+      "stylevana": "korean skincare"
+    },
+    "eyebrow": "K-Beauty Sensitive Barrier",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "etude",
+      "soonjung",
+      "barrier",
+      "sensitive-skin"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "sensitive",
+      "dryness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "etude-soonjung-barrier-routine",
+    "title": "Etude SoonJung Barrier Routine: 2x Barrier Cream, Foam Cleanser, Relief Toner & Hydro Barrier Gel",
+    "cardLabel": "SoonJung",
+    "image": "assets/img/look-etude-soonjung-barrier-routine.jpg",
+    "alt": "Etude SoonJung 2x Barrier Repair Cream tube",
+    "credit": "Etude SoonJung — barrier line for sensitive skin (brand product line, amazon.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@DrDray",
+      "caption": "Dr Dray compares the Etude SoonJung creams and explains which barrier cream suits dry, sensitive skin.",
+      "embedUrl": "https://www.youtube.com/embed/5JK8yfAAeWw",
+      "postUrl": "https://www.youtube.com/watch?v=5JK8yfAAeWw"
+    },
+    "blurb": "Etude's SoonJung is the Korean sensitive-skin barrier line dermatologists keep recommending: the 2x Barrier Repair Cream ($19.99), the pH 5.5 Foam Cleanser ($13.99), the pH 5.5 Relief Toner ($19.99) and the Hydro Barrier Gel Cream ($18.99). The four come to about $73 at list and $54 with the dupes below.",
+    "items": [
+      {
+        "role": "2x barrier repair cream",
+        "original": {
+          "brand": "Etude",
+          "name": "SoonJung 2x Barrier Repair Cream — 2.02 fl oz",
+          "query": "etude soonjung 2x barrier intensive cream",
+          "price": 19.99,
+          "src": "amazon.com US$19.99"
+        },
+        "dupe": {
+          "brand": "Illiyoon",
+          "name": "Ceramide Ato Concentrate Cream — 2.53 fl.oz",
+          "price": 17.99,
+          "retailer": "amazon",
+          "query": "illiyoon ceramide ato cream",
+          "src": "amazon.com US$17.99"
+        },
+        "note": "The panthenol-and-madecassoside cream that calms irritated skin and repairs the barrier in days. Illiyoon's Ceramide Ato cream is the $2-cheaper Korean ceramide standby.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: rich, fragrance-free Korean barrier cream for sensitive, dry skin · Diff: SoonJung is a creamier panthenol cream in a tube, Illiyoon is a ceramide concentrate in a larger tub",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "pH 5.5 foam cleanser",
+        "original": {
+          "brand": "Etude",
+          "name": "SoonJung pH 5.5 Foam Cleanser — 5.07 fl oz",
+          "query": "etude soonjung 5.5 foaming cleanser",
+          "price": 13.99,
+          "src": "amazon.com US$13.99"
+        },
+        "dupe": {
+          "brand": "CeraVe",
+          "name": "Hydrating Cleanser — 8oz",
+          "price": 10.97,
+          "retailer": "amazon",
+          "query": "cerave hydrating facial cleanser",
+          "src": "amazon.com US$10.97"
+        },
+        "note": "The low-pH foam cleanser that washes without squeaking sensitive skin. CeraVe's Hydrating Cleanser is the $3-cheaper non-foaming cleanser for the same barrier-safe wash.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: gentle low-pH cleanser for sensitive skin · Diff: SoonJung is a soft Korean foam in a tube, CeraVe is a lotion-like non-foaming cleanser",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "pH 5.5 relief toner",
+        "original": {
+          "brand": "Etude",
+          "name": "SoonJung pH 5.5 Relief Toner — 6.76 fl oz",
+          "query": "etude soonjung relief toner",
+          "price": 19.99,
+          "src": "amazon.com US$19.99"
+        },
+        "dupe": {
+          "brand": "Round Lab",
+          "name": "1025 Dokdo Toner — 6.76 fl oz",
+          "price": 11.19,
+          "retailer": "amazon",
+          "query": "round lab dokdo toner",
+          "src": "amazon.com US$11.19"
+        },
+        "note": "A milky, low-irritation toner that preps the skin and calms redness. Round Lab's 1025 Dokdo Toner is the $9-cheaper gentle Korean toner.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: gentle Korean toner for sensitive skin prep · Diff: SoonJung is a pH 5.5 panthenol toner for barrier relief, Round Lab is a mineral sea-water toner with mild enzymes",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Hydro barrier gel cream",
+        "original": {
+          "brand": "Etude",
+          "name": "SoonJung Hydro Barrier Gel Cream — 2.53 fl oz",
+          "query": "etude soonjung hydro barrier cream",
+          "price": 18.99,
+          "src": "amazon.com US$18.99"
+        },
+        "dupe": {
+          "brand": "IsNtree",
+          "name": "Hyaluronic Acid Aqua Gel Cream",
+          "price": 14.1,
+          "retailer": "amazon",
+          "query": "korean gel cream",
+          "src": "amazon.com US$14.10"
+        },
+        "note": "The water-gel moisturizer for when the 2x cream is too rich — same barrier care in a lighter finish. IsNtree's hyaluronic aqua gel cream is the $5-cheaper Korean gel.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: light Korean gel cream for daily barrier hydration · Diff: SoonJung is a panthenol gel for sensitive skin, IsNtree is a hyaluronic aqua gel cream",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "SKIN1004 — Madagascar Centella Ampoule 55ml, Toning Toner, Hyalu-Cica Sleeping Pack & Poremizing Fresh Ampoule (Dec 2026)",
+    "shopQuery": {
+      "amazon": "skin1004 centella",
+      "yesstyle": "skin1004",
+      "stylevana": "korean skincare"
+    },
+    "eyebrow": "K-Beauty Centella Calm",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skin1004",
+      "centella",
+      "ampoule",
+      "sleeping-pack"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "sensitive",
+      "dryness",
+      "pores"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "skin1004-centella-ampoule-sleeping-pack-routine",
+    "title": "SKIN1004 Madagascar Centella Routine: Ampoule, Toning Toner, Sleeping Pack & Poremizing Ampoule",
+    "cardLabel": "SKIN1004",
+    "image": "assets/img/look-skin1004-centella-ampoule-sleeping-pack-routine.jpg",
+    "alt": "SKIN1004 Madagascar Centella Ampoule 55ml bottle",
+    "credit": "SKIN1004 — Madagascar Centella line (brand product line, amazon.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@dibasquest",
+      "caption": "Diba's Quest compares the SKIN1004 Madagascar Centella ampoules so you know which one to buy for your skin type.",
+      "embedUrl": "https://www.youtube.com/embed/88lV3TszbT4",
+      "postUrl": "https://www.youtube.com/watch?v=88lV3TszbT4"
+    },
+    "blurb": "SKIN1004's Madagascar Centella is the calm-first K-beauty routine: the Centella Ampoule 55 ml ($15.00) is the hero, paired with the Centella Toning Toner ($26.00), the Hyalu-Cica Sleeping Pack ($19.00), the Poremizing Fresh Ampoule ($11.19), the Hyalu-Cica First Ampoule ($16.55) and the Poremizing Deep Cleansing Face Wash ($14.00). The six come to about $102 at list and $65 with the dupes below.",
+    "items": [
+      {
+        "role": "Centella ampoule",
+        "original": {
+          "brand": "SKIN1004",
+          "name": "Madagascar Centella Ampoule — 55ml / 1.85 fl.oz",
+          "query": "skin1004 centella ampoule 55ml",
+          "price": 15.0,
+          "src": "amazon.com US$15.00"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Hyaluronic Acid Serum — 2.5 fl oz",
+          "price": 11.97,
+          "retailer": "amazon",
+          "query": "good molecules hyaluronic acid serum",
+          "src": "amazon.com US$11.97"
+        },
+        "note": "The single-ingredient centella ampoule that calms redness and repairs the barrier on its own. Good Molecules' hyaluronic serum is the $3-cheaper hydrating serum for the same simple step.",
+        "matchScore": "76% Formula Match",
+        "compareNote": "Same: minimalist, fragrance-free hydrating serum for sensitive skin · Diff: SKIN1004 is a pure centella asiatica ampoule for soothing, Good Molecules is a hyaluronic acid serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Centella toning toner",
+        "original": {
+          "brand": "SKIN1004",
+          "name": "Madagascar Centella Toning Face Toner — 13.52 fl.oz value size",
+          "query": "skin1004 centella toning toner",
+          "price": 26.0,
+          "src": "amazon.com US$26.00"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Glycolic Acid 7% Exfoliating Toner",
+          "price": 9.0,
+          "retailer": "amazon",
+          "query": "the ordinary glycolic acid 7% toner",
+          "src": "amazon.com US$9.00"
+        },
+        "note": "The gentle PHA centella toner that smooths texture without the sting. The Ordinary's 7% glycolic toner is the $17-cheaper exfoliating toner.",
+        "matchScore": "76% Formula Match",
+        "compareNote": "Same: daily exfoliating toner to smooth texture and clear pores · Diff: SKIN1004 is a gentle PHA centella toner in a budget 400 ml size, The Ordinary is a straight 7% glycolic acid",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Hyalu-Cica sleeping pack",
+        "original": {
+          "brand": "SKIN1004",
+          "name": "Hyalu-Cica Sleeping Pack — 3.38 fl.oz, 100ml",
+          "query": "skin1004 hyalu cica sleeping pack",
+          "price": 19.0,
+          "src": "amazon.com US$19.00"
+        },
+        "dupe": {
+          "brand": "Pyunkang Yul",
+          "name": "PKY Calming Moisture Barrier Cream — 1.69 Fl. Oz",
+          "price": 12.79,
+          "retailer": "amazon",
+          "query": "pyunkang yul calming moisture cream",
+          "src": "amazon.com US$12.79"
+        },
+        "note": "The overnight gel-cream that seals in hyaluronic acid and centella while you sleep. Pyunkang Yul's calming moisture barrier cream is the $6-cheaper Korean night cream.",
+        "matchScore": "80% Routine Match",
+        "compareNote": "Same: soothing Korean moisture layer that seals the evening routine · Diff: SKIN1004 is an overnight sleeping pack, Pyunkang Yul is a daily calming barrier cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Poremizing fresh ampoule",
+        "original": {
+          "brand": "SKIN1004",
+          "name": "Poremizing Fresh Ampoule — 1.69 fl.oz",
+          "query": "skin1004 poremizing fresh ampoule",
+          "price": 11.19,
+          "src": "amazon.com US$11.19"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Niacinamide Serum 10% — Pore & Texture Serum, 1 fl oz",
+          "price": 5.97,
+          "retailer": "amazon",
+          "query": "good molecules niacinamide serum",
+          "src": "amazon.com US$5.97"
+        },
+        "note": "A salt-and-centella pore serum that tightens the look of enlarged pores. Good Molecules' 10% niacinamide serum is the $5-cheaper pore-and-texture serum.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: lightweight pore-refining Korean-style serum · Diff: SKIN1004 uses pink salt and centella for pores, Good Molecules uses 10% niacinamide for oil and texture",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Hyalu-Cica first ampoule",
+        "original": {
+          "brand": "SKIN1004",
+          "name": "Hyalu-Cica First Ampoule — 1.69 fl.oz / 50ml",
+          "query": "skin1004 hyalu cica first ampoule",
+          "price": 16.55,
+          "src": "amazon.com US$16.55"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Hyaluronic Acid Serum — 2.5 fl oz",
+          "price": 11.97,
+          "retailer": "amazon",
+          "query": "good molecules hyaluronic acid serum",
+          "src": "amazon.com US$11.97"
+        },
+        "note": "The first-step boosting ampoule that preps a plump, hydrated base before everything else. Good Molecules' hyaluronic serum is the $5-cheaper first-step hydrator.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: watery first-step hydrating serum for a plump glass base · Diff: SKIN1004 is a centella-hyaluronic boosting ampoule, Good Molecules is a pure hyaluronic acid serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Poremizing deep cleansing face wash",
+        "original": {
+          "brand": "SKIN1004",
+          "name": "Poremizing Deep Cleansing Face Wash — 4.22 fl.oz",
+          "query": "skin1004 centella cleansing foam",
+          "price": 14.0,
+          "src": "amazon.com US$14.00"
+        },
+        "dupe": {
+          "brand": "Round Lab",
+          "name": "1025 Dokdo Cleanser — 5.07 Fl Oz",
+          "price": 13.59,
+          "retailer": "amazon",
+          "query": "round lab dokdo cleanser",
+          "src": "amazon.com US$13.59"
+        },
+        "note": "The pore-focused gel-to-foam cleanser that lifts oil without stripping the barrier. Round Lab's 1025 Dokdo Cleanser is the $0.41-cheaper Korean gentle cleanser.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: gentle Korean foaming cleanser for daily pore care · Diff: SKIN1004 is a poremizing pink-salt cleanser, Round Lab is a mineral sea-water cleanser",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Haruharu Wonder — Black Rice Probiotics Barrier Essence, 5 Ceramide Cream, Botanical 2GF Ampoule & Night Knight Retinol Serum (Dec 2026)",
+    "shopQuery": {
+      "amazon": "haruharu wonder black rice",
+      "yesstyle": "haruharu wonder",
+      "stylevana": "korean skincare"
+    },
+    "eyebrow": "K-Beauty Fermented Rice Barrier",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "haruharu-wonder",
+      "black-rice",
+      "probiotics",
+      "barrier"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "dryness",
+      "anti-aging",
+      "brightening"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "haruharu-wonder-black-rice-barrier-routine",
+    "title": "Haruharu Wonder Black Rice Routine: Probiotics Essence, 5 Ceramide Cream, 2GF Ampoule & Night Knight Retinol",
+    "cardLabel": "Haruharu Wonder",
+    "image": "assets/img/look-haruharu-wonder-black-rice-barrier-routine.jpg",
+    "alt": "Haruharu Wonder Black Rice Probiotics Barrier Essence bottle",
+    "credit": "Haruharu Wonder — Black Rice Probiotics line (brand product line, amazon.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@DrDray",
+      "caption": "Dr Dray reviews the HaruHaru Wonder Black Rice Probiotics Barrier Essence and asks whether the fermented-rice essence is worth the hype.",
+      "embedUrl": "https://www.youtube.com/embed/2OMtSHwq7eI",
+      "postUrl": "https://www.youtube.com/watch?v=2OMtSHwq7eI"
+    },
+    "blurb": "Haruharu Wonder's Black Rice line is fermented-rice barrier care at a drugstore price: the Black Rice Probiotics Barrier Essence ($16.99), the 5 Ceramide Barrier Moisturizing Cream ($15.99), the Botanical 2GF Ampoule ($17.99) and the Night Knight Retinol Serum ($14.99). The four come to about $66 at list and $51 with the dupes below.",
+    "items": [
+      {
+        "role": "Probiotics barrier essence",
+        "original": {
+          "brand": "Haruharu Wonder",
+          "name": "Wonder Black Rice Probiotics Barrier Essence — 4.05 fl. oz",
+          "query": "haruharu wonder black rice probiotics essence",
+          "price": 16.99,
+          "src": "amazon.com US$16.99"
+        },
+        "dupe": {
+          "brand": "Beauty of Joseon",
+          "name": "Glow Deep Serum — Rice + Alpha-Arbutin",
+          "price": 11.98,
+          "retailer": "amazon",
+          "query": "korean serum",
+          "src": "amazon.com US$11.98"
+        },
+        "note": "The milky fermented-rice essence that strengthens the barrier and leaves a dewy finish. Beauty of Joseon's Glow Deep Serum is the $5-cheaper Korean rice serum.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: fermented-rice Korean essence-serum for a dewy, healthy barrier · Diff: Haruharu is a probiotic essence in a 120 ml bottle, Beauty of Joseon is a niacinamide rice serum for dark spots",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "5 ceramide barrier cream",
+        "original": {
+          "brand": "Haruharu Wonder",
+          "name": "Wonder Black Rice 5 Ceramide Barrier Moisturizing Cream — 1.69 fl.oz",
+          "query": "haruharu wonder black rice cream",
+          "price": 15.99,
+          "src": "amazon.com US$15.99"
+        },
+        "dupe": {
+          "brand": "IsNtree",
+          "name": "Hyaluronic Acid Aqua Gel Cream",
+          "price": 14.1,
+          "retailer": "amazon",
+          "query": "korean gel cream",
+          "src": "amazon.com US$14.10"
+        },
+        "note": "A five-ceramide cream that seals the barrier without a greasy finish. IsNtree's hyaluronic aqua gel cream is the $2-cheaper Korean gel moisturizer.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: lightweight Korean barrier moisturizer for daily use · Diff: Haruharu is a 5-ceramide rice cream, IsNtree is a hyaluronic acid aqua gel cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Botanical 2GF ampoule",
+        "original": {
+          "brand": "Haruharu Wonder",
+          "name": "Black Rice Botanical 2GF Ampoule — 1 fl.oz",
+          "query": "haruharu wonder black rice peptide serum",
+          "price": 17.99,
+          "src": "amazon.com US$17.99"
+        },
+        "dupe": {
+          "brand": "medicube",
+          "name": "PDRN Pink Peptide Serum with Salmon DNA",
+          "price": 14.6,
+          "retailer": "amazon",
+          "query": "korean serum",
+          "src": "amazon.com US$14.60"
+        },
+        "note": "An EGF peptide ampoule for firming and wrinkle care built on black rice. medicube's PDRN Pink Peptide Serum is the $3-cheaper firming peptide serum.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: peptide Korean serum for firming and fine lines · Diff: Haruharu is a botanical EGF ampoule with black rice, medicube is a salmon-DNA PDRN peptide serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Night Knight retinol serum",
+        "original": {
+          "brand": "Haruharu Wonder",
+          "name": "Wonder Black Rice Night Knight Retinol Serum — 0.67 fl. oz",
+          "query": "haruharu wonder black rice peptide serum",
+          "price": 14.99,
+          "src": "amazon.com US$14.99"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Retinol 1% in Squalane",
+          "price": 9.9,
+          "retailer": "amazon",
+          "query": "retinol serum",
+          "src": "amazon.com US$9.90"
+        },
+        "note": "A gentle nightly retinol serum wrapped in black rice for texture and fine lines. The Ordinary's Retinol 1% in Squalane is the $5-cheaper evening retinol.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: overnight retinol serum for texture and fine lines · Diff: Haruharu is a low-percentage Korean retinol with rice extract, The Ordinary is a stronger squalane-based 1% retinol",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Celimax — The Vita A Retinal Shot Tightening Booster, Noni Energy Ampoule, Dual Barrier Skin Wearable Cream & Dual Barrier Boosting Serum (Dec 2026)",
+    "shopQuery": {
+      "amazon": "celimax retinal",
+      "yesstyle": "celimax",
+      "stylevana": "korean skincare"
+    },
+    "eyebrow": "K-Beauty Retinal Barrier",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "celimax",
+      "retinal",
+      "ceramide",
+      "anti-aging"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "anti-aging",
+      "dryness",
+      "sensitive"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "celimax-vita-a-retinal-barrier-edit",
+    "title": "Celimax Vita A Retinal Shot & Dual Barrier: The Ceramide Repair Evening Routine",
+    "cardLabel": "Celimax",
+    "image": "assets/img/look-celimax-vita-a-retinal-barrier-edit.jpg",
+    "alt": "celimax The Vita A Retinal Shot Tightening Booster bottle",
+    "credit": "Celimax — The Vita A Retinal Shot & Dual Barrier line (brand product line, amazon.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@agelessglowchronicles",
+      "caption": "Ageless Glow Chronicles reviews the viral celimax Vita A Retinal Shot after a month of use — results, texture and who it suits.",
+      "embedUrl": "https://www.youtube.com/embed/RFDT-DhqH6U",
+      "postUrl": "https://www.youtube.com/watch?v=RFDT-DhqH6U"
+    },
+    "blurb": "Celimax pairs a strong retinal with a five-ceramide barrier line: the Vita A Retinal Shot Tightening Booster ($15.00), the Noni Energy Ampoule ($17.00), the Dual Barrier Skin Wearable Cream ($19.11), the Dual Barrier Skin Boosting Serum ($21.00) and the Heartleaf TECA Capsule Serum ($17.60). The five come to about $90 at list and $72 with the dupes below.",
+    "items": [
+      {
+        "role": "Retinal shot booster",
+        "original": {
+          "brand": "Celimax",
+          "name": "The Vita A Retinal Shot Tightening Booster — 0.51 fl.oz",
+          "query": "celimax the vita a retinal shot",
+          "price": 15.0,
+          "src": "amazon.com US$15.00"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Retinol 1% in Squalane",
+          "price": 9.9,
+          "retailer": "amazon",
+          "query": "retinol serum",
+          "src": "amazon.com US$9.90"
+        },
+        "note": "The viral retinal booster that tightens and smooths in one thin layer. The Ordinary's Retinol 1% in Squalane is the $5-cheaper evening retinol.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: overnight retinoid serum for fine lines and texture · Diff: celimax uses retinal with panthenol for a gentle Korean finish, The Ordinary is a straight retinol in squalane",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Noni energy ampoule",
+        "original": {
+          "brand": "Celimax",
+          "name": "Noni Energy Ampoule — 1.01 fl.oz",
+          "query": "celimax noni energy ampoule",
+          "price": 17.0,
+          "src": "amazon.com US$17.00"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Hyaluronic Acid Serum — 2.5 fl oz",
+          "price": 11.97,
+          "retailer": "amazon",
+          "query": "good molecules hyaluronic acid serum",
+          "src": "amazon.com US$11.97"
+        },
+        "note": "The noni-fruit ampoule that hydrates and soothes tired skin before the retinal. Good Molecules' hyaluronic serum is the $5-cheaper hydrating layer.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: lightweight hydrating serum for a plump, dewy base · Diff: celimax is a noni-extract Korean energy ampoule, Good Molecules is a plain hyaluronic acid serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Dual barrier wearable cream",
+        "original": {
+          "brand": "Celimax",
+          "name": "Dual Barrier Skin Wearable Cream — 1.69 fl.oz, 5-Complex Ceramides",
+          "query": "celimax dual barrier skin wear",
+          "price": 19.11,
+          "src": "amazon.com US$19.11"
+        },
+        "dupe": {
+          "brand": "Illiyoon",
+          "name": "Ceramide Ato Concentrate Cream — 2.53 fl.oz",
+          "price": 17.99,
+          "retailer": "amazon",
+          "query": "illiyoon ceramide ato cream",
+          "src": "amazon.com US$17.99"
+        },
+        "note": "The five-ceramide cream that wraps the skin like a second layer after retinal. Illiyoon's Ceramide Ato cream is the $1-cheaper Korean ceramide cream.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: ceramide-rich Korean barrier cream for dry, sensitised skin · Diff: celimax is a lighter wearable cream in a tube, Illiyoon is a thicker ceramide concentrate",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Dual barrier boosting serum",
+        "original": {
+          "brand": "Celimax",
+          "name": "Dual Barrier Skin Boosting Serum — 1.01 fl.oz",
+          "query": "celimax dual barrier skin wear",
+          "price": 21.0,
+          "src": "amazon.com US$21.00"
+        },
+        "dupe": {
+          "brand": "Cetaphil",
+          "name": "Ceramide Serum — Skin Barrier Repair",
+          "price": 14.99,
+          "retailer": "amazon",
+          "query": "ceramide serum",
+          "src": "amazon.com US$14.99"
+        },
+        "note": "A ceramide serum that boosts the barrier before the cream goes on. Cetaphil's ceramide serum is the $6-cheaper barrier-repair serum.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: ceramide serum for barrier repair and hydration · Diff: celimax is a Korean 5-ceramide boosting serum, Cetaphil is a dermatologist ceramide serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Heartleaf TECA capsule serum",
+        "original": {
+          "brand": "Celimax",
+          "name": "Heartleaf TECA Capsule Serum Calming Drop — 1.69 fl.oz",
+          "query": "celimax heartleaf blemish soothing serum",
+          "price": 17.6,
+          "src": "amazon.com US$17.60"
+        },
+        "dupe": {
+          "brand": "Beauty of Joseon",
+          "name": "Calming Barrier Serum — Green Tea-HA + Panthenol",
+          "price": 17.0,
+          "retailer": "amazon",
+          "query": "beauty of joseon calming serum",
+          "src": "amazon.com US$17.00"
+        },
+        "note": "The heartleaf-and-centella capsule serum that calms redness on the days you skip retinal. Beauty of Joseon's green tea calming serum is the $0.60-cheaper soothing serum.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: calming Korean serum for redness and a stressed barrier · Diff: celimax is a heartleaf TECA capsule serum, Beauty of Joseon is a green tea and panthenol calming serum",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Purito Seoul — Wonder Releaf Centella Unscented Serum, Centella Cream for Sensitive Skin & Daily Go-To Sunscreen (Dec 2026)",
+    "shopQuery": {
+      "amazon": "purito centella",
+      "yesstyle": "purito",
+      "stylevana": "korean skincare"
+    },
+    "eyebrow": "K-Beauty Sensitive Centella",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "purito",
+      "centella",
+      "unscented",
+      "sensitive-skin"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "sensitive",
+      "dryness",
+      "brightening"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "purito-wonder-releaf-centella-routine",
+    "title": "Purito Seoul Wonder Releaf Centella Routine: Unscented Serum, Centella Cream & Daily Go-To Sunscreen",
+    "cardLabel": "Purito",
+    "image": "assets/img/look-purito-wonder-releaf-centella-routine.jpg",
+    "alt": "Purito Seoul Wonder Releaf Centella Unscented Serum bottle",
+    "credit": "Purito Seoul — Wonder Releaf Centella line (brand product line, amazon.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@sensitivesister",
+      "caption": "sensitivesister compares the Purito Wonder Releaf serum with the classic Centella Unscented Serum to see which is the better buy.",
+      "embedUrl": "https://www.youtube.com/embed/DlXAq4Ql8-k",
+      "postUrl": "https://www.youtube.com/watch?v=DlXAq4Ql8-k"
+    },
+    "blurb": "Purito Seoul's Wonder Releaf is the fragrance-free centella route for sensitive skin: the Centella Unscented Serum ($16.95), the Centella Cream for Sensitive Skin ($16.80) and the Daily Go-To Sunscreen ($15.90). The three come to about $50 at list and $44 with the dupes below.",
+    "items": [
+      {
+        "role": "Centella unscented serum",
+        "original": {
+          "brand": "Purito Seoul",
+          "name": "Wonder Releaf Centella Unscented Serum — 2.00 fl.oz",
+          "query": "purito wonder releaf centella serum",
+          "price": 16.95,
+          "src": "amazon.com US$16.95"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Hyalu-Cica Blue Serum — 1.69 fl.oz",
+          "price": 13.7,
+          "retailer": "amazon",
+          "query": "cica serum",
+          "src": "amazon.com US$13.70"
+        },
+        "note": "The unscented centella serum that soothes redness and strengthens the barrier without a single drop of fragrance. SKIN1004's Hyalu-Cica Blue Serum is the $3-cheaper centella serum.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: fragrance-free Korean centella serum for sensitive, red skin · Diff: Purito is a milky centella serum, SKIN1004 is a blue hyaluronic-and-centella watery serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Centella cream for sensitive skin",
+        "original": {
+          "brand": "Purito Seoul",
+          "name": "Wonder Releaf Centella Cream for Sensitive Skin — 1.70 fl.oz",
+          "query": "purito centella green level recovery cream",
+          "price": 16.8,
+          "src": "amazon.com US$16.80"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Centella Soothing Cream — 2.53 fl.oz",
+          "price": 16.0,
+          "retailer": "amazon",
+          "query": "skin1004 centella soothing cream",
+          "src": "amazon.com US$16.00"
+        },
+        "note": "The cica cream that finishes the routine and calms irritated skin overnight. SKIN1004's Centella Soothing Cream is the $0.80-cheaper Korean centella moisturizer.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: soothing Korean centella cream for sensitive skin · Diff: Purito is a light barrier cream for redness, SKIN1004 is a richer centella soothing gel-cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Daily go-to sunscreen",
+        "original": {
+          "brand": "Purito Seoul",
+          "name": "Daily Go-To Sunscreen SPF 50 — 2.02 fl.oz",
+          "query": "purito daily go to sunscreen",
+          "price": 15.9,
+          "src": "amazon.com US$15.90"
+        },
+        "dupe": {
+          "brand": "IsNtree",
+          "name": "Hyaluronic Acid Daily Sun Gel SPF 30 — 1.69 fl oz",
+          "price": 14.3,
+          "retailer": "amazon",
+          "query": "isntree hyaluronic acid watery sun gel",
+          "src": "amazon.com US$14.30"
+        },
+        "note": "The gentle SPF 50 daily sunscreen that doubles as a moisturizer on sensitive skin. IsNtree's hyaluronic daily sun gel is the $1.60-cheaper Korean sun gel (SPF 30).",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: lightweight Korean daily sunscreen for sensitive skin · Diff: Purito is SPF 50 in a creamy lotion, IsNtree is a watery SPF 30 gel for oily skin",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Park Eun-bin",
+    "show": "Spooky in Love",
+    "episode": "Spooky in Love — Episodes 9–10 (Netflix)",
+    "shopQuery": {
+      "amazon": "pussy bow blouse women",
+      "yesstyle": "tweed skirt"
+    },
+    "eyebrow": "K-Drama Leading Lady",
+    "cat": "drama",
+    "tags": [
+      "drama",
+      "womenswear",
+      "tweed",
+      "valentino",
+      "balmain"
+    ],
+    "styles": [
+      "office-chic",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "spring"
+    ],
+    "occasion": [
+      "office",
+      "date"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "park-eun-bin-spooky-in-love-ep9-10-valentino-balmain",
+    "title": "Park Eun-bin's Spooky in Love Ep. 9–10 Look: Valentino Bow Blouse, Balmain Tweed Set & Rockstud Pumps",
+    "cardLabel": "Park Eun-bin",
+    "character": "Cheon Yeo-ri",
+    "image": "assets/img/look-park-eun-bin-spooky-in-love-ep9-10-valentino-balmain.jpg",
+    "alt": "Park Eun-bin in a grey tweed top in Spooky in Love Episodes 9–10",
+    "credit": "InkiStyle — Park Eun-Bin's Fashion As Cheon Yeo-Ri In The K-Drama 'Spooky In Love' Episodes 9-10 (inkistyle.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@NetflixKContent",
+      "caption": "Netflix's official trailer for Spooky in Love, starring Park Eun-bin as Cheon Yeo-ri.",
+      "embedUrl": "https://www.youtube.com/embed/gFvycajlifg",
+      "postUrl": "https://www.youtube.com/watch?v=gFvycajlifg"
+    },
+    "blurb": "Episodes 9–10 dress Park Eun-bin's Cheon Yeo-ri in soft pastel Valentino Garavani and a Balmain houndstooth set: a peach bow-detail blouse ($2,070), Balmain's tweed crop jacket ($854.99) and tweed pleated mini skirt ($1,990), the Devain Small Nappa shoulder bag ($2,200) and woven Rockstud pumps ($1,250). The five come to about $8,365 at list and $171 with the dupes below.",
+    "items": [
+      {
+        "role": "Bow-detail blouse",
+        "original": {
+          "brand": "Valentino Garavani",
+          "name": "Bow-detail Blouse",
+          "query": "bow detail blouse women",
+          "price": 2070.0,
+          "src": "inkistyle.com / Valentino Garavani, US$2,070"
+        },
+        "dupe": {
+          "brand": "CUPSHE",
+          "name": "Pussy Bow Blouse",
+          "price": 29.99,
+          "retailer": "amazon",
+          "query": "pussy bow blouse women",
+          "src": "amazon.com US$29.99"
+        },
+        "note": "The soft peach blouse tied in a bow at the neck from her pastel street look. CUPSHE's pussy-bow blouse is the $2,040-cheaper version of the same romantic neckline.",
+        "matchScore": "78% Silhouette Match",
+        "compareNote": "Same: soft pastel blouse with a tied bow at the neck · Diff: Valentino is a silk crepe blouse with a couture bow, CUPSHE is a lighter chiffon blouse",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Tweed crop jacket",
+        "original": {
+          "brand": "Balmain",
+          "name": "Tweed Crop Jacket",
+          "query": "balmain tweed crop jacket",
+          "price": 854.99,
+          "src": "inkistyle.com / Balmain, US$854.99"
+        },
+        "dupe": {
+          "brand": "PJ PAUL JONES",
+          "name": "Houndstooth Tweed Jacket",
+          "price": 72.99,
+          "retailer": "amazon",
+          "query": "balmain houndstooth tweed jacket",
+          "src": "amazon.com US$72.99"
+        },
+        "note": "The houndstooth tweed jacket that opens her executive look in episode 10. PJ PAUL JONES' tweed jacket is the $782-cheaper houndstooth layer.",
+        "matchScore": "80% Silhouette Match",
+        "compareNote": "Same: cropped houndstooth tweed jacket with a structured shoulder · Diff: Balmain is a fitted French tweed with gold hardware, PJ PAUL JONES is a relaxed open-front jacket",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Tweed pleated mini skirt",
+        "original": {
+          "brand": "Balmain",
+          "name": "High-waisted Tweed Pleated Mini Skirt",
+          "query": "balmain tweed pleated mini skirt",
+          "price": 1990.0,
+          "src": "inkistyle.com / Balmain, US$1,990"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Womens High Waist Plaid Skirt Bodycon Pencil Wool Mini Skirts",
+          "price": 24.97,
+          "retailer": "amazon",
+          "query": "tweed mini skirt women",
+          "src": "amazon.com US$24.97"
+        },
+        "note": "The matching high-waisted pleated tweed mini that finishes the houndstooth set. The $25 plaid wool mini skirt is the high-waisted stand-in.",
+        "matchScore": "76% Silhouette Match",
+        "compareNote": "Same: high-waisted wool-blend mini skirt in a houndstooth-like check · Diff: Balmain is a pleated bouclé tweed with gold buttons, the dupe is a plain plaid pencil skirt",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Nappa shoulder bag",
+        "original": {
+          "brand": "Valentino Garavani",
+          "name": "Devain Small Nappa Shoulder Bag",
+          "query": "valentino devain shoulder bag",
+          "price": 2200.0,
+          "src": "inkistyle.com / Valentino Garavani, US$2,200"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Shoulder Bags Cute Hobo Purses Vintage Handbags",
+          "price": 12.98,
+          "retailer": "amazon",
+          "query": "shoulder bag women",
+          "src": "amazon.com US$12.98"
+        },
+        "note": "The small off-white nappa shoulder bag she carries through her pastel stroll look. The $13 hobo shoulder bag is the $2,187-cheaper everyday carry.",
+        "matchScore": "72% Style Match",
+        "compareNote": "Same: small shoulder bag worn tucked under the arm · Diff: Valentino is a structured nappa leather bag with a V logo, the dupe is a soft vegan-leather hobo",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Woven Rockstud pumps",
+        "original": {
+          "brand": "Valentino Garavani",
+          "name": "Rockstud Pumps in Woven Fabric — 100mm",
+          "query": "valentino rockstud pumps",
+          "price": 1250.0,
+          "src": "inkistyle.com / Valentino Garavani, US$1,250"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Slingback Kitten Heels Closed Pointed Toe Pumps",
+          "price": 29.96,
+          "retailer": "amazon",
+          "query": "pointed toe pumps women",
+          "src": "amazon.com US$29.96"
+        },
+        "note": "The woven pastel Rockstud pumps that carry the head-to-toe Valentino look. The $30 pointed-toe pump is the $1,220-cheaper heel.",
+        "matchScore": "76% Silhouette Match",
+        "compareNote": "Same: pointed-toe pastel pump with a slim heel · Diff: Valentino is a woven-fabric pump studded with Rockstuds, the dupe is a plain slingback kitten heel",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Park Ji-hyun",
+    "show": "See You At Work Tomorrow",
+    "episode": "See You At Work Tomorrow — Episodes 9–12 (Prime Video)",
+    "shopQuery": {
+      "amazon": "cropped bomber jacket women",
+      "yesstyle": "striped cardigan"
+    },
+    "eyebrow": "K-Drama Office Chic",
+    "cat": "drama",
+    "tags": [
+      "drama",
+      "womenswear",
+      "bomber",
+      "cardigan",
+      "office"
+    ],
+    "styles": [
+      "office-chic",
+      "seoul-street"
+    ],
+    "mood": [
+      "office",
+      "street"
+    ],
+    "season": [
+      "fall"
+    ],
+    "occasion": [
+      "office"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "park-ji-hyun-see-you-at-work-ep9-12-sea-bomber",
+    "title": "Park Ji-hyun's See You At Work Tomorrow Ep. 9–12 Look: Sea Bomber, ETMON Zigzag Cardigan & Loewe Flamenco",
+    "cardLabel": "Park Ji-hyun",
+    "character": "Cha Ji-yun",
+    "image": "assets/img/look-park-ji-hyun-see-you-at-work-ep9-12-sea-bomber.jpg",
+    "alt": "Park Ji-hyun in a white blouse in the See You At Work Tomorrow trailer",
+    "credit": "InkiStyle — Park Ji-Hyun's Fashion As Cha Ji-Yun In The K-Drama 'See You At Work Tomorrow' Episodes 9-12 (inkistyle.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@PrimeVideoSG",
+      "caption": "The official trailer for See You At Work Tomorrow!, starring Seo In-guk and Park Ji-hyun.",
+      "embedUrl": "https://www.youtube.com/embed/kBGgK8F3CSU",
+      "postUrl": "https://www.youtube.com/watch?v=kBGgK8F3CSU"
+    },
+    "blurb": "The last episodes of See You At Work Tomorrow layer Park Ji-hyun's Cha Ji-yun in a Sea cropped bomber ($595) over an ETMON pink zigzag stripe knit cardigan ($92) with Loewe's olive Flamenco purse ($3,990), plus Weekend Max Mara's double-breasted suede jacket ($770) and a bright yellow Self-Portrait alpaca cardigan ($280). The five come to about $5,727 at list and $169 with the dupes below.",
+    "items": [
+      {
+        "role": "Cropped bomber jacket",
+        "original": {
+          "brand": "Sea",
+          "name": "Sullivan Sportswear Bomber Jacket",
+          "query": "sea sullivan bomber jacket",
+          "price": 595.0,
+          "src": "inkistyle.com / Sea, US$595"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Womens Cropped Bomber Jacket Varsity Short Pea Coat",
+          "price": 37.98,
+          "retailer": "amazon",
+          "query": "cropped bomber jacket women",
+          "src": "amazon.com US$37.98"
+        },
+        "note": "The cropped bomber she layers over the pink cardigan for the office-to-street scenes. The $38 cropped varsity bomber is the $557-cheaper layer.",
+        "matchScore": "80% Silhouette Match",
+        "compareNote": "Same: short cropped bomber jacket with a ribbed hem · Diff: Sea is a structured wool-blend sportswear bomber, the dupe is a lighter varsity jacket",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Zigzag stripe knit cardigan",
+        "original": {
+          "brand": "ETMON",
+          "name": "Zigzag Stripe Knit Cardigan",
+          "query": "etmon zigzag stripe knit cardigan",
+          "price": 92.0,
+          "src": "inkistyle.com / ETMON, US$92"
+        },
+        "dupe": {
+          "brand": "Trendy Queen",
+          "name": "Striped Cardigan Sweater",
+          "price": 34.99,
+          "retailer": "amazon",
+          "query": "striped cardigan women",
+          "src": "amazon.com US$34.99"
+        },
+        "note": "The pink zigzag knit cardigan that peeks out under the bomber. Trendy Queen's striped cardigan is the $57-cheaper striped knit.",
+        "matchScore": "82% Silhouette Match",
+        "compareNote": "Same: striped knit cardigan worn open over a tee · Diff: ETMON is a fitted zigzag knit in pink, the dupe is a looser open-front striped cardigan",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Flamenco leather purse",
+        "original": {
+          "brand": "Loewe",
+          "name": "Leather Flamenco Purse — Olive",
+          "query": "loewe flamenco purse",
+          "price": 3990.0,
+          "src": "inkistyle.com / Loewe, US$3,990"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Hobo Bags for Women Soft Vegan Leather Shoulder Handbag",
+          "price": 26.01,
+          "retailer": "amazon",
+          "query": "hobo bag women",
+          "src": "amazon.com US$26.01"
+        },
+        "note": "The slouchy olive Flamenco purse knotted at the strap — the one luxury bag in her work rotation. The $26 hobo is the $3,964-cheaper slouchy shoulder bag.",
+        "matchScore": "74% Silhouette Match",
+        "compareNote": "Same: slouchy soft-leather shoulder bag with a knotted strap · Diff: Loewe is an olive nappa leather Flamenco with a drawstring knot, the dupe is a vegan-leather hobo",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Double-breasted suede jacket",
+        "original": {
+          "brand": "Weekend Max Mara",
+          "name": "Double-breasted Suede Jacket",
+          "query": "weekend max mara suede jacket",
+          "price": 770.0,
+          "src": "inkistyle.com / Weekend Max Mara, US$770"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Womens Faux Suede Bomber Jacket Oversized Long Sleeve Cropped Coat",
+          "price": 44.99,
+          "retailer": "amazon",
+          "query": "brown suede jacket women",
+          "src": "amazon.com US$44.99"
+        },
+        "note": "The camel suede jacket she wears for her effortlessly chic office look in episode 9. The $45 faux-suede jacket is the $725-cheaper suede layer.",
+        "matchScore": "78% Silhouette Match",
+        "compareNote": "Same: camel faux-suede jacket with a relaxed collar · Diff: Weekend Max Mara is a double-breasted real suede jacket, the dupe is an oversized faux-suede bomber",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Yellow alpaca cardigan",
+        "original": {
+          "brand": "Self-Portrait",
+          "name": "Alpaca Cardigan — Yellow",
+          "query": "self-portrait alpaca cardigan",
+          "price": 280.0,
+          "src": "inkistyle.com / Self-Portrait, US$280"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Lightweight Knit Button Up Cardigan Sweater",
+          "price": 24.64,
+          "retailer": "amazon",
+          "query": "yellow cardigan women",
+          "src": "amazon.com US$24.64"
+        },
+        "note": "The bright yellow embellished alpaca cardigan she closes the drama in at the team meeting. The $25 button-up knit cardigan is the $255-cheaper yellow layer.",
+        "matchScore": "76% Silhouette Match",
+        "compareNote": "Same: bright yellow button-up knit cardigan · Diff: Self-Portrait is an embellished alpaca cardigan, the dupe is a plain lightweight knit",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Ha Young",
+    "show": "Our Sticky Love",
+    "episode": "Our Sticky Love (Netflix) — Go Eun-sae's wardrobe",
+    "shopQuery": {
+      "amazon": "tweed jacket women",
+      "yesstyle": "valentino tweed"
+    },
+    "eyebrow": "K-Drama Leading Lady",
+    "cat": "drama",
+    "tags": [
+      "drama",
+      "womenswear",
+      "valentino",
+      "tweed",
+      "embellished"
+    ],
+    "styles": [
+      "office-chic",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "fall"
+    ],
+    "occasion": [
+      "office",
+      "date"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "ha-young-our-sticky-love-valentino-grid",
+    "title": "Ha Young's Our Sticky Love Look: Valentino Grid Embellished Jacket, Mini Skirt & Vain Bag",
+    "cardLabel": "Ha Young",
+    "character": "Go Eun-sae",
+    "image": "assets/img/look-ha-young-our-sticky-love-valentino-grid.jpg",
+    "alt": "Ha Young in Our Sticky Love",
+    "credit": "InkiStyle — Ha Young's Fashion As Go Eun-Sae In The K-Drama 'Our Sticky Love' (inkistyle.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@NetflixKContent",
+      "caption": "Netflix's official trailer for Our Sticky Love, starring Jung Hae-in and Ha Young.",
+      "embedUrl": "https://www.youtube.com/embed/Wndx_3B0lgc",
+      "postUrl": "https://www.youtube.com/watch?v=Wndx_3B0lgc"
+    },
+    "blurb": "Ha Young's Our Sticky Love wardrobe opens with a Valentino grid-pattern set: the embellished jacket ($4,467), the ruffled high-neck shirt ($1,234), the matching mini skirt ($1,007) and the small Vain shoulder bag ($4,210), balanced by ANDROS's black lambskin leather jacket ($359). The five come to about $11,277 at list and $172 with the dupes below.",
+    "items": [
+      {
+        "role": "Grid embellished jacket",
+        "original": {
+          "brand": "Valentino Garavani",
+          "name": "Grid Pattern Embellished Jacket",
+          "query": "valentino grid embellished jacket",
+          "price": 4467.0,
+          "src": "inkistyle.com / Valentino, US$4,467"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Tweed Blazers Cropped Long Sleeve Crewneck Open Front Jacket",
+          "price": 47.49,
+          "retailer": "amazon",
+          "query": "tweed jacket women",
+          "src": "amazon.com US$47.49"
+        },
+        "note": "The grid-pattern jacket beaded with crystal-like embellishments from her opening look. The $47 cropped tweed blazer is the $4,420-cheaper structured layer.",
+        "matchScore": "76% Silhouette Match",
+        "compareNote": "Same: cropped structured tweed jacket with a collarless round neck · Diff: Valentino is a hand-embellished grid tweed jacket, the dupe is a plain plaited tweed blazer",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Ruffled high-neck shirt",
+        "original": {
+          "brand": "Valentino Garavani",
+          "name": "Ruffled High-neck Shirt",
+          "query": "valentino ruffled high neck shirt",
+          "price": 1234.0,
+          "src": "inkistyle.com / Valentino, US$1,234"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Button Down Shirts for Women Long Sleeve Ruffle Blouses",
+          "price": 24.99,
+          "retailer": "amazon",
+          "query": "white ruffle blouse women",
+          "src": "amazon.com US$24.99"
+        },
+        "note": "The ruffled high-neck shirt she layers under the grid jacket for a romantic neckline. The $25 ruffle blouse is the $1,209-cheaper shirt.",
+        "matchScore": "78% Silhouette Match",
+        "compareNote": "Same: high-neck ruffled blouse in a pale cream tone · Diff: Valentino is a silk ruffled shirt with a structured collar, the dupe is a lightweight button-down blouse",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Grid-patterned mini skirt",
+        "original": {
+          "brand": "Valentino Garavani",
+          "name": "Grid-patterned Mini Skirt",
+          "query": "valentino grid mini skirt",
+          "price": 1007.0,
+          "src": "inkistyle.com / Valentino, US$1,007"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Plaid Mini Skirt High Waisted Elegant Fall Pencil Skirt",
+          "price": 29.99,
+          "retailer": "amazon",
+          "query": "tweed mini skirt women",
+          "src": "amazon.com US$29.99"
+        },
+        "note": "The matching grid-pattern mini skirt that makes the set. The $30 high-waisted plaid mini is the $977-cheaper skirt.",
+        "matchScore": "78% Silhouette Match",
+        "compareNote": "Same: high-waisted checked mini skirt in a structured wool blend · Diff: Valentino is an embellished grid-pattern tweed mini, the dupe is a plain plaid pencil skirt",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Small Vain shoulder bag",
+        "original": {
+          "brand": "Valentino Garavani",
+          "name": "Small Vain Shoulder Bag",
+          "query": "valentino small vain bag",
+          "price": 4210.0,
+          "src": "inkistyle.com / Valentino, US$4,210"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Hobo Bags for Women, Small Everyday Purse, Slouchy Shoulder Bag",
+          "price": 26.99,
+          "retailer": "amazon",
+          "query": "brown leather shoulder bag women",
+          "src": "amazon.com US$26.99"
+        },
+        "note": "The small Vain shoulder bag that completes the eye-catching set. The $27 slouchy brown shoulder bag is the $4,183-cheaper everyday carry.",
+        "matchScore": "72% Style Match",
+        "compareNote": "Same: small shoulder bag worn tucked under the arm · Diff: Valentino is a structured leather bag with a V logo, the dupe is a soft slouchy hobo",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Lambskin leather jacket",
+        "original": {
+          "brand": "ANDROS",
+          "name": "Lambskin Leather Jacket",
+          "query": "andros lambskin leather jacket",
+          "price": 359.0,
+          "src": "inkistyle.com / ANDROS, US$359"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Oversized Faux Leather Jacket for Fall and Winter",
+          "price": 42.99,
+          "retailer": "amazon",
+          "query": "brown faux leather jacket women",
+          "src": "amazon.com US$42.99"
+        },
+        "note": "The black lambskin leather jacket she wears for the edgier scene. The $43 oversized faux-leather jacket is the $316-cheaper leather layer.",
+        "matchScore": "80% Silhouette Match",
+        "compareNote": "Same: black leather jacket with a relaxed fit · Diff: ANDROS is real lambskin with a classic moto cut, the dupe is an oversized faux-leather jacket",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Chae Soo-bin",
+    "show": "Take Charge of My Heart",
+    "episode": "Take Charge of My Heart — Netflix Press Conference, Seoul (Oct 1, 2026)",
+    "shopQuery": {
+      "amazon": "black embellished mini dress",
+      "yesstyle": "embellished mini dress"
+    },
+    "eyebrow": "K-Drama Press Conference",
+    "cat": "drama",
+    "tags": [
+      "drama",
+      "womenswear",
+      "press-conference",
+      "embellished",
+      "black"
+    ],
+    "styles": [
+      "office-chic"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "fall"
+    ],
+    "occasion": [
+      "party"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "chae-soo-bin-take-charge-press-conference-rotate",
+    "title": "Chae Soo-bin's Take Charge of My Heart Press Conference Look: ROTATE Embellished Mini Dress, Chaumet Earrings & Gianvito Rossi Sandals",
+    "cardLabel": "Chae Soo-bin",
+    "image": "assets/img/look-chae-soo-bin-take-charge-press-conference-rotate.jpg",
+    "alt": "Chae Soo-bin in a black embellished crepe mini dress at the Take Charge of My Heart press conference",
+    "credit": "InkiStyle — Chae Soo-Bin At The 'Take Charge of My Heart' Press Conference, October 1, 2026 (inkistyle.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@netflixkcontent",
+      "caption": "Netflix's official trailer for Take Charge of My Heart, starring Chae Soo-bin as Na Bo-bae.",
+      "embedUrl": "https://www.youtube.com/embed/z_D5uXaDsVU",
+      "postUrl": "https://www.youtube.com/watch?v=z_D5uXaDsVU"
+    },
+    "blurb": "At the October 1 press conference for Take Charge of My Heart, Chae Soo-bin wore an all-black ROTATE Birger Christensen embellished crepe mini dress ($516) with crystal cuffs, Gianvito Rossi's Nancy platform sandals ($1,111) and Chaumet's Joséphine Aigrette earrings ($9,350). The three come to about $10,977 at list and $88 with the dupes below.",
+    "items": [
+      {
+        "role": "Embellished crepe mini dress",
+        "original": {
+          "brand": "ROTATE Birger Christensen",
+          "name": "Embellished Crepe Mini Dress — Black",
+          "query": "rotate birger christensen embellished mini dress",
+          "price": 516.0,
+          "src": "inkistyle.com / ROTATE Birger Christensen, US$516"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Sparkly Bodycon Mini Dress Ruched Sleeveless Cocktail Dress",
+          "price": 38.99,
+          "retailer": "amazon",
+          "query": "black embellished mini dress women",
+          "src": "amazon.com US$38.99"
+        },
+        "note": "The black crepe mini dress with crystal-embellished cuffs that she wore for the press conference. The $39 sparkly bodycon mini is the $477-cheaper black dress.",
+        "matchScore": "80% Silhouette Match",
+        "compareNote": "Same: fitted black long-sleeve mini dress with sparkle at the cuffs · Diff: ROTATE is a structured crepe mini with crystal cuffs and a high neck, the dupe is a ruched mesh bodycon",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Joséphine Aigrette earrings",
+        "original": {
+          "brand": "Chaumet",
+          "name": "Joséphine Aigrette Earrings",
+          "query": "chaumet josephine aigrette earrings",
+          "price": 9350.0,
+          "src": "inkistyle.com / Chaumet, US$9,350"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Gold Dangle Drop Earrings — 18K Gold Plated CZ",
+          "price": 12.99,
+          "retailer": "amazon",
+          "query": "gold crystal earrings women",
+          "src": "amazon.com US$12.99"
+        },
+        "note": "The pear-cut diamond drop earrings that added the sparkle to the all-black look. The $13 crystal drop earrings are the $9,337-cheaper sparkle.",
+        "matchScore": "70% Style Match",
+        "compareNote": "Same: sparkling drop earrings worn with an updo · Diff: Chaumet is an 18K white-gold and diamond aigrette earring, the dupe is gold-plated cubic zirconia",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Nancy platform sandals",
+        "original": {
+          "brand": "Gianvito Rossi",
+          "name": "Nancy Platform Sandals — Black",
+          "query": "gianvito rossi nancy sandals",
+          "price": 1111.0,
+          "src": "inkistyle.com / Gianvito Rossi, US$1,111"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Platform Chunky Low Heel Sandals",
+          "price": 35.99,
+          "retailer": "amazon",
+          "query": "white platform sandals women",
+          "src": "amazon.com US$35.99"
+        },
+        "note": "The black platform sandals that finished the polished press-conference look. The $36 chunky platform sandal is the $1,075-cheaper black heel.",
+        "matchScore": "78% Silhouette Match",
+        "compareNote": "Same: platform sandal with a chunky sole and ankle strap · Diff: Gianvito Rossi is a satin platform sandal with a sculpted heel, the dupe is a plain chunky low-heel sandal",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Seoyeon (TUIDE)",
+    "show": "Music Video",
+    "episode": "TUIDE (튜이드) — 'SUN KISS' Official MV (HYBE LABELS / TUIDE)",
+    "shopQuery": {
+      "amazon": "red knit top women",
+      "yesstyle": "red knit top"
+    },
+    "eyebrow": "K-Pop Music Video",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "mv",
+      "debut",
+      "womenswear",
+      "red"
+    ],
+    "styles": [
+      "seoul-street",
+      "clean-girl"
+    ],
+    "mood": [
+      "street"
+    ],
+    "season": [
+      "summer"
+    ],
+    "occasion": [
+      "stage"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "tuide-seoyeon-sun-kiss-mv-adrian-cashmere",
+    "title": "TUIDE Seoyeon's 'Sun Kiss' MV Look: Adrian Cashmere Cave Dye, Cherry Ribbed Trackies & Oakley Ibex",
+    "cardLabel": "Seoyeon",
+    "image": "assets/img/look-tuide-seoyeon-sun-kiss-mv-adrian-cashmere.jpg",
+    "alt": "TUIDE Seoyeon in a red sleeveless top and cherry ribbed trackies in the 'Sun Kiss' music video",
+    "credit": "InkiStyle — TUIDE Makes A Stylish Debut With Sun-Drenched Outfits In Their 'Sun Kiss' Music Video (inkistyle.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@HYBELABELS",
+      "caption": "TUIDE's official 'SUN KISS' MV — the HYBE rookie group's sun-drenched debut set on the Icelandic coast.",
+      "embedUrl": "https://www.youtube.com/embed/46h0LvDHgIs",
+      "postUrl": "https://www.youtube.com/watch?v=46h0LvDHgIs"
+    },
+    "blurb": "Seoyeon's debut look in TUIDE's 'Sun Kiss' MV is a red pop of sporty streetwear: Adrian Cashmere's tied Cave Dye knit ($420) and Cherry Ribbed Trackies ($600), CURETTY's contrast-button sleeveless top ($38.37) and Oakley's Factory Team Ibex shoes ($69). The four come to about $1,127 at list and $115 with the dupes below.",
+    "items": [
+      {
+        "role": "Cave Dye knit layer",
+        "original": {
+          "brand": "Adrian Cashmere",
+          "name": "Cave Dye",
+          "query": "adrian cashmere cave dye",
+          "price": 420.0,
+          "src": "inkistyle.com / Adrian Cashmere, US$420"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's 2026 Fall Long Sleeve Sweaters V Neck Dressy Casual",
+          "price": 31.99,
+          "retailer": "amazon",
+          "query": "red knit top women",
+          "src": "amazon.com US$31.99"
+        },
+        "note": "The tied red knit layer Seoyeon wears over the sleeveless top. The $32 V-neck sweater is the $388-cheaper red knit.",
+        "matchScore": "76% Style Match",
+        "compareNote": "Same: soft red knit top that ties or drapes at the waist · Diff: Adrian Cashmere is a cashmere-blend tie knit, the dupe is a plain V-neck sweater",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Contrast button sleeveless top",
+        "original": {
+          "brand": "CURETTY",
+          "name": "Contrast Button Sleeveless Top",
+          "query": "curetty contrast button sleeveless top",
+          "price": 38.37,
+          "src": "inkistyle.com / CURETTY, US$38.37"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Womens Sleeveless Ribbed Knit Tops Mock Turtleneck Fitted Tank",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "red sleeveless top women",
+          "src": "amazon.com US$9.99"
+        },
+        "note": "The red sleeveless top with contrast buttons that anchors the whole look. The $10 ribbed sleeveless top is the $28-cheaper red tank.",
+        "matchScore": "80% Silhouette Match",
+        "compareNote": "Same: fitted sleeveless knit top in red · Diff: CURETTY is a buttoned contrast knit, the dupe is a plain ribbed mock-neck tank",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Cherry ribbed trackies",
+        "original": {
+          "brand": "Adrian Cashmere",
+          "name": "Cherry Ribbed Trackies",
+          "query": "adrian cashmere cherry ribbed trackies",
+          "price": 600.0,
+          "src": "inkistyle.com / Adrian Cashmere, US$600"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Womens 2 Piece Sets Ribbed Hoodie and Pants Casual Lounge Set",
+          "price": 26.99,
+          "retailer": "amazon",
+          "query": "ribbed track pants women",
+          "src": "amazon.com US$26.99"
+        },
+        "note": "The cherry-red ribbed track pants that give Seoyeon the sporty silhouette. The $27 ribbed lounge set is the $573-cheaper ribbed bottom.",
+        "matchScore": "78% Silhouette Match",
+        "compareNote": "Same: ribbed knit track pants in a cherry-red tone · Diff: Adrian Cashmere is a cashmere-blend ribbed track pant, the dupe is a poly-cotton lounge set",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Factory Team Ibex shoes",
+        "original": {
+          "brand": "Oakley",
+          "name": "Factory Team Ibex",
+          "query": "oakley factory team ibex",
+          "price": 69.0,
+          "src": "inkistyle.com / Oakley, US$69"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Genuine Suede Penny Loafers — Memory Foam Insole",
+          "price": 45.99,
+          "retailer": "amazon",
+          "query": "suede loafers women",
+          "src": "amazon.com US$45.99"
+        },
+        "note": "The suede Oakley Factory Team shoes that ground the bright red outfit. The $46 suede penny loafers are the $23-cheaper casual shoe.",
+        "matchScore": "80% Silhouette Match",
+        "compareNote": "Same: suede low-top shoe worn with cropped track pants · Diff: Oakley Factory Team Ibex is a chunky retro suede sneaker, the dupe is a classic penny loafer",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Asa (BABYMONSTER)",
+    "show": "Music Video",
+    "episode": "BABYMONSTER — 'SUGAR HONEY ICE TEA' M/V (YG Entertainment / BABYMONSTER)",
+    "shopQuery": {
+      "amazon": "pink tank top women",
+      "yesstyle": "pink tank top"
+    },
+    "eyebrow": "K-Pop Music Video",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "mv",
+      "y2k",
+      "coquette",
+      "pink"
+    ],
+    "styles": [
+      "seoul-street"
+    ],
+    "mood": [
+      "street",
+      "glam"
+    ],
+    "season": [
+      "summer"
+    ],
+    "occasion": [
+      "stage"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "babymonster-asa-sugar-honey-ice-tea-y2k",
+    "title": "BABYMONSTER Asa's 'Sugar Honey Ice Tea' Look: August Barron Pink Tank, Praying Shorts & C-Fierce Star Ring",
+    "cardLabel": "Asa",
+    "image": "assets/img/look-babymonster-asa-sugar-honey-ice-tea-y2k.jpg",
+    "alt": "BABYMONSTER Asa in a pink top in the 'Sugar Honey Ice Tea' music video",
+    "credit": "InkiStyle — BABYMONSTER Delivers Ultimate Cyber-Punk And Y2K Glam In 'Sugar Honey Ice Tea' Music Video (inkistyle.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@BABYMONSTER",
+      "caption": "BABYMONSTER's official 'SUGAR HONEY ICE TEA' M/V — YG's cyber-punk and Y2K-glam music video.",
+      "embedUrl": "https://www.youtube.com/embed/naoGk-Zjc1s",
+      "postUrl": "https://www.youtube.com/watch?v=naoGk-Zjc1s"
+    },
+    "blurb": "Asa's 'Sugar Honey Ice Tea' look is pure Y2K coquette: an August Barron pink double tank top ($400) over Praying's pink dirty-stripe mini shorts ($65), finished with Lucky Chouette's fake-fur pouch belt ($46) and a C-Fierce purple star ring ($53). The four come to about $564 at list and $47 with the dupes below.",
+    "items": [
+      {
+        "role": "Pink double tank top",
+        "original": {
+          "brand": "August Barron",
+          "name": "Pink Double Tank Top",
+          "query": "august barron pink double tank top",
+          "price": 400.0,
+          "src": "inkistyle.com / August Barron, US$400"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Double Lined Square Neck Tank Top",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "pink tank top women",
+          "src": "amazon.com US$9.99"
+        },
+        "note": "The pink double-layer tank top Asa layers for the café scene. The $10 double-lined square-neck tank is the $390-cheaper pink top.",
+        "matchScore": "80% Silhouette Match",
+        "compareNote": "Same: fitted pink double-layer tank top with a square neckline · Diff: August Barron is a layered knit tank, the dupe is a stretchy cotton cami",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Pink dirty stripe shorts",
+        "original": {
+          "brand": "Praying",
+          "name": "Pink Dirty Stripe Short",
+          "query": "praying pink dirty stripe short",
+          "price": 65.0,
+          "src": "inkistyle.com / Praying, US$65"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women Stretchy Shorts High Waisted Cotton Shorts",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "pink shorts women",
+          "src": "amazon.com US$9.99"
+        },
+        "note": "The pink striped micro shorts that turn the tank top into a pastel-punk set. The $10 high-waisted cotton short is the $55-cheaper pink bottom.",
+        "matchScore": "78% Silhouette Match",
+        "compareNote": "Same: high-waisted pink short worn with a tank top · Diff: Praying is a striped micro short, the dupe is a plain stretchy cotton short",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Fake fur pouch belt",
+        "original": {
+          "brand": "Lucky Chouette",
+          "name": "Chouetties Fake Fur Belt",
+          "query": "lucky chouette fake fur belt",
+          "price": 46.0,
+          "src": "inkistyle.com / Lucky Chouette, US$46"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Brown Faux Fur Leather Belt — Y2K Pin Buckled Furry Belt",
+          "price": 17.99,
+          "retailer": "amazon",
+          "query": "faux fur belt",
+          "src": "amazon.com US$17.99"
+        },
+        "note": "The fluffy faux-fur pouch belt she clips over the shorts. The $18 faux-fur belt is the $28-cheaper fluffy accent.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: faux-fur belt worn over shorts at the waist · Diff: Lucky Chouette is a Korean furry pouch belt, the dupe is a simple fur-trim leather belt",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Purple star ring",
+        "original": {
+          "brand": "C-Fierce",
+          "name": "Cfierce Purple Star Ring",
+          "query": "cfierce purple star ring",
+          "price": 53.0,
+          "src": "inkistyle.com / C-Fierce, US$53"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Rotatable Planet Ring — Star Moon Spinner Ring",
+          "price": 8.99,
+          "retailer": "amazon",
+          "query": "star ring women",
+          "src": "amazon.com US$8.99"
+        },
+        "note": "The purple star ring that finishes the pastel-punk look. The $9 star-and-moon spinner ring is the $44-cheaper statement ring.",
+        "matchScore": "74% Style Match",
+        "compareNote": "Same: star-motif silver ring worn stacked on the finger · Diff: C-Fierce is a purple star charm ring, the dupe is a rotating planet spinner ring",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Winter (aespa)",
+    "show": "Music Video",
+    "episode": "aespa 에스파 'LEMONADE' MV (SMTOWN / aespa)",
+    "shopQuery": {
+      "amazon": "yellow jacket women",
+      "yesstyle": "yellow jacket"
+    },
+    "eyebrow": "K-Pop Music Video",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "mv",
+      "fairy-grunge",
+      "yellow",
+      "lace"
+    ],
+    "styles": [
+      "seoul-street",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "summer"
+    ],
+    "occasion": [
+      "stage"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "aespa-winter-lemonade-mv-lsoul-fairy-grunge",
+    "title": "aespa Winter's 'Lemonade' MV Look: LSOUL Tiam Jacket, Satin Midi Skirt & Fanci Club Ostrich Boots",
+    "cardLabel": "Winter",
+    "image": "assets/img/look-aespa-winter-lemonade-mv-lsoul-fairy-grunge.jpg",
+    "alt": "aespa Winter in a yellow Tiam jacket, pink satin skirt and lace-up boot heels in the 'Lemonade' music video",
+    "credit": "InkiStyle — AESPA Turn Up The Style In Their Vibrant 'Lemonade' Music Video (inkistyle.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@SMTOWN",
+      "caption": "aespa's official 'LEMONADE' MV — a citrus-toned, fairy-grunge music video from the 2026 comeback.",
+      "embedUrl": "https://www.youtube.com/embed/83C3TZ4Zm_o",
+      "postUrl": "https://www.youtube.com/watch?v=83C3TZ4Zm_o"
+    },
+    "blurb": "Winter's 'Lemonade' look is citrus-toned fairy-grunge built from Vietnamese label LSOUL: the yellow Tiam jacket ($145) and a pink lace-trim satin midi skirt ($67), with Fanci Club's ostrich lace-up boot heels ($680) and a lace garter belt from Juliet ($108). The four come to about $1,000 at list and $123 with the dupes below.",
+    "items": [
+      {
+        "role": "Tiam jacket",
+        "original": {
+          "brand": "LSOUL",
+          "name": "Tiam Jacket — Yellow",
+          "query": "lsoul tiam jacket",
+          "price": 145.0,
+          "src": "inkistyle.com / LSOUL, US$145"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Cropped Bomber Jacket Women 2026 Short Trendy Casual Varsity Jacket",
+          "price": 33.99,
+          "retailer": "amazon",
+          "query": "yellow jacket women",
+          "src": "amazon.com US$33.99"
+        },
+        "note": "The vibrant yellow jacket that gives Winter her citrus pop against the surreal backdrop. The $34 cropped bomber is the $111-cheaper yellow layer.",
+        "matchScore": "80% Silhouette Match",
+        "compareNote": "Same: cropped yellow jacket worn over a skirt · Diff: LSOUL is a structured Tiam jacket with a fitted waist, the dupe is a casual cropped bomber",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Lace trim satin midi skirt",
+        "original": {
+          "brand": "LSOUL",
+          "name": "Lace Trim Satin Midi Skirt — Pink",
+          "query": "lsoul lace trim satin midi skirt",
+          "price": 67.0,
+          "src": "inkistyle.com / LSOUL, US$67"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Satin Midi Skirt High Waisted A Line White Silk Skirt",
+          "price": 33.99,
+          "retailer": "amazon",
+          "query": "satin midi skirt pink",
+          "src": "amazon.com US$33.99"
+        },
+        "note": "The pink satin midi skirt with lace trim that softens the yellow jacket. The $34 high-waisted satin midi skirt is the $33-cheaper slip skirt.",
+        "matchScore": "76% Silhouette Match",
+        "compareNote": "Same: high-waisted satin midi skirt with a fluid drape · Diff: LSOUL is a lace-trimmed pink satin skirt, the dupe is a plain white A-line satin skirt",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Ostrich lace-up boot heels",
+        "original": {
+          "brand": "Fanci Club",
+          "name": "Ostrich Lace-up Boot Heels — Yellow",
+          "query": "fanci club ostrich lace-up boot heels",
+          "price": 680.0,
+          "src": "inkistyle.com / Fanci Club, US$680"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women Platform Combat Goth Lace Up Ankle Boots",
+          "price": 40.99,
+          "retailer": "amazon",
+          "query": "platform boots women",
+          "src": "amazon.com US$40.99"
+        },
+        "note": "The yellow ostrich lace-up boot heels that make the look's sharp, unconventional edge. The $41 lace-up platform boot is the $639-cheaper boot.",
+        "matchScore": "76% Silhouette Match",
+        "compareNote": "Same: lace-up platform boot worn with a midi skirt · Diff: Fanci Club is a feather-ostrich heeled boot in yellow, the dupe is a black combat platform boot",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Juliet lace garter belt",
+        "original": {
+          "brand": "Juliet",
+          "name": "Juliet Lace Garter Belt",
+          "query": "juliet lace garter belt",
+          "price": 108.0,
+          "src": "inkistyle.com / Juliet, US$108"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women Floral Lace Garter Belt Set with 4 Straps",
+          "price": 13.98,
+          "retailer": "amazon",
+          "query": "garter belt",
+          "src": "amazon.com US$13.98"
+        },
+        "note": "The lace garter belt she wears over the tights for the fairy-grunge edge. The $14 lace garter belt set is the $94-cheaper accessory.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: lace garter belt worn at the thigh · Diff: Juliet is a Korean lace garter in a nude-pink tone, the dupe is a black lace strap set",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Chaeryeong (ITZY)",
+    "show": "Music Video",
+    "episode": "ITZY “Motto” M/V (JYP Entertainment / ITZY)",
+    "shopQuery": {
+      "amazon": "floral mini dress women",
+      "yesstyle": "floral mini dress"
+    },
+    "eyebrow": "K-Pop Music Video",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "mv",
+      "balletcore",
+      "coquette",
+      "floral"
+    ],
+    "styles": [
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "spring"
+    ],
+    "occasion": [
+      "stage"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "itzy-chaeryeong-motto-mv-balletcore",
+    "title": "ITZY Chaeryeong's 'Motto' MV Look: Bardot Ingrid Flower Mini Dress, Nodress Lace Leggings, Melissa Lulu & Vivienne Westwood Orb Necklace",
+    "cardLabel": "Chaeryeong",
+    "image": "assets/img/look-itzy-chaeryeong-motto-mv-balletcore.jpg",
+    "alt": "ITZY Chaeryeong in a white flower mini dress and chunky white platform sandals in the 'Motto' music video",
+    "credit": "InkiStyle — ITZY Brings Modern Fairytale Fantasy To Life In Stunning 'Motto' Outfits (inkistyle.com)",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@JYPEnt",
+      "caption": "ITZY's official 'Motto' M/V — a fairytale stage-within-a-stage music video in coquette, balletcore styling.",
+      "embedUrl": "https://www.youtube.com/embed/1jKnI_ib8c8",
+      "postUrl": "https://www.youtube.com/watch?v=1jKnI_ib8c8"
+    },
+    "blurb": "Chaeryeong's 'Motto' look is coquette balletcore: her Bardot Ingrid flower mini dress ($189) reworked into a 3D floral top, Nodress x Roomservice888's white lace bowknot short leggings ($59), chunky Melissa Lulu platform sandals ($129) and a Vivienne Westwood orb-charm necklace ($593). The four come to about $970 at list and $91 with the dupes below.",
+    "items": [
+      {
+        "role": "Ingrid flower mini dress",
+        "original": {
+          "brand": "Bardot",
+          "name": "Ingrid Flower Mini Dress",
+          "query": "bardot ingrid flower mini dress",
+          "price": 189.0,
+          "src": "inkistyle.com / Bardot, US$189"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Summer A-Line Boho Mini Dress — Eyelet Floral Sundress",
+          "price": 29.58,
+          "retailer": "amazon",
+          "query": "floral mini dress women",
+          "src": "amazon.com US$29.58"
+        },
+        "note": "The white floral mini dress that Chaeryeong's stylist reworked into a 3D floral top. The $30 eyelet floral mini dress is the $159-cheaper white floral dress.",
+        "matchScore": "80% Silhouette Match",
+        "compareNote": "Same: white A-line mini dress with floral detailing · Diff: Bardot is a fitted floral mini with 3D flowers, the dupe is a boho eyelet sundress",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Bowknot lace short leggings",
+        "original": {
+          "brand": "Nodress x Roomservice888",
+          "name": "Bowknot Lace Short Leggings — White",
+          "query": "nodress bowknot lace short leggings",
+          "price": 59.0,
+          "src": "inkistyle.com / Nodress x Roomservice888, US$59"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Sexy Tights for Women High Waist Fishnet Stockings Lace Leggings",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "white lace leggings women",
+          "src": "amazon.com US$9.99"
+        },
+        "note": "The white lace bowknot short leggings that add the balletcore layer under the mini dress. The $10 lace tights are the $49-cheaper white lace layer.",
+        "matchScore": "76% Silhouette Match",
+        "compareNote": "Same: white floral lace leg layer worn under a mini dress · Diff: Nodress is a short lace legging with bowknots, the dupe is a full floral lace tight",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Lulu platform sandals",
+        "original": {
+          "brand": "Melissa",
+          "name": "Lulu — White",
+          "query": "melissa lulu platform sandals",
+          "price": 129.0,
+          "src": "inkistyle.com / Melissa, US$129"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Platform Chunky Low Heel Sandals",
+          "price": 35.99,
+          "retailer": "amazon",
+          "query": "white platform sandals women",
+          "src": "amazon.com US$35.99"
+        },
+        "note": "The chunky white platform fisherman sandals that ground the delicate dress. The $36 chunky platform sandal is the $93-cheaper white platform.",
+        "matchScore": "78% Silhouette Match",
+        "compareNote": "Same: chunky white platform sandal with straps · Diff: Melissa is a moulded jelly fisherman sandal, the dupe is a low-heel platform sandal",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Orb-charm necklace",
+        "original": {
+          "brand": "Vivienne Westwood",
+          "name": "Orb-Charm Embellished Necklace",
+          "query": "vivienne westwood orb charm necklace",
+          "price": 593.0,
+          "src": "inkistyle.com / Vivienne Westwood, US$593"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Silver Crystal Quartz Saturn Necklace for Women",
+          "price": 15.89,
+          "retailer": "amazon",
+          "query": "orb necklace",
+          "src": "amazon.com US$15.89"
+        },
+        "note": "The orb-charm necklace that adds the punk note to the fairy-grunge look. The $16 Saturn pendant necklace is the $577-cheaper orb-charm stand-in.",
+        "matchScore": "76% Shape Match",
+        "compareNote": "Same: orb-shaped pendant necklace on a silver chain · Diff: Vivienne Westwood is an embellished orb-charm necklace, the dupe is a quartz Saturn pendant",
         "checkedAt": "Checked Dec 2026"
       }
     ]
