@@ -10,37 +10,37 @@ window.SEOUL_EDIT_FACETS = {
           "key": "old-money",
           "label": "Old Money",
           "url": "style/old-money.html",
-          "count": 22
+          "count": 24
         },
         {
           "key": "office",
           "label": "Office",
           "url": "style/office.html",
-          "count": 22
+          "count": 25
         },
         {
           "key": "date-night",
           "label": "Date Night",
           "url": "style/date-night.html",
-          "count": 9
+          "count": 11
         },
         {
           "key": "glam",
           "label": "Stage & Red Carpet",
           "url": "style/glam.html",
-          "count": 61
+          "count": 74
         },
         {
           "key": "street",
           "label": "Seoul Street",
           "url": "style/street.html",
-          "count": 36
+          "count": 38
         },
         {
           "key": "cozy",
           "label": "Cozy Winter",
           "url": "style/cozy.html",
-          "count": 39
+          "count": 43
         }
       ]
     },
@@ -52,19 +52,19 @@ window.SEOUL_EDIT_FACETS = {
           "key": "winter",
           "label": "Winter",
           "url": "style/winter.html",
-          "count": 71
+          "count": 87
         },
         {
           "key": "fall",
           "label": "Fall",
           "url": "style/fall.html",
-          "count": 28
+          "count": 31
         },
         {
           "key": "spring",
           "label": "Spring",
           "url": "style/spring.html",
-          "count": 6
+          "count": 7
         },
         {
           "key": "summer",
@@ -82,25 +82,25 @@ window.SEOUL_EDIT_FACETS = {
           "key": "dryness",
           "label": "Dryness & Hydration",
           "url": "beauty/concern/dryness.html",
-          "count": 61
+          "count": 72
         },
         {
           "key": "sensitive",
           "label": "Redness & Sensitivity",
           "url": "beauty/concern/sensitive.html",
-          "count": 42
+          "count": 48
         },
         {
           "key": "brightening",
           "label": "Dark Spots & Brightening",
           "url": "beauty/concern/brightening.html",
-          "count": 28
+          "count": 34
         },
         {
           "key": "anti-aging",
           "label": "Firming & Anti-Aging",
           "url": "beauty/concern/anti-aging.html",
-          "count": 45
+          "count": 50
         }
       ]
     },
@@ -145,9 +145,16 @@ window.SEOUL_EDIT_FACETS = {
     {
       "a": "street",
       "b": "cozy",
-      "count": 20,
+      "count": 21,
       "label": "Seoul Street × Cozy Winter",
       "url": "style/street.html"
+    },
+    {
+      "a": "old-money",
+      "b": "office",
+      "count": 15,
+      "label": "Old Money × Office",
+      "url": "style/old-money.html"
     },
     {
       "a": "old-money",
@@ -164,16 +171,9 @@ window.SEOUL_EDIT_FACETS = {
       "url": "style/glam.html"
     },
     {
-      "a": "old-money",
-      "b": "office",
-      "count": 13,
-      "label": "Old Money × Office",
-      "url": "style/old-money.html"
-    },
-    {
       "a": "office",
       "b": "cozy",
-      "count": 11,
+      "count": 12,
       "label": "Office × Cozy Winter",
       "url": "style/office.html"
     },
@@ -192,11 +192,11 @@ window.SEOUL_EDIT_FACETS = {
       "url": "style/old-money.html"
     },
     {
-      "a": "old-money",
-      "b": "date-night",
-      "count": 5,
-      "label": "Old Money × Date Night",
-      "url": "style/old-money.html"
+      "a": "date-night",
+      "b": "cozy",
+      "count": 6,
+      "label": "Date Night × Cozy Winter",
+      "url": "style/date-night.html"
     }
   ],
   "labels": {
