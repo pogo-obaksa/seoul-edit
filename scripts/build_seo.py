@@ -843,9 +843,47 @@ def totals(look):
     return {"orig": orig, "dupe": dupe, "save": save}
 
 
-def item_save_pct(item) -> int:
+def item_save_pct(item):
+    """Savings % for a dupe item, or None when the item is a same-tier
+    `alternative` (no savings claim — see audit_price_inversions)."""
+    if item.get("alternative") is True:
+        return None
     pct = js_round((1 - item["dupe"]["price"] / item["original"]["price"]) * 100)
     return min(99, max(0, pct))
+
+
+def audit_price_inversions(looks) -> int:
+    """Warn (never fail the build) when a dupe is not cheaper than its original.
+
+    Any item with dupe.price >= original.price would make the "Dupe · Save %"
+    badge and table row false. Items flagged `alternative: true` are listed
+    separately because they intentionally make no savings claim.
+    """
+    unflagged, flagged = [], []
+    for look in looks:
+        for idx, item in enumerate(look.get("items", []), 1):
+            try:
+                orig_p = float(item["original"]["price"])
+                dupe_p = float(item["dupe"]["price"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            if dupe_p >= orig_p:
+                row = (look.get("slug", "?"), idx, item.get("role", ""),
+                       item["original"]["brand"], item["original"]["name"], orig_p,
+                       item["dupe"]["brand"], item["dupe"]["name"], dupe_p)
+                (flagged if item.get("alternative") is True else unflagged).append(row)
+    total = len(unflagged) + len(flagged)
+    if not total:
+        print("price audit: OK — no dupe priced at or above its original")
+        return 0
+    print(f"[price-audit] WARNING: {total} item(s) with dupe.price >= original.price "
+          f"({len(unflagged)} unflagged, {len(flagged)} flagged alternative) — build continues",
+          file=sys.stderr)
+    for tag, rows in (("UNFLAGGED", unflagged), ("alternative", flagged)):
+        for slug, idx, role, ob, on, op, db, dn, dp in rows:
+            print(f"[price-audit] {tag}: {slug} #{idx} {role} — "
+                  f"{ob} {on} ${op:g} -> {db} {dn} ${dp:g}", file=sys.stderr)
+    return total
 
 
 def short_name(name: str) -> str:
@@ -1469,6 +1507,7 @@ def item_markup(site: Site, item, look, index: int = 0, prefix: str = "../") -> 
     orig_href = orig["href"]
     orig_shop = orig["store"]["name"] if orig["store"] else site.retailer_label(orig["retailer"])
     save = item_save_pct(item)
+    is_alt = save is None
     orig_name = f"{item['original']['brand']} {item['original']['name']}"
     dupe_name = f"{item['dupe']['brand']} {item['dupe']['name']}"
     dupe_shop = site.retailer_label(retailer)
@@ -1484,6 +1523,12 @@ def item_markup(site: Site, item, look, index: int = 0, prefix: str = "../") -> 
     swatch = swatch_html(item)
     orig_tip = korea_tip_span(korea_tip_for(item, "original", look))
     dupe_tip = korea_tip_span(korea_tip_for(item, "dupe", look))
+    dupe_badge = "Alternative" if is_alt else f"Dupe · Save {save}%"
+    dupe_word = "Alternative" if is_alt else "Dupe"
+    diff_right = (f"+{fmt_usd(item['dupe']['price'] - item['original']['price'])} more" if is_alt
+                  else f"SAVE {save}%")
+    dupe_buy_label = "SHOP ALTERNATIVE" if is_alt else "SHOP DUPE"
+    dupe_buy_aria = "Shop the alternative" if is_alt else "Shop the dupe"
     offers = item_offers_html(site, item, look, f"{look['slug']}-{index}")
     return f'''
         <div class="item">
@@ -1501,17 +1546,17 @@ def item_markup(site: Site, item, look, index: int = 0, prefix: str = "../") -> 
               {orig_tip}
             </div>
             <div class="item-col dupe">
-              <span class="item-col-tags"><span class="item-badge">Dupe · Save {save}%</span>{dupe_tag}</span>
+              <span class="item-col-tags"><span class="item-badge">{dupe_badge}</span>{dupe_tag}</span>
               {site.brand_link(item["dupe"]["brand"])}
               <a class="name item-product-link" href="{prefix}products/{dupe_slug}.html" title="View product page">{esc(item["dupe"]["name"])}</a>
               <span class="amt">{fmt_usd(item["dupe"]["price"])}</span>
               {dupe_tip}
             </div>
           </div>
-          <p class="item-diff"><span class="item-diff-range">Original {fmt_usd(item["original"]["price"])} <span aria-hidden="true">→</span> Dupe {fmt_usd(item["dupe"]["price"])}</span><span class="item-diff-save">SAVE {save}%</span></p>
+          <p class="item-diff"><span class="item-diff-range">Original {fmt_usd(item["original"]["price"])} <span aria-hidden="true">→</span> {dupe_word} {fmt_usd(item["dupe"]["price"])}</span><span class="item-diff-save">{diff_right}</span></p>
           <div class="item-actions">
             <a class="item-buy is-orig" href="{attr(orig_href)}"{site.link_attrs(orig["sponsored"])} data-affiliate="{attr(orig["retailer"])}" data-shop="original" data-brand-name="{attr(item["original"]["brand"])}" data-item="{attr(orig_name)}" data-query="{attr(orig_query)}" aria-label="Shop the original {attr(orig_name)} on {attr(orig_shop)}">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
-            <a class="item-buy is-dupe" href="{attr(dupe_href)}"{site.affiliate_attrs(retailer)} data-affiliate="{attr(retailer)}" data-shop="dupe" data-brand-name="{attr(item["dupe"]["brand"])}" data-item="{attr(dupe_name)}" data-query="{attr(dupe_query)}" aria-label="Shop the dupe {attr(dupe_name)} on {attr(dupe_shop)}">SHOP DUPE <span aria-hidden="true">→</span></a>
+            <a class="item-buy is-dupe" href="{attr(dupe_href)}"{site.affiliate_attrs(retailer)} data-affiliate="{attr(retailer)}" data-shop="dupe" data-brand-name="{attr(item["dupe"]["brand"])}" data-item="{attr(dupe_name)}" data-query="{attr(dupe_query)}" aria-label="{dupe_buy_aria} {attr(dupe_name)} on {attr(dupe_shop)}">{dupe_buy_label} <span aria-hidden="true">→</span></a>
           </div>
           {offers}
           <p class="item-product-links"><a href="{prefix}products/{orig_slug}.html">Product page: {esc(orig_name)} <span aria-hidden="true">→</span></a><a href="{prefix}products/{dupe_slug}.html">Product page: {esc(dupe_name)} <span aria-hidden="true">→</span></a></p>
@@ -1542,6 +1587,7 @@ def comparison_table(look, t) -> str:
             match_cell += f'<span class="tbl-compare">{compare}</span>'
         if checked:
             match_cell += f'<span class="tbl-checked">{checked}</span>'
+        save_cell = "—" if save is None else f"{save}%"
         rows.append(
             "          <tr>"
             f"<td>{esc(item['role'])}</td>"
@@ -1550,7 +1596,7 @@ def comparison_table(look, t) -> str:
             f"<td>{fmt_usd(item['original']['price'])}</td>"
             f"<td><b>{esc(item['dupe']['brand'])}</b> {esc(item['dupe']['name'])} {dupe_tag}</td>"
             f"<td>{fmt_usd(item['dupe']['price'])}</td>"
-            f"<td class=\"save\">{save}%</td>"
+            f"<td class=\"save\">{save_cell}</td>"
             "</tr>"
         )
     rows.append(
@@ -3305,7 +3351,7 @@ def build_item_page(site: Site, hub: HubIndex, entry, today: str) -> str:
     orig = sum(it["original"]["price"] for _, it in pairs)
     dupe = sum(it["dupe"]["price"] for _, it in pairs)
     save = js_round((1 - dupe / orig) * 100) if orig else 0
-    max_save = max(item_save_pct(it) for _, it in pairs)
+    max_save = max((item_save_pct(it) or 0) for _, it in pairs)
     vlabel = "K-Fashion" if vertical == "fashion" else "K-Beauty"
     pl_i = "s" if n != 1 else ""
     pl_l = "s" if n_looks != 1 else ""
@@ -3331,7 +3377,7 @@ def build_item_page(site: Site, hub: HubIndex, entry, today: str) -> str:
             f'<td>{fmt_usd(item["original"]["price"])}</td>'
             f'<td>{site.brand_link(item["dupe"]["brand"])} {esc(item["dupe"]["name"])}</td>'
             f'<td>{fmt_usd(item["dupe"]["price"])}</td>'
-            f'<td class="save">{item_save_pct(item)}%</td>'
+            f'<td class="save">{("—" if item_save_pct(item) is None else str(item_save_pct(item)) + "%")}</td>'
             f'<td><span class="hub-shop-cell">{orig_a} <span class="sep" aria-hidden="true">·</span> {dupe_a}</span></td>'
             f'</tr>'
         )
@@ -4976,6 +5022,7 @@ def main() -> int:
             today = _dt.date.today().strftime("%Y-%m-%d")
 
     site = Site(app_js.read_text(encoding="utf-8"))
+    audit_price_inversions(site.looks)
     hub = HubIndex(site)
     products = ProductIndex(site)
     facets = FacetIndex(site, hub)

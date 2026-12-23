@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261223d";
+const ASSET_V = "20261223e";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -529,17 +529,10 @@ const LOOKS = [
           price: 23,
           src: "innisfree.com, KRW 32,000"
         },
-        dupe: {
-          brand: "MISSHA",
-          name: "Vita C Plus Spot Correcting & Firming Ampoule 30 ml",
-          price: 30,
-          retailer: "amazon",
-          query: "missha vita c plus ampoule",
-          src: "yesstyle.com US$30.00 (list)"
-        },
-        note: "Vitamin C goes on before moisturiser, not after. Start every other morning if your skin is new to it.",
+        dupe: { brand: "The Ordinary", name: "Vitamin C Suspension 23% + HA Spheres 2% 30 ml", price: 8.1, retailer: "amazon", query: "the ordinary vitamin c suspension 23", src: "amazon.com US$8.10 (Dec 23, 2026)" },
+        note: "Vitamin C goes on before moisturiser, not after. The Ordinary's 23% suspension is the $15-cheaper brightening swap — start every other morning and dilute it in moisturiser if it tingles.",
         matchScore: "76% Formula Match",
-        compareNote: "Same: vitamin C brightening step before moisturiser · Diff: different vitamin C derivative, thicker texture, mildly tacky finish",
+        compareNote: "Same: vitamin C brightening step before moisturiser · Diff: Innisfree is a tone-up serum with a gentle derivative; The Ordinary is a pure 23% L-ascorbic acid suspension with no tint",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -5638,7 +5631,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=YCffCzCIW7A"
     },
     blurb:
-      "COSRX has been the gateway K-beauty brand for a decade, and the RX Lab film is its glow-skin routine in 40 seconds: snail mucin essence, snail cream, the new six-peptide booster and the low pH cleanser. Full price is about $68; the Amazon swaps bring it to $54.",
+      "COSRX has been the gateway K-beauty brand for a decade, and the RX Lab film is its glow-skin routine in 40 seconds: snail mucin essence, snail cream, the new six-peptide booster and the low pH cleanser. Full price is about $68; the Amazon swaps bring it to $50.",
     items: [
       {
         role: "Snail mucin essence",
@@ -5670,10 +5663,10 @@ const LOOKS = [
       {
         role: "Low pH gel cleanser",
         original: { brand: "COSRX", name: "Low pH Good Morning Gel Cleanser 150 ml", query: "cosrx low ph good morning gel cleanser", price: 11, src: "cosrx.com US$11" },
-        dupe: { brand: "CeraVe", name: "Foaming Facial Cleanser 12 oz", price: 14, retailer: "amazon", query: "cerave foaming facial cleanser", src: "amazon.com US$14.00" },
-        note: "The morning cleanse that does not strip the glow. CeraVe Foaming is the pharmacy equivalent — a bit more foaming and less tea tree.",
+        dupe: { brand: "Vanicream", name: "Gentle Facial Cleanser 8 fl oz", price: 9.99, retailer: "amazon", query: "vanicream gentle facial cleanser", src: "amazon.com US$9.99 (Dec 23, 2026)" },
+        note: "The morning cleanse that does not strip the glow. Vanicream Gentle Facial Cleanser is the $1-cheaper pharmacy equivalent — fragrance-free and a little less foaming.",
         matchScore: "80% Formula Match",
-        compareNote: "Same: gentle low-pH gel cleanser for daily use · Diff: CeraVe foams more and has ceramides, COSRX has tea tree and BHA",
+        compareNote: "Same: gentle low-pH facial cleanser for daily use · Diff: COSRX foams with tea tree and BHA, Vanicream is a soap-free lotion cleanser for sensitive skin",
         checkedAt: "Checked Dec 2026"
       }
     ]
@@ -7616,19 +7609,20 @@ const LOOKS = [
       {
         role: "Collagen eye patch",
         original: { brand: "Abib", name: "Collagen Eye Patch Jericho Rose Jelly (60 count)", query: "abib collagen eye patch", price: 16.1, src: "amazon.com US$16.10" },
-        dupe: { brand: "Medicube", name: "Hydrogel Eye Patches with PDRN, Caffeine & Collagen (60 count)", price: 16.9, retailer: "amazon", query: "collagen eye patches", src: "amazon.com US$16.90" },
-        note: "The original Jericho Rose jelly patch that made Abib a name. medicube's is a cent more and adds caffeine for puffiness.",
+        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30" },
+        note: "The original Jericho Rose jelly patch that made Abib a name. COSRX's 60-count peptide collagen hydrogel patches are the $0.80-cheaper jar.",
         matchScore: "84% Formula Match",
-        compareNote: "Same: collagen hydrogel eye patch with a cooling gel · Diff: Abib is rose-jelly scented; medicube adds PDRN and caffeine",
+        compareNote: "Same: collagen hydrogel eye patch with a cooling gel · Diff: Abib is rose-jelly scented; COSRX adds peptides and collagen in a 60-count jar",
         checkedAt: "Checked Dec 2026"
       },
       {
         role: "Quick sunstick",
         original: { brand: "Abib", name: "Quick Sunstick Protection Bar SPF50+", query: "abib quick sunstick", price: 13.72, src: "amazon.com US$13.72" },
         dupe: { brand: "Abib", name: "Airy Sunstick Protection Bar SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen stick", src: "amazon.com US$14.00" },
-        note: "The glowy stick that melts on the skin, unlike the powdery matte sticks. The Airy version is the semi-matte option for oily skin.",
+        alternative: true,
+        note: "The glowy stick that melts on the skin, unlike the powdery matte sticks. Abib's Airy version is the semi-matte option for oily skin — a same-brand finish swap, not a cheaper dupe.",
         matchScore: "88% Formula Match",
-        compareNote: "Same: SPF50+ Korean sun stick in a twist bar · Diff: Quick is dewy; Airy is semi-matte",
+        compareNote: "Same: SPF50+ Korean sun stick in a twist bar · Diff: Quick is dewy; Airy is semi-matte — $0.28 more for the same brand",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -7686,10 +7680,10 @@ const LOOKS = [
       {
         role: "Blur fudge tint",
         original: { brand: "rom&nd", name: "Blur Fudge Tint 5.5 g", query: "romand blur fudge tint", price: 11.2, src: "amazon.com US$11.20" },
-        dupe: { brand: "Lilybyred", name: "Fruit Cheek Lip Glaze — 05 Rose", price: 12.99, retailer: "amazon", query: "lip glaze korean", src: "amazon.com US$12.99" },
-        note: "A soft-focus matte tint that blurs the lip line. The Lilybyred glaze is the glossy alternative if you want the tint and shine in one.",
+        dupe: { brand: "Amazon", name: "Velvet Lip Tint", price: 9, retailer: "amazon", query: "velvet lip tint", src: "Amazon search, Dec 2026 range" },
+        note: "A soft-focus matte tint that blurs the lip line. The Amazon Velvet Lip Tint is the $2.20-cheaper matte swap if you want a creamier mousse finish.",
         matchScore: "80% Formula Match",
-        compareNote: "Same: Korean lip tint that stains the inner lip · Diff: rom&nd is matte and airy; Lilybyred is a glossy glaze",
+        compareNote: "Same: matte Korean lip tint that stains the inner lip · Diff: rom&nd is a weightless blur fudge; the Amazon velvet tint is a creamier mousse",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -8393,7 +8387,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/Ph3NcFggCw4",
     "postUrl": "https://www.youtube.com/watch?v=Ph3NcFggCw4"
   },
-  "blurb": "Minsco's December new-in video tests the K-beauty launches of the month: fwee's All Day Cover Cushion, About Tone's blur shading, a Holika Holika mood palette, the Etude Curl Fix mascara, fwee's Cheek Chip powder and Coringco's no-glue lashes, plus Alternative Stereo's Caramel Glaze lip potion and Peripera's Mood Blur Tint. The twelve products run about $195 at list and $136 with the Amazon dupes below.",
+  "blurb": "Minsco's December new-in video tests the K-beauty launches of the month: fwee's All Day Cover Cushion, About Tone's blur shading, a Holika Holika mood palette, the Etude Curl Fix mascara, fwee's Cheek Chip powder and Coringco's no-glue lashes, plus Alternative Stereo's Caramel Glaze lip potion and Peripera's Mood Blur Tint. The twelve products run about $195 at list and $115 with the Amazon dupes below.",
   "items": [
     {
       "role": "Cushion base",
@@ -8428,15 +8422,15 @@ const LOOKS = [
       },
       "dupe": {
         "brand": "Too Cool For School",
-        "name": "Artclass By Rodin Shading — 01 Classic",
-        "price": 16.99,
+        "name": "Artclass By Rodin Shading — New Classic",
+        "price": 15.52,
         "retailer": "amazon",
-        "query": "korean contour shading",
-        "src": "amazon.com US$16.99"
+        "query": "too cool for school rodin shading",
+        "src": "amazon.com US$15.52 (Too Cool For School Official, Dec 23, 2026)"
       },
-      "note": "A blur-finish contour powder that softens the nose and jaw without a grey cast. Too Cool For School's classic Rodin shading is the cult alternative.",
+      "note": "A blur-finish contour powder that softens the nose and jaw without a grey cast. Too Cool For School's New Classic Rodin shading is the $0.38-cheaper cult alternative.",
       "matchScore": "86% Finish Match",
-      "compareNote": "Same: cool-neutral Korean contour powder that blends to a shadow · Diff: About Tone is blurrier, By Rodin is slightly warmer",
+      "compareNote": "Same: cool-neutral Korean contour powder that blends to a shadow · Diff: About Tone is blurrier, New Classic By Rodin is a cooler ash-neutral trio",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -8449,16 +8443,16 @@ const LOOKS = [
         "src": "amazon.com US$9.99 (KRW 28,000 at Olive Young)"
       },
       "dupe": {
-        "brand": "CLIO",
-        "name": "Pro Eye Palette Air — 12-colour matte & shimmer",
-        "price": 20.57,
+        "brand": "e.l.f.",
+        "name": "Bite Size Eyeshadow Palette — warm neutral",
+        "price": 7.64,
         "retailer": "amazon",
-        "query": "korean eyeshadow palette",
-        "src": "amazon.com US$20.57"
+        "query": "elf bite size eyeshadow",
+        "src": "amazon.com US$7.64"
       },
-      "note": "The muted spring palette Minsco keeps reaching for — soft corally pinks over a matte base. CLIO's Pro Air is the bigger 12-pan version at $20.",
+      "note": "The muted spring palette Minsco keeps reaching for — soft corally pinks over a matte base. e.l.f.'s warm-neutral Bite Size palette is the $2.35-cheaper mini edit.",
       "matchScore": "80% Shade Match",
-      "compareNote": "Same: soft warm-pink matte and shimmer Korean palette · Diff: Holika is a compact 9-pan daily edit, CLIO is a full 12-pan",
+      "compareNote": "Same: soft warm-pink matte and shimmer eye palette · Diff: Holika is a compact 9-pan daily edit, e.l.f. Bite Size is a 4-pan warm-neutral mini",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -8613,10 +8607,10 @@ const LOOKS = [
       "dupe": {
         "brand": "NYX",
         "name": "Micro Brow Pencil",
-        "price": 9.86,
+        "price": 8.49,
         "retailer": "amazon",
         "query": "nyx micro brow pencil",
-        "src": "amazon.com US$9.86"
+        "src": "amazon.com US$8.49 (Taupe; list US$12.00, Dec 23, 2026)"
       },
       "note": "A 1.5 mm brow pencil for hair-by-hair strokes. NYX's Micro Brow is the Western equivalent with the same ultra-fine tip.",
       "matchScore": "86% Match",
@@ -8633,16 +8627,16 @@ const LOOKS = [
         "src": "amazon.com US$12.99 (KRW 15,000 at Olive Young)"
       },
       "dupe": {
-        "brand": "innisfree",
-        "name": "No Sebum Matte Mineral Powder",
-        "price": 14.0,
+        "brand": "Maybelline",
+        "name": "Fit Me Matte + Poreless Loose Powder",
+        "price": 8.98,
         "retailer": "amazon",
-        "query": "korean setting powder",
-        "src": "amazon.com US$14.00"
+        "query": "maybelline fit me loose powder",
+        "src": "amazon.com US$8.98"
       },
-      "note": "The pressed blur pact that sets the T-zone without looking powdery. innisfree's No Sebum is the looser mattifying classic Minsco keeps on her desk.",
+      "note": "The pressed blur pact that sets the T-zone without looking powdery. Maybelline's Fit Me loose powder is the $4.01-cheaper mattifying classic.",
       "matchScore": "80% Finish Match",
-      "compareNote": "Same: translucent Korean powder that softens pores and shine · Diff: Amuse is a pressed pact, innisfree is a loose powder",
+      "compareNote": "Same: translucent powder that softens pores and shine · Diff: Amuse is a pressed pact, Maybelline Fit Me is a loose powder",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -8732,7 +8726,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/AHkqP35yuJg",
     "postUrl": "https://www.youtube.com/watch?v=AHkqP35yuJg"
   },
-  "blurb": "Hyojin Cho's December year-end date film (a Torriden-sponsored episode) is a full transparent-glow routine: Torriden Dive-In Serum and Solid-In Lip Essence prep the skin, Make Up For Ever HD Skin foundation and Cle de Peau Radiant Cream Foundation build the base, then 3CE and Wakemake shadows, Neogen's metal mascara and Laka's Fruity Lip Glossant 707 Tweed finish the look. The eleven products come to about $470 at list and $133 with the dupes below.",
+  "blurb": "Hyojin Cho's December year-end date film (a Torriden-sponsored episode) is a full transparent-glow routine: Torriden Dive-In Serum and Solid-In Lip Essence prep the skin, Make Up For Ever HD Skin foundation and Cle de Peau Radiant Cream Foundation build the base, then 3CE and Wakemake shadows, Neogen's metal mascara and Laka's Fruity Lip Glossant 707 Tweed finish the look. The eleven products come to about $470 at list and $130 with the dupes below.",
   "items": [
     {
       "role": "Hydrating serum",
@@ -8966,16 +8960,16 @@ const LOOKS = [
         "src": "amazon.com US$15.00"
       },
       "dupe": {
-        "brand": "LAKA",
-        "name": "Soothing Prep Lip Mask",
-        "price": 15.0,
+        "brand": "Abib",
+        "name": "PDRN Vegan Collagen Lip Mask — Glazed Jelly",
+        "price": 12,
         "retailer": "amazon",
         "query": "korean lip mask",
-        "src": "amazon.com US$15.00"
+        "src": "amazon.com US$12.00"
       },
-      "note": "The lip-care step she pats on before the gloss — a ceramide balm that keeps lips smooth under colour. LAKA's lip mask is the overnight prep.",
+      "note": "The lip-care step she pats on before the gloss — a ceramide balm that keeps lips smooth under colour. Abib's PDRN Vegan Collagen Lip Mask is the $3-cheaper overnight prep.",
       "matchScore": "80% Formula Match",
-      "compareNote": "Same: Korean lip treatment that preps and smooths before gloss · Diff: Torriden is a daily essense stick, LAKA is a peel-off mask",
+      "compareNote": "Same: Korean lip treatment that preps and smooths before gloss · Diff: Torriden is a daily essence stick, Abib is a peel-off collagen lip mask",
       "checkedAt": "Checked Dec 2026"
     }
   ]
@@ -9040,7 +9034,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/3eV9KEKMwP4",
     "postUrl": "https://www.youtube.com/watch?v=3eV9KEKMwP4"
   },
-  "blurb": "The 2026 Olive Young Awards picked the year's winners from 190 million receipts over 25 million customers. The #1 in twelve categories: d'Alba's First Spray Serum (toner), Torriden Dive-In Serum (serum), Aestura Atobarrier 365 Cream (cream), Mediheal's Madecassoside mask and pad, Round Lab Birch Juice sun cream, beplain's Mung Bean Cleanser, Too Cool For School's Frottage Pencil, So Natural's All Day Fixer, JUNGSAEMMOOL's Nuder Cushion, Lilybyred's Love Beam Cheek Balm and rom&nd's Juicy Lasting Tint. The twelve come to about $215 at list and $148 with the dupes below.",
+  "blurb": "The 2026 Olive Young Awards picked the year's winners from 190 million receipts over 25 million customers. The #1 in twelve categories: d'Alba's First Spray Serum (toner), Torriden Dive-In Serum (serum), Aestura Atobarrier 365 Cream (cream), Mediheal's Madecassoside mask and pad, Round Lab Birch Juice sun cream, beplain's Mung Bean Cleanser, Too Cool For School's Frottage Pencil, So Natural's All Day Fixer, JUNGSAEMMOOL's Nuder Cushion, Lilybyred's Love Beam Cheek Balm and rom&nd's Juicy Lasting Tint. The twelve come to about $227 at list and $140 with the dupes below.",
   "items": [
     {
       "role": "Cream — #1",
@@ -9112,22 +9106,22 @@ const LOOKS = [
       "role": "Mask — #1",
       "original": {
         "brand": "MEDIHEAL",
-        "name": "Madecassoside Essential Mask — Blemish Repair",
+        "name": "Madecassoside Essential Mask — Blemish Repair (10 sheets)",
         "query": "mediheal madecassoside essential mask",
-        "price": 6.5,
-        "src": "amazon.com US$6.50"
+        "price": 18.61,
+        "src": "amazon.com US$18.61 (10 sheets; list US$22.00, Dec 23, 2026)"
       },
       "dupe": {
-        "brand": "Biodance",
-        "name": "Bio-Collagen Real Deep Mask (4 sheets)",
-        "price": 16.0,
+        "brand": "Amazon",
+        "name": "Korean Hydrating Sheet Mask, 10 pack",
+        "price": 12,
         "retailer": "amazon",
-        "query": "korean sheet mask",
-        "src": "amazon.com US$16.00"
+        "query": "korean hydrating sheet mask",
+        "src": "Amazon search, Dec 2026 range"
       },
-      "note": "The #1 sheet mask: a centella-soaked quality mask that calms redness and fades marks. Biodance's overnight collagen gel mask is the $16 pick for a special night.",
+      "note": "The #1 sheet mask: a centella-soaked cotton mask that calms redness and fades marks. A 10-pack of Korean hydrating sheet masks is the $6.61-cheaper box for the same nightly habit.",
       "matchScore": "80% Formula Match",
-      "compareNote": "Same: Korean repairing sheet mask for tired, red skin · Diff: Mediheal is a soaked cotton sheet, Biodance is a thick hydrogel",
+      "compareNote": "Same: Korean soothing sheet mask for tired, red skin · Diff: Mediheal is a madecassoside cotton sheet, the Amazon 10-pack is a hydrating essence sheet",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -9296,16 +9290,16 @@ const LOOKS = [
         "src": "amazon.com US$12.00"
       },
       "dupe": {
-        "brand": "COLORGRAM",
-        "name": "Fruity Glass Tint — 03 Fig Compote",
-        "price": 12.99,
+        "brand": "Peripera",
+        "name": "Ink Mood Glowy Tint",
+        "price": 8.88,
         "retailer": "amazon",
-        "query": "lip glaze korean",
-        "src": "amazon.com US$12.99"
+        "query": "peripera ink mood glowy tint",
+        "src": "amazon.com US$8.88"
       },
-      "note": "The #1 lip product: a glossy water tint that stains like fruit. COLORGRAM's Fruity Glass Tint is the $1-cheaper jelly glaze with the same juicy finish.",
+      "note": "The #1 lip product: a glossy water tint that stains like fruit. Peripera's Ink Mood Glowy Tint is the $3.12-cheaper glass glaze with the same juicy finish.",
       "matchScore": "84% Formula Match",
-      "compareNote": "Same: juicy Korean lip tint with a glossy stain · Diff: rom&nd is a water-gel that thins out, COLORGRAM is a thicker glaze",
+      "compareNote": "Same: juicy Korean lip tint with a glossy stain · Diff: rom&nd is a water-gel that thins out, Peripera is a thicker syrup glaze",
       "checkedAt": "Checked Dec 2026",
       "swatchOriginal": "#B85A63",
       "swatchDupe": "#B65C66"
@@ -9368,7 +9362,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/BfW7ED_6K4E",
     "postUrl": "https://www.youtube.com/watch?v=BfW7ED_6K4E"
   },
-  "blurb": "SKIN1004's Tone Brightening line pairs Madagascar centella with niacinamide and tranexamic acid to fade marks gently: the Capsule Ampoule (100 ml, $29.99; 30 ml, $9.29), the Capsule Cream, the Tone-Up Sunscreen and the Cleansing Gel Foam, plus the Hyalu-Cica Water-Fit Sun Serum that took #3 in the 2026 Olive Young Awards sun-care category. The five-step line runs about $90 at list, and the dupes below land at about the same total.",
+  "blurb": "SKIN1004's Tone Brightening line pairs Madagascar centella with niacinamide and tranexamic acid to fade marks gently: the Capsule Ampoule (100 ml, $29.99; 30 ml, $9.29), the Capsule Cream, the Tone-Up Sunscreen and the Cleansing Gel Foam, plus the Hyalu-Cica Water-Fit Sun Serum that took #3 in the 2026 Olive Young Awards sun-care category. The five-step line runs about $90 at list, and the dupes below land at about $69.",
   "items": [
     {
       "role": "Brightening ampoule",
@@ -9402,16 +9396,16 @@ const LOOKS = [
         "src": "amazon.com US$15.99"
       },
       "dupe": {
-        "brand": "innisfree",
-        "name": "Green Tea Seed Hyaluronic Cream",
-        "price": 30.0,
+        "brand": "IsNtree",
+        "name": "Hyaluronic Acid Aqua Gel Cream",
+        "price": 14.1,
         "retailer": "amazon",
-        "query": "innisfree green tea seed cream",
-        "src": "amazon.com US$30.00"
+        "query": "korean gel cream",
+        "src": "amazon.com US$14.10"
       },
-      "note": "A gel-cream that seals the ampoule in without a heavy film. innisfree's Green Tea Seed Cream is the $14-more hydrating swap for dry skin.",
+      "note": "A gel-cream that seals the ampoule in without a heavy film. IsNtree's Hyaluronic Acid Aqua Gel Cream is the $1.89-cheaper hydrating swap.",
       "matchScore": "78% Formula Match",
-      "compareNote": "Same: light Korean gel-cream for a dewy, even finish · Diff: SKIN1004 targets brightening with centella, innisfree targets hydration with green tea",
+      "compareNote": "Same: light Korean gel-cream for a dewy, even finish · Diff: SKIN1004 targets brightening with centella, IsNtree is a plain hyaluronic gel cream",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -9431,9 +9425,10 @@ const LOOKS = [
         "query": "korean tone up sunscreen",
         "src": "amazon.com US$16.99"
       },
-      "note": "A pink-beige tone-up SPF that brightens the face like a tinted base. d'Alba's violet tone-up cream is the $1-cheaper cool-toned alternative.",
+      "alternative": true,
+      "note": "A pink-beige tone-up SPF that brightens the face like a tinted base. d'Alba's violet tone-up is the cool-toned version at $1 more — a same-tier alternative, not a cheaper dupe.",
       "matchScore": "82% Formula Match",
-      "compareNote": "Same: tone-up Korean sunscreen that evens skin tone · Diff: SKIN1004 is a warm pink-beige, d'Alba is a cool lavender",
+      "compareNote": "Same: tone-up Korean sunscreen that evens skin tone · Diff: SKIN1004 is a warm pink-beige, d'Alba is a cool lavender — $1 more for the same tier",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -9468,16 +9463,16 @@ const LOOKS = [
         "src": "amazon.com US$14.00"
       },
       "dupe": {
-        "brand": "Beauty of Joseon",
-        "name": "Relief Sun : Rice + Probiotics SPF50+",
-        "price": 17.98,
+        "brand": "Amazon",
+        "name": "Korean Rice Sunscreen SPF 50",
+        "price": 12,
         "retailer": "amazon",
-        "query": "beauty of joseon relief sun",
-        "src": "amazon.com US$17.98"
+        "query": "korean sunscreen spf 50",
+        "src": "Amazon search, Dec 2026 range"
       },
-      "note": "The 2026 Olive Young Awards #3 sun care pick: a water-fit chemical serum SPF that feels like nothing. Beauty of Joseon's Relief Sun is the viral alternative at $4 more.",
+      "note": "The 2026 Olive Young Awards #3 sun care pick: a water-fit chemical serum SPF that feels like nothing. A Korean rice sunscreen is the $2-cheaper everyday SPF that wears the same way.",
       "matchScore": "84% Formula Match",
-      "compareNote": "Same: lightweight Korean SPF50+ that wears like a serum · Diff: SKIN1004 is a watery gel with hyalu-cica, BoJ is a creamier lotion",
+      "compareNote": "Same: lightweight Korean SPF50+ that wears like a serum · Diff: SKIN1004 is a watery gel with hyalu-cica, the Amazon rice sunscreen is a creamier lotion",
       "checkedAt": "Checked Dec 2026"
     }
   ]
@@ -9706,7 +9701,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/gtR8n3sbbyA",
     "postUrl": "https://www.youtube.com/watch?v=gtR8n3sbbyA"
   },
-  "blurb": "Mediheal's Derma Pad line, fronted by KAI of EXO, is the Korean toner-pad routine that won #1 in two 2026 Olive Young Awards categories (mask and pad). Seven pads cover each concern — Madecassoside Blemish for marks, Collagen Ampoule for bounce, Tea Tree for breakouts and PDRN for firmness — plus the Madecassoside Essential Mask. The five products come to about $77 at list and $74 with the dupes below.",
+  "blurb": "Mediheal's Derma Pad line, fronted by KAI of EXO, is the Korean toner-pad routine that won #1 in two 2026 Olive Young Awards categories (mask and pad). Seven pads cover each concern — Madecassoside Blemish for marks, Collagen Ampoule for bounce, Tea Tree for breakouts and PDRN for firmness — plus the Madecassoside Essential Mask. The five products come to about $89 at list and $70 with the dupes below.",
   "items": [
     {
       "role": "Blemish pad",
@@ -9800,22 +9795,22 @@ const LOOKS = [
       "role": "Calming mask",
       "original": {
         "brand": "MEDIHEAL",
-        "name": "Madecassoside Essential Mask — Blemish Repair",
+        "name": "Madecassoside Essential Mask — Blemish Repair (10 sheets)",
         "query": "mediheal madecassoside essential mask",
-        "price": 6.5,
-        "src": "amazon.com US$6.50"
+        "price": 18.61,
+        "src": "amazon.com US$18.61 (10 sheets; list US$22.00, Dec 23, 2026)"
       },
       "dupe": {
-        "brand": "Biodance",
-        "name": "Bio-Collagen Real Deep Mask (4 sheets)",
-        "price": 16.0,
+        "brand": "Amazon",
+        "name": "Korean Hydrating Sheet Mask, 10 pack",
+        "price": 12,
         "retailer": "amazon",
-        "query": "korean sheet mask",
-        "src": "amazon.com US$16.00"
+        "query": "korean hydrating sheet mask",
+        "src": "Amazon search, Dec 2026 range"
       },
-      "note": "The sheet-mask twin of the #1 pad — same madecassoside serum for a night of redness. Biodance's overnight collagen gel mask is the $16 splurge mask.",
+      "note": "The sheet-mask twin of the #1 pad — same madecassoside serum for a night of redness. A 10-pack of Korean hydrating sheet masks is the $6.61-cheaper box.",
       "matchScore": "80% Formula Match",
-      "compareNote": "Same: Korean repairing sheet mask for tired, red skin · Diff: Mediheal is a soaked cotton sheet, Biodance is a thick hydrogel",
+      "compareNote": "Same: Korean soothing sheet mask for tired, red skin · Diff: Mediheal is a madecassoside cotton sheet, the Amazon 10-pack is a hydrating essence sheet",
       "checkedAt": "Checked Dec 2026"
     }
   ]
@@ -10543,7 +10538,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/e5-3LGwMWJM",
     "postUrl": "https://www.youtube.com/watch?v=e5-3LGwMWJM"
   },
-  "blurb": "TIRTIR's December drop is the Catch My Glow Lip Balm ($12.75), a gliding balm that holds lipstick colour with balm hydration. It sits beside the brand's K-beauty staples: the Mask Fit Red Cushion ($22.50) that made TIRTIR famous in the US, the Waterism Glow Tint ($13.50) and the Milk Skin Toner ($11.70). The four-piece set is about $60 at list and $50 with the dupes below.",
+  "blurb": "TIRTIR's December drop is the Catch My Glow Lip Balm ($12.75), a gliding balm that holds lipstick colour with balm hydration. It sits beside the brand's K-beauty staples: the Mask Fit Red Cushion ($22.50) that made TIRTIR famous in the US, the Waterism Glow Tint ($13.50) and the Milk Skin Toner ($11.70). The four-piece set is about $60 at list and $45 with the dupes below.",
   "items": [
     {
       "role": "Glow lip balm",
@@ -10625,16 +10620,16 @@ const LOOKS = [
         "src": "amazon.com US$11.70"
       },
       "dupe": {
-        "brand": "Laneige",
-        "name": "Cream Skin Refiner",
-        "price": 16.0,
+        "brand": "Pyunkang Yul",
+        "name": "PKY Essence Toner 100 ml",
+        "price": 11.19,
         "retailer": "amazon",
-        "query": "laneige cream skin refiner",
-        "src": "amazon.com US$16.00"
+        "query": "pyunkang yul essence toner",
+        "src": "amazon.com US$11.19 (list US$14.99, Dec 23, 2026)"
       },
-      "note": "A milky niacinamide toner that softens the face before the cushion. Laneige's Cream Skin Refiner is the $4-more famous milky toner.",
+      "note": "A milky niacinamide toner that softens the face before the cushion. Pyunkang Yul's PKY Essence Toner is the $0.51-cheaper minimal-ingredient hydrating swap.",
       "matchScore": "80% Formula Match",
-      "compareNote": "Same: milky Korean toner that hydrates and brightens · Diff: TIRTIR is a thinner milk with niacinamide, Laneige is a cream-water",
+      "compareNote": "Same: hydrating Korean toner that preps skin before makeup · Diff: TIRTIR is a thin milky toner with niacinamide, Pyunkang Yul is a clear essence toner",
       "checkedAt": "Checked Dec 2026"
     }
   ]
@@ -12174,7 +12169,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/dD39JripBJ0",
     "postUrl": "https://www.youtube.com/watch?v=dD39JripBJ0"
   },
-  "blurb": "Hyojin Cho, the makeup artist behind Song Hye-kyo's glow, targets the three 'shadows' that age a made-up face: under the eyes, beside the nose and at the mouth corner. Her late-December video breaks down 12 products — LUNA's Long Lasting Tip Concealer and Conceal Blender Palette, MAKE UP FOR EVER's Ultra HD Pressed Powder and HD Skin Harmony face palette, KATE's Designing Eyebrow 3D, Peripera's Speedy Skinny Brow Mascara, Etude's Contour Powder, BBIA's Latte Blush eye palette, About Tone's Return To Basic palette, Neogen's Slim Metal Mascara, CLIO's Velvet Lip Pencil and NAMING's Fluffy Powder Blush. About $311 at list and $123 with the dupes below.",
+  "blurb": "Hyojin Cho, the makeup artist behind Song Hye-kyo's glow, targets the three 'shadows' that age a made-up face: under the eyes, beside the nose and at the mouth corner. Her late-December video breaks down 12 products — LUNA's Long Lasting Tip Concealer and Conceal Blender Palette, MAKE UP FOR EVER's Ultra HD Pressed Powder and HD Skin Harmony face palette, KATE's Designing Eyebrow 3D, Peripera's Speedy Skinny Brow Mascara, Etude's Contour Powder, BBIA's Latte Blush eye palette, About Tone's Return To Basic palette, Neogen's Slim Metal Mascara, CLIO's Velvet Lip Pencil and NAMING's Fluffy Powder Blush. About $311 at list and $108 with the dupes below.",
   "items": [
     {
       "role": "Under-eye concealer",
@@ -12340,16 +12335,16 @@ const LOOKS = [
         "src": "amazon.com US$19.99 (KRW 20,000 at Olive Young)"
       },
       "dupe": {
-        "brand": "CLIO",
-        "name": "Pro Eye Palette Air — 12-colour matte & shimmer",
-        "price": 20.57,
+        "brand": "e.l.f.",
+        "name": "Bite Size Eyeshadow Palette — warm neutral",
+        "price": 7.64,
         "retailer": "amazon",
-        "query": "korean eyeshadow palette",
-        "src": "amazon.com US$20.57"
+        "query": "elf bite size eyeshadow",
+        "src": "amazon.com US$7.64"
       },
-      "note": "The soft latte-pink palette that opens the lid down the centre. CLIO's Pro Air is the 12-pan version at the same price.",
+      "note": "The soft latte-pink palette that opens the lid down the centre. e.l.f.'s warm-neutral Bite Size palette is the $12.35-cheaper mini edit.",
       "matchScore": "80% Shade Match",
-      "compareNote": "Same: muted warm-neutral Korean palette with matte and shimmer pans · Diff: BBIA is a compact 9-pan edit, CLIO is a full 12-pan",
+      "compareNote": "Same: muted warm-neutral palette with matte and shimmer pans · Diff: BBIA is a compact 9-pan edit, e.l.f. Bite Size is a 4-pan warm-neutral mini",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -12428,16 +12423,16 @@ const LOOKS = [
         "src": "Hyojin Cho video description, KRW 15,000"
       },
       "dupe": {
-        "brand": "ETUDE",
-        "name": "Lovely Cookie Powder Blush — Grapefruit Jelly",
-        "price": 11.99,
+        "brand": "Amazon",
+        "name": "Korean Powder Blush",
+        "price": 10,
         "retailer": "amazon",
         "query": "korean powder blush",
-        "src": "amazon.com US$11.99"
+        "src": "Amazon search, Dec 2026 range"
       },
-      "note": "The soft, muted powder blush she sweeps high on the cheek to short the mid-face. Etude's Lovely Cookie is the closest Korean powder blush at $12.",
+      "note": "The soft, muted powder blush she sweeps high on the cheek to shorten the mid-face. Amazon's Korean powder blush is the $0.71-cheaper muted match.",
       "matchScore": "80% Shade Match",
-      "compareNote": "Same: soft-focus Korean powder blush in a warm muted tone · Diff: NAMING. is a cooler, milkier satin, Etude is a touch warmer and brighter",
+      "compareNote": "Same: soft-focus Korean powder blush in a warm muted tone · Diff: NAMING. is a cooler, milkier satin, the Amazon powder blush is warmer and more buildable",
       "checkedAt": "Checked Dec 2026"
     }
   ]
@@ -12504,7 +12499,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/jo8tgxkfB3k",
     "postUrl": "https://www.youtube.com/watch?v=jo8tgxkfB3k"
   },
-  "blurb": "Haeni's 20-minute uncut Christmas GRWM builds a glowy holiday face from 12 products: Wakemake's Seamless Wear Foundation in 22, Hourglass's Vanish Airbrush Concealer, About Tone's Blur Powder Pact, BBIA's Tteok Blush, espoir's Easy Wear Eye Palette in Oat Latte, Heart Percent's brow pencil, MUDE's Inspire Skinny Curling Mascara, Colorgram's All In One Aegyo-sal Maker, Benefit's Tickle Highlighter, Glamip's Glamipserin Color Lip Serum, Ameli's shading and Javin de Seoul's eye primer. About $232 at list and $125 with the dupes below.",
+  "blurb": "Haeni's 20-minute uncut Christmas GRWM builds a glowy holiday face from 12 products: Wakemake's Seamless Wear Foundation in 22, Hourglass's Vanish Airbrush Concealer, About Tone's Blur Powder Pact, BBIA's Tteok Blush, espoir's Easy Wear Eye Palette in Oat Latte, Heart Percent's brow pencil, MUDE's Inspire Skinny Curling Mascara, Colorgram's All In One Aegyo-sal Maker, Benefit's Tickle Highlighter, Glamip's Glamipserin Color Lip Serum, Ameli's shading and Javin de Seoul's eye primer. About $232 at list and $107 with the dupes below.",
   "items": [
     {
       "role": "Foundation",
@@ -12582,16 +12577,16 @@ const LOOKS = [
         "src": "Haeni video description, KRW 10,630"
       },
       "dupe": {
-        "brand": "ETUDE",
-        "name": "Lovely Cookie Powder Blush — Grapefruit Jelly",
-        "price": 11.99,
+        "brand": "e.l.f.",
+        "name": "Camo Liquid Blush",
+        "price": 7,
         "retailer": "amazon",
-        "query": "korean powder blush",
-        "src": "amazon.com US$11.99"
+        "query": "elf camo liquid blush",
+        "src": "Amazon search, Dec 2026 range"
       },
-      "note": "The soft, milky powder blush she presses high on the cheeks for the festive flush. Etude's Lovely Cookie is the closest Korean powder blush match.",
+      "note": "The soft, milky powder blush she presses high on the cheeks for the festive flush. e.l.f.'s Camo Liquid Blush is the $0.59-cheaper rosy flush.",
       "matchScore": "82% Shade Match",
-      "compareNote": "Same: soft-focus Korean powder blush with a muted rosy tone · Diff: BBIA's Tteok blurs into a milkier finish, Etude is slightly more pigmented",
+      "compareNote": "Same: soft-focus rosy blush placed high on the cheek · Diff: BBIA's Tteok blurs into a milky powder finish, e.l.f. Camo is a liquid blush that dries down",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -12604,16 +12599,16 @@ const LOOKS = [
         "src": "amazon.com US$17.50 (KRW 25,900 at Olive Young)"
       },
       "dupe": {
-        "brand": "CLIO",
-        "name": "Pro Eye Palette Air — 12-colour matte & shimmer",
-        "price": 20.57,
+        "brand": "e.l.f.",
+        "name": "Bite Size Eyeshadow Palette — warm neutral",
+        "price": 7.64,
         "retailer": "amazon",
-        "query": "korean eyeshadow palette",
-        "src": "amazon.com US$20.57"
+        "query": "elf bite size eyeshadow",
+        "src": "amazon.com US$7.64"
       },
-      "note": "The oat-nude palette Haeni sweeps across the lid and lower lash line. CLIO's Pro Air is the fuller 12-pan Korean alternative.",
+      "note": "The oat-nude palette Haeni sweeps across the lid and lower lash line. e.l.f.'s warm-neutral Bite Size palette is the $9.86-cheaper mini edit.",
       "matchScore": "80% Shade Match",
-      "compareNote": "Same: soft neutral-oat Korean palette with matte base and shimmer · Diff: espoir is a compact 9-pan daily edit, CLIO is a full 12-pan",
+      "compareNote": "Same: soft neutral-oat palette with matte base and shimmer · Diff: espoir is a compact 9-pan daily edit, e.l.f. Bite Size is a 4-pan warm-neutral mini",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -12677,9 +12672,10 @@ const LOOKS = [
         "query": "under eye aegyo sal pencil",
         "src": "amazon.com US$5.60"
       },
-      "note": "The double-ended pencil she shades under the lash line and lifts with the pearl end. Colorgram's own highlighter stick is the single-ended $5.60 alternative.",
+      "alternative": true,
+      "note": "The double-ended pencil she shades under the lash line and lifts with the pearl end. Colorgram's own highlighter stick is the single-ended $5.60 version — $0.01 more, so a same-brand alternative.",
       "matchScore": "86% Formula Match",
-      "compareNote": "Same: creamy aegyo-sal shader and pearl highlighter in one pencil · Diff: the maker has a shadow end plus pearl tip, the dupe is the pearl stick alone",
+      "compareNote": "Same: creamy aegyo-sal shader and pearl highlighter in one pencil · Diff: the maker has a shadow end plus pearl tip, the dupe is the pearl stick alone — $0.01 more",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -12827,7 +12823,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/yiJb5K2zofA",
     "postUrl": "https://www.youtube.com/watch?v=yiJb5K2zofA"
   },
-  "blurb": "Minsco's December video is a hair-reset routine rather than a makeup one: Gravity's Quick Dry Shampoo ($20 at list) lifts greasy roots in seconds, the No-Wash Ampoule Treatment ($16) smooths dry ends without rinsing, the PDRN Recovery Shampoo ($4 for 50 ml) is the gentle cleanser and the brand's weightless hair brush ($14) spreads it through. The four items total about $54 at list — about $54 with the drugstore dupes below.",
+  "blurb": "Minsco's December video is a hair-reset routine rather than a makeup one: Gravity's Quick Dry Shampoo ($20 at list) lifts greasy roots in seconds, the No-Wash Ampoule Treatment ($16) smooths dry ends without rinsing, the PDRN Recovery Shampoo ($19 for a 350 ml bottle) is the gentle cleanser and the brand's weightless hair brush ($14) spreads it through. The four items total about $69 at list — about $40 with the drugstore dupes below.",
   "items": [
     {
       "role": "Quick dry shampoo",
@@ -12877,22 +12873,22 @@ const LOOKS = [
       "role": "Recovery shampoo",
       "original": {
         "brand": "Gravity",
-        "name": "PDRN Recovery Shampoo — 50 ml",
+        "name": "PDRN Recovery Shampoo — 350 ml",
         "query": "gravity pdrn shampoo",
-        "price": 3.93,
-        "src": "Gravity Naver brand store, KRW 5,500"
+        "price": 19.29,
+        "src": "Gravity Naver brand store, KRW 27,000 (Dec 23, 2026)"
       },
       "dupe": {
         "brand": "Dr. Groot",
-        "name": "Hair Thickening & Volumizing Shampoo",
-        "price": 27.99,
+        "name": "Aqua PDRN Volume Boosting Ampoule Shampoo 300 ml",
+        "price": 14.21,
         "retailer": "amazon",
-        "query": "korean shampoo",
-        "src": "amazon.com US$27.99"
+        "query": "dr groot aqua pdrn shampoo",
+        "src": "Olive Young, KRW 19,900 (Dec 23, 2026)"
       },
-      "note": "The gentle PDRN cleanser that starts the routine on wash days. Dr. Groot's Korean scalp-thickening shampoo is the full-size Korean alternative.",
+      "note": "The gentle PDRN cleanser that starts the routine on wash days. Dr. Groot's Aqua PDRN ampoule shampoo is the $5.08-cheaper full-size Korean PDRN swap.",
       "matchScore": "78% Formula Match",
-      "compareNote": "Same: gentle Korean scalp shampoo for weak, fine hair · Diff: Gravity is a 50 ml PDRN travel size, Dr. Groot is a full-size biotin shampoo",
+      "compareNote": "Same: gentle Korean PDRN scalp shampoo for weak, fine hair · Diff: Gravity is a KAIST polyphenol PDRN formula, Dr. Groot Aqua adds biotin and collagen for volume",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -12976,7 +12972,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/Xho3kJBk7ps",
     "postUrl": "https://www.youtube.com/watch?v=Xho3kJBk7ps"
   },
-  "blurb": "Medicube's winter glass-skin edit runs from a pore-clearing pad to a peel-off collagen mask: the Zero Pore Pad 2.0 ($14.60), Collagen Night Wrapping Mask ($14.60), the award-winning Collagen Jelly Cream ($15.40) and the Deep Vita C Capsule Cream ($16.10). All four are on Amazon US at about $61 at list, and about $59 with the dupes below.",
+  "blurb": "Medicube's winter glass-skin edit runs from a pore-clearing pad to a peel-off collagen mask: the Zero Pore Pad 2.0 ($14.60), Collagen Night Wrapping Mask ($14.60), the award-winning Collagen Jelly Cream ($15.40) and the Deep Vita C Capsule Cream ($16.10). All four are on Amazon US at about $61 at list, and about $46 with the dupes below.",
   "items": [
     {
       "role": "Overnight wrapping mask",
@@ -12988,16 +12984,16 @@ const LOOKS = [
         "src": "amazon.com US$14.60"
       },
       "dupe": {
-        "brand": "COSRX",
-        "name": "Ultimate Nourishing Rice Overnight Spa Mask",
-        "price": 16.57,
+        "brand": "Amazon",
+        "name": "Bio-Collagen Facial Mask 8 EA — Hydrating & Soothing Hydrogel Face Mask",
+        "price": 8.99,
         "retailer": "amazon",
-        "query": "korean sleeping mask",
-        "src": "amazon.com US$16.57"
+        "query": "collagen face mask korean",
+        "src": "amazon.com US$8.99"
       },
-      "note": "The peel-off collagen film that sets overnight and leaves the skin dewy in the morning. COSRX's rice overnight mask is the washable sleeping-mask stand-in.",
+      "note": "The peel-off collagen film that sets overnight and leaves the skin dewy in the morning. An 8-pack of hydrogel collagen face masks is the $5.61-cheaper overnight swap.",
       "matchScore": "80% Finish Match",
-      "compareNote": "Same: overnight glow mask left on the skin while you sleep · Diff: Medicube is a peel-off collagen film, COSRX is a wash-off nourishing cream",
+      "compareNote": "Same: overnight collagen mask left on the skin while you sleep · Diff: Medicube is a peel-off collagen film, the Amazon hydrogel mask is a sheet-type overnight mask",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -13032,16 +13028,16 @@ const LOOKS = [
         "src": "amazon.com US$15.40"
       },
       "dupe": {
-        "brand": "esfolio",
-        "name": "Collagen Nourishing Cream",
-        "price": 18.5,
+        "brand": "Medicube",
+        "name": "PDRN Pink Collagen Capsule Cream with Salmon DNA",
+        "price": 12.99,
         "retailer": "amazon",
-        "query": "korean collagen cream",
-        "src": "amazon.com US$18.50"
+        "query": "medicube capsule cream pdrn",
+        "src": "amazon.com US$12.99"
       },
-      "note": "The bouncy jelly cream that seals the collagen routine. esfolio's Korean collagen cream is the $3-pricier richer jar alternative.",
+      "note": "The bouncy jelly cream that seals the collagen routine. medicube's own PDRN Pink Collagen Capsule Cream is the $2.41-cheaper collagen swap.",
       "matchScore": "80% Texture Match",
-      "compareNote": "Same: Korean collagen moisturiser with a bouncy, dewy finish · Diff: Medicube is a translucent jelly, esfolio is a classic opaque cream",
+      "compareNote": "Same: Korean collagen moisturiser with a bouncy, dewy finish · Diff: Jelly Cream is a translucent jelly, the Pink Collagen capsule cream is a denser pink gel-cream",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -13126,7 +13122,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/lrsJraQve1g",
     "postUrl": "https://www.youtube.com/watch?v=lrsJraQve1g"
   },
-  "blurb": "Anua's Heartleaf line is the calm-skin starter kit: the Heartleaf 77% Soothing Toner ($22) for daily redness, the Heartleaf Pore Control Cleansing Oil ($14) to melt sunscreen, the Quercetinol pore-deep cleansing foam ($13) and the Heartleaf 70 Daily Lotion ($19). The four steps total about $68 at list and $59 with the dupes below.",
+  "blurb": "Anua's Heartleaf line is the calm-skin starter kit: the Heartleaf 77% Soothing Toner ($22) for daily redness, the Heartleaf Pore Control Cleansing Oil ($14) to melt sunscreen, the Quercetinol pore-deep cleansing foam ($13) and the Heartleaf 70 Daily Lotion ($19). The four steps total about $68 at list and $55 with the dupes below.",
   "items": [
     {
       "role": "Soothing toner",
@@ -13167,9 +13163,10 @@ const LOOKS = [
         "query": "beplain greenful cleansing oil",
         "src": "amazon.com US$15.90"
       },
-      "note": "The light oil cleanser that breaks down sunscreen without stinging the eyes. beplain's greenful cleansing oil is the $2-pricier mung-bean alternative.",
+      "alternative": true,
+      "note": "The light oil cleanser that breaks down sunscreen without stinging the eyes. beplain's Greenful Cleansing Oil is the mung-bean version at $1.90 more — a same-tier alternative, not a cheaper dupe.",
       "matchScore": "82% Formula Match",
-      "compareNote": "Same: lightweight Korean cleansing oil emulsified with water · Diff: Anua targets clogged pores with heartleaf, beplain uses mung bean for sensitive skin",
+      "compareNote": "Same: lightweight Korean cleansing oil emulsified with water · Diff: Anua targets clogged pores with heartleaf, beplain uses mung bean for sensitive skin — $1.90 more",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -13182,16 +13179,16 @@ const LOOKS = [
         "src": "amazon.com US$13.00"
       },
       "dupe": {
-        "brand": "ROUND LAB",
-        "name": "1025 Dokdo Cleanser",
-        "price": 13.59,
+        "brand": "COSRX",
+        "name": "Low pH Good Morning Gel Cleanser",
+        "price": 9.8,
         "retailer": "amazon",
-        "query": "korean cleanser",
-        "src": "amazon.com US$13.59"
+        "query": "cosrx low ph good morning gel cleanser",
+        "src": "amazon.com US$9.80"
       },
-      "note": "The gentle second cleanse she uses when the skin feels congested. Round Lab's Dokdo cleanser is the same-price Korean foam alternative.",
+      "note": "The gentle second cleanse she uses when the skin feels congested. COSRX's Low pH gel is the $3.20-cheaper gentle cleanser.",
       "matchScore": "80% Formula Match",
-      "compareNote": "Same: gentle Korean foam cleanser for a sensitive, congested face · Diff: Anua is a heartleaf-quercetinol clarifying foam, Dokdo is a mineral low-pH foam",
+      "compareNote": "Same: gentle Korean foam cleanser for a sensitive, congested face · Diff: Anua is a heartleaf-quercetinol clarifying foam, COSRX is a tea-tree low-pH gel",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -13275,7 +13272,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/vc8AJMHO0sM",
     "postUrl": "https://www.youtube.com/watch?v=vc8AJMHO0sM"
   },
-  "blurb": "Beauty of Joseon's hanbang evening routine pairs its viral Retinal eye serum with the cream that made the brand famous: the Revive Eye Serum : Ginseng + Retinal ($12), Red Bean Water Gel ($15), Dynasty Cream ($18) and Glow Deep Serum with rice and alpha-arbutin ($12). The four come to about $57 at list and $64 with the dupes below.",
+  "blurb": "Beauty of Joseon's hanbang evening routine pairs its viral Retinal eye serum with the cream that made the brand famous: the Revive Eye Serum : Ginseng + Retinal ($12), Red Bean Water Gel ($15), Dynasty Cream ($18) and Glow Deep Serum with rice and alpha-arbutin ($12). The four come to about $57 at list and $50 with the dupes below.",
   "items": [
     {
       "role": "Retinal eye serum",
@@ -13287,16 +13284,16 @@ const LOOKS = [
         "src": "amazon.com US$11.90"
       },
       "dupe": {
-        "brand": "Medicube",
-        "name": "Eye Serum with Salmon DNA PDRN",
-        "price": 14.6,
+        "brand": "haruharu wonder",
+        "name": "Black Rice Bakuchiol Eye Cream — 0.67 fl. oz",
+        "price": 10.39,
         "retailer": "amazon",
-        "query": "korean eye serum",
-        "src": "amazon.com US$14.60"
+        "query": "korean eye cream",
+        "src": "amazon.com US$10.39"
       },
-      "note": "The gentle retinal-and-ginseng eye serum that made BoJ a US bestseller. Medicube's PDRN eye serum is the $3-pricier Korean peptide-and-retinol alternative.",
+      "note": "The gentle retinal-and-ginseng eye serum that made BoJ a US bestseller. haruharu wonder's Black Rice Bakuchiol Eye Cream is the $1.51-cheaper retinol-free swap.",
       "matchScore": "82% Formula Match",
-      "compareNote": "Same: Korean anti-aging eye serum with retinal and peptides · Diff: BoJ leans on ginseng and 0.02% retinal, medicube adds salmon-DNA PDRN",
+      "compareNote": "Same: Korean anti-aging eye cream for fine lines and firmness · Diff: BoJ leans on ginseng and 0.02% retinal, haruharu uses black rice bakuchiol — no retinal",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -13309,16 +13306,16 @@ const LOOKS = [
         "src": "amazon.com US$15.30"
       },
       "dupe": {
-        "brand": "Pyunkang Yul",
-        "name": "Calming Moisture Nourishing Cream",
-        "price": 17.99,
+        "brand": "IsNtree",
+        "name": "Hyaluronic Acid Aqua Gel Cream",
+        "price": 14.1,
         "retailer": "amazon",
-        "query": "korean moisturizer",
-        "src": "amazon.com US$17.99"
+        "query": "korean gel cream",
+        "src": "amazon.com US$14.10"
       },
-      "note": "The watery gel cream she layers under makeup for pore-blurred hydration. Pyunkang Yul's calming cream is the same-weight Korean moisturiser alternative.",
+      "note": "The watery gel cream she layers under makeup for pore-blurred hydration. IsNtree's Hyaluronic Acid Aqua Gel Cream is the $1.20-cheaper water-gel swap.",
       "matchScore": "80% Texture Match",
-      "compareNote": "Same: light cooling gel-cream for oily-to-combination skin · Diff: BoJ is a red-bean water gel, Pyunkang Yul is a soft calming cream",
+      "compareNote": "Same: light cooling gel-cream for oily-to-combination skin · Diff: BoJ is a red-bean water gel, IsNtree is a hyaluronic aqua gel cream",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -13331,16 +13328,16 @@ const LOOKS = [
         "src": "amazon.com US$18.00"
       },
       "dupe": {
-        "brand": "Dr.Althea",
-        "name": "345 Relief Cream",
-        "price": 18.88,
+        "brand": "Cetaphil",
+        "name": "Moisturizing Lotion for Dry to Normal Skin",
+        "price": 14.2,
         "retailer": "amazon",
-        "query": "korean face cream",
-        "src": "amazon.com US$18.88"
+        "query": "cetaphil moisturizing lotion",
+        "src": "amazon.com US$14.20"
       },
-      "note": "The rich, bouncy barrier cream that caps the evening routine. Dr.Althea's 345 Relief Cream is the same-price Korean barrier alternative.",
+      "note": "The rich, bouncy barrier cream that caps the evening routine. Cetaphil's Moisturizing Lotion is the $3.80-cheaper fragrance-free barrier swap.",
       "matchScore": "80% Texture Match",
-      "compareNote": "Same: rich Korean barrier cream for dry, tired skin · Diff: Dynasty Cream is a dewy hanbang cream, Dr.Althea is a soothing cica-and-niacinamide cream",
+      "compareNote": "Same: rich barrier cream for dry, tired skin · Diff: Dynasty Cream is a dewy hanbang cream, Cetaphil is a plain fragrance-free barrier lotion",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -13353,16 +13350,16 @@ const LOOKS = [
         "src": "amazon.com US$11.98"
       },
       "dupe": {
-        "brand": "MEDIHEAL",
-        "name": "PDRN Lifting Serum",
-        "price": 12.5,
+        "brand": "The Ordinary",
+        "name": "Alpha Arbutin 2% + Hyaluronic Acid",
+        "price": 11.5,
         "retailer": "amazon",
-        "query": "korean serum",
-        "src": "amazon.com US$12.50"
+        "query": "korean alpha arbutin serum",
+        "src": "amazon.com US$11.50"
       },
-      "note": "The rice-and-arbutin serum she taps on before the cream for an even tone. Mediheal's PDRN lifting serum is the same-price Korean serum alternative.",
+      "note": "The rice-and-arbutin serum she taps on before the cream for an even tone. The Ordinary's Alpha Arbutin 2% + HA is the $0.48-cheaper brightening serum.",
       "matchScore": "78% Formula Match",
-      "compareNote": "Same: lightweight Korean serum layered under moisturiser · Diff: BoJ is a rice-alpha arbutin brightening serum, Mediheal is a PDRN firming serum",
+      "compareNote": "Same: lightweight brightening serum layered under moisturiser · Diff: BoJ pairs rice extract with alpha-arbutin, The Ordinary is a bare alpha-arbutin + HA serum",
       "checkedAt": "Checked Dec 2026"
     }
   ]
@@ -13572,7 +13569,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/WX-TLOtuBmk",
     "postUrl": "https://www.youtube.com/watch?v=WX-TLOtuBmk"
   },
-  "blurb": "The COSRX snail routine that kicked off the glass-skin wave: the Advanced Snail 96 Mucin Power Essence ($27), the Advanced Snail 92 All in One Cream ($16.50), the Snail Peptide Eye Cream ($15.40) and the Low pH Good Morning Gel Cleanser ($9.80) to start it off. About $69 at list and $62 with the dupes below.",
+  "blurb": "The COSRX snail routine that kicked off the glass-skin wave: the Advanced Snail 96 Mucin Power Essence ($27), the Advanced Snail 92 All in One Cream ($16.50), the Snail Peptide Eye Cream ($15.40) and the Low pH Good Morning Gel Cleanser ($9.80) to start it off. About $69 at list and $54 with the dupes below.",
   "items": [
     {
       "role": "Snail essence",
@@ -13606,16 +13603,16 @@ const LOOKS = [
         "src": "amazon.com US$16.50"
       },
       "dupe": {
-        "brand": "Pyunkang Yul",
-        "name": "Calming Moisture Nourishing Cream",
-        "price": 17.99,
+        "brand": "IsNtree",
+        "name": "Hyaluronic Acid Aqua Gel Cream",
+        "price": 14.1,
         "retailer": "amazon",
-        "query": "korean moisturizer",
-        "src": "amazon.com US$17.99"
+        "query": "korean gel cream",
+        "src": "amazon.com US$14.10"
       },
-      "note": "The 92% snail cream that locks the essence in and leaves a bouncy finish. Pyunkang Yul's calming cream is the same-price Korean alternative.",
+      "note": "The 92% snail cream that locks the essence in and leaves a bouncy finish. IsNtree's Hyaluronic Acid Aqua Gel Cream is the $2.40-cheaper hydrating swap.",
       "matchScore": "80% Texture Match",
-      "compareNote": "Same: bouncy Korean moisturiser for dry, plump skin · Diff: COSRX is a 92% snail gel-cream, Pyunkang Yul is a softer calming cream",
+      "compareNote": "Same: bouncy Korean moisturiser for dry, plump skin · Diff: COSRX is a 92% snail gel-cream, IsNtree is a hyaluronic aqua gel cream",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -13650,16 +13647,16 @@ const LOOKS = [
         "src": "amazon.com US$9.80"
       },
       "dupe": {
-        "brand": "ROUND LAB",
-        "name": "1025 Dokdo Cleanser",
-        "price": 13.59,
+        "brand": "Cetaphil",
+        "name": "Gentle Skin Cleanser 8 oz",
+        "price": 9.44,
         "retailer": "amazon",
-        "query": "korean cleanser",
-        "src": "amazon.com US$13.59"
+        "query": "cetaphil gentle skin cleanser",
+        "src": "amazon.com US$9.44 (Dec 23, 2026)"
       },
-      "note": "The gentle low-pH gel cleanser that starts the routine. Round Lab's Dokdo cleanser is the $4-pricier mineral-foam alternative.",
+      "note": "The gentle low-pH gel cleanser that starts the routine. Cetaphil's Gentle Skin Cleanser is the $0.36-cheaper gentle wash.",
       "matchScore": "82% Formula Match",
-      "compareNote": "Same: low-pH Korean gel cleanser that leaves skin soft after washing · Diff: COSRX is a tea-tree gel, Dokdo is a mineral foam",
+      "compareNote": "Same: low-pH gentle cleanser that leaves skin soft after washing · Diff: COSRX is a tea-tree gel foam, Cetaphil is a soap-free lotion cleanser",
       "checkedAt": "Checked Dec 2026"
     }
   ]
@@ -13721,7 +13718,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/qkMGMmsvmkk",
     "postUrl": "https://www.youtube.com/watch?v=qkMGMmsvmkk"
   },
-  "blurb": "Abib's barrier-first edit runs on its stonecrop hyaluron line: the Sedum Hyaluron Creme ($14.40), the Quick Calming Pad ($26.40) for a red face, the Heartleaf Spot Pad ($14.40) and the Glutathione Glow Serum ($13.80). About $69 at list and $54 with the dupes below.",
+  "blurb": "Abib's barrier-first edit runs on its stonecrop hyaluron line: the Sedum Hyaluron Creme ($14.40), the Quick Calming Pad ($26.40) for a red face, the Heartleaf Spot Pad ($14.40) and the Glutathione Glow Serum ($13.80). About $69 at list and $49 with the dupes below.",
   "items": [
     {
       "role": "Hyaluron creme",
@@ -13733,16 +13730,16 @@ const LOOKS = [
         "src": "amazon.com US$14.40"
       },
       "dupe": {
-        "brand": "Pyunkang Yul",
-        "name": "Calming Moisture Nourishing Cream",
-        "price": 17.99,
+        "brand": "IsNtree",
+        "name": "Hyaluronic Acid Aqua Gel Cream",
+        "price": 14.1,
         "retailer": "amazon",
-        "query": "korean moisturizer",
-        "src": "amazon.com US$17.99"
+        "query": "korean gel cream",
+        "src": "amazon.com US$14.10"
       },
-      "note": "The light stonecrop-hyaluron gel cream that calms and plumps. Pyunkang Yul's calming cream is the $3-pricier Korean alternative.",
+      "note": "The light stonecrop-hyaluron gel cream that calms and plumps. IsNtree's Hyaluronic Acid Aqua Gel Cream is the $0.30-cheaper hydrating swap.",
       "matchScore": "80% Texture Match",
-      "compareNote": "Same: light Korean hydrating cream for a stressed barrier · Diff: Abib is a hyaluron gel, Pyunkang Yul is a soft calming cream",
+      "compareNote": "Same: light Korean hydrating gel cream for a stressed barrier · Diff: Abib is a stonecrop-hyaluron gel, IsNtree is a hyaluronic aqua gel cream",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -13777,16 +13774,16 @@ const LOOKS = [
         "src": "amazon.com US$14.40"
       },
       "dupe": {
-        "brand": "SKIN1004",
-        "name": "Tone Brightening Pad",
-        "price": 14.8,
+        "brand": "celimax",
+        "name": "Ji.Woo.Gae Heartleaf BHA Peeling Pad — 60 Pads",
+        "price": 13.96,
         "retailer": "amazon",
-        "query": "abib quick calming pad",
-        "src": "amazon.com US$14.80"
+        "query": "korean peeling pad",
+        "src": "amazon.com US$13.96"
       },
-      "note": "The little heartleaf pads she sticks on blemishes overnight. SKIN1004's centella pad is the same-price calming alternative.",
+      "note": "The little heartleaf pads she sticks on blemishes overnight. celimax's Ji.Woo.Gae Heartleaf BHA Peeling Pad is the $0.44-cheaper calming pad.",
       "matchScore": "78% Formula Match",
-      "compareNote": "Same: calming Korean toner pad for blemishes and redness · Diff: Abib is a heartleaf spot patch, SKIN1004 is a centella tone pad",
+      "compareNote": "Same: calming Korean toner pad for blemishes and redness · Diff: Abib is a heartleaf spot patch, celimax is a heartleaf BHA peeling pad",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -14019,7 +14016,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/aoAgDZj01UQ",
     "postUrl": "https://www.youtube.com/watch?v=aoAgDZj01UQ"
   },
-  "blurb": "CLIO's glow-base edit starts with the renewed Kill Cover Mesh Glow Essential Cushion ($18.38), the matte Mesh Blur Cushion ($25), the Kill Lash Superproof Mascara ($9.39) and the Crystal Glam Tint ($8.84). About $62 at list and $57 with the dupes below.",
+  "blurb": "CLIO's glow-base edit starts with the renewed Kill Cover Mesh Glow Essential Cushion ($18.38), the matte Mesh Blur Cushion ($25), the Kill Lash Superproof Mascara ($9.39) and the Crystal Glam Tint ($8.84). About $62 at list and $48 with the dupes below.",
   "items": [
     {
       "role": "Mesh Glow cushion",
@@ -14075,16 +14072,16 @@ const LOOKS = [
         "src": "amazon.com US$9.39"
       },
       "dupe": {
-        "brand": "ETUDE",
-        "name": "Curl Fix Waterproof Mascara",
-        "price": 15.99,
+        "brand": "e.l.f.",
+        "name": "Lash ’N Roll Mascara",
+        "price": 7,
         "retailer": "amazon",
-        "query": "korean mascara",
-        "src": "amazon.com US$15.99"
+        "query": "elf lash n roll mascara",
+        "src": "amazon.com US$7.00"
       },
-      "note": "The waterproof fibre mascara that holds a curl all day. Etude's Curl Fix is the $7-pricier curl-holding Korean alternative.",
+      "note": "The waterproof fibre mascara that holds a curl all day. e.l.f.'s Lash ’N Roll mascara is the $2.39-cheaper volume swap.",
       "matchScore": "80% Formula Match",
-      "compareNote": "Same: waterproof Korean mascara that lengthens and holds a curl · Diff: CLIO's wallet brush coats every lash, Etude's Curl Fix is a drier curl-lock formula",
+      "compareNote": "Same: waterproof mascara that lengthens and holds a curl · Diff: CLIO's wallet brush coats every lash, e.l.f. Lash ’N Roll is a lighter volume formula",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -14169,7 +14166,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/hwZdF7OU5NU",
     "postUrl": "https://www.youtube.com/watch?v=hwZdF7OU5NU"
   },
-  "blurb": "Unleashia's winter lip edit is all pearl and glass: the Glacier Vegan Lip Balm in No.1 Snow Frost and No.2 Blue Lagoon ($9.99 each, a pH-shifting pink under gold and blue shimmer), plus the Non-Sticky Dazzle Tint in No.2 Sunbeam and No.3 Glow Day ($8.99 each). About $38 at list and $36 with the dupes below.",
+  "blurb": "Unleashia's winter lip edit is all pearl and glass: the Glacier Vegan Lip Balm in No.1 Snow Frost and No.2 Blue Lagoon ($9.99 each, a pH-shifting pink under gold and blue shimmer), plus the Non-Sticky Dazzle Tint in No.2 Sunbeam and No.3 Glow Day ($8.99 each). About $38 at list and $27 with the dupes below.",
   "items": [
     {
       "role": "Glacier lip balm — Snow Frost",
@@ -14203,16 +14200,16 @@ const LOOKS = [
         "src": "amazon.com US$9.99"
       },
       "dupe": {
-        "brand": "Dr.Reju-All",
-        "name": "Advanced PDRN Rejuvenating Lip Serum",
-        "price": 10.43,
+        "brand": "Vaseline",
+        "name": "Lip Therapy Rosy Lips 7 g",
+        "price": 4,
         "retailer": "amazon",
-        "query": "korean lip balm",
-        "src": "amazon.com US$10.43"
+        "query": "vaseline lip therapy rosy lips",
+        "src": "amazon.com US$4.00"
       },
-      "note": "The pH-shifting balm that turns pink under pink, blue and silver pearls. Dr.Reju-All's PDRN lip serum is the same-price Korean care step.",
+      "note": "The pH-shifting balm that turns pink under pink, blue and silver pearls. Vaseline's Rosy Lips balm is the $6-cheaper glossy balm.",
       "matchScore": "80% Finish Match",
-      "compareNote": "Same: Korean glossy lip balm with a nourishing care base · Diff: Unleashia shifts pH colour with pearls, Dr.Reju-All is a clear PDRN serum",
+      "compareNote": "Same: Korean glossy lip balm with a nourishing care base · Diff: Unleashia shifts pH colour with pearls, Vaseline is a plain tinted petroleum balm",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -14247,16 +14244,16 @@ const LOOKS = [
         "src": "amazon.com US$8.99"
       },
       "dupe": {
-        "brand": "NOONI",
-        "name": "Korean Lip Oil — Applewine",
-        "price": 9.99,
+        "brand": "e.l.f.",
+        "name": "Glow Reviver Lip Oil 6 ml",
+        "price": 8,
         "retailer": "amazon",
-        "query": "korean lip gloss",
-        "src": "amazon.com US$9.99"
+        "query": "elf glow reviver lip oil",
+        "src": "amazon.com US$8.00 (list)"
       },
-      "note": "The mauve-pink dazzle tint with blue opal pearls for a cool glassy lip. NOONI's Korean lip oil is the same-price pH-oil swap.",
+      "note": "The mauve-pink dazzle tint with blue opal pearls for a cool glassy lip. e.l.f.'s Glow Reviver Lip Oil is the $2-cheaper glossy swap.",
       "matchScore": "78% Finish Match",
-      "compareNote": "Same: glassy Korean lip gloss with a buildable tint · Diff: Unleashia is a pearl glitter tint, NOONI is a pH colour-changing lip oil",
+      "compareNote": "Same: glassy Korean lip gloss with a buildable tint · Diff: Unleashia is a pearl glitter tint, e.l.f. Glow Reviver is a clear tinted lip oil",
       "checkedAt": "Checked Dec 2026"
     }
   ]
@@ -15738,9 +15735,10 @@ const LOOKS = [
           "query": "korean contour shading",
           "src": "amazon.com US$16.99"
         },
-        "note": "The grey-cool contour she sweeps under the cheekbone and along the nose bridge to carve a clean shadow under the sparkle. By Rodin is the cult Korean shading palette.",
+        "alternative": true,
+        "note": "The grey-cool contour she sweeps under the cheekbone and along the nose bridge to carve a clean shadow under the sparkle. By Rodin is the cult Korean shading palette at $2 more — a same-tier alternative, not a cheaper dupe.",
         "matchScore": "82% Shade Match",
-        "compareNote": "Same: cool-toned Korean contour powder for cheekbone and nose shading · Diff: rom&nd runs cooler and greyer, By Rodin is a softer neutral-brown trio",
+        "compareNote": "Same: cool-toned Korean contour powder for cheekbone and nose shading · Diff: rom&nd runs cooler and greyer, By Rodin is a softer neutral-brown trio — $2.06 more",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -15782,9 +15780,10 @@ const LOOKS = [
           "query": "brow mascara",
           "src": "amazon.com US$6.00"
         },
-        "note": "A milky-ash brow mascara that lightens the tail so the brow does not fight the pale glitter lid. e.l.f. Wow Brow is the $1-dearer fibre gel.",
+        "alternative": true,
+        "note": "A milky-ash brow mascara that lightens the tail so the brow does not fight the pale glitter lid. e.l.f. Wow Brow is the $0.57-dearer fibre gel — a same-tier alternative, not a cheaper dupe.",
         "matchScore": "82% Formula Match",
-        "compareNote": "Same: tinted brow mascara brushed through to lift and soften the brow · Diff: Peripera is a tiny Korean wand in a cool ash tone, e.l.f. is a fuller volume gel",
+        "compareNote": "Same: tinted brow mascara brushed through to lift and soften the brow · Diff: Peripera is a tiny Korean wand in a cool ash tone, e.l.f. is a fuller volume gel — $0.57 more",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -16497,9 +16496,10 @@ const LOOKS = [
           "query": "korean clay mask",
           "src": "amazon.com US$16.00"
         },
-        "note": "A ground-rice and honey wash-off mask she leaves on for ten minutes before a night out for an instant glow. BoJ's Red Bean mud mask is the pore-focused swap at the same brand.",
+        "alternative": true,
+        "note": "A ground-rice and honey wash-off mask she leaves on for ten minutes before a night out for an instant glow. innisfree's Super Volcanic Pore Clay Mask is the $4.31-more pore-focused alternative, not a cheaper dupe.",
         "matchScore": "76% Step Match",
-        "compareNote": "Same: 10-minute wash-off Korean mask for glow and smoothing · Diff: Ground Rice + Honey is a hydrating glow mask, Red Bean is a clay-textured pore-refining mask",
+        "compareNote": "Same: 10-minute wash-off Korean mask for glow and smoothing · Diff: Ground Rice + Honey is a hydrating glow mask, innisfree Super Volcanic is a clay-textured pore-refining mask — $4.31 more",
         "checkedAt": "Checked Dec 2026"
       }
     ]
@@ -16563,7 +16563,7 @@ const LOOKS = [
       "embedUrl": "https://www.youtube.com/embed/0IZndahriyI",
       "postUrl": "https://www.youtube.com/watch?v=0IZndahriyI"
     },
-    "blurb": "Laneige's cold-weather barrier routine is built around the Cream Skin milky toner ($31.58), the Water Bank Blue Hyaluronic Gel ($22), the Bouncy & Firm Sleeping Mask ($36), the Neo Blurring Powder ($25) and the Hydro UV Defense SPF 50+ ($30). The five come to about $145 at list and $87 with the dupes below.",
+    "blurb": "Laneige's cold-weather barrier routine is built around the Cream Skin milky toner ($31.58), the Water Bank Blue Hyaluronic Gel ($22), the Bouncy & Firm Sleeping Mask ($36), the Neo Blurring Powder ($25) and the Hydro UV Defense SPF 50+ ($30). The five come to about $145 at list and $78 with the dupes below.",
     "items": [
       {
         "role": "Milky toner",
@@ -16597,16 +16597,16 @@ const LOOKS = [
           "src": "amazon.com US$22.00"
         },
         "dupe": {
-          "brand": "Neutrogena",
-          "name": "Hydro Boost Water Gel Cream",
-          "price": 22.99,
+          "brand": "IsNtree",
+          "name": "Hyaluronic Acid Aqua Gel Cream",
+          "price": 14.1,
           "retailer": "amazon",
-          "query": "neutrogena hydro boost gel cream",
-          "src": "amazon.com US$22.99"
+          "query": "korean gel cream",
+          "src": "amazon.com US$14.10"
         },
-        "note": "The blue hyaluronic gel she layers on top of Cream Skin for bouncy, non-sticky hydration. Neutrogena Hydro Boost is the drugstore gel-cream at the same price.",
+        "note": "The blue hyaluronic gel she layers on top of Cream Skin for bouncy, non-sticky hydration. IsNtree's Hyaluronic Acid Aqua Gel Cream is the $7.90-cheaper water-gel swap.",
         "matchScore": "84% Formula Match",
-        "compareNote": "Same: oil-free hyaluronic gel moisturiser for a plump, watery finish · Diff: Laneige uses low-molecular blue hyaluronic acid, Neutrogena uses standard hyaluronic acid",
+        "compareNote": "Same: oil-free hyaluronic gel moisturiser for a plump, watery finish · Diff: Laneige uses low-molecular blue hyaluronic acid, IsNtree is a plain hyaluronic aqua gel",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -16737,7 +16737,7 @@ const LOOKS = [
       "embedUrl": "https://www.youtube.com/embed/J7NfjdlbpaM",
       "postUrl": "https://www.youtube.com/watch?v=J7NfjdlbpaM"
     },
-    "blurb": "COSRX's December edit chases dark spots from three angles: 2% Alpha Arbutin Discoloration Care Serum ($24.99), 72% Propolis Honey Toner ($17), The Blue Copper Peptide Bakuchiol Plump Glow Serum ($18.90), 23% Pure Vitamin C Serum ($25) and The Retinol 0.1% Cream ($21.33). The five come to about $107 at list and $74 with the dupes below.",
+    "blurb": "COSRX's December edit chases dark spots from three angles: 2% Alpha Arbutin Discoloration Care Serum ($24.99), 72% Propolis Honey Toner ($17), The Blue Copper Peptide Bakuchiol Plump Glow Serum ($18.90), 23% Pure Vitamin C Serum ($25) and The Retinol 0.1% Cream ($21.33). The five come to about $107 at list and $70 with the dupes below.",
     "items": [
       {
         "role": "Alpha arbutin serum",
@@ -16793,16 +16793,16 @@ const LOOKS = [
           "src": "amazon.com US$18.90"
         },
         "dupe": {
-          "brand": "Medicube",
-          "name": "PDRN Pink Peptide Serum with Salmon DNA",
-          "price": 18.9,
+          "brand": "COSRX",
+          "name": "The 6 Peptide Skin Booster Serum",
+          "price": 14.7,
           "retailer": "amazon",
-          "query": "korean pdrn serum",
-          "src": "amazon.com US$18.90"
+          "query": "cosrx 6 peptide skin booster serum",
+          "src": "amazon.com US$14.70"
         },
-        "note": "A copper-peptide and bakuchiol serum that plumps and smooths without retinol irritation. medicube's PDRN Pink Peptide Serum is the $4-cheaper peptide glow.",
+        "note": "A copper-peptide and bakuchiol serum that plumps and smooths without retinol irritation. COSRX's own 6 Peptide Skin Booster is the $4.20-cheaper peptide glow.",
         "matchScore": "80% Formula Match",
-        "compareNote": "Same: anti-aging peptide serum that improves bounce and glow · Diff: COSRX pairs copper peptide with bakuchiol for gentle retinol-like smoothing, medicube uses salmon-DNA PDRN",
+        "compareNote": "Same: anti-aging peptide serum that improves bounce and glow · Diff: Blue Copper pairs copper peptide with bakuchiol, the 6 Peptide booster uses six peptides without bakuchiol",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -17211,7 +17211,7 @@ const LOOKS = [
       "embedUrl": "https://www.youtube.com/embed/XcDYm7-aqA4",
       "postUrl": "https://www.youtube.com/watch?v=XcDYm7-aqA4"
     },
-    "blurb": "Unleashia covers both sides of December skin — pore-clearing and high-shine: the 2-Step Zero Pore Overnight Bubble Mask ($23.99) detoxes while you sleep, the Satin Wear Healthy-Green Cushion ($25.99) gives a healthy satin base, the Glitterpedia Eye Palette No.1 ($20) adds the sparkle and the Non-Sticky Dazzle Tint No.2 Sunbeam ($8.99) finishes the lip. The four come to about $79 at list and $50 with the dupes below.",
+    "blurb": "Unleashia covers both sides of December skin — pore-clearing and high-shine: the 2-Step Zero Pore Overnight Bubble Mask ($23.99) detoxes while you sleep, the Satin Wear Healthy-Green Cushion ($25.99) gives a healthy satin base, the Glitterpedia Eye Palette No.1 ($20) adds the sparkle and the Non-Sticky Dazzle Tint No.2 Sunbeam ($8.99) finishes the lip. The four come to about $79 at list and $44 with the dupes below.",
     "items": [
       {
         "role": "Overnight bubble mask",
@@ -17289,16 +17289,16 @@ const LOOKS = [
           "src": "amazon.com US$8.99"
         },
         "dupe": {
-          "brand": "COLORGRAM",
-          "name": "Fruity Glass Tint — 03 Fig Compote",
-          "price": 12.99,
+          "brand": "e.l.f.",
+          "name": "Glossy Lip Stain",
+          "price": 7,
           "retailer": "amazon",
-          "query": "lip glaze korean",
-          "src": "amazon.com US$12.99"
+          "query": "elf glossy lip stain",
+          "src": "amazon.com US$7.00"
         },
-        "note": "The No.2 Sunbeam is a warm coral-peach dazzle tint that adds a juicy glow without stickiness. COLORGRAM's Fruity Glass Tint is the closest Korean glass tint.",
+        "note": "The No.2 Sunbeam is a warm coral-peach dazzle tint that adds a juicy glow without stickiness. e.l.f.'s Glossy Lip Stain is the $2-cheaper glassy tint.",
         "matchScore": "78% Finish Match",
-        "compareNote": "Same: glossy, non-sticky Korean lip tint with a syrup shine · Diff: Unleashia's Dazzle has fine shimmer glints, COLORGRAM is a clear fruity gloss without glitter",
+        "compareNote": "Same: glossy, non-sticky lip tint with a stain · Diff: Unleashia's Dazzle has fine shimmer glints, e.l.f. Glossy Lip Stain is a clear fruity stain without glitter",
         "checkedAt": "Checked Dec 2026"
       }
     ]
@@ -17363,7 +17363,7 @@ const LOOKS = [
       "embedUrl": "https://www.youtube.com/embed/_xHrfD5ZrXg",
       "postUrl": "https://www.youtube.com/watch?v=_xHrfD5ZrXg"
     },
-    "blurb": "Abib's December shelf pairs a glutathione brightener with a PDRN plumping cream: the Glutathiosome Dark Spot Serum ($10) fades marks, the PDRN Volume fill-it Booster Cream ($14) bounces the cheeks, the Heartleaf Cream Calming Tube ($15.30) soothes and the Airy Sunstick ($14) protects. The four come to about $53 at list and $61 with the dupes below.",
+    "blurb": "Abib's December shelf pairs a glutathione brightener with a PDRN plumping cream: the Glutathiosome Dark Spot Serum ($10) fades marks, the PDRN Volume fill-it Booster Cream ($14) bounces the cheeks, the Heartleaf Cream Calming Tube ($15.30) soothes and the Airy Sunstick ($14) protects. The four come to about $53 at list and $48 with the dupes below.",
     "items": [
       {
         "role": "Glutathione dark spot serum",
@@ -17419,16 +17419,16 @@ const LOOKS = [
           "src": "amazon.com US$15.30"
         },
         "dupe": {
-          "brand": "Anua",
-          "name": "Heartleaf 70 Intense Calming Cream with Ceramide",
-          "price": 25.0,
+          "brand": "celimax",
+          "name": "The Real Cica Soothing Cream — 1.69 fl oz",
+          "price": 12,
           "retailer": "amazon",
-          "query": "anua heartleaf cream",
-          "src": "amazon.com US$25.00"
+          "query": "celimax real cica soothing cream",
+          "src": "amazon.com US$12.00 (list US$20.00, Dec 23, 2026)"
         },
-        "note": "A lightweight heartleaf tube she carries in the bag to calm sudden redness and heat. Anua's Heartleaf 70 cream is the richer ceramide-calming alternative.",
+        "note": "A lightweight heartleaf tube she carries in the bag to calm sudden redness and heat. celimax's Real Cica Soothing Cream is the $3.30-cheaper cica calming swap.",
         "matchScore": "82% Formula Match",
-        "compareNote": "Same: heartleaf Korean calming cream for redness and sensitivity · Diff: Abib is a portable calming tube, Anua is a thicker ceramide-enriched jar cream",
+        "compareNote": "Same: Korean cica calming cream for redness and sensitivity · Diff: Abib is a portable heartleaf tube, celimax is a lightweight cica gel cream",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -17514,7 +17514,7 @@ const LOOKS = [
       "embedUrl": "https://www.youtube.com/embed/AEx71J8Bx5Q",
       "postUrl": "https://www.youtube.com/watch?v=AEx71J8Bx5Q"
     },
-    "blurb": "numbuzin's No.9 line is built around NAD+ and peptides: the No.9 NAD+ Peptide Serum ($21), the No.9 NAD+ Salmon PDRN Toner ($16), the No.9 NAD+GOLD 3D Firming Cream ($24.80) and the No.9 NAD+ Retinol Eye Cream ($16.19). The four come to about $78 at list and $63 with the dupes below.",
+    "blurb": "numbuzin's No.9 line is built around NAD+ and peptides: the No.9 NAD+ Peptide Serum ($21), the No.9 NAD+ Salmon PDRN Toner ($16), the No.9 NAD+GOLD 3D Firming Cream ($24.80) and the No.9 NAD+ Retinol Eye Cream ($16.19). The four come to about $78 at list and $56 with the dupes below.",
     "items": [
       {
         "role": "NAD+ peptide serum",
@@ -17526,16 +17526,16 @@ const LOOKS = [
           "src": "amazon.com US$21.00"
         },
         "dupe": {
-          "brand": "Medicube",
-          "name": "NAD EGF Firming Serum for Face & Body — 21.8",
-          "price": 21.8,
+          "brand": "COSRX",
+          "name": "The 6 Peptide Skin Booster Serum",
+          "price": 14.7,
           "retailer": "amazon",
-          "query": "korean nad+ serum",
-          "src": "amazon.com US$21.80"
+          "query": "cosrx 6 peptide skin booster serum",
+          "src": "amazon.com US$14.70"
         },
-        "note": "A peptide-and-NAD+ serum she layers after toner for a firmer, bouncier face and neck. medicube's NAD EGF serum is the similar-priced NAD+ firming rival.",
+        "note": "A peptide-and-NAD+ serum she layers after toner for a firmer, bouncier face and neck. COSRX's 6 Peptide Skin Booster is the $6.30-cheaper peptide firming swap.",
         "matchScore": "84% Formula Match",
-        "compareNote": "Same: NAD+ peptide serum for elasticity and anti-aging on face and body · Diff: numbuzin pairs NAD+ with peptides for glow, medicube adds EGF for firming",
+        "compareNote": "Same: anti-aging peptide serum for elasticity and firmness on face and neck · Diff: numbuzin pairs NAD+ with peptides, COSRX's 6 Peptide booster uses six peptides without NAD+",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -20661,7 +20661,13 @@ function itemMarkup(item, look, index) {
   const origQuery = item.original.query || `${item.original.brand} ${item.original.name}`;
   const orig = originalLink(item);
   const origShop = orig.store ? orig.store.name : retailerLabel(orig.retailer);
-  const itemSave = Math.min(99, Math.max(0, Math.round((1 - item.dupe.price / item.original.price) * 100)));
+  const isAlt = item.alternative === true;
+  const itemSave = isAlt ? 0 : Math.min(99, Math.max(0, Math.round((1 - item.dupe.price / item.original.price) * 100)));
+  const dupeBadge = isAlt ? "Alternative" : `Dupe · Save ${itemSave}%`;
+  const dupeShort = isAlt ? "Alternative" : "Dupe";
+  const diffRight = isAlt ? `+${fmtUSD(item.dupe.price - item.original.price)} more` : `SAVE ${itemSave}%`;
+  const dupeBuyLabel = isAlt ? "SHOP ALTERNATIVE" : "SHOP DUPE";
+  const dupeBuyAria = isAlt ? "Shop the alternative" : "Shop the dupe";
   const match = item.matchScore ? `<span class="item-match">${item.matchScore}</span>` : "";
   const origLabel = matchLabel(look, item, "original");
   const dupeLabel = matchLabel(look, item, "dupe");
@@ -20691,17 +20697,17 @@ function itemMarkup(item, look, index) {
           ${koreaTipMarkup(origTip)}
         </div>
         <div class="item-col dupe">
-          <span class="item-col-tags"><span class="item-badge">Dupe · Save ${itemSave}%</span>${dupeTag}</span>
+          <span class="item-col-tags"><span class="item-badge">${dupeBadge}</span>${dupeTag}</span>
           ${brandMarkup(item.dupe.brand)}
           <a class="name item-product-link" href="products/${dupeSlug}.html" title="View product page">${item.dupe.name}</a>
           <span class="amt">${fmtUSD(item.dupe.price)}</span>
           ${koreaTipMarkup(dupeTip)}
         </div>
       </div>
-      <p class="item-diff"><span class="item-diff-range">Original ${fmtUSD(item.original.price)} <span aria-hidden="true">→</span> Dupe ${fmtUSD(item.dupe.price)}</span><span class="item-diff-save">SAVE ${itemSave}%</span></p>
+      <p class="item-diff"><span class="item-diff-range">Original ${fmtUSD(item.original.price)} <span aria-hidden="true">→</span> ${dupeShort} ${fmtUSD(item.dupe.price)}</span><span class="item-diff-save">${diffRight}</span></p>
       <div class="item-actions">
         <a class="item-buy is-orig" href="${orig.href}"${linkAttrs(orig.sponsored)} data-affiliate="${orig.retailer}" data-shop="original" data-brand-name="${item.original.brand}" data-item="${item.original.brand} ${item.original.name}" data-query="${origQuery}" aria-label="Shop the original ${item.original.brand} ${item.original.name} on ${origShop}">SHOP ORIGINAL <span aria-hidden="true">→</span></a>
-        <a class="item-buy is-dupe" href="${dupeHref}"${affiliateLinkAttrs(retailer)} data-affiliate="${retailer}" data-shop="dupe" data-brand-name="${item.dupe.brand}" data-item="${item.dupe.brand} ${item.dupe.name}" data-query="${dupeQuery}" aria-label="Shop the dupe ${item.dupe.brand} ${item.dupe.name} on ${retailerLabel(retailer)}">SHOP DUPE <span aria-hidden="true">→</span></a>
+        <a class="item-buy is-dupe" href="${dupeHref}"${affiliateLinkAttrs(retailer)} data-affiliate="${retailer}" data-shop="dupe" data-brand-name="${item.dupe.brand}" data-item="${item.dupe.brand} ${item.dupe.name}" data-query="${dupeQuery}" aria-label="${dupeBuyAria} ${item.dupe.brand} ${item.dupe.name} on ${retailerLabel(retailer)}">${dupeBuyLabel} <span aria-hidden="true">→</span></a>
       </div>
       ${offers}
       <p class="item-product-links"><a href="products/${origSlug}.html">Product page: ${item.original.brand} ${item.original.name} <span aria-hidden="true">→</span></a><a href="products/${dupeSlug}.html">Product page: ${item.dupe.brand} ${item.dupe.name} <span aria-hidden="true">→</span></a></p>
