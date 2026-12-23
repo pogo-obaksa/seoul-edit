@@ -28,7 +28,7 @@ window.SEOUL_EDIT_FACETS = {
           "key": "glam",
           "label": "Stage & Red Carpet",
           "url": "style/glam.html",
-          "count": 86
+          "count": 88
         },
         {
           "key": "street",
@@ -40,7 +40,7 @@ window.SEOUL_EDIT_FACETS = {
           "key": "cozy",
           "label": "Cozy Winter",
           "url": "style/cozy.html",
-          "count": 45
+          "count": 51
         }
       ]
     },
@@ -52,25 +52,25 @@ window.SEOUL_EDIT_FACETS = {
           "key": "winter",
           "label": "Winter",
           "url": "style/winter.html",
-          "count": 103
+          "count": 122
         },
         {
           "key": "fall",
           "label": "Fall",
           "url": "style/fall.html",
-          "count": 32
+          "count": 43
         },
         {
           "key": "spring",
           "label": "Spring",
           "url": "style/spring.html",
-          "count": 9
+          "count": 13
         },
         {
           "key": "summer",
           "label": "Summer",
           "url": "style/summer.html",
-          "count": 11
+          "count": 13
         }
       ]
     },
@@ -82,7 +82,7 @@ window.SEOUL_EDIT_FACETS = {
           "key": "dryness",
           "label": "Dryness & Hydration",
           "url": "beauty/concern/dryness.html",
-          "count": 79
+          "count": 87
         },
         {
           "key": "sensitive",
@@ -100,7 +100,7 @@ window.SEOUL_EDIT_FACETS = {
           "key": "anti-aging",
           "label": "Firming & Anti-Aging",
           "url": "beauty/concern/anti-aging.html",
-          "count": 50
+          "count": 53
         }
       ]
     },
