@@ -27,12 +27,20 @@
       .toLowerCase().replace(/\s+/g, " ").trim();
   }
 
+  // Punctuation-free form so "mac" finds M.A.C, "elf" finds e.l.f.,
+  // "manyo" finds ma:nyo and "loreal" finds L'Oréal Paris.
+  function compact(value) {
+    return fold(value).replace(/[^a-z0-9]+/g, "");
+  }
+
   // Cache each brand's searchable name once.
   sections.forEach(function (section) {
     var links = section.querySelectorAll(".brand-letter-grid a");
     section._links = Array.prototype.slice.call(links);
     section._links.forEach(function (a) {
-      a._search = fold(a.getAttribute("data-name") || a.textContent);
+      var name = a.getAttribute("data-name") || a.textContent;
+      a._search = fold(name);
+      a._compact = compact(name);
     });
     TOTAL += section._links.length;
   });
@@ -50,7 +58,10 @@
       var sectionShown = 0;
 
       section._links.forEach(function (a) {
-        var hit = !filtering || tokens.every(function (t) { return a._search.indexOf(t) !== -1; });
+        var hit = !filtering || tokens.every(function (t) {
+          var c = t.replace(/[^a-z0-9]+/g, "");
+          return a._search.indexOf(t) !== -1 || (c && a._compact.indexOf(c) !== -1);
+        });
         a.hidden = !hit;
         if (hit) sectionShown += 1;
       });
