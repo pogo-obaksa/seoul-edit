@@ -60,7 +60,7 @@
       section._links.forEach(function (a) {
         var hit = !filtering || tokens.every(function (t) {
           var c = t.replace(/[^a-z0-9]+/g, "");
-          return a._search.indexOf(t) !== -1 || (c && a._compact.indexOf(c) !== -1);
+          return a._search.indexOf(t) !== -1 || (c && a._compact.indexOf(c) === 0);
         });
         a.hidden = !hit;
         if (hit) sectionShown += 1;
