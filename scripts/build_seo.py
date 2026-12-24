@@ -4984,6 +4984,88 @@ def update_index_hub_links(index_path: Path, hub: HubIndex, facets: "FacetIndex"
 COMPARE_MARK_START = "<!-- SEO:COMPARE:START -->"
 COMPARE_MARK_END = "<!-- SEO:COMPARE:END -->"
 
+HOME_LOOKS_COUNT = 16
+HOME_LOOKS_MARK_START = "<!-- SEO:HOME:LOOKS:START -->"
+HOME_LOOKS_MARK_END = "<!-- SEO:HOME:LOOKS:END -->"
+
+# Default All view on the home page opens on the Beauty Edit section
+# (EDIT_SECTIONS[0] in assets/app.js), in LOOKS array order. Printing its
+# first HOME_LOOKS_COUNT cards keeps the pre-boot paint identical to the JS
+# render (same section shell, same cards, same order) while giving crawlers
+# and no-JS readers real <a href="looks/..."> cards inside #grid.
+HOME_BEAUTY_SECTION = {
+    "key": "beauty",
+    "title": "Beauty Edit",
+    "sub": "The Olive Young shelf and the campaign glow.",
+}
+
+
+def home_default_beauty_looks(site: "Site") -> list:
+    """Looks EDIT_SECTIONS[0] (beauty) shows, in the same order as app.js."""
+    return [l for l in site.looks if l.get("section") != "creator" and l.get("vertical") == "beauty"]
+
+
+def home_static_card(site: "Site", look, eager: bool) -> str:
+    """Static <a class="card"> mirroring cardMarkup() in assets/app.js."""
+    t = totals(look)
+    loading = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
+    label = (f'{look["title"]} — original {fmt_usd(t["orig"])} vs dupe {fmt_usd(t["dupe"])}, '
+             f'save {t["save"]}% · open look page')
+    return "\n".join([
+        f'          <a class="card" href="looks/{attr(look["slug"])}.html" aria-label="{attr(label)}">',
+        f'            <span class="card-media"><img src="{attr(site.image_url(look))}" alt="{attr(look["alt"])}" width="895" height="1120" {loading} decoding="async"></span>',
+        '            <span class="card-body">',
+        f'              <span class="card-row card-row-top"><span class="card-name">{esc(card_name(look))}</span><span class="card-from">from {fmt_usd(t["dupe"])}</span></span>',
+        f'              <span class="card-row card-row-bottom"><span class="card-scene">{esc(look.get("show", ""))}</span><span class="card-save">Save {t["save"]}%</span></span>',
+        f'              <span class="card-prices">Original <s>{fmt_usd(t["orig"])}</s> &rarr; dupe {fmt_usd(t["dupe"])}</span>',
+        f'              <span class="sr-only">{esc(look["title"])} · Original {fmt_usd(t["orig"])} → dupe {fmt_usd(t["dupe"])} · {esc(look.get("credit", ""))}</span>',
+        '            </span>',
+        '          </a>',
+    ])
+
+
+def home_static_looks_block(site: "Site") -> str:
+    sec = HOME_BEAUTY_SECTION
+    picks = home_default_beauty_looks(site)[:HOME_LOOKS_COUNT]
+    cards = "\n".join(home_static_card(site, look, i < 3) for i, look in enumerate(picks))
+    return "\n".join([
+        '        ' + HOME_LOOKS_MARK_START,
+        f'        <section class="edit-section" data-edit="{sec["key"]}" aria-labelledby="edit-{sec["key"]}">',
+        '          <header class="edit-head">',
+        '            <div class="edit-head-text">',
+        f'              <h2 class="edit-title" id="edit-{sec["key"]}">{esc(sec["title"])}</h2>',
+        f'              <p class="edit-sub">{esc(sec["sub"])}</p>',
+        '            </div>',
+        '          </header>',
+        '          <div class="edit-track">',
+        cards,
+        '          </div>',
+        '        </section>',
+        '        ' + HOME_LOOKS_MARK_END,
+    ])
+
+
+def update_index_home_looks(index_path: Path, site: "Site") -> int:
+    """Print the home's first Beauty Edit cards inside #grid (crawlers / no-JS).
+
+    app.js render() replaces #grid.innerHTML on boot with the full sectioned
+    archive, so the static copy is swapped out (same shell + same cards -> no
+    duplicate cards, minimal layout shift). Returns the card count, 0 when
+    unchanged, -1 when the markers are missing.
+    """
+    text = index_path.read_text(encoding="utf-8")
+    pattern = re.compile(
+        r"[ \t]*<!-- SEO:HOME:LOOKS:START -->.*?<!-- SEO:HOME:LOOKS:END -->", re.S)
+    if not pattern.search(text):
+        print(f"[warn] home looks markers not found in {index_path.name}; static look cards skipped", file=sys.stderr)
+        return -1
+    block = home_static_looks_block(site)
+    new_text = pattern.sub(lambda m: block, text, count=1)
+    if new_text != text:
+        index_path.write_text(new_text, encoding="utf-8")
+        return min(HOME_LOOKS_COUNT, len(home_default_beauty_looks(site)))
+    return 0
+
 
 def comparison_static_rows(site: Site) -> str:
     """Print the home dupe ledger (COMPARISONS) as crawlable static <tr> rows.
@@ -5255,6 +5337,7 @@ def main() -> int:
     changed_index = update_index_noscript(root / "index.html", site)
     hub_updated, hub_missing = update_index_hub_links(root / "index.html", hub, facets=facets)
     compare_updated = update_index_compare(root / "index.html", site)
+    home_looks_updated = update_index_home_looks(root / "index.html", site)
     count_updated = update_look_count(
         [root / "index.html", root / "guides" / "index.html"], len(site.looks))
 
@@ -5276,6 +5359,12 @@ def main() -> int:
     print(f"index hub links: {', '.join(hub_updated) if hub_updated else 'unchanged'}"
           + (f" (missing markers: {', '.join(hub_missing)})" if hub_missing else ""))
     print(f"index dupe ledger: {'updated' if compare_updated else 'unchanged'} ({len(site.comparisons)} static rows)")
+    if home_looks_updated < 0:
+        print("index home looks: skipped (markers missing)")
+    elif home_looks_updated:
+        print(f"index home looks: updated ({home_looks_updated} static cards)")
+    else:
+        print("index home looks: unchanged")
     print(f"look count ({len(site.looks)}): {', '.join(count_updated) if count_updated else 'unchanged'}")
     print(f"canonical audit: {'OK' if not canon_problems else str(len(canon_problems)) + ' problem(s)'}")
     return 1 if canon_problems else 0
