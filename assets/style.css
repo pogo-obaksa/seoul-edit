@@ -4024,3 +4024,266 @@ a.brand-link:hover { border-color: currentColor; color: var(--ink); }
   .product-price b { font-size: 22px; }
   .product-title { font-size: clamp(26px, 7vw, 34px); }
 }
+
+/* ==========================================================================
+   BRAND DIRECTORY (/brands/) — Feelway-style search + A–Z index
+   White paper, hairline rules, Instrument Serif names, no pills or shadows.
+   ========================================================================== */
+
+/* home: top-24 hub links + "All N … →" button */
+.hub-index-links-top { gap: 8px 20px; }
+.hub-index-all { margin: 18px 0 0; }
+.hub-all-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 18px;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+.hub-all-btn:hover { background: var(--ink); color: var(--paper); }
+
+/* /brands/: search + result count */
+.brand-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px 24px;
+  margin: 26px 0 14px;
+}
+.brand-search {
+  position: relative;
+  flex: 1 1 320px;
+  max-width: 620px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--ink);
+}
+.brand-search svg {
+  position: absolute;
+  left: 0;
+  width: 15px;
+  height: 15px;
+  color: var(--muted-2);
+  pointer-events: none;
+}
+#brand-search {
+  width: 100%;
+  padding: 12px 62px 12px 24px;
+  border: 0;
+  background: transparent;
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.4;
+  color: var(--ink);
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+#brand-search::placeholder { color: var(--muted-2); }
+#brand-search::-webkit-search-cancel-button,
+#brand-search::-webkit-search-decoration { -webkit-appearance: none; appearance: none; display: none; }
+.brand-search-clear {
+  position: absolute;
+  right: 0;
+  padding: 8px 0 8px 12px;
+  border: 0;
+  background: transparent;
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  cursor: pointer;
+}
+.brand-search-clear:hover { color: var(--ink); }
+.brand-result {
+  margin: 0 0 13px;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* sticky A–Z jump bar (sits directly under the sticky masthead) */
+.brand-az {
+  position: sticky;
+  top: var(--header-h, 76px);
+  z-index: 40;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 0;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+  background: rgba(255, 255, 255, 0.96);
+  -webkit-backdrop-filter: saturate(180%) blur(8px);
+  backdrop-filter: saturate(180%) blur(8px);
+}
+.brand-az a {
+  flex: 0 0 auto;
+  min-width: 32px;
+  padding: 11px 6px 10px;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+  color: var(--ink-2);
+  border-bottom: 2px solid transparent;
+  transition: color 0.16s ease, border-color 0.16s ease, opacity 0.16s ease;
+}
+.brand-az a:hover { color: var(--ink); border-bottom-color: var(--accent); }
+.brand-az a.is-empty { opacity: 0.25; pointer-events: none; }
+
+/* no-results notice */
+.brand-empty {
+  margin: 26px 0 0;
+  padding: 24px 22px;
+  border: 1px solid var(--rule);
+  background: var(--wash);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.brand-empty b { color: var(--ink); font-weight: 600; }
+.brand-empty-reset {
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--rule-2);
+  background: transparent;
+  font-size: inherit;
+  color: var(--ink);
+  cursor: pointer;
+}
+.brand-empty-reset:hover { border-color: var(--ink); }
+
+/* top brands (top 16) — reuses the hub-directory hairline grid */
+.brand-top { margin: 34px 0 0; scroll-margin-top: calc(var(--header-h, 76px) + var(--brand-az-h, 44px) + 14px); }
+.brand-block-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 20px;
+  margin-bottom: 14px;
+}
+.brand-block-title {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(24px, 2.6vw, 32px);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+.brand-block-note { margin: 0; font-size: 12px; color: var(--muted); }
+.brand-top-grid .brand-rank {
+  font-family: var(--sans);
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  line-height: 1;
+}
+.brand-top-grid .brand-top-meta { font-size: 9px; }
+
+/* A–Z letter sections — 4 columns desktop, 3 tablet, 2 phone */
+#brand-sections { margin-top: 8px; }
+.brand-letter {
+  margin: 40px 0 0;
+  scroll-margin-top: calc(var(--header-h, 76px) + var(--brand-az-h, 44px) + 14px);
+}
+.brand-letter-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--ink);
+}
+.brand-letter-title {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(30px, 3.2vw, 40px);
+  line-height: 1;
+  letter-spacing: 0;
+}
+.brand-letter-count {
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+  font-variant-numeric: tabular-nums;
+}
+.brand-letter-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: clamp(20px, 2.6vw, 40px);
+  margin-top: 4px;
+}
+.brand-letter-grid a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+  padding: 10px 0 9px;
+  border-bottom: 1px solid var(--rule);
+  transition: border-color 0.16s ease;
+}
+.brand-letter-grid a:hover { border-bottom-color: var(--ink); }
+.brand-letter-grid b {
+  min-width: 0;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.2;
+  letter-spacing: -0.005em;
+  overflow-wrap: anywhere;
+  transition: color 0.16s ease;
+}
+.brand-letter-grid a:hover b { color: var(--accent); }
+.brand-letter-grid a > span {
+  flex: 0 0 auto;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: var(--muted-2);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 1024px) {
+  .brand-letter-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 780px) {
+  .brand-tools { flex-direction: column; align-items: stretch; gap: 8px; margin-top: 20px; }
+  .brand-search { flex: 0 0 auto; max-width: none; }
+  .brand-result { margin: 0; }
+  .brand-az {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .brand-az::-webkit-scrollbar { display: none; }
+  .brand-az a { min-width: 34px; padding: 10px 5px 9px; }
+  .brand-top { margin-top: 26px; }
+  .brand-block-title { font-size: 24px; }
+  .brand-letter { margin-top: 30px; }
+  .brand-letter-title { font-size: 28px; }
+  .brand-letter-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; }
+  .brand-letter-grid b { font-size: 16px; }
+  .brand-empty { padding: 18px 16px; font-size: 13.5px; }
+}

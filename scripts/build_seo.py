@@ -2865,7 +2865,7 @@ def breadcrumb_jsonld(crumbs):
     }
 
 
-def render_hub_page(site: Site, *, title_tag, desc, canonical, abs_img, blocks, crumbs, eyebrow, h1, lede, body, prefix="../", noindex=False):
+def render_hub_page(site: Site, *, title_tag, desc, canonical, abs_img, blocks, crumbs, eyebrow, h1, lede, body, prefix="../", noindex=False, scripts=""):
     jsonld = "\n".join(jsonld_block(b) for b in blocks)
     robots = '\n<meta name="robots" content="noindex, follow">' if noindex else ""
     return f'''<!DOCTYPE html>
@@ -2913,7 +2913,7 @@ def render_hub_page(site: Site, *, title_tag, desc, canonical, abs_img, blocks, 
 </main>
 
 {footer_html(prefix)}
-</body>
+{scripts}</body>
 </html>
 '''
 
@@ -3507,21 +3507,115 @@ def build_show_index_page(site: Site, hub: HubIndex, today: str) -> str:
     )
 
 
+BRAND_TOP_N = 16
+
+
+def brand_letter(name: str) -> str:
+    """A–Z bucket for a brand: first letter/digit of the accent-folded name."""
+    folded = unicodedata.normalize("NFKD", name)
+    folded = "".join(ch for ch in folded if not unicodedata.combining(ch))
+    for ch in folded:
+        if ch.isalnum():
+            return "0-9" if ch.isdigit() else ch.upper()
+    return "0-9"
+
+
+def brand_alpha_key(e):
+    """Case- and accent-insensitive key; numeric names (2aN, 3CE, 14th Addiction) sort by value."""
+    folded = unicodedata.normalize("NFKD", e["name"])
+    folded = "".join(ch for ch in folded if not unicodedata.combining(ch))
+    m = re.match(r"\s*(\d+)", folded)
+    if m:
+        return (0, int(m.group(1)), folded.lower(), e["name"].lower())
+    return (1, 0, folded.lower(), e["name"].lower())
+
+
 def build_brand_index_page(site: Site, hub: HubIndex, today: str) -> str:
+    """Searchable, alphabetical brand directory (Feelway-style A–Z index).
+
+    The full 429-brand list stays in the static HTML (crawlable, works without
+    JavaScript); assets/brands.js only filters it live and drives the sticky
+    A–Z bar. Individual /brands/{slug}.html URLs and their noindex rules are
+    unchanged.
+    """
     entries = hub.brand_entries
+    total = len(entries)
     canonical = f"{SITE}/brands/"
     title_tag = "Every K-Beauty & K-Fashion Brand in the Archive | SEOUL EDIT"
-    desc = (f"Every original and dupe brand in the SEOUL EDIT archive — {len(entries)} labels counted from the "
-            f"lookbook, each linked to its pieces, looks, shop links and Amazon dupes.")
-    cells = []
-    for e in entries:
-        cells.append(
-            f'<a href="./{e["slug"]}.html"><b>{esc(e["name"])}</b>'
-            f'<span>{e["count"]} piece{"s" if e["count"] != 1 else ""} · {len(e["looks"])} looks</span></a>'
+    desc = (f"Every original and dupe brand in the SEOUL EDIT archive — {total} labels counted from the "
+            f"lookbook, searchable A–Z with pieces, looks, shop links and Amazon dupes.")
+
+    # ---- top brands (ranked by pieces, as on the home page)
+    top_cells = []
+    for i, e in enumerate(entries[:BRAND_TOP_N], 1):
+        n = len(e["looks"])
+        top_cells.append(
+            f'<a href="./{attr(e["slug"])}.html">'
+            f'<span class="brand-rank">{i:02d}</span>'
+            f'<b>{esc(e["name"])}</b>'
+            f'<span class="brand-top-meta">{e["count"]} piece{"s" if e["count"] != 1 else ""} · '
+            f'{n} look{"s" if n != 1 else ""}</span></a>'
         )
-    directory = '<div class="hub-directory">' + "".join(cells) + "</div>"
+    top_grid = '<div class="hub-directory brand-top-grid">' + "".join(top_cells) + "</div>"
+
+    # ---- A–Z groups
+    groups = defaultdict(list)
+    for e in entries:
+        groups[brand_letter(e["name"])].append(e)
+    letters = [l for l in (["0-9"] + [chr(c) for c in range(ord("A"), ord("Z") + 1)]) if groups.get(l)]
+
+    letter_nav = []
+    letter_sections = []
+    for letter in letters:
+        items = sorted(groups[letter], key=brand_alpha_key)
+        label = "0–9" if letter == "0-9" else letter
+        anchors = [
+            f'<a href="./{attr(e["slug"])}.html" data-name="{attr(e["name"])}">'
+            f'<b>{esc(e["name"])}</b><span>{e["count"]}</span></a>'
+            for e in items
+        ]
+        n = len(items)
+        letter_nav.append(f'<a href="#letter-{letter}" data-letter="{letter}">{label}</a>')
+        letter_sections.append(
+            f'''    <section class="brand-letter" id="letter-{letter}" data-letter="{letter}" data-count="{n}">
+      <header class="brand-letter-head">
+        <h2 class="brand-letter-title">{label}</h2>
+        <span class="brand-letter-count">{n} brand{"s" if n != 1 else ""}</span>
+      </header>
+      <div class="brand-letter-grid">
+        {"".join(anchors)}
+      </div>
+    </section>'''
+        )
+
     body = f'''
-    {directory}
+    <div class="brand-tools">
+      <div class="brand-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+        <label class="sr-only" for="brand-search">Search brands</label>
+        <input id="brand-search" type="search" placeholder="Search {total} brands…" autocomplete="off" autocapitalize="off" spellcheck="false">
+        <button type="button" class="brand-search-clear" id="brand-search-clear" hidden>Clear</button>
+      </div>
+      <p class="brand-result" id="brand-result" aria-live="polite">{total} brands · A–Z</p>
+    </div>
+
+    <nav class="brand-az" id="brand-az" aria-label="Jump to brands by letter">
+      {"".join(letter_nav)}
+    </nav>
+
+    <p class="brand-empty" id="brand-empty" hidden>No brands match “<b id="brand-empty-term"></b>”. Try a shorter spelling or <button type="button" class="brand-empty-reset" id="brand-empty-reset">clear the search</button>.</p>
+
+    <section class="brand-top" id="brand-top" aria-labelledby="brand-top-title">
+      <header class="brand-block-head">
+        <h2 class="brand-block-title" id="brand-top-title">Top brands</h2>
+        <p class="brand-block-note">The {min(BRAND_TOP_N, total)} most-stocked labels in the archive, ranked by pieces.</p>
+      </header>
+      {top_grid}
+    </section>
+
+    <div id="brand-sections">
+{"".join(s + chr(10) for s in letter_sections)}    </div>
+
     <p class="hub-more"><a href="../#looks">Open the interactive archive</a> · <a href="../celebs/">Browse by celebrity</a> · <a href="../shows/">Browse by show</a> · <a href="../items/">Shop by item</a></p>'''
     blocks = [
         hub_collection_jsonld(title_tag, desc, canonical,
@@ -3529,13 +3623,14 @@ def build_brand_index_page(site: Site, hub: HubIndex, today: str) -> str:
         breadcrumb_jsonld([("SEOUL EDIT", f"{SITE}/"), ("Brands", canonical)]),
     ]
     crumbs = '<a href="../">SEOUL EDIT</a><span>/</span>Brands'
+    scripts = f'<script src="../assets/brands.js?v={site.asset_v}" defer></script>\n'
     return render_hub_page(
         site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]),
         blocks=blocks, crumbs=crumbs, eyebrow=f"Directory · {len(entries)} brands",
         h1="Browse by brand",
-        lede=("Every original and dupe brand in the archive, counted straight from the lookbook — open a name for "
-              "its pieces, looks, official store and Amazon dupes."),
-        body=body,
+        lede=("Every original and dupe brand in the archive, counted straight from the lookbook — search by "
+              "name, jump by letter, or open a brand for its pieces, looks, official store and Amazon dupes."),
+        body=body, scripts=scripts,
     )
 
 
@@ -4774,8 +4869,18 @@ def audit_canonicals(root: Path) -> list:
     return problems
 
 
+HOME_HUB_TOP_N = 24
+
+
 def update_index_hub_links(index_path: Path, hub: HubIndex, facets: "FacetIndex" = None):
-    """Refresh the crawlable static <a href> directory blocks in index.html."""
+    """Refresh the crawlable static <a href> directory blocks in index.html.
+
+    Long directories (brands, celebrities, shows) are trimmed on the home page
+    to a leaderboard of the top 24 plus a clear "All N … →" button that opens
+    the full alphabetical hub — the 429-link brand wall is gone. Every link is
+    still a static crawlable <a>; the complete lists live on /brands/, /celebs/
+    and /shows/. Short blocks (items, facets) stay as they were.
+    """
     original = index_path.read_text(encoding="utf-8")
     text = original
     updated, missing = [], []
@@ -4795,23 +4900,44 @@ def update_index_hub_links(index_path: Path, hub: HubIndex, facets: "FacetIndex"
             text = new_text
             updated.append(marker)
 
-    block_replace(
-        "SHOWS",
-        f'<a href="shows/">All {len(hub.show_entries)} shows &amp; scenes →</a>',
+    def top_block(marker, href, label, measure, total, anchors, all_label):
+        """Top-N leaderboard + "All N … →" button for a long directory block."""
+        nonlocal text
+        pattern = re.compile(
+            r"(<!-- SEO:HUB:%s:START -->).*?(<!-- SEO:HUB:%s:END -->)" % (marker, marker), re.S)
+        if not pattern.search(text):
+            missing.append(marker)
+            return
+        block = (
+            f'      <p class="hub-index-lead">Top {len(anchors)} of {total} {label} — by {measure}</p>\n'
+            '      <div class="hub-index-links hub-index-links-top">\n        '
+            + '\n        '.join(anchors) + '\n      </div>\n'
+            '      <p class="hub-index-all"><a class="hub-all-btn" href="' + href + '" '
+            'aria-label="' + all_label.replace(' →', '') + '">' + all_label + '</a></p>\n      '
+        )
+        new_text = pattern.sub(lambda m: m.group(1) + "\n" + block + m.group(2), text, count=1)
+        if new_text != text:
+            text = new_text
+            updated.append(marker)
+
+    shows_top = sorted(hub.show_entries, key=lambda e: (-len(e["looks"]), e["name"].lower()))
+    top_block(
+        "SHOWS", "shows/", "shows &amp; scenes", "looks", len(hub.show_entries),
         [f'<a href="shows/{e["slug"]}.html">{esc(e["name"])} <span>{len(e["looks"])}</span></a>'
-         for e in hub.show_entries],
+         for e in shows_top[:HOME_HUB_TOP_N]],
+        f'All {len(hub.show_entries)} shows &amp; scenes →',
     )
-    block_replace(
-        "CELEBS",
-        f'<a href="celebs/">All {len(hub.celeb_entries)} celebrities →</a>',
+    top_block(
+        "CELEBS", "celebs/", "celebrities", "looks", len(hub.celeb_entries),
         [f'<a href="celebs/{e["slug"]}.html">{esc(e["name"])} <span>{len(e["looks"])}</span></a>'
-         for e in hub.celeb_entries],
+         for e in hub.celeb_entries[:HOME_HUB_TOP_N]],
+        f'All {len(hub.celeb_entries)} celebrities →',
     )
-    block_replace(
-        "BRANDS",
-        f'<a href="brands/">All {len(hub.brand_entries)} brands →</a>',
+    top_block(
+        "BRANDS", "brands/", "brands", "pieces", len(hub.brand_entries),
         [f'<a href="brands/{e["slug"]}.html">{esc(e["name"])} <span>{e["count"]}</span></a>'
-         for e in hub.brand_entries],
+         for e in hub.brand_entries[:HOME_HUB_TOP_N]],
+        f'All {len(hub.brand_entries)} brands →',
     )
     block_replace(
         "ITEMS",
