@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261224e";
+const ASSET_V = "20261224f";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -32356,7 +32356,17 @@ const LOOKS = [
    -------------------------------------------------------------------------- */
 const BRAND_CANON = {
   "rom&nd": "rom&nd", "espoir": "espoir", "peripera": "Peripera", "medicube": "Medicube",
-  "biodance": "Biodance", "dasique": "dasique", "laneige": "Laneige", "self-portrait": "Self-Portrait"
+  "biodance": "Biodance", "dasique": "dasique", "laneige": "Laneige", "self-portrait": "Self-Portrait",
+  "a.h.c": "AHC", "ahc": "AHC",
+  "fanci club": "Fanciclub", "fanciclub": "Fanciclub",
+  "jung saem mool": "JUNG SAEM MOOL", "jungsaemmool": "JUNG SAEM MOOL",
+  "m.a.c": "M.A.C", "mac": "M.A.C",
+  "haruharu": "Haruharu Wonder", "haruharu wonder": "Haruharu Wonder",
+  "amuse seoul": "Amuse Seoul", "amuse": "Amuse Seoul",
+  "purito seoul": "Purito Seoul", "purito": "Purito Seoul",
+  "benefit": "Benefit Cosmetics", "benefit cosmetics": "Benefit Cosmetics",
+  "sea": "Sea NY", "sea ny": "Sea NY",
+  "sunlove": "SUNLOVE", "sunlovetour": "SUNLOVE"
 };
 for (const look of LOOKS) {
   for (const item of look.items || []) {
@@ -32459,11 +32469,11 @@ const COMPARISONS = [
    ========================================================================== */
 
 const K_BEAUTY_BRANDS = new Set([
-  "3ce", "amuse", "anua", "aphrona", "banila co", "beauty of joseon", "biodance",
+  "3ce", "amuse", "amuse seoul", "anua", "aphrona", "banila co", "beauty of joseon", "biodance",
   "clio", "colorgram", "cosrx", "d'alba", "d’alba", "dasique", "dr.althea",
   "dr.melaxin", "espoir", "etude", "fwee", "goodal", "haruharu wonder", "hera",
-  "i'm from", "innisfree", "jungsaemmool", "kahi", "laka", "laneige", "ma:nyo",
-  "medicube", "missha", "peripera", "purito", "rom&nd", "sulwhasoo", "tirtir",
+  "i'm from", "innisfree", "jungsaemmool", "jung saem mool", "kahi", "laka", "laneige", "ma:nyo",
+  "medicube", "missha", "peripera", "purito", "purito seoul", "rom&nd", "sulwhasoo", "tirtir",
   "too cool for school", "torriden", "unleashia"
 ]);
 
@@ -32475,7 +32485,11 @@ const BRAND_SLUG_OVERRIDE = {
   "dr.althea": "dr-althea",
   "banila co": "banila-co",
   "i'm from": "im-from",
-  "l'oréal paris": "loreal-paris"
+  "l'oréal paris": "loreal-paris",
+  "jung saem mool": "jungsaemmool",
+  "m.a.c": "mac",
+  "amuse seoul": "amuse",
+  "purito seoul": "purito"
 };
 
 const CATALOG_BRAND_EXCLUDE = new Set(["amazon", "yesstyle", "stylevana", "vintage"]);

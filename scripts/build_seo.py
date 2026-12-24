@@ -72,11 +72,11 @@ CARD_LABELS = {
 # Korean K-beauty brands sold at Olive Young and Korean retail for less than
 # their US listings. Mirrored in assets/app.js (K_BEAUTY_BRANDS).
 K_BEAUTY_BRANDS = {
-    "3ce", "amuse", "anua", "aphrona", "banila co", "beauty of joseon", "biodance",
+    "3ce", "amuse", "amuse seoul", "anua", "aphrona", "banila co", "beauty of joseon", "biodance",
     "clio", "colorgram", "cosrx", "d'alba", "d’alba", "dasique", "dr.althea",
     "dr.melaxin", "espoir", "etude", "fwee", "goodal", "haruharu wonder", "hera",
-    "i'm from", "innisfree", "jungsaemmool", "kahi", "laka", "laneige", "ma:nyo",
-    "medicube", "missha", "peripera", "purito", "rom&nd", "sulwhasoo", "tirtir",
+    "i'm from", "innisfree", "jungsaemmool", "jung saem mool", "kahi", "laka", "laneige", "ma:nyo",
+    "medicube", "missha", "peripera", "purito", "purito seoul", "rom&nd", "sulwhasoo", "tirtir",
     "too cool for school", "torriden", "unleashia",
 }
 
@@ -98,6 +98,11 @@ BRAND_SLUG_OVERRIDE = {
     "banila co": "banila-co",
     "i'm from": "im-from",
     "l'oréal paris": "loreal-paris",
+    # Merged spelling variants keep the slug of the older, larger page.
+    "jung saem mool": "jungsaemmool",
+    "m.a.c": "mac",
+    "amuse seoul": "amuse",
+    "purito seoul": "purito",
 }
 BRAND_CANON = {
     "rom&nd": "rom&nd",
@@ -108,6 +113,17 @@ BRAND_CANON = {
     "dasique": "dasique",
     "laneige": "Laneige",
     "self-portrait": "Self-Portrait",
+    # Punctuation / spacing / short-name variants of the same brand → one official spelling.
+    "a.h.c": "AHC", "ahc": "AHC",
+    "fanci club": "Fanciclub", "fanciclub": "Fanciclub",
+    "jung saem mool": "JUNG SAEM MOOL", "jungsaemmool": "JUNG SAEM MOOL",
+    "m.a.c": "M.A.C", "mac": "M.A.C",
+    "haruharu": "Haruharu Wonder", "haruharu wonder": "Haruharu Wonder",
+    "amuse seoul": "Amuse Seoul", "amuse": "Amuse Seoul",
+    "purito seoul": "Purito Seoul", "purito": "Purito Seoul",
+    "benefit": "Benefit Cosmetics", "benefit cosmetics": "Benefit Cosmetics",
+    "sea": "Sea NY", "sea ny": "Sea NY",
+    "sunlove": "SUNLOVE", "sunlovetour": "SUNLOVE",
 }
 BRAND_DISPLAY = {"chanel": "Chanel", "low classic": "Low Classic", **BRAND_CANON}
 BRAND_EXCLUDE = {"amazon", "yesstyle", "stylevana", "vintage"}
@@ -3533,7 +3549,7 @@ def brand_alpha_key(e):
 def build_brand_index_page(site: Site, hub: HubIndex, today: str) -> str:
     """Searchable, alphabetical brand directory (Feelway-style A–Z index).
 
-    The full 429-brand list stays in the static HTML (crawlable, works without
+    The full 419-brand list stays in the static HTML (crawlable, works without
     JavaScript); assets/brands.js only filters it live and drives the sticky
     A–Z bar. Individual /brands/{slug}.html URLs and their noindex rules are
     unchanged.
@@ -4877,7 +4893,7 @@ def update_index_hub_links(index_path: Path, hub: HubIndex, facets: "FacetIndex"
 
     Long directories (brands, celebrities, shows) are trimmed on the home page
     to a leaderboard of the top 24 plus a clear "All N … →" button that opens
-    the full alphabetical hub — the 429-link brand wall is gone. Every link is
+    the full alphabetical hub — the long brand wall is gone. Every link is
     still a static crawlable <a>; the complete lists live on /brands/, /celebs/
     and /shows/. Short blocks (items, facets) stay as they were.
     """

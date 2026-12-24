@@ -1,6 +1,6 @@
 /* ==========================================================================
    SEOUL EDIT — /brands/ directory: instant search + sticky A–Z jump bar.
-   The full 429-brand A–Z list is already in the static HTML (crawlable and
+   The full 419-brand A–Z list is already in the static HTML (crawlable and
    usable with JavaScript off); this file only filters what is on the page,
    counts the matches and dims letters that have no results.
    ========================================================================== */
