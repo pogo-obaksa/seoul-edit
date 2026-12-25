@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261225a";
+const ASSET_V = "20261225b";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -1685,7 +1685,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=1mI5-58xWls"
     },
     blurb:
-      "The overnight gel mask US Amazon cannot keep in stock: Biodance's Bio-Collagen Real Deep Mask turns glass-clear over four hours, then Medicube's PDRN capsule cream and Innisfree's green-tea PDRN ampoule carry the salmon-DNA glow into the morning. The four-step set is $116 at full K-beauty prices and about $62 with Amazon swaps.",
+      "The overnight gel mask US Amazon cannot keep in stock: Biodance's Bio-Collagen Real Deep Mask turns glass-clear over four hours, then Medicube's PDRN capsule cream and Innisfree's green-tea PDRN ampoule carry the salmon-DNA glow into the morning. The four-step set is $116 at full K-beauty prices and about $65 with Amazon swaps.",
     items: [
       {
         role: "Overnight collagen gel mask",
@@ -1697,16 +1697,16 @@ const LOOKS = [
           src: "shoporielbeauty.com US$38.50"
         },
         dupe: {
-          brand: "Biodance",
-          name: "Bio-Collagen Real Deep Mask, 4 sheets",
-          price: 16,
+          brand: "SUNGBOON EDITOR",
+          name: "Deep Collagen Overnight Mask — 4 sheets",
+          price: 19.0,
           retailer: "amazon",
-          query: "biodance bio collagen real deep mask",
-          src: "amazon.com US$16.00 (list US$19.00)"
+          query: "sungboon editor deep collagen overnight mask",
+          src: "amazon.com US$19.00"
         },
-        note: "Biodance is the one people film: the sheet starts opaque and turns clear as the collagen gel sinks in, so leave it on for at least four hours. Medicube's wrapping mask does a similar overnight seal in a thicker film.",
+        note: "The overnight collagen mask people film: leave it on for at least four hours as the gel sinks in. SUNGBOON EDITOR's Deep Collagen Overnight Mask is the $19-cheaper 4-pack of hydrogel masks for the same overnight seal.",
         matchScore: "84% Formula Match",
-        compareNote: "Same: overnight collagen seal that leaves skin plump and glassy · Diff: Biodance is a separate hydrogel sheet, Medicube is a leave-on film you wash off",
+        compareNote: "Same: overnight collagen hydrogel mask that plumps and leaves skin glassy · Diff: Medicube is a leave-on wrapping film you wash off; SUNGBOON EDITOR is a separate hydrogel sheet",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -7061,15 +7061,15 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=7ObY5X_Vtgg"
     },
     blurb:
-      "Medicube's pink PDRN line is the brand's 2026 bestseller: salmon-DNA collagen in a jelly serum, a bubble serum, an exosome shot and a gel toner pad, priced $22–$26 each on medicube.us. The sticky pink serum is what makes the glass-skin videos look wet, and the Amazon listings run $14–$15 a bottle. A full five-step night is about $120 at list, $78 with the Amazon prices below.",
+      "Medicube's pink PDRN line is the brand's 2026 bestseller: salmon-DNA collagen in a jelly serum, a bubble serum, an exosome shot and a gel toner pad, priced $22–$26 each on medicube.us. The sticky pink serum is what makes the glass-skin videos look wet, and the Amazon listings run $14–$15 a bottle. A full five-step night is about $120 at list, $71 with the Amazon prices below.",
     items: [
       {
         role: "PDRN glow jelly serum",
         original: { brand: "Medicube", name: "PDRN Pink Collagen Glow Jelly Serum", query: "medicube pdrn pink collagen jelly serum", price: 24, src: "medicube.us US$24.00 (Amazon US$14.60)" },
-        dupe: { brand: "Medicube", name: "PDRN Pink Peptide Serum with Salmon DNA", price: 14.6, retailer: "amazon", query: "korean pdrn serum", src: "amazon.com US$14.60" },
-        note: "The jelly serum that leaves the wet pink film in every Medicube video. The older Pink Peptide serum is the same salmon-DNA idea for $10 less on Amazon.",
-        matchScore: "88% Formula Match",
-        compareNote: "Same: salmon-DNA PDRN serum that boosts glow and bounce · Diff: the jelly is thicker and pinker; the peptide serum absorbs faster",
+        dupe: { brand: "COSRX", name: "5 PDRN Collagen Serum — 3.38 fl oz", price: 17.5, retailer: "amazon", query: "cosrx 5 pdrn collagen serum", src: "amazon.com US$17.50" },
+        note: "The jelly serum that leaves the wet pink film in every Medicube video. COSRX's 5 PDRN Collagen Serum is the $6.50-cheaper salmon-DNA glow step in a 100 ml bottle.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: PDRN collagen serum for a glass-skin glow and bounce · Diff: Medicube is a pink jelly serum; COSRX is a watery PDRN collagen serum in a 100 ml bottle",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -7084,19 +7084,19 @@ const LOOKS = [
       {
         role: "PDRN exosome shot",
         original: { brand: "Medicube", name: "PDRN Pink Collagen Exosome Shot — MILD (2000)", query: "medicube pdrn exosome shot", price: 22, src: "medicube.us US$22.00 (Amazon US$14.20)" },
-        dupe: { brand: "Medicube", name: "PDRN Pink Peptide Serum with Salmon DNA", price: 14.6, retailer: "amazon", query: "korean pdrn serum", src: "amazon.com US$14.60" },
-        note: "The strongest step in the range: a spiky exosome shot that tingles. If the 2000 shot is too much, the plain PDRN peptide serum gives the glow without the sting.",
-        matchScore: "78% Formula Match",
-        compareNote: "Same: PDRN-focused serum for firmness and glow · Diff: the Exosome Shot is a tingling booster; the peptide serum is a daily moisturising serum",
+        dupe: { brand: "VT COSMETICS", name: "CICA Reedle Shot 50 Microneedling Serum", price: 17.99, retailer: "amazon", query: "vt reedle shot 50", src: "amazon.com US$17.99" },
+        note: "The strongest step in the range: a spiky exosome shot that tingles. VT's CICA Reedle Shot 50 is the $4.01-cheaper mild spicule serum for that same tingle without the Exosome Shot sting.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: spicule booster serum that tingles and pushes the next steps in · Diff: Medicube's Exosome Shot is a PDRN exosome booster; Reedle Shot 50 is VT's milder cica spicule serum",
         checkedAt: "Checked Dec 2026"
       },
       {
         role: "PDRN gel toner pad",
         original: { brand: "Medicube", name: "PDRN Pink Collagen Gel Toner Pad", query: "medicube pdrn toner pad", price: 26, src: "medicube.us US$26.00 (Amazon US$15.30)" },
-        dupe: { brand: "Medicube", name: "PDRN Toner Salmon DNA Milky Toner", price: 14.9, retailer: "amazon", query: "hydrating toner korean", src: "amazon.com US$14.90" },
-        note: "A gel pad that doubles as a ten-minute mask on the cheeks. The milky PDRN toner is the bottle version and costs about $11 less.",
-        matchScore: "84% Formula Match",
-        compareNote: "Same: PDRN toner step before the serum · Diff: the pad is a gel sheet you leave on; the toner is a liquid you pat in",
+        dupe: { brand: "celimax", name: "Pore+Dark Spot Brightening Pad — 40 pads", price: 15.11, retailer: "amazon", query: "celimax pore dark spot brightening pad", src: "amazon.com US$15.11" },
+        note: "A gel pad that doubles as a ten-minute mask on the cheeks. celimax's Pore+Dark Spot Brightening Pad is the $10.89-cheaper toner pad, loaded with TXA and niacinamide for an even glow.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: Korean toner pad for a glowy, even finish before serum · Diff: Medicube's pad is a PDRN collagen gel pad; celimax is a TXA and niacinamide brightening pad",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -7233,10 +7233,10 @@ const LOOKS = [
       {
         role: "Brightening collagen mask",
         original: { brand: "Anua", name: "Peach 70 Niacin Brightening Collagen Mask", query: "anua peach 70 niacin collagen mask", retailer: "stylevana", price: 22, src: "anua.com US$22.00 (Amazon US$17.84)" },
-        dupe: { brand: "Anua", name: "Heartleaf 70 Soothing Collagen Mask", price: 17.84, retailer: "amazon", query: "anua heartleaf 70 collagen mask", src: "amazon.com US$17.84" },
-        note: "The hydrogel mask from the campaign for a wet-look glow after a long night. The Heartleaf version is the calming sister mask at the same price.",
-        matchScore: "82% Formula Match",
-        compareNote: "Same: Anua collagen hydrogel mask · Diff: Peach targets brightness, Heartleaf targets redness",
+        dupe: { brand: "celimax", name: "Pore+Dark Spot Cream Mask — 4 sheets", price: 18.5, retailer: "amazon", query: "celimax pore dark spot cream mask", src: "amazon.com US$18.50" },
+        note: "The hydrogel mask from the campaign for a wet-look glow after a long night. celimax's Pore+Dark Spot Cream Mask is the $3.50-cheaper brightening sheet mask with TXA and niacinamide.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: niacinamide brightening sheet mask for dull, uneven tone · Diff: Anua is a peach niacin collagen gel mask; celimax is a TXA and niacinamide cream-coated sheet mask",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -7452,10 +7452,10 @@ const LOOKS = [
       {
         role: "Ginseng retinal eye serum",
         original: { brand: "Beauty of Joseon", name: "Revive Eye Serum : Ginseng + Retinal", query: "beauty of joseon revive eye serum", price: 17, src: "beautyofjoseon.com US$17.00 (Amazon US$11.90)" },
-        dupe: { brand: "Beauty of Joseon", name: "Revive Eye Serum — Amazon listing", price: 11.9, retailer: "amazon", query: "beauty of joseon revive eye serum", src: "amazon.com US$11.90" },
-        note: "A gentle retinal eye serum with ginseng that BoJ sells at $17. The same tube on Amazon is $11.90 — the cheapest way to try retinal.",
-        matchScore: "86% Formula Match",
-        compareNote: "Same: low-strength retinal eye serum with ginseng · Diff: the Amazon listing is the same formula for $5 less",
+        dupe: { brand: "Haruharu Wonder", name: "Black Rice Bakuchiol Eye Cream — 0.67 fl oz", price: 10.39, retailer: "amazon", query: "haruharu wonder black rice bakuchiol eye cream", src: "amazon.com US$10.39" },
+        note: "A gentle retinal eye serum with ginseng that BoJ sells at $17. Haruharu Wonder's Black Rice Bakuchiol Eye Cream is the $6.61-cheaper Korean eye cream — a retinol-alternative bakuchiol formula for sensitive eyes.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: gentle Korean anti-aging eye cream for fine lines under the eye · Diff: Beauty of Joseon uses ginseng and retinal; Haruharu Wonder uses black rice bakuchiol, a retinol alternative",
         checkedAt: "Checked Dec 2026"
       }
     ]
@@ -7490,33 +7490,33 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=zUNGiiiNyI8"
     },
     blurb:
-      "d'Alba's White Truffle First Spray Serum is the original Korean oil mist — a two-layer spray of white truffle and tocopherol that leaves the wet glow kind of finish. Four items from the line: the spray serum (180 ml + 100 ml, $62), the Double Serum & Cream ($29), the Vita Toning Capsule Serum ($25.99) and the intensive vegan ampoule ($26). The set is $142.99 at list and $104.37 with the Amazon listings — or just the 100 ml spray at $17.99.",
+      "d'Alba's White Truffle First Spray Serum is the original Korean oil mist — a two-layer spray of white truffle and tocopherol that leaves the wet glow kind of finish. Four items from the line: the spray serum (180 ml + 100 ml, $62), the Double Serum & Cream ($29), the Vita Toning Capsule Serum ($25.99) and the intensive vegan ampoule ($26). The set is $142.99 at list and about $69 with the dupes below.",
     items: [
       {
         role: "White truffle spray serum",
         original: { brand: "d'Alba", name: "White Truffle First Spray Serum — 180 ml + 100 ml", query: "dalba white truffle first spray serum", price: 62, src: "dalba.com US$62.00 (100 ml single US$21.00)" },
-        dupe: { brand: "d'Alba", name: "White Truffle First Spray Serum — 100 ml", price: 17.99, retailer: "amazon", query: "dalba white truffle first spray serum", src: "amazon.com US$17.99" },
-        note: "The two-layer oil mist to shake and spray after makeup. The Amazon 100 ml bottle is the same formula for about $18.",
-        matchScore: "92% Formula Match",
-        compareNote: "Same: bi-phase white truffle oil mist · Diff: the set gives 280 ml for $62; Amazon sells the 100 ml bottle for $17.99",
+        dupe: { brand: "Medicube", name: "Jelly Mist Serum with PDRN Collagen — 2.02 fl oz", price: 14.9, retailer: "amazon", query: "medicube jelly mist serum", src: "amazon.com US$14.90" },
+        note: "The two-layer oil mist to shake and spray after makeup. Medicube's Jelly Mist Serum is the $47.10-cheaper PDRN collagen glow mist — 60 ml of dual-texture spray for a wet finish.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: glow serum mist sprayed over makeup for a wet, dewy finish · Diff: d'Alba is a two-layer white truffle oil mist; Medicube is a dual-texture PDRN collagen jelly mist",
         checkedAt: "Checked Dec 2026"
       },
       {
         role: "Double serum & cream",
         original: { brand: "d'Alba", name: "White Truffle Double Serum & Cream — 70 g", query: "dalba white truffle double serum", price: 29, src: "dalba.com US$29.00" },
-        dupe: { brand: "d'Alba", name: "White Truffle Double Serum — 100 ml", price: 25.99, retailer: "amazon", query: "dalba white truffle double serum", src: "amazon.com US$25.99" },
-        note: "A dual-chamber serum and cream pumped together for the night step. The Amazon double serum is $26 if you only want the serum half.",
-        matchScore: "85% Formula Match",
-        compareNote: "Same: white truffle firming serum and cream · Diff: the 70 g pump mixes both; the Amazon bottle is serum only",
+        dupe: { brand: "The Ordinary", name: "Multi-Peptide + Hyaluronic Acid Serum — 1 fl oz", price: 19.9, retailer: "amazon", query: "the ordinary multi peptide hyaluronic acid", src: "amazon.com US$19.90" },
+        note: "A dual-chamber serum and cream pumped together for the night step. The Ordinary's Multi-Peptide + Hyaluronic Acid serum is the $9.10-cheaper firming peptide step if you only want the serum half.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: firming peptide serum step for bounce and smoothness · Diff: d'Alba pumps a white truffle serum and cream together; The Ordinary is a single multi-peptide and hyaluronic acid serum",
         checkedAt: "Checked Dec 2026"
       },
       {
         role: "Vita toning capsule serum",
         original: { brand: "d'Alba", name: "Vita Toning Capsule Serum — 100 ml", query: "dalba vita toning capsule serum", price: 25.99, src: "dalba.com US$25.99" },
-        dupe: { brand: "d'Alba", name: "Vita Toning Capsule Cream", price: 22.79, retailer: "amazon", query: "dalba vita capsule cream", src: "amazon.com US$22.79" },
-        note: "The yellow-capsule vitamin serum that d'Alba launched as the first tone-up step. The cream version on Amazon is $3 cheaper.",
+        dupe: { brand: "Medicube", name: "Deep Vitamin C Capsule Serum — 1.01 fl oz", price: 19.8, retailer: "amazon", query: "medicube deep vitamin c capsule serum", src: "amazon.com US$19.80" },
+        note: "The yellow-capsule vitamin serum that d'Alba launched as the first tone-up step. Medicube's Deep Vitamin C Capsule Serum is the $6.19-cheaper vitamin C capsule serum, 30 ml.",
         matchScore: "82% Formula Match",
-        compareNote: "Same: vitamin capsule brightening step · Diff: the serum is a fluid; the cream is thicker and doubles as a base",
+        compareNote: "Same: vitamin capsule brightening serum for a toned, glowing face · Diff: d'Alba's Vita Toning capsule serum is a yellow tone-up step; Medicube's Deep Vitamin C is a vitamin C capsule serum for dullness",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -7653,11 +7653,10 @@ const LOOKS = [
       {
         role: "Quick sunstick",
         original: { brand: "Abib", name: "Quick Sunstick Protection Bar SPF50+", query: "abib quick sunstick", price: 13.72, src: "amazon.com US$13.72" },
-        dupe: { brand: "Abib", name: "Airy Sunstick Protection Bar SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen stick", src: "amazon.com US$14.00" },
-        alternative: true,
-        note: "The glowy stick that melts on the skin, unlike the powdery matte sticks. Abib's Airy version is the semi-matte option for oily skin — a same-brand finish swap, not a cheaper dupe.",
-        matchScore: "88% Formula Match",
-        compareNote: "Same: SPF50+ Korean sun stick in a twist bar · Diff: Quick is dewy; Airy is semi-matte — $0.28 more for the same brand",
+        dupe: { brand: "TOCOBO", name: "Cotton Airy Sun Stick SPF50 — 0.67 oz", price: 11.99, retailer: "amazon", query: "tocobo cotton airy sun stick", src: "amazon.com US$11.99" },
+        note: "The glowy stick that melts on the skin, unlike the powdery matte sticks. TOCOBO's Cotton Airy sun stick is the $1.73-cheaper Korean SPF50 stick — a soft-matte finish for days you want pores blurred instead of dewy.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: SPF50 Korean sun stick in a twist bar · Diff: Abib Quick is a dewy, glowy finish; TOCOBO Cotton Airy sets soft-matte with a pore-blurring powder",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -8046,7 +8045,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=qX9_1nsO1E0"
     },
     blurb:
-      "Tantara (Netflix, from December 11) follows the Korean music industry from the 1960s to the 1980s. Kim Seol-hyun plays Min-hui, the rookie singer with the voice that starts it all — in a white short-sleeved blouse, black mini skirt and braided hair. The look is about $780 in designer versions and $88 with the dupes. Her other archive pieces include Self-Portrait's Black Boucle Flower Jacket (₩650,000) and Boucle Mini Skirt (₩446,000).",
+      "Tantara (Netflix, from December 11) follows the Korean music industry from the 1960s to the 1980s. Kim Seol-hyun plays Min-hui, the rookie singer with the voice that starts it all — in a white short-sleeved blouse, black mini skirt and braided hair. The look is about $780 in designer versions and $73 with the dupes. Her other archive pieces include Self-Portrait's Black Boucle Flower Jacket (₩650,000) and Boucle Mini Skirt (₩446,000).",
     items: [
       {
         role: "White knit top",
@@ -8078,10 +8077,10 @@ const LOOKS = [
       {
         role: "Black Mary Janes",
         original: { brand: "DREAM PAIRS", name: "Black Mary Jane Shoes Women", query: "black mary jane shoes women", price: 39.59, src: "amazon.com US$39.59 (second listing)" },
-        dupe: { brand: "DREAM PAIRS", name: "Black Mary Jane Shoes Women", price: 35.99, retailer: "amazon", query: "black mary jane shoes women", src: "amazon.com US$35.99" },
-        note: "The classic black Mary Jane under white socks — the 1970s schoolgirl finish. Both listings are DREAM PAIRS; pick the cheaper size.",
-        matchScore: "86% Silhouette Match",
-        compareNote: "Same: black Mary Jane with a strap and low heel · Diff: only the size and price differ between the two listings",
+        dupe: { brand: "OKJ", name: "Mary Jane Shoes for Women — Black Leather Flats", price: 20.95, retailer: "amazon", query: "okj mary jane shoes women black", src: "amazon.com US$20.95" },
+        note: "The classic black Mary Jane under white socks — the 1970s schoolgirl finish. OKJ's black leather Mary Jane is the $18.64-cheaper flat with a 1.5-inch platform sole and memory foam insole.",
+        matchScore: "84% Silhouette Match",
+        compareNote: "Same: black round-toe Mary Jane with a strap and low platform · Diff: DREAM PAIRS is a plain Mary Jane flat; OKJ adds a 1.5-inch platform sole and memory foam insole",
         checkedAt: "Checked Dec 2026"
       }
     ]
@@ -8326,7 +8325,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=xcFbyuzd9S8"
     },
     blurb:
-      "aespa's 'Switchblade' (from LEMONADE) moves between sporty and designer: the courtroom scene puts a blue zip track jacket with a black mini skirt, striped over-the-knee socks and black stiletto boots. The MV wardrobe includes adidas x Avavav's baselayer jacket ($160), R&M Leathers' Kane hot pants ($606.89) and Prototypes' logo over-the-knee socks ($260). The full look is about $1,060 at list and $99.94 with the dupes.",
+      "aespa's 'Switchblade' (from LEMONADE) moves between sporty and designer: the courtroom scene puts a blue zip track jacket with a black mini skirt, striped over-the-knee socks and black stiletto boots. The MV wardrobe includes adidas x Avavav's baselayer jacket ($160), R&M Leathers' Kane hot pants ($606.89) and Prototypes' logo over-the-knee socks ($260). The full look is about $1,060 at list and $98.75 with the dupes.",
     items: [
       {
         role: "Blue track jacket",
@@ -8358,10 +8357,10 @@ const LOOKS = [
       {
         role: "Black heeled boots",
         original: { brand: "DREAM PAIRS", name: "Black Heeled Ankle Boots", query: "black heeled ankle boots", price: 33.24, src: "amazon.com US$33.24" },
-        dupe: { brand: "DREAM PAIRS", name: "Black Heeled Ankle Boots", price: 31.99, retailer: "amazon", query: "black heeled ankle boots", src: "amazon.com US$31.99 (second listing)" },
-        note: "Black platform heels that finish the striped-sock look. Both listings are DREAM PAIRS, so pick the cheaper size.",
-        matchScore: "88% Silhouette Match",
-        compareNote: "Same: black heeled ankle boot with a platform sole · Diff: only the size and price differ between the two listings",
+        dupe: { brand: "Amazon Essentials", name: "Women's Low Heel Ankle Boots with Side Zipper — Black Microsuede", price: 30.8, retailer: "amazon", query: "amazon essentials low heel ankle boots", src: "amazon.com US$30.80" },
+        note: "Black platform heels that finish the striped-sock look. Amazon Essentials' low-heel ankle boot is the $2.44-cheaper black bootie with the same side zip and stacked block heel.",
+        matchScore: "82% Silhouette Match",
+        compareNote: "Same: black ankle boot with a stacked block heel and side zipper · Diff: DREAM PAIRS is a platform-heeled bootie; Amazon Essentials is a lower stacked block heel in black microsuede",
         checkedAt: "Checked Dec 2026"
       }
     ]
@@ -9397,7 +9396,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/BfW7ED_6K4E",
     "postUrl": "https://www.youtube.com/watch?v=BfW7ED_6K4E"
   },
-  "blurb": "SKIN1004's Tone Brightening line pairs Madagascar centella with niacinamide and tranexamic acid to fade marks gently: the Capsule Ampoule (100 ml, $29.99; 30 ml, $9.29), the Capsule Cream, the Tone-Up Sunscreen and the Cleansing Gel Foam, plus the Hyalu-Cica Water-Fit Sun Serum that took #3 in the 2026 Olive Young Awards sun-care category. The five-step line runs about $90 at list, and the dupes below land at about $69.",
+  "blurb": "SKIN1004's Tone Brightening line pairs Madagascar centella with niacinamide and tranexamic acid to fade marks gently: the Capsule Ampoule (100 ml, $29.99; 30 ml, $9.29), the Capsule Cream, the Tone-Up Sunscreen and the Cleansing Gel Foam, plus the Hyalu-Cica Water-Fit Sun Serum that took #3 in the 2026 Olive Young Awards sun-care category. The five-step line runs about $90 at list, and the dupes below land at about $62.",
   "items": [
     {
       "role": "Brightening ampoule",
@@ -9453,17 +9452,16 @@ const LOOKS = [
         "src": "amazon.com US$15.99"
       },
       "dupe": {
-        "brand": "d'Alba",
-        "name": "Waterfull Tone-Up Sunscreen — Violet",
-        "price": 16.99,
+        "brand": "ROUND LAB",
+        "name": "Birch Juice Mild-up UV LOCK SPF50+ — 1.69 fl oz",
+        "price": 9.99,
         "retailer": "amazon",
-        "query": "korean tone up sunscreen",
-        "src": "amazon.com US$16.99"
+        "query": "round lab birch juice mild up uv lock",
+        "src": "amazon.com US$9.99"
       },
-      "alternative": true,
-      "note": "A pink-beige tone-up SPF that brightens the face like a tinted base. d'Alba's violet tone-up is the cool-toned version at $1 more — a same-tier alternative, not a cheaper dupe.",
+      "note": "A pink-beige tone-up SPF that brightens the face like a tinted base. ROUND LAB's Birch Juice Mild-up is the $6-cheaper mineral tone-up sunscreen for sensitive skin.",
       "matchScore": "82% Formula Match",
-      "compareNote": "Same: tone-up Korean sunscreen that evens skin tone · Diff: SKIN1004 is a warm pink-beige, d'Alba is a cool lavender — $1 more for the same tier",
+      "compareNote": "Same: tone-up Korean SPF50+ that evens skin tone like a base · Diff: SKIN1004 is a pink-beige tinted cream; ROUND LAB Mild-up is a zinc-oxide mineral sunscreen with a natural tone-up cast",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -11354,7 +11352,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/z_D5uXaDsVU",
     "postUrl": "https://www.youtube.com/watch?v=z_D5uXaDsVU"
   },
-  "blurb": "Chae Soo-bin's Na Bo-bae wardrobe in Take Charge of My Heart mixes practical outerwear with preppy polish: SUNLOVETOUR's brown 2-way field anorak ($119.29) with New Balance 574 Phantom Angora sneakers ($98), Sea NY's Emila cardigan ($325.50), Self-Portrait's twill pussy-bow blouse ($281) and Stand Oil's Ooze bag in indigo ($101.29). The five pieces come to about $925 at list and $200 with the dupes below.",
+  "blurb": "Chae Soo-bin's Na Bo-bae wardrobe in Take Charge of My Heart mixes practical outerwear with preppy polish: SUNLOVETOUR's brown 2-way field anorak ($119.29) with New Balance 574 Phantom Angora sneakers ($98), Sea NY's Emila cardigan ($325.50), Self-Portrait's twill pussy-bow blouse ($281) and Stand Oil's Ooze bag in indigo ($101.29). The five pieces come to about $925 at list and $193 with the dupes below.",
   "items": [
     {
       "role": "Field anorak",
@@ -11388,16 +11386,16 @@ const LOOKS = [
         "src": "amazon.com US$99.90 (list US$98)"
       },
       "dupe": {
-        "brand": "New Balance",
-        "name": "574 Core — Women's",
-        "price": 68.99,
+        "brand": "adidas",
+        "name": "Run 70s 2.0 Sneakers — Women's",
+        "price": 62.24,
         "retailer": "amazon",
-        "query": "new balance 574 women",
-        "src": "amazon.com US$68.99"
+        "query": "adidas run 70s 2.0 women",
+        "src": "amazon.com US$62.24"
       },
-      "note": "The grey-beige 574 that grounds the anorak look. The core 574 listing is the $29-cheaper same-silhouette sneaker in a standard grey.",
-      "matchScore": "90% Silhouette Match",
-      "compareNote": "Same: New Balance 574 retro runner · Diff: Phantom Angora is a seasonal cream-grey colourway, the core is classic grey",
+      "note": "The grey-beige 574 that grounds the anorak look. adidas Run 70s 2.0 is the $35.76-cheaper retro runner with suede overlays and a low, vintage profile.",
+      "matchScore": "86% Silhouette Match",
+      "compareNote": "Same: retro running sneaker with suede overlays and a low vintage profile · Diff: New Balance 574 is a chunky grey-cream runner; adidas Run 70s 2.0 is a slimmer retro runner with a mesh toe box",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -11692,7 +11690,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/xIlFjHHUfI0",
     "postUrl": "https://www.youtube.com/watch?v=xIlFjHHUfI0"
   },
-  "blurb": "NCT WISH's 'I SPY' music video is a Y2K streetwear wardrobe: Yushi's pink Palace Highway To Heaven jacket ($368) over baggy Punkandyo denim ($132), Noon Goons' pink leopard Chit Chat hoodie ($175), Chopova Lowena's plaid panelled trousers ($447) on Sakuya, Nike x Martine Rose Air Monarch 4 sneakers ($315) on Sion and Jaehee's 14th Addiction cross-zip leather jacket ($589). The five pieces come to about $1,894 at list and $183 with the dupes below.",
+  "blurb": "NCT WISH's 'I SPY' music video is a Y2K streetwear wardrobe: Yushi's pink Palace Highway To Heaven jacket ($368) over baggy Punkandyo denim ($132), Noon Goons' pink leopard Chit Chat hoodie ($175), Chopova Lowena's plaid panelled trousers ($447) on Sakuya, Nike x Martine Rose Air Monarch 4 sneakers ($315) on Sion and Jaehee's 14th Addiction cross-zip leather jacket ($589). The five pieces come to about $1,894 at list and $184 with the dupes below.",
   "items": [
     {
       "role": "Pink skate jacket",
@@ -11770,16 +11768,16 @@ const LOOKS = [
         "src": "inkistyle.com / Nike x Martine Rose, US$315"
       },
       "dupe": {
-        "brand": "Nike",
-        "name": "Air Monarch IV Cross Trainer",
-        "price": 59.49,
+        "brand": "New Balance",
+        "name": "Men's 608 V5 Cross Trainer",
+        "price": 59.99,
         "retailer": "amazon",
-        "query": "air monarch sneakers",
-        "src": "amazon.com US$59.49"
+        "query": "new balance 608 v5 men",
+        "src": "amazon.com US$59.99"
       },
-      "note": "Sion's chunky Nike x Martine Rose Air Monarch 4 — the dad-shoe collab that anchors the retro-sporty look. The standard Air Monarch IV is the $255-cheaper same-silhouette trainer.",
+      "note": "Sion's chunky Nike x Martine Rose Air Monarch 4 — the dad-shoe collab that anchors the retro-sporty look. New Balance's 608 V5 cross trainer is the $255.01-cheaper chunky leather dad sneaker.",
       "matchScore": "88% Silhouette Match",
-      "compareNote": "Same: chunky white Air Monarch dad sneaker · Diff: the Martine Rose collab has a distorted leather upper, dupe is the plain trainer",
+      "compareNote": "Same: chunky leather dad sneaker that anchors the retro-sporty look · Diff: the Martine Rose Air Monarch 4 is a distorted-look collab; New Balance 608 V5 is a plain leather cross trainer",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -12534,7 +12532,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/jo8tgxkfB3k",
     "postUrl": "https://www.youtube.com/watch?v=jo8tgxkfB3k"
   },
-  "blurb": "Haeni's 20-minute uncut Christmas GRWM builds a glowy holiday face from 12 products: Wakemake's Seamless Wear Foundation in 22, Hourglass's Vanish Airbrush Concealer, About Tone's Blur Powder Pact, BBIA's Tteok Blush, espoir's Easy Wear Eye Palette in Oat Latte, Heart Percent's brow pencil, MUDE's Inspire Skinny Curling Mascara, Colorgram's All In One Aegyo-sal Maker, Benefit's Tickle Highlighter, Glamip's Glamipserin Color Lip Serum, Ameli's shading and Javin de Seoul's eye primer. About $232 at list and $107 with the dupes below.",
+  "blurb": "Haeni's 20-minute uncut Christmas GRWM builds a glowy holiday face from 12 products: Wakemake's Seamless Wear Foundation in 22, Hourglass's Vanish Airbrush Concealer, About Tone's Blur Powder Pact, BBIA's Tteok Blush, espoir's Easy Wear Eye Palette in Oat Latte, Heart Percent's brow pencil, MUDE's Inspire Skinny Curling Mascara, Colorgram's All In One Aegyo-sal Maker, Benefit's Tickle Highlighter, Glamip's Glamipserin Color Lip Serum, Ameli's shading and Javin de Seoul's eye primer. About $232 at list and $103 with the dupes below.",
   "items": [
     {
       "role": "Foundation",
@@ -12700,17 +12698,16 @@ const LOOKS = [
         "src": "amazon.com US$5.59 (KRW 9,800 at Olive Young)"
       },
       "dupe": {
-        "brand": "COLORGRAM",
-        "name": "Under Eye Highlighter Stick — 03 Real Tone",
-        "price": 5.6,
+        "brand": "wet n wild",
+        "name": "Color Icon Cream Eyeshadow Multi-Stick — Snowy Skies",
+        "price": 1.94,
         "retailer": "amazon",
-        "query": "under eye aegyo sal pencil",
-        "src": "amazon.com US$5.60"
+        "query": "wet n wild color icon multistick snowy skies",
+        "src": "amazon.com US$1.94 (list US$4.99)"
       },
-      "alternative": true,
-      "note": "The double-ended pencil she shades under the lash line and lifts with the pearl end. Colorgram's own highlighter stick is the single-ended $5.60 version — $0.01 more, so a same-brand alternative.",
-      "matchScore": "86% Formula Match",
-      "compareNote": "Same: creamy aegyo-sal shader and pearl highlighter in one pencil · Diff: the maker has a shadow end plus pearl tip, the dupe is the pearl stick alone — $0.01 more",
+      "note": "The double-ended pencil she shades under the lash line and lifts with the pearl end. wet n wild's Snowy Skies multi-stick is the $3.65-cheaper creamy shimmer for the pearl pop — cool white instead of peach.",
+      "matchScore": "78% Formula Match",
+      "compareNote": "Same: creamy stick shimmer dabbed under the lash line for the aegyo-sal highlight · Diff: the maker is a double-ended shadow and pearl pencil in peach; wet n wild is a single frosty-white shimmer stick",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -13063,16 +13060,16 @@ const LOOKS = [
         "src": "amazon.com US$15.40"
       },
       "dupe": {
-        "brand": "Medicube",
-        "name": "PDRN Pink Collagen Capsule Cream with Salmon DNA",
-        "price": 12.99,
+        "brand": "SUNGBOON EDITOR",
+        "name": "Deep Collagen 7GF Night Cream — 1.69 fl oz",
+        "price": 13.0,
         "retailer": "amazon",
-        "query": "medicube capsule cream pdrn",
-        "src": "amazon.com US$12.99"
+        "query": "sungboon editor deep collagen 7gf night cream",
+        "src": "amazon.com US$13.00"
       },
-      "note": "The bouncy jelly cream that seals the collagen routine. medicube's own PDRN Pink Collagen Capsule Cream is the $2.41-cheaper collagen swap.",
+      "note": "The bouncy jelly cream that seals the collagen routine. SUNGBOON EDITOR's Deep Collagen 7GF Night Cream is the $2.40-cheaper Korean collagen night cream for face and neck.",
       "matchScore": "80% Texture Match",
-      "compareNote": "Same: Korean collagen moisturiser with a bouncy, dewy finish · Diff: Jelly Cream is a translucent jelly, the Pink Collagen capsule cream is a denser pink gel-cream",
+      "compareNote": "Same: Korean collagen moisturiser for a plump, dewy finish · Diff: Medicube is a bouncy translucent jelly cream; SUNGBOON EDITOR is a richer collagen night cream for face and neck",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -13157,7 +13154,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/lrsJraQve1g",
     "postUrl": "https://www.youtube.com/watch?v=lrsJraQve1g"
   },
-  "blurb": "Anua's Heartleaf line is the calm-skin starter kit: the Heartleaf 77% Soothing Toner ($22) for daily redness, the Heartleaf Pore Control Cleansing Oil ($14) to melt sunscreen, the Quercetinol pore-deep cleansing foam ($13) and the Heartleaf 70 Daily Lotion ($19). The four steps total about $68 at list and $55 with the dupes below.",
+  "blurb": "Anua's Heartleaf line is the calm-skin starter kit: the Heartleaf 77% Soothing Toner ($22) for daily redness, the Heartleaf Pore Control Cleansing Oil ($14) to melt sunscreen, the Quercetinol pore-deep cleansing foam ($13) and the Heartleaf 70 Daily Lotion ($19). The four steps total about $68 at list and $49 with the dupes below.",
   "items": [
     {
       "role": "Soothing toner",
@@ -13191,17 +13188,16 @@ const LOOKS = [
         "src": "amazon.com US$14.00"
       },
       "dupe": {
-        "brand": "beplain",
-        "name": "Greenful Cleansing Oil",
-        "price": 15.9,
+        "brand": "KOSE COSMEPORT",
+        "name": "Softymo Speedy Cleansing Oil — 200 ml refill",
+        "price": 9.99,
         "retailer": "amazon",
-        "query": "beplain greenful cleansing oil",
-        "src": "amazon.com US$15.90"
+        "query": "kose softymo speedy cleansing oil refill",
+        "src": "amazon.com US$9.99"
       },
-      "alternative": true,
-      "note": "The light oil cleanser that breaks down sunscreen without stinging the eyes. beplain's Greenful Cleansing Oil is the mung-bean version at $1.90 more — a same-tier alternative, not a cheaper dupe.",
-      "matchScore": "82% Formula Match",
-      "compareNote": "Same: lightweight Korean cleansing oil emulsified with water · Diff: Anua targets clogged pores with heartleaf, beplain uses mung bean for sensitive skin — $1.90 more",
+      "note": "The light oil cleanser that breaks down sunscreen without stinging the eyes. KOSE's Softymo Speedy is the $4.01-cheaper cleansing oil — a fast-rinsing Japanese drugstore favourite sold as a 200 ml refill pouch.",
+      "matchScore": "84% Formula Match",
+      "compareNote": "Same: lightweight cleansing oil that emulsifies with water to melt sunscreen and makeup · Diff: Anua is a heartleaf pore-control oil; Softymo Speedy is KOSE's fast-rinsing drugstore cleansing oil in a 200 ml refill pouch",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -13604,7 +13600,7 @@ const LOOKS = [
     "embedUrl": "https://www.youtube.com/embed/WX-TLOtuBmk",
     "postUrl": "https://www.youtube.com/watch?v=WX-TLOtuBmk"
   },
-  "blurb": "The COSRX snail routine that kicked off the glass-skin wave: the Advanced Snail 96 Mucin Power Essence ($27), the Advanced Snail 92 All in One Cream ($16.50), the Snail Peptide Eye Cream ($15.40) and the Low pH Good Morning Gel Cleanser ($9.80) to start it off. About $69 at list and $54 with the dupes below.",
+  "blurb": "The COSRX snail routine that kicked off the glass-skin wave: the Advanced Snail 96 Mucin Power Essence ($27), the Advanced Snail 92 All in One Cream ($16.50), the Snail Peptide Eye Cream ($15.40) and the Low pH Good Morning Gel Cleanser ($9.80) to start it off. About $69 at list and $51 with the dupes below.",
   "items": [
     {
       "role": "Snail essence",
@@ -13616,16 +13612,16 @@ const LOOKS = [
         "src": "amazon.com US$26.99"
       },
       "dupe": {
-        "brand": "COSRX",
-        "name": "Snail Mucin 96% Repairing Face Serum",
-        "price": 18.5,
+        "brand": "BENTON",
+        "name": "Snail Bee High Content Essence — 100 ml",
+        "price": 15.3,
         "retailer": "amazon",
-        "query": "korean snail essence",
-        "src": "amazon.com US$18.50"
+        "query": "benton snail bee high content essence",
+        "src": "amazon.com US$15.30"
       },
-      "note": "The 96% snail-mucin essence she pats in for plumped, glassy skin. COSRX's newer 96% serum is the $8-cheaper sibling for the same snail step.",
-      "matchScore": "86% Formula Match",
-      "compareNote": "Same: 96% snail secretion filtrate in a hydrating Korean essence · Diff: the classic is a thick essence, the newer serum is a lighter pump bottle",
+      "note": "The 96% snail-mucin essence she pats in for plumped, glassy skin. BENTON's Snail Bee High Content Essence is the $11.69-cheaper Korean snail essence, with bee venom and niacinamide in a 100 ml bottle.",
+      "matchScore": "84% Formula Match",
+      "compareNote": "Same: snail mucin essence that plumps and preps skin for glassy bounce · Diff: COSRX is 96% snail mucin; BENTON blends snail mucin with bee venom and niacinamide",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -15663,7 +15659,7 @@ const LOOKS = [
       "embedUrl": "https://www.youtube.com/embed/gVv-PmSPVB4",
       "postUrl": "https://www.youtube.com/watch?v=gVv-PmSPVB4"
     },
-    "blurb": "Haeni's mid-December tutorial answers the question everyone asks before a year-end party: how to wear glitter without looking like a stage costume. She keeps the base silky and long-wearing (HERA Silky Stay 24H, $39.75), corrects with lavender powder (MAKE UP FOR EVER HD Skin, $47.86), then adds sheer sparkle through a Strawberry Mochi eye palette (TWOAN, $13.16), a rose-brown liner (COLORGRAM, $5.36) and a crystal lip gloss (MAKE UP FOR EVER Super Boost, $22.39). Twelve of the 45 products she lists come to about $260 at list and $102 with the dupes below.",
+    "blurb": "Haeni's mid-December tutorial answers the question everyone asks before a year-end party: how to wear glitter without looking like a stage costume. She keeps the base silky and long-wearing (HERA Silky Stay 24H, $39.75), corrects with lavender powder (MAKE UP FOR EVER HD Skin, $47.86), then adds sheer sparkle through a Strawberry Mochi eye palette (TWOAN, $13.16), a rose-brown liner (COLORGRAM, $5.36) and a crystal lip gloss (MAKE UP FOR EVER Super Boost, $22.39). Twelve of the 45 products she lists come to about $260 at list and $91 with the dupes below.",
     "items": [
       {
         "role": "Long-wear base",
@@ -15763,17 +15759,16 @@ const LOOKS = [
           "src": "Haeni video description, KRW 20,900"
         },
         "dupe": {
-          "brand": "Too Cool For School",
-          "name": "Artclass By Rodin Shading — 01 Classic",
-          "price": 16.99,
+          "brand": "e.l.f.",
+          "name": "Contour Palette — Light/Medium (4 shades)",
+          "price": 9.0,
           "retailer": "amazon",
-          "query": "korean contour shading",
-          "src": "amazon.com US$16.99"
+          "query": "elf contour palette light medium",
+          "src": "amazon.com US$9.00"
         },
-        "alternative": true,
-        "note": "The grey-cool contour she sweeps under the cheekbone and along the nose bridge to carve a clean shadow under the sparkle. By Rodin is the cult Korean shading palette at $2 more — a same-tier alternative, not a cheaper dupe.",
-        "matchScore": "82% Shade Match",
-        "compareNote": "Same: cool-toned Korean contour powder for cheekbone and nose shading · Diff: rom&nd runs cooler and greyer, By Rodin is a softer neutral-brown trio — $2.06 more",
+        "note": "The grey-cool contour she sweeps under the cheekbone and along the nose bridge to carve a clean shadow under the sparkle. e.l.f.'s 4-shade contour palette is the $5.93-cheaper pressed powder — mix the deeper shades for a softer neutral shadow.",
+        "matchScore": "80% Shade Match",
+        "compareNote": "Same: pressed contour powder swept under the cheekbone and along the nose for a sculpted shadow · Diff: rom&nd is a single cool grey-brown palette; e.l.f.'s 4-shade kit mixes a softer neutral sculpt shade with bronzer and highlight",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -15808,17 +15803,16 @@ const LOOKS = [
           "src": "Haeni video description, KRW 7,600"
         },
         "dupe": {
-          "brand": "e.l.f.",
-          "name": "Wow Brow Gel",
-          "price": 6.0,
+          "brand": "Milani",
+          "name": "Brow Tint Stay Put Tinted Thickening Brow Mousse — Dark Brown",
+          "price": 3.75,
           "retailer": "amazon",
-          "query": "brow mascara",
-          "src": "amazon.com US$6.00"
+          "query": "milani brow tint stay put brow mousse",
+          "src": "amazon.com US$3.75"
         },
-        "alternative": true,
-        "note": "A milky-ash brow mascara that lightens the tail so the brow does not fight the pale glitter lid. e.l.f. Wow Brow is the $0.57-dearer fibre gel — a same-tier alternative, not a cheaper dupe.",
+        "note": "A milky-ash brow mascara that lightens the tail so the brow does not fight the pale glitter lid. Milani's Brow Tint Stay Put mousse is the $1.68-cheaper tinted brow gel that builds a fuller brow.",
         "matchScore": "82% Formula Match",
-        "compareNote": "Same: tinted brow mascara brushed through to lift and soften the brow · Diff: Peripera is a tiny Korean wand in a cool ash tone, e.l.f. is a fuller volume gel — $0.57 more",
+        "compareNote": "Same: tinted brow gel brushed through to tint, thicken and set the brow · Diff: Peripera is a tiny Korean wand in a cool ash; Milani is a mousse with a fuller wand in a warm dark brown",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -16446,7 +16440,7 @@ const LOOKS = [
       "embedUrl": "https://www.youtube.com/embed/frlbXwvKsUM",
       "postUrl": "https://www.youtube.com/watch?v=frlbXwvKsUM"
     },
-    "blurb": "Beauty of Joseon's winter edit leans on green tea and red bean: the Calming Barrier Serum Green Tea-HA + Panthenol ($17) calms the skin, the Red Bean Water Gel ($15.30) cools it, the Green Plum Refreshing Cleanser ($13) resets it and the Ground Rice and Honey Glow Mask ($11.69) brings the glow back. The four come to about $57 at list and $52 with the dupes below.",
+    "blurb": "Beauty of Joseon's winter edit leans on green tea and red bean: the Calming Barrier Serum Green Tea-HA + Panthenol ($17) calms the skin, the Red Bean Water Gel ($15.30) cools it, the Green Plum Refreshing Cleanser ($13) resets it and the Ground Rice and Honey Glow Mask ($11.69) brings the glow back. The four come to about $57 at list and $48 with the dupes below.",
     "items": [
       {
         "role": "Green tea calming serum",
@@ -16458,16 +16452,16 @@ const LOOKS = [
           "src": "amazon.com US$17.00"
         },
         "dupe": {
-          "brand": "Beauty of Joseon",
-          "name": "Glow Deep Serum : Rice + Alpha-Arbutin",
-          "price": 11.98,
+          "brand": "Pyunkang Yul",
+          "name": "Calming Moisture Serum — Centella & Tea Tree",
+          "price": 13.99,
           "retailer": "amazon",
-          "query": "korean serum",
-          "src": "amazon.com US$11.98"
+          "query": "pyunkang yul calming moisture serum",
+          "src": "amazon.com US$13.99"
         },
-        "note": "A green-tea and panthenol serum for reactive, flushed skin. The Glow Deep rice serum is the $5-cheaper BoJ sibling if the goal is brightening rather than calming.",
-        "matchScore": "80% Step Match",
-        "compareNote": "Same: light Korean hanbang serum that layers under moisturiser · Diff: Calming Barrier is green tea + panthenol for barrier calm, Glow Deep is rice + alpha-arbutin for glow",
+        "note": "A green-tea and panthenol serum for reactive, flushed skin. Pyunkang Yul's Calming Moisture Serum is the $3.01-cheaper centella and tea tree serum for redness-prone skin.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: light Korean calming serum for flushed, reactive skin · Diff: Beauty of Joseon leads with green tea and panthenol; Pyunkang Yul leads with centella asiatica and tea tree",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -16524,17 +16518,16 @@ const LOOKS = [
           "src": "amazon.com US$11.69"
         },
         "dupe": {
-          "brand": "innisfree",
-          "name": "Super Volcanic Pore Clay Mask",
-          "price": 16.0,
+          "brand": "NACIFIC",
+          "name": "Rice Pepta Collagen Gelato Pack Cleanser — 150 g",
+          "price": 9.99,
           "retailer": "amazon",
-          "query": "korean clay mask",
-          "src": "amazon.com US$16.00"
+          "query": "nacific rice pepta collagen gelato pack",
+          "src": "amazon.com US$9.99"
         },
-        "alternative": true,
-        "note": "A ground-rice and honey wash-off mask she leaves on for ten minutes before a night out for an instant glow. innisfree's Super Volcanic Pore Clay Mask is the $4.31-more pore-focused alternative, not a cheaper dupe.",
-        "matchScore": "76% Step Match",
-        "compareNote": "Same: 10-minute wash-off Korean mask for glow and smoothing · Diff: Ground Rice + Honey is a hydrating glow mask, innisfree Super Volcanic is a clay-textured pore-refining mask — $4.31 more",
+        "note": "A ground-rice and honey wash-off mask she leaves on for ten minutes before a night out for an instant glow. NACIFIC's Rice Pepta Collagen Gelato Pack is the $1.70-cheaper 150 g rice mask that rinses off as a gentle cleanser.",
+        "matchScore": "80% Step Match",
+        "compareNote": "Same: rice-based Korean wash-off mask for glow and smoother texture · Diff: Ground Rice + Honey is a hydrating honey mask; NACIFIC is a rice-bran gelato pack that doubles as a cleanser with collagen peptides",
         "checkedAt": "Checked Dec 2026"
       }
     ]
@@ -16772,7 +16765,7 @@ const LOOKS = [
       "embedUrl": "https://www.youtube.com/embed/J7NfjdlbpaM",
       "postUrl": "https://www.youtube.com/watch?v=J7NfjdlbpaM"
     },
-    "blurb": "COSRX's December edit chases dark spots from three angles: 2% Alpha Arbutin Discoloration Care Serum ($24.99), 72% Propolis Honey Toner ($17), The Blue Copper Peptide Bakuchiol Plump Glow Serum ($18.90), 23% Pure Vitamin C Serum ($25) and The Retinol 0.1% Cream ($21.33). The five come to about $107 at list and $70 with the dupes below.",
+    "blurb": "COSRX's December edit chases dark spots from three angles: 2% Alpha Arbutin Discoloration Care Serum ($24.99), 72% Propolis Honey Toner ($17), The Blue Copper Peptide Bakuchiol Plump Glow Serum ($18.90), 23% Pure Vitamin C Serum ($25) and The Retinol 0.1% Cream ($21.33). The five come to about $107 at list and $67 with the dupes below.",
     "items": [
       {
         "role": "Alpha arbutin serum",
@@ -16828,16 +16821,16 @@ const LOOKS = [
           "src": "amazon.com US$18.90"
         },
         "dupe": {
-          "brand": "COSRX",
-          "name": "The 6 Peptide Skin Booster Serum",
-          "price": 14.7,
+          "brand": "Good Molecules",
+          "name": "Copper Peptide Serum with PDRN — GHK-Cu 1 fl oz",
+          "price": 11.99,
           "retailer": "amazon",
-          "query": "cosrx 6 peptide skin booster serum",
-          "src": "amazon.com US$14.70"
+          "query": "good molecules copper peptide serum",
+          "src": "amazon.com US$11.99"
         },
-        "note": "A copper-peptide and bakuchiol serum that plumps and smooths without retinol irritation. COSRX's own 6 Peptide Skin Booster is the $4.20-cheaper peptide glow.",
-        "matchScore": "80% Formula Match",
-        "compareNote": "Same: anti-aging peptide serum that improves bounce and glow · Diff: Blue Copper pairs copper peptide with bakuchiol, the 6 Peptide booster uses six peptides without bakuchiol",
+        "note": "A copper-peptide and bakuchiol serum that plumps and smooths without retinol irritation. Good Molecules' Copper Peptide Serum is the $6.91-cheaper GHK-Cu serum with PDRN added.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: GHK-Cu copper peptide serum that plumps and smooths without retinol irritation · Diff: COSRX pairs copper peptide with bakuchiol; Good Molecules pairs it with PDRN",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -17398,7 +17391,7 @@ const LOOKS = [
       "embedUrl": "https://www.youtube.com/embed/_xHrfD5ZrXg",
       "postUrl": "https://www.youtube.com/watch?v=_xHrfD5ZrXg"
     },
-    "blurb": "Abib's December shelf pairs a glutathione brightener with a PDRN plumping cream: the Glutathiosome Dark Spot Serum ($10) fades marks, the PDRN Volume fill-it Booster Cream ($14) bounces the cheeks, the Heartleaf Cream Calming Tube ($15.30) soothes and the Airy Sunstick ($14) protects. The four come to about $53 at list and $48 with the dupes below.",
+    "blurb": "Abib's December shelf pairs a glutathione brightener with a PDRN plumping cream: the Glutathiosome Dark Spot Serum ($10) fades marks, the PDRN Volume fill-it Booster Cream ($14) bounces the cheeks, the Heartleaf Cream Calming Tube ($15.30) soothes and the Airy Sunstick ($14) protects. The four come to about $53 at list and $46 with the dupes below.",
     "items": [
       {
         "role": "Glutathione dark spot serum",
@@ -17476,16 +17469,16 @@ const LOOKS = [
           "src": "amazon.com US$14.00"
         },
         "dupe": {
-          "brand": "Abib",
-          "name": "Quick Sunstick Protection Bar SPF50+",
-          "price": 13.72,
+          "brand": "TOCOBO",
+          "name": "Cotton Airy Sun Stick SPF50 — 0.67 oz",
+          "price": 11.99,
           "retailer": "amazon",
-          "query": "korean sunscreen stick",
-          "src": "amazon.com US$13.72"
+          "query": "tocobo cotton airy sun stick",
+          "src": "amazon.com US$11.99"
         },
-        "note": "The semi-matte stick she swipes over the cheekbones and nose for an invisible winter reapply. Abib's Quick Sunstick is the slightly cheaper, more dewy sibling.",
-        "matchScore": "88% Formula Match",
-        "compareNote": "Same: Korean SPF50+ sunscreen stick in a twist-up bar · Diff: Airy is semi-matte for oily skin, Quick is the original dewy, gliding gel stick",
+        "note": "The semi-matte stick she swipes over the cheekbones and nose for an invisible winter reapply. TOCOBO's Cotton Airy sun stick is the $2.01-cheaper soft-matte Korean SPF50 stick.",
+        "matchScore": "86% Formula Match",
+        "compareNote": "Same: semi-matte Korean SPF50 sun stick in a twist-up bar · Diff: Abib Airy is a lightweight gel stick; TOCOBO Cotton Airy is a soft-matte stick with pore-blurring powder",
         "checkedAt": "Checked Dec 2026"
       }
     ]
