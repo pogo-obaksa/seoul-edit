@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261225c";
+const ASSET_V = "20261225d";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -1864,16 +1864,16 @@ const LOOKS = [
           src: "amazon.com US$14.60"
         },
         dupe: {
-          brand: "The Ordinary",
-          name: "Hyaluronic Acid 2% + B5 30 ml",
-          price: 8.9,
+          brand: "Holika Holika",
+          name: "Aloe 99% Soothing Gel — 8.45 fl oz",
+          price: 8.99,
           retailer: "amazon",
-          query: "the ordinary hyaluronic acid 2 b5",
-          src: "theordinary.com US$8.90"
+          query: "holika holika aloe 99 soothing gel",
+          src: "amazon.com US$8.99 (list US$9.45, Dec 25, 2026); 4.6 stars, 9,683 ratings"
         },
-        note: "The device needs a slick layer to glide without dragging. Medicube's gel serum is made for it; a hyaluronic serum is the budget stand-in and needs a little more re-wetting mid-routine.",
+        note: "The device needs a slick layer to glide without dragging. Medicube's gel serum is made for it; Holika Holika's 99% aloe soothing gel is the budget slip layer — 8.45 fl oz (250 ml) at $0.04/ml against $0.15/ml for Medicube's 100 ml, with a little more re-wetting mid-routine.",
         matchScore: "66% Formula Match",
-        compareNote: "Same: hydrating slip layer for the device to glide on · Diff: a plain HA serum is not conductive gel, so it absorbs faster and dries sooner",
+        compareNote: "Same: watery gel layer that lets the device glide without dragging · Diff: Medicube is a peptide booster gel serum made for the device; Holika Holika is a 99% aloe soothing gel, not a conductive gel — 8.45 fl oz at $0.04/ml vs 100 ml at $0.15/ml",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -3818,9 +3818,9 @@ const LOOKS = [
           query: "cosrx pure fit cica serum",
           src: "Amazon list price, Dec 2026"
         },
-        note: "Heartleaf and cica do the same job here: bring down redness before the cream goes on. Press in one layer while skin is still damp.",
+        note: "Heartleaf and cica do the same job here: bring down redness before the cream goes on. Press in one layer while skin is still damp. COSRX's 30 ml bottle is a smaller size: $0.60/ml against goodal's $0.44/ml, so it is cheaper upfront ($18 vs $22) but not per ml.",
         matchScore: "84% Formula Match",
-        compareNote: "Same: redness-calming layer before cream · Diff: cica instead of heartleaf, smaller 30 ml bottle",
+        compareNote: "Same: redness-calming layer before cream · Diff: cica instead of heartleaf, smaller size ($0.60/ml vs $0.44/ml), lower upfront price",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -5666,7 +5666,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=YCffCzCIW7A"
     },
     blurb:
-      "COSRX has been the gateway K-beauty brand for a decade, and the RX Lab film is its glow-skin routine in 40 seconds: snail mucin essence, snail cream, the new six-peptide booster and the low pH cleanser. Full price is about $68; the Amazon swaps bring it to $50.",
+      "COSRX has been the gateway K-beauty brand for a decade, and the RX Lab film is its glow-skin routine in 40 seconds: snail mucin essence, snail cream, the new six-peptide booster and the low pH cleanser. Full price is about $68; the Amazon swaps bring it to $53.",
     items: [
       {
         role: "Snail mucin essence",
@@ -5680,19 +5680,19 @@ const LOOKS = [
       {
         role: "Snail all-in-one cream",
         original: { brand: "COSRX", name: "Advanced Snail 92 All in One Cream 100 ml", query: "cosrx snail 92 all in one cream", price: 18, src: "cosrx.com US$18" },
-        dupe: { brand: "CeraVe", name: "Moisturizing Cream 16 oz", price: 17.99, retailer: "amazon", query: "cerave moisturizing cream", src: "amazon.com US$17.99" },
-        note: "The gel-cream that seals the essence without grease. CeraVe is not snail, but it is the same barrier-repair finish and you get five times the product.",
+        dupe: { brand: "Cetaphil", name: "Moisturizing Cream, Face & Body — 16 oz", price: 14.44, retailer: "amazon", query: "cetaphil moisturizing cream", src: "amazon.com US$14.44 (Dec 25, 2026); 4.8 stars, 42,614 ratings" },
+        note: "The gel-cream that seals the essence without grease. Cetaphil is not snail, but it is the same fragrance-free barrier-repair finish for very dry, sensitive skin — a 16 oz tub (473 ml) at $0.03/ml against COSRX's $0.18/ml for 100 ml.",
         matchScore: "76% Formula Match",
-        compareNote: "Same: lightweight barrier cream that seals hydration · Diff: CeraVe has ceramides instead of snail filtrate, a thicker cream",
+        compareNote: "Same: lightweight barrier cream that seals hydration · Diff: Cetaphil has ceramides and petrolatum instead of snail filtrate, a thicker cream — 16 oz at $0.03/ml vs 100 ml at $0.18/ml",
         checkedAt: "Checked Dec 2026"
       },
       {
         role: "Six-peptide booster",
         original: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum 150 ml", query: "cosrx 6 peptide skin booster serum", retailer: "stylevana", price: 22, src: "cosrx.com US$22" },
-        dupe: { brand: "Amazon", name: "Korean Peptide Serum 30 ml", price: 12, retailer: "amazon", query: "korean peptide serum", src: "Amazon search, Dec 2026 range" },
-        note: "The newer RX Lab step: a watery peptide serum layered before moisturiser. Any Korean peptide serum from Amazon does the same firming prep for the price of a coffee.",
+        dupe: { brand: "Jumiso", name: "Snail Mucin 95% + 5 Peptide Essence — 4.73 fl oz", price: 18.2, retailer: "amazon", query: "jumiso snail mucin 95 5 peptide essence", src: "amazon.com US$18.20 (list US$26.00, 30% off, Dec 25, 2026); 4.6 stars, 558 ratings" },
+        note: "The newer RX Lab step: a watery peptide essence layered before moisturiser. Jumiso's Snail Mucin 95% + 5 Peptide Essence is the $3.80-cheaper firming step in a 140 ml bottle — $0.13/ml against COSRX's $0.15/ml for 150 ml.",
         matchScore: "78% Formula Match",
-        compareNote: "Same: watery peptide serum for firm, plump skin · Diff: dupe has fewer peptides and a smaller bottle",
+        compareNote: "Same: watery peptide essence for firm, plump skin · Diff: COSRX packs six peptides into a 150 ml booster; Jumiso pairs five peptides with 95% snail mucin in 140 ml ($0.13/ml vs $0.15/ml)",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -5832,9 +5832,9 @@ const LOOKS = [
         role: "Makeup fixer mist",
         original: { brand: "TIRTIR", name: "Mask Fit Make Up Fixer 180 ml", query: "tirtir mask fit make up fixer", price: 17, src: "tirtir.com US$17" },
         dupe: { brand: "e.l.f.", name: "Stay All Night Setting Mist 2.7 oz", price: 9, retailer: "amazon", query: "elf stay all night setting mist", src: "amazon.com US$9.00 (list)" },
-        note: "The last step that locks the cushion on the T-zone. Both are fine mists; e.l.f. has a lighter hold but doubles as a dewy-setting spray.",
+        note: "The last step that locks the cushion on the T-zone. Both are fine mists; e.l.f. has a lighter hold but doubles as a dewy-setting spray, and a smaller size: 2.7 fl oz (80 ml) at $0.11/ml against $0.09/ml for TIRTIR's 180 ml.",
         matchScore: "82% Formula Match",
-        compareNote: "Same: setting mist that holds base and melts powder lines · Diff: e.l.f. has a lighter hold and a finer spray",
+        compareNote: "Same: setting mist that holds base and melts powder lines · Diff: e.l.f. has a lighter hold and a finer spray — smaller size ($0.11/ml vs $0.09/ml), lower upfront price",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -6873,7 +6873,7 @@ const LOOKS = [
     alt: "Luxe Cosmetics Korean Under Eye Balm Stick and Korean PDRN Multi Balm Stick photographed side by side: two light-blue balm sticks, the under-eye stick open with its cap beside it, and the multi balm with its box and cap",
     credit: "Luxe Cosmetics — Korean PDRN Under Eye Balm & Multi Balm Stick (Amazon product photography)",
     blurb:
-      "Luxe Cosmetics is the Amazon-native K-beauty label behind the pale-blue PDRN sticks: a Korean Under Eye Balm Stick ($21.99) and a Korean Multi Balm Stick with PDRN and 5% Volufiline ($39). The under-eye stick has 3.7 stars from 746 ratings and 3K+ bought in the past month; the multi balm sits at 4.2 stars from 10 ratings with an Amazon's Choice tag. The pair is $60.99 at list; swapping in Dr.Melaxin's calcium collagen eye stick ($11.40) and KAHI's PDRN + collagen multi balm ($16.63) brings the set to $28.03. Disclosure: the shopping links on this page are Amazon affiliate links, and we may earn a commission on qualifying purchases.",
+      "Luxe Cosmetics is the Amazon-native K-beauty label behind the pale-blue PDRN sticks: a Korean Under Eye Balm Stick ($21.99) and a Korean Multi Balm Stick with PDRN and 5% Volufiline ($39). The under-eye stick has 3.7 stars from 746 ratings and 3K+ bought in the past month; the multi balm sits at 4.2 stars from 10 ratings with an Amazon's Choice tag. The pair is $60.99 at list; swapping in The Ordinary's Caffeine Solution eye serum ($9.20) and KAHI's PDRN + collagen multi balm ($16.63) brings the set to $25.83. Disclosure: the shopping links on this page are Amazon affiliate links, and we may earn a commission on qualifying purchases.",
     items: [
       {
         role: "Under-eye balm stick",
@@ -6886,16 +6886,16 @@ const LOOKS = [
           url: "https://www.amazon.com/dp/B0GYK3T766?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2Z7JKJSUOC9MM&linkCode=tr1&tag=kim09f4-20&linkId=amzn1.campaign.2Z7JKJSUOC9MM_1797687240977"
         },
         dupe: {
-          brand: "Dr.Melaxin",
-          name: "Calcium Collagen Multi Balm Stick for Eye, Neck & Face 0.31 oz",
-          price: 11.4,
+          brand: "The Ordinary",
+          name: "Caffeine Solution 5% + EGCG Eye Serum — 1 fl oz",
+          price: 9.2,
           retailer: "amazon",
-          query: "dr melaxin multi balm stick",
-          src: "amazon.com US$11.40 (list US$19.00); 4.1 stars, 13,992 ratings"
+          query: "the ordinary caffeine solution 5 egcg",
+          src: "amazon.com US$9.20 (Dec 25, 2026); 4.4 stars, 20,795 ratings"
         },
-        note: "The stick reviewers glide under the eye without fingers: PDRN extract in a twist-up balm. Its 3.7 stars (746 ratings) come with a common complaint that it is pricey for the size; Dr.Melaxin's stick scores 4.1 stars on 13,992 ratings at about half the price.",
-        matchScore: "84% Formula Match",
-        compareNote: "Same: Korean twist-up balm stick made for the under-eye area · Diff: Dr.Melaxin leans on collagen and adenosine, not PDRN, and the stick is 0.31 oz",
+        note: "The stick reviewers glide under the eye without fingers: PDRN extract in a twist-up balm. Its 3.7 stars (746 ratings) come with a common complaint that it is pricey for the size; The Ordinary's caffeine eye serum is the $12.79-cheaper depuffing step — 1 fl oz (30 ml) at $0.31/ml against $0.53/ml for the 1.41 oz stick.",
+        matchScore: "72% Formula Match",
+        compareNote: "Same: under-eye treatment for tired, puffy, dark-circled eyes · Diff: Luxe is a PDRN twist-up balm stick; The Ordinary is a caffeine and EGCG liquid serum — 1 fl oz at $0.31/ml vs 1.41 oz at $0.53/ml",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -7490,7 +7490,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=zUNGiiiNyI8"
     },
     blurb:
-      "d'Alba's White Truffle First Spray Serum is the original Korean oil mist — a two-layer spray of white truffle and tocopherol that leaves the wet glow kind of finish. Four items from the line: the spray serum (180 ml + 100 ml, $62), the Double Serum & Cream ($29), the Vita Toning Capsule Serum ($25.99) and the intensive vegan ampoule ($26). The set is $142.99 at list and about $69 with the dupes below.",
+      "d'Alba's White Truffle First Spray Serum is the original Korean oil mist — a two-layer spray of white truffle and tocopherol that leaves the wet glow kind of finish. Four items from the line: the spray serum (180 ml + 100 ml, $62), the Double Serum & Cream ($29), the Vita Toning Capsule Serum ($25.99) and the intensive vegan ampoule ($26). The set is $142.99 at list and about $51 with the dupes below.",
     items: [
       {
         role: "White truffle spray serum",
@@ -7504,19 +7504,19 @@ const LOOKS = [
       {
         role: "Double serum & cream",
         original: { brand: "d'Alba", name: "White Truffle Double Serum & Cream — 70 g", query: "dalba white truffle double serum", price: 29, src: "dalba.com US$29.00" },
-        dupe: { brand: "The Ordinary", name: "Multi-Peptide + Hyaluronic Acid Serum — 1 fl oz", price: 19.9, retailer: "amazon", query: "the ordinary multi peptide hyaluronic acid", src: "amazon.com US$19.90" },
-        note: "A dual-chamber serum and cream pumped together for the night step. The Ordinary's Multi-Peptide + Hyaluronic Acid serum is the $9.10-cheaper firming peptide step if you only want the serum half.",
-        matchScore: "80% Formula Match",
-        compareNote: "Same: firming peptide serum step for bounce and smoothness · Diff: d'Alba pumps a white truffle serum and cream together; The Ordinary is a single multi-peptide and hyaluronic acid serum",
+        dupe: { brand: "Good Molecules", name: "Super Peptide Serum — 1 fl oz", price: 12, retailer: "amazon", query: "good molecules super peptide serum", src: "amazon.com US$12.00 (Dec 25, 2026); 4.6 stars, 4,587 ratings" },
+        note: "A dual-chamber serum and cream pumped together for the night step. Good Molecules' Super Peptide Serum is the $17-cheaper firming peptide step if you only want the serum half — 1 fl oz at $0.41/ml against $0.41/g for d'Alba's 70 g duo.",
+        matchScore: "78% Formula Match",
+        compareNote: "Same: firming peptide serum step for bounce and smoothness · Diff: d'Alba pumps a white truffle serum and cream together; Good Molecules is a single peptide and copper-tripeptide serum — 1 fl oz at $0.41/ml vs 70 g at $0.41/g",
         checkedAt: "Checked Dec 2026"
       },
       {
         role: "Vita toning capsule serum",
         original: { brand: "d'Alba", name: "Vita Toning Capsule Serum — 100 ml", query: "dalba vita toning capsule serum", price: 25.99, src: "dalba.com US$25.99" },
-        dupe: { brand: "Medicube", name: "Deep Vitamin C Capsule Serum — 1.01 fl oz", price: 19.8, retailer: "amazon", query: "medicube deep vitamin c capsule serum", src: "amazon.com US$19.80" },
-        note: "The yellow-capsule vitamin serum that d'Alba launched as the first tone-up step. Medicube's Deep Vitamin C Capsule Serum is the $6.19-cheaper vitamin C capsule serum, 30 ml.",
-        matchScore: "82% Formula Match",
-        compareNote: "Same: vitamin capsule brightening serum for a toned, glowing face · Diff: d'Alba's Vita Toning capsule serum is a yellow tone-up step; Medicube's Deep Vitamin C is a vitamin C capsule serum for dullness",
+        dupe: { brand: "Advanced Clinicals", name: "Brightening Vitamin C Serum — 1.75 fl oz", price: 9.46, retailer: "amazon", query: "advanced clinicals vitamin c serum", src: "amazon.com US$9.46 (Dec 25, 2026); 4.5 stars, 1,718 ratings" },
+        note: "The yellow-capsule vitamin serum that d'Alba launched as the first tone-up step. Advanced Clinicals' Brightening Vitamin C Serum is the $16.53-cheaper vitamin C step — 1.75 fl oz (52 ml) at $0.18/ml against $0.26/ml for d'Alba's 100 ml.",
+        matchScore: "76% Formula Match",
+        compareNote: "Same: vitamin C brightening serum for a toned, glowing face · Diff: d'Alba's Vita Toning capsule serum is a yellow tone-up step; Advanced Clinicals is a vitamin C serum with glycolic and lactic acid — 1.75 fl oz at $0.18/ml vs 100 ml at $0.26/ml",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -16330,9 +16330,9 @@ const LOOKS = [
           "query": "korean serum mist",
           "src": "amazon.com US$14.90"
         },
-        "note": "The bi-phase mist she shakes and sprays over toner to seal in hydration with a glassy glow. medicube's Jelly Mist is the $6-cheaper PDRN spray.",
+        "note": "The bi-phase mist she shakes and sprays over toner to seal in hydration with a glassy glow. medicube's Jelly Mist is the $6.10-cheaper PDRN spray, but a smaller size: 60 ml at $0.25/ml against $0.21/ml for Anua's 100 ml bottle.",
         "matchScore": "84% Finish Match",
-        "compareNote": "Same: PDRN serum-in-mist that leaves a dewy glow over skincare · Diff: Anua is a 100ml spray bottle for daily use, medicube is a smaller jelly-texture mist",
+        "compareNote": "Same: PDRN serum-in-mist that leaves a dewy glow over skincare · Diff: Anua is a 100ml spray bottle for daily use, medicube is a smaller jelly-texture mist — smaller size ($0.25/ml vs $0.21/ml), lower upfront price",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -16828,9 +16828,9 @@ const LOOKS = [
           "query": "good molecules copper peptide serum",
           "src": "amazon.com US$11.99"
         },
-        "note": "A copper-peptide and bakuchiol serum that plumps and smooths without retinol irritation. Good Molecules' Copper Peptide Serum is the $6.91-cheaper GHK-Cu serum with PDRN added.",
+        "note": "A copper-peptide and bakuchiol serum that plumps and smooths without retinol irritation. Good Molecules' Copper Peptide Serum is the $6.91-cheaper GHK-Cu serum with PDRN added, but a smaller size: 1 fl oz at $0.41/ml against $0.38/ml for COSRX's 1.69 fl oz.",
         "matchScore": "82% Formula Match",
-        "compareNote": "Same: GHK-Cu copper peptide serum that plumps and smooths without retinol irritation · Diff: COSRX pairs copper peptide with bakuchiol; Good Molecules pairs it with PDRN",
+        "compareNote": "Same: GHK-Cu copper peptide serum that plumps and smooths without retinol irritation · Diff: COSRX pairs copper peptide with bakuchiol; Good Molecules pairs it with PDRN — smaller size ($0.41/ml vs $0.38/ml), lower upfront price",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -17454,9 +17454,9 @@ const LOOKS = [
           "query": "celimax real cica soothing cream",
           "src": "amazon.com US$12.00 (list US$20.00, Dec 23, 2026)"
         },
-        "note": "A lightweight heartleaf tube she carries in the bag to calm sudden redness and heat. celimax's Real Cica Soothing Cream is the $3.30-cheaper cica calming swap.",
+        "note": "A lightweight heartleaf tube she carries in the bag to calm sudden redness and heat. celimax's Real Cica Soothing Cream is the $3.30-cheaper cica calming swap, but a smaller size: 50 ml at $0.24/ml against $0.20/ml for Abib's 75 ml tube.",
         "matchScore": "82% Formula Match",
-        "compareNote": "Same: Korean cica calming cream for redness and sensitivity · Diff: Abib is a portable heartleaf tube, celimax is a lightweight cica gel cream",
+        "compareNote": "Same: Korean cica calming cream for redness and sensitivity · Diff: Abib is a portable heartleaf tube, celimax is a lightweight cica gel cream — smaller size ($0.24/ml vs $0.20/ml), lower upfront price",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -19937,7 +19937,7 @@ const LOOKS = [
       "embedUrl": "https://www.youtube.com/embed/N9BJAJe2_dQ",
       "postUrl": "https://www.youtube.com/watch?v=N9BJAJe2_dQ"
     },
-    "blurb": "Sungboon Editor's Green Tomato line is Korea's pore-tightening secret: the Green Tomato NMN Pore Minimizing Ampoule ($26.00), the Pore Lifting Toner ($25.00), the PHA Peeling Pads ($14.99), the Pore Clay Mask Cleanser ($14.39) and the Glow PDRN B12 Ampoule ($23.90). The five come to about $104 at list and $65 with the dupes below.",
+    "blurb": "Sungboon Editor's Green Tomato line is Korea's pore-tightening secret: the Green Tomato NMN Pore Minimizing Ampoule ($26.00), the Pore Lifting Toner ($25.00), the PHA Peeling Pads ($14.99), the Pore Clay Mask Cleanser ($14.39) and the Glow PDRN B12 Ampoule ($23.90). The five come to about $104 at list and $59 with the dupes below.",
     "items": [
       {
         "role": "Green tomato pore ampoule",
@@ -20015,16 +20015,16 @@ const LOOKS = [
           "src": "amazon.com US$14.39"
         },
         "dupe": {
-          "brand": "SKIN1004",
-          "name": "Poremizing Clay Stick Mask — 0.95 oz",
-          "price": 13.99,
+          "brand": "Queen Helene",
+          "name": "Mint Julep Masque — 8 oz",
+          "price": 8.39,
           "retailer": "amazon",
-          "query": "korean pore mask",
-          "src": "amazon.com US$13.99"
+          "query": "queen helene mint julep masque",
+          "src": "amazon.com US$8.39 (8 oz / 236.5 ml, Dec 25, 2026); 4.7 stars, 9,795 ratings"
         },
-        "note": "A two-in-one clay mask cleanser she massages over the T-zone to pull out sebum. SKIN1004's poremizing clay stick is the $0.40-cheaper Korean clay mask for the same pore job.",
-        "matchScore": "78% Formula Match",
-        "compareNote": "Same: Korean clay mask for clearing pores and excess oil · Diff: Sungboon Editor is a wash-off cream-clay cleanser, SKIN1004 is a twist-up clay stick mask",
+        "note": "A two-in-one clay mask cleanser she massages over the T-zone to pull out sebum. Queen Helene's Mint Julep Masque is the $6-cheaper classic kaolin clay mask — an 8 oz tube at $0.04/ml against Sungboon Editor's 4.05 fl oz at $0.12/ml.",
+        "matchScore": "70% Formula Match",
+        "compareNote": "Same: clay mask for clearing pores and excess oil · Diff: Sungboon Editor is a wash-off cream-clay cleanser with green tomato; Queen Helene is a classic mint-scented kaolin clay masque — 8 oz at $0.04/ml vs 4.05 fl oz at $0.12/ml",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -20651,9 +20651,9 @@ const LOOKS = [
           "query": "pyunkang yul calming moisture cream",
           "src": "amazon.com US$12.79"
         },
-        "note": "The overnight gel-cream that seals in hyaluronic acid and centella while you sleep. Pyunkang Yul's calming moisture barrier cream is the $6-cheaper Korean night cream.",
+        "note": "The overnight gel-cream that seals in hyaluronic acid and centella while you sleep. Pyunkang Yul's calming moisture barrier cream is the $6.21-cheaper Korean night cream, but a smaller size: 1.69 fl oz (50 ml) at $0.26/ml against $0.19/ml for SKIN1004's 100 ml.",
         "matchScore": "80% Routine Match",
-        "compareNote": "Same: soothing Korean moisture layer that seals the evening routine · Diff: SKIN1004 is an overnight sleeping pack, Pyunkang Yul is a daily calming barrier cream",
+        "compareNote": "Same: soothing Korean moisture layer that seals the evening routine · Diff: SKIN1004 is an overnight sleeping pack, Pyunkang Yul is a daily calming barrier cream — smaller size ($0.26/ml vs $0.19/ml), lower upfront price",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -21173,9 +21173,9 @@ const LOOKS = [
           "query": "isntree hyaluronic acid watery sun gel",
           "src": "amazon.com US$14.30"
         },
-        "note": "The gentle SPF 50 daily sunscreen that doubles as a moisturizer on sensitive skin. IsNtree's hyaluronic daily sun gel is the $1.60-cheaper Korean sun gel (SPF 30).",
+        "note": "The gentle SPF 50 daily sunscreen that doubles as a moisturizer on sensitive skin. IsNtree's hyaluronic daily sun gel is the $1.60-cheaper Korean sun gel (SPF 30), but a smaller size: 1.69 fl oz at $0.29/ml against $0.27/ml for Purito's 2.02 fl oz.",
         "matchScore": "80% Formula Match",
-        "compareNote": "Same: lightweight Korean daily sunscreen for sensitive skin · Diff: Purito is SPF 50 in a creamy lotion, IsNtree is a watery SPF 30 gel for oily skin",
+        "compareNote": "Same: lightweight Korean daily sunscreen for sensitive skin · Diff: Purito is SPF 50 in a creamy lotion, IsNtree is a watery SPF 30 gel for oily skin — smaller size ($0.29/ml vs $0.27/ml), lower upfront price",
         "checkedAt": "Checked Dec 2026"
       }
     ]
@@ -23461,9 +23461,9 @@ const LOOKS = [
           "query": "pyunkang yul calming moisture barrier cream",
           "src": "amazon.com US$12.79"
         },
-        "note": "The richer cream with ceramides and shea that seals everything in on a winter night. Pyunkang Yul's Calming Moisture Barrier Cream is the $3.50-cheaper ceramide cream in a smaller 50ml jar.",
+        "note": "The richer cream with ceramides and shea that seals everything in on a winter night. Pyunkang Yul's Calming Moisture Barrier Cream is the $3.46-cheaper ceramide cream, but a smaller size: 50 ml at $0.26/ml against $0.19/ml for klairs' 80 ml jar.",
         "matchScore": "78% Formula Match",
-        "compareNote": "Same: ceramide-rich soothing cream for dry sensitive skin · Diff: Klairs is a richer 80ml jar, Pyunkang Yul is a lighter 50ml barrier cream",
+        "compareNote": "Same: ceramide-rich soothing cream for dry sensitive skin · Diff: Klairs is a richer 80ml jar, Pyunkang Yul is a lighter 50ml barrier cream — smaller size ($0.26/ml vs $0.19/ml), lower upfront price",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -24373,9 +24373,9 @@ const LOOKS = [
           "query": "pyunkang yul calming moisture barrier cream",
           "src": "amazon.com US$12.79"
         },
-        "note": "The same ceramide cream in a smaller 2.53 oz tube to try first or keep in a bag. Pyunkang Yul's Calming Moisture Barrier Cream is the $5-cheaper ceramide cream in a 50ml jar.",
+        "note": "The same ceramide cream in a smaller 2.53 oz tube to try first or keep in a bag. Pyunkang Yul's Calming Moisture Barrier Cream is the $5.20-cheaper ceramide cream, but a smaller size: 50 ml at $0.26/ml against $0.24/ml for Illiyoon's 2.53 fl oz.",
         "matchScore": "82% Formula Match",
-        "compareNote": "Same: ceramide barrier cream for dry, sensitive skin · Diff: Illiyoon is an ato concentrate cream in a tube, Pyunkang Yul is a calming ceramide barrier cream in a jar",
+        "compareNote": "Same: ceramide barrier cream for dry, sensitive skin · Diff: Illiyoon is an ato concentrate cream in a tube, Pyunkang Yul is a calming ceramide barrier cream in a jar — smaller size ($0.26/ml vs $0.24/ml), lower upfront price",
         "checkedAt": "Checked Dec 2026"
       }
     ]
@@ -24525,9 +24525,9 @@ const LOOKS = [
           "query": "korean eye cream",
           "src": "amazon.com US$10.39"
         },
-        "note": "The brightening under-eye cream with tranexamic acid and glutathione for dark circles and dull lids. haruharu wonder's Black Rice Bakuchiol Eye Cream is the $1.40-cheaper Korean eye cream.",
+        "note": "The brightening under-eye cream with tranexamic acid and glutathione for dark circles and dull lids. haruharu wonder's Black Rice Bakuchiol Eye Cream is the $1.40-cheaper Korean eye cream, but a smaller size: 0.67 fl oz at $0.52/ml against $0.39/g for Mary&May's 30 g.",
         "matchScore": "78% Formula Match",
-        "compareNote": "Same: Korean under-eye cream for dark circles and firmness · Diff: Mary&May is a tranexamic acid and glutathione brightening eye cream (30g), haruharu is a bakuchiol wrinkle eye cream",
+        "compareNote": "Same: Korean under-eye cream for dark circles and firmness · Diff: Mary&May is a tranexamic acid and glutathione brightening eye cream (30 g), haruharu is a bakuchiol wrinkle eye cream — smaller size ($0.52/ml vs $0.39/g), lower upfront price",
         "checkedAt": "Checked Dec 2026"
       }
     ]
@@ -26638,9 +26638,9 @@ const LOOKS = [
           "query": "korean eye cream",
           "src": "amazon.com US$10.39"
         },
-        "note": "The vitamin C eye cream Goodal sells for dark circles and firmness. Haruharu Wonder's Black Rice Bakuchiol Eye Cream is the $3.47-cheaper Korean bakuchiol eye cream for the same area.",
+        "note": "The vitamin C eye cream Goodal sells for dark circles and firmness. Haruharu Wonder's Black Rice Bakuchiol Eye Cream is the $3.47-cheaper Korean bakuchiol eye cream, but a smaller size: 0.67 fl oz at $0.52/ml against $0.46/ml for Goodal's 30 ml.",
         "matchScore": "78% Formula Match",
-        "compareNote": "Same: Korean eye cream for dark circles and fine lines · Diff: Goodal is a vitamin C dark circle cream, Haruharu pairs black rice with bakuchiol",
+        "compareNote": "Same: Korean eye cream for dark circles and fine lines · Diff: Goodal is a vitamin C dark circle cream, Haruharu pairs black rice with bakuchiol — smaller size ($0.52/ml vs $0.46/ml), lower upfront price",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -30649,9 +30649,9 @@ const LOOKS = [
           "query": "korean propolis ampoule",
           "src": "amazon.com US$21.82"
         },
-        "note": "The oil-in-cream moisturizer from CNP's honey line, sealing in the glow with ceramides. COSRX's 73% Propolis Light Ampoule — 1.01 fl oz is the $8.18-cheaper propolis moisturizer in this edit.",
+        "note": "The oil-in-cream moisturizer from CNP's honey line, sealing in the glow with ceramides. COSRX's 73% Propolis Light Ampoule — 1.01 fl oz is the $8.18-cheaper propolis swap, but a smaller size: 30 ml at $0.73/ml against $0.58/ml for CNP's 1.76 fl oz.",
         "matchScore": "78% Formula Match",
-        "compareNote": "Same: propolis glow layer for dry, dull skin · Diff: CNP is a propolis oil-in-cream, COSRX is a 73% propolis light ampoule",
+        "compareNote": "Same: propolis glow layer for dry, dull skin · Diff: CNP is a propolis oil-in-cream, COSRX is a 73% propolis light ampoule — smaller size ($0.73/ml vs $0.58/ml), lower upfront price",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -32414,7 +32414,7 @@ const LOOKS = [
       "embedUrl": "https://www.youtube.com/embed/d5HUBzZkuhQ",
       "postUrl": "https://www.youtube.com/watch?v=d5HUBzZkuhQ"
     },
-    "blurb": "Mia's December 'Should I buy it or not?' tests eight year-end launches: Etude Ginger Sugar Overnight Lip Mask ($13.99) and Lip Serum Balm ($14.99), Alternative Stereo Lip Potion Caramel Glaze ($14.99), Holika Holika Soft Rolling Gloss ($11.59), IPKN Clay Blur Tint ($13.04), NARS Petal Play Blush in Amuse de ($36.96), Isa Knox Vitamin C 42% Mela-Off Balm ($42.75) and Banila Co Sheer Blur Pot ($13.04). The eight come to about $161 at list and $76 with the dupes below.",
+    "blurb": "Mia's December 'Should I buy it or not?' tests eight year-end launches: Etude Ginger Sugar Overnight Lip Mask ($13.99) and Lip Serum Balm ($14.99), Alternative Stereo Lip Potion Caramel Glaze ($14.99), Holika Holika Soft Rolling Gloss ($11.59), IPKN Clay Blur Tint ($13.04), NARS Petal Play Blush in Amuse de ($36.96), Isa Knox Vitamin C 42% Mela-Off Balm ($42.75) and Banila Co Sheer Blur Pot ($13.04). The eight come to about $161 at list and $70 with the dupes below.",
     "items": [
       {
         "role": "Overnight lip mask",
@@ -32426,16 +32426,16 @@ const LOOKS = [
           "src": "amazon.com US$13.99"
         },
         "dupe": {
-          "brand": "Abib",
-          "name": "PDRN Vegan Collagen Lip Mask Glazed Jelly — 0.38 fl oz",
-          "price": 12.0,
+          "brand": "Vaseline",
+          "name": "Original Petroleum Healing Jelly — 13 oz",
+          "price": 5.97,
           "retailer": "amazon",
-          "query": "korean lip mask",
-          "src": "amazon.com US$12.00"
+          "query": "vaseline petroleum jelly original",
+          "src": "amazon.com US$5.97 (list US$9.71, Dec 25, 2026); 4.8 stars, 24,169 ratings"
         },
-        "note": "The last step of Mia's night lip routine is Etude's ginger-sugar overnight mask. Abib's PDRN Vegan Collagen Lip Mask Glazed Jelly — 0.38 fl oz is the $1.99-cheaper overnight lip mask in this edit.",
-        "matchScore": "80% Formula Match",
-        "compareNote": "Same: a thick ginger-sugar mask that melts on dry lips overnight · Diff: Etude is a 23g scented balm-mask, the dupe is a PDRN collagen lip mask",
+        "note": "The last step of Mia's night lip routine is Etude's ginger-sugar overnight mask, 23 g at $0.61/g. Plain petroleum jelly is the dermatologist's version of the same overnight seal — a 13 oz jar of Vaseline's triple-purified jelly is $5.97 ($0.02/g), so the saving is in the bulk jar, not the formula.",
+        "matchScore": "68% Formula Match",
+        "compareNote": "Same: a thick mask that seals dry lips overnight · Diff: Etude is a 23 g scented ginger-sugar lip mask; Vaseline is plain petroleum jelly in a 13 oz jar — $0.02/g vs $0.61/g",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -33113,9 +33113,9 @@ const LOOKS = [
           "query": "korean oil cleanser",
           "src": "amazon.com US$17.99"
         },
-        "note": "All Clean Balm Mandarin is the sherbet cleansing balm that melts makeup and sunscreen. Banila Co's Clean it Zero Original Cleansing Balm — 100 ml is the $2.01-cheaper cleansing balm in this edit.",
+        "note": "All Clean Balm Mandarin is the sherbet cleansing balm that melts makeup and sunscreen. Banila Co's Clean it Zero Original Cleansing Balm — 100 ml is the $2.01-cheaper cleansing balm, but a smaller size: $0.18/ml against $0.17/ml for Heimish's 120 ml.",
         "matchScore": "82% Formula Match",
-        "compareNote": "Same: a sherbet balm that melts waterproof makeup and rinses clean without film · Diff: Heimish is a mandarin-scented sherbet balm, the dupe is Banila Co's Clean it Zero balm",
+        "compareNote": "Same: a sherbet balm that melts waterproof makeup and rinses clean without film · Diff: Heimish is a mandarin-scented sherbet balm, the dupe is Banila Co's Clean it Zero balm — smaller size ($0.18/ml vs $0.17/ml), lower upfront price",
         "checkedAt": "Checked Dec 2026"
       },
       {

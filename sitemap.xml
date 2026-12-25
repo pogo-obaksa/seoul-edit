@@ -1951,12 +1951,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://unsegol.com/brands/skin1004.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://unsegol.com/brands/anua.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -1964,6 +1958,12 @@
   </url>
   <url>
     <loc>https://unsegol.com/brands/romand.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://unsegol.com/brands/skin1004.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -2005,13 +2005,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://unsegol.com/brands/cerave.html</loc>
+    <loc>https://unsegol.com/brands/etude.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://unsegol.com/brands/etude.html</loc>
+    <loc>https://unsegol.com/brands/cerave.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -2035,6 +2035,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://unsegol.com/brands/good-molecules.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://unsegol.com/brands/abib.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -2042,12 +2048,6 @@
   </url>
   <url>
     <loc>https://unsegol.com/brands/colorgram.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://unsegol.com/brands/good-molecules.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -2197,6 +2197,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://unsegol.com/brands/cetaphil.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://unsegol.com/brands/chanel.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -2270,12 +2276,6 @@
   </url>
   <url>
     <loc>https://unsegol.com/brands/axis-y.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://unsegol.com/brands/cetaphil.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -2419,12 +2419,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://unsegol.com/brands/dr-melaxin.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://unsegol.com/brands/fwee.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -2509,6 +2503,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://unsegol.com/brands/holika-holika.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://unsegol.com/brands/insilence.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -2563,6 +2563,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://unsegol.com/brands/vaseline.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://unsegol.com/brands/alternative-stereo.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -2582,12 +2588,6 @@
   </url>
   <url>
     <loc>https://unsegol.com/brands/etmon.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://unsegol.com/brands/holika-holika.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -2672,12 +2672,6 @@
   </url>
   <url>
     <loc>https://unsegol.com/brands/ungimmick.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://unsegol.com/brands/vaseline.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -3566,6 +3560,12 @@
   </url>
   <url>
     <loc>https://unsegol.com/products/medicube-age-r-booster-gel-serum-100-ml.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://unsegol.com/products/holika-holika-aloe-99-soothing-gel-8-45-fl-oz.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -4981,13 +4981,19 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://unsegol.com/products/cetaphil-moisturizing-cream-face-body-16-oz.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://unsegol.com/products/cosrx-the-6-peptide-skin-booster-serum-150-ml.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://unsegol.com/products/amazon-korean-peptide-serum-30-ml.html</loc>
+    <loc>https://unsegol.com/products/jumiso-snail-mucin-95-5-peptide-essence-4-73-fl-oz.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -5419,7 +5425,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://unsegol.com/products/dr-melaxin-calcium-collagen-multi-balm-stick-for-eye-neck-face-0-31-oz.html</loc>
+    <loc>https://unsegol.com/products/the-ordinary-caffeine-solution-5-egcg-eye-serum-1-fl-oz.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -5785,7 +5791,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://unsegol.com/products/the-ordinary-multi-peptide-hyaluronic-acid-serum-1-fl-oz.html</loc>
+    <loc>https://unsegol.com/products/good-molecules-super-peptide-serum-1-fl-oz.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -5797,7 +5803,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://unsegol.com/products/medicube-deep-vitamin-c-capsule-serum-1-01-fl-oz.html</loc>
+    <loc>https://unsegol.com/products/advanced-clinicals-brightening-vitamin-c-serum-1-75-fl-oz.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -9457,7 +9463,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://unsegol.com/products/skin1004-poremizing-clay-stick-mask-0-95-oz.html</loc>
+    <loc>https://unsegol.com/products/queen-helene-mint-julep-masque-8-oz.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -12775,7 +12781,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://unsegol.com/products/abib-pdrn-vegan-collagen-lip-mask-glazed-jelly-0-38-fl-oz.html</loc>
+    <loc>https://unsegol.com/products/vaseline-original-petroleum-healing-jelly-13-oz.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
