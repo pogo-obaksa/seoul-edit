@@ -28,19 +28,19 @@ window.SEOUL_EDIT_FACETS = {
           "key": "glam",
           "label": "Stage & Red Carpet",
           "url": "style/glam.html",
-          "count": 88
+          "count": 96
         },
         {
           "key": "street",
           "label": "Seoul Street",
           "url": "style/street.html",
-          "count": 42
+          "count": 43
         },
         {
           "key": "cozy",
           "label": "Cozy Winter",
           "url": "style/cozy.html",
-          "count": 51
+          "count": 60
         }
       ]
     },
@@ -52,19 +52,19 @@ window.SEOUL_EDIT_FACETS = {
           "key": "winter",
           "label": "Winter",
           "url": "style/winter.html",
-          "count": 122
+          "count": 142
         },
         {
           "key": "fall",
           "label": "Fall",
           "url": "style/fall.html",
-          "count": 43
+          "count": 50
         },
         {
           "key": "spring",
           "label": "Spring",
           "url": "style/spring.html",
-          "count": 13
+          "count": 15
         },
         {
           "key": "summer",
@@ -82,7 +82,7 @@ window.SEOUL_EDIT_FACETS = {
           "key": "dryness",
           "label": "Dryness & Hydration",
           "url": "beauty/concern/dryness.html",
-          "count": 87
+          "count": 93
         },
         {
           "key": "sensitive",
@@ -100,7 +100,7 @@ window.SEOUL_EDIT_FACETS = {
           "key": "anti-aging",
           "label": "Firming & Anti-Aging",
           "url": "beauty/concern/anti-aging.html",
-          "count": 53
+          "count": 59
         }
       ]
     },
@@ -145,7 +145,7 @@ window.SEOUL_EDIT_FACETS = {
     {
       "a": "street",
       "b": "cozy",
-      "count": 22,
+      "count": 23,
       "label": "Seoul Street × Cozy Winter",
       "url": "style/street.html"
     },
@@ -180,7 +180,7 @@ window.SEOUL_EDIT_FACETS = {
     {
       "a": "glam",
       "b": "cozy",
-      "count": 8,
+      "count": 10,
       "label": "Stage & Red Carpet × Cozy Winter",
       "url": "style/glam.html"
     },

@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261224i";
+const ASSET_V = "20261225a";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -235,7 +235,17 @@ const BRAND_STORES = {
   "sézane": { "name": "Sézane", "url": "https://www.sezane.com/en-us" },
   "dr. martens": { "name": "Dr. Martens", "url": "https://www.drmartens.com/us/en" },
   "ugg": { "name": "UGG", "url": "https://www.ugg.com/" },
-  "bau by bride and you": { "name": "BAU by Bride And You", "url": "https://brideandyou.com/" }
+  "bau by bride and you": { "name": "BAU by Bride And You", "url": "https://brideandyou.com/" },
+  "clove": { "name": "CLOVE", "url": "https://clove.kr/" },
+  "llege": { "name": "LLEGE", "url": "https://llege.co/" },
+  "avie muah": { "name": "\u00c0VIE MUAH", "url": "https://aviemuah.com/" },
+  "weather haus": { "name": "WEATHER HAUS", "url": "https://www.weatherhaus.com/" },
+  "nana jacqueline": { "name": "NANA JACQUELINE", "url": "https://nanajacqueline.com/" },
+  "atelier nain": { "name": "ATELIER NAIN", "url": "https://www.nain.co.kr/" },
+  "dauspice": { "name": "DAUSPICE", "url": "https://dauspice.com/" },
+  "glowny": { "name": "GLOWNY", "url": "https://glowny.co.kr/" },
+  "marie claire": { "name": "MARIE CLAIRE", "url": "https://themarieclaire.com/" },
+  "franticservice": { "name": "FRANTICSERVICE", "url": "https://franticservice.com/" }
 };
 
 const brandStore = (brand) =>
@@ -32344,6 +32354,2844 @@ const LOOKS = [
         "note": "The small sky-blue patterned scarf knotted at the collar adds the one cool accent to the cream suit. Amazon's 4Pcs Silk Head Scarves for Women Satin Hair Scarf 35 inch is the $45.26-cheaper small silk neck scarf.",
         "matchScore": "74% Style Match",
         "compareNote": "Same: small patterned silk scarf knotted at the collar · Diff: SAINTLUXURE is a printed triangle scarf, the dupe is a set of satin square scarves",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "Mia (미아)",
+    "show": "Creator Video",
+    "episode": "미아 Mia — 살까말까 12월호: 연말 신상 8개 써봤는데 4개만 살게요 (YouTube, Dec 2026)",
+    "shopQuery": {
+      "amazon": "korean makeup",
+      "yesstyle": "korean makeup",
+      "stylevana": "korean makeup"
+    },
+    "eyebrow": "Creator Picks",
+    "cat": "creator",
+    "tags": [
+      "creator",
+      "kbeauty",
+      "makeup",
+      "holiday",
+      "new-in",
+      "lip",
+      "blush"
+    ],
+    "styles": [
+      "clean-girl",
+      "glass-skin"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday",
+      "evening"
+    ],
+    "concern": [
+      "dullness",
+      "dryness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Mia",
+    "section": "creator",
+    "slug": "creator-mia-december-buy-or-not",
+    "title": "Mia's December Buy-or-Not: Etude Ginger Sugar, Holika Rolling Gloss, NARS Amuse-de & 5 More",
+    "image": "assets/img/look-creator-mia-december-buy-or-not.jpg",
+    "alt": "Etude Ginger Sugar Lip Serum Balm and the eight December year-end launches Mia tested in her buy-or-not video",
+    "credit": "미아 Mia — 살까말까 12월호 (YouTube) · product imagery via Amazon listings",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@hermia24",
+      "caption": "Mia tests eight December year-end launches — Etude Ginger Sugar Wish Edition, Banila Co Baby Glam, Holika Holika Soft Rolling Gloss and Detail Bridge Lip Pencil, IPKN Clay Blur Tint, Alternative Stereo Caramel Glaze, NARS Blush Amuse de and Isa Knox Vitamin C 42% Mela-Off Balm — and marks four as buys.",
+      "embedUrl": "https://www.youtube.com/embed/d5HUBzZkuhQ",
+      "postUrl": "https://www.youtube.com/watch?v=d5HUBzZkuhQ"
+    },
+    "blurb": "Mia's December 'Should I buy it or not?' tests eight year-end launches: Etude Ginger Sugar Overnight Lip Mask ($13.99) and Lip Serum Balm ($14.99), Alternative Stereo Lip Potion Caramel Glaze ($14.99), Holika Holika Soft Rolling Gloss ($11.59), IPKN Clay Blur Tint ($13.04), NARS Petal Play Blush in Amuse de ($36.96), Isa Knox Vitamin C 42% Mela-Off Balm ($42.75) and Banila Co Sheer Blur Pot ($13.04). The eight come to about $161 at list and $76 with the dupes below.",
+    "items": [
+      {
+        "role": "Overnight lip mask",
+        "original": {
+          "brand": "Etude",
+          "name": "Ginger Sugar Overnight Lip Mask — 23g",
+          "query": "etude ginger sugar lip balm",
+          "price": 13.99,
+          "src": "amazon.com US$13.99"
+        },
+        "dupe": {
+          "brand": "Abib",
+          "name": "PDRN Vegan Collagen Lip Mask Glazed Jelly — 0.38 fl oz",
+          "price": 12.0,
+          "retailer": "amazon",
+          "query": "korean lip mask",
+          "src": "amazon.com US$12.00"
+        },
+        "note": "The last step of Mia's night lip routine is Etude's ginger-sugar overnight mask. Abib's PDRN Vegan Collagen Lip Mask Glazed Jelly — 0.38 fl oz is the $1.99-cheaper overnight lip mask in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a thick ginger-sugar mask that melts on dry lips overnight · Diff: Etude is a 23g scented balm-mask, the dupe is a PDRN collagen lip mask",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Glossy lip serum balm",
+        "original": {
+          "brand": "Etude",
+          "name": "Ginger Sugar Lip Serum Balm — Nude Beige, 13g",
+          "query": "etude ginger sugar lip serum",
+          "price": 14.99,
+          "src": "amazon.com US$14.99"
+        },
+        "dupe": {
+          "brand": "Bear Lip Glaze",
+          "name": "4Pcs Bear Lip Glaze Hydrating Jelly Lip Gloss",
+          "price": 8.99,
+          "retailer": "amazon",
+          "query": "korean lip gloss",
+          "src": "amazon.com US$8.99"
+        },
+        "note": "The glossy Ginger Sugar lip serum she swatches on the hand is one of the Wish Edition drops she keeps. Bear Lip Glaze's 4Pcs Bear Lip Glaze Hydrating Jelly Lip Gloss is the $6.00-cheaper tinted lip serum in this edit.",
+        "matchScore": "78% Finish Match",
+        "compareNote": "Same: a glossy, non-sticky Korean lip serum that adds a sheer beige tint · Diff: Etude is a gingery lip serum balm in a tube, the dupe is a set of jelly lip glazes",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Caramel lip glaze",
+        "original": {
+          "brand": "Alternative Stereo",
+          "name": "Lip Potion Caramel Glaze — No.1 Milk Caramel",
+          "query": "alternative stereo lip potion caramel glaze",
+          "price": 14.99,
+          "src": "amazon.com US$14.99"
+        },
+        "dupe": {
+          "brand": "Glam Drop",
+          "name": "Glowy Lip Tint — Rare Mute",
+          "price": 12.0,
+          "retailer": "amazon",
+          "query": "korean lip gloss",
+          "src": "amazon.com US$12.00"
+        },
+        "note": "Mia calls Alternative Stereo's Caramel Glaze one of the buys of the month. Glam Drop's Glowy Lip Tint — Rare Mute is the $2.99-cheaper glazed lip potion in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a syrupy caramel-glaze lip finish that looks wet but not sticky · Diff: Alternative Stereo is a caramel glaze potion, the dupe is a sheer glow lip tint",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Rolling lip gloss",
+        "original": {
+          "brand": "Holika Holika",
+          "name": "Soft Rolling Gloss — 09 Candy Blush",
+          "query": "holika holika soft rolling gloss",
+          "price": 11.59,
+          "src": "oliveyoung.co.kr / Holika Holika, ₩16,000 (≈US$11.59 @ ₩1,380/$)",
+          "retailer": "stylevana"
+        },
+        "dupe": {
+          "brand": "6 Colors Lip Gloss",
+          "name": "6 Colors Lip Gloss Set, Korean Lip Gloss",
+          "price": 8.99,
+          "retailer": "amazon",
+          "query": "korean lip gloss",
+          "src": "amazon.com US$8.99"
+        },
+        "note": "Mia's top pick of the nine-shade Soft Rolling Gloss line is 09 Candy Blush. 6 Colors Lip Gloss's 6 Colors Lip Gloss Set, Korean Lip Gloss is the $2.60-cheaper Korean lip gloss in this edit.",
+        "matchScore": "76% Finish Match",
+        "compareNote": "Same: a cushioned, glossy tint that reads like a candy blush pink · Diff: Holika Holika is a single gloss with a doe-foot applicator, the dupe is a six-shade gloss set",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Clay blur lip tint",
+        "original": {
+          "brand": "IPKN",
+          "name": "Clay Blur Tint",
+          "query": "ipkn clay blur tint",
+          "price": 13.04,
+          "src": "oliveyoung.co.kr / IPKN, ₩18,000 (≈US$13.04 @ ₩1,380/$)",
+          "retailer": "stylevana"
+        },
+        "dupe": {
+          "brand": "rom&nd",
+          "name": "Juicy Lasting Tint Mini — Korean Raspberry",
+          "price": 6.4,
+          "retailer": "amazon",
+          "query": "korean lip tint",
+          "src": "amazon.com US$6.40"
+        },
+        "note": "The IPKN Clay Blur Tint is the one she marks as a skip for anyone who dislikes powdery matte lips. rom&nd's Juicy Lasting Tint Mini — Korean Raspberry is the $6.64-cheaper blur lip tint in this edit.",
+        "matchScore": "70% Formula Match",
+        "compareNote": "Same: a soft-focus matte lip tint with a blurred edge · Diff: IPKN is a clay-texture blur tint, the dupe is a glossy-lasting mini lip tint",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Petal blush",
+        "original": {
+          "brand": "NARS",
+          "name": "Blush — Amuse de (Petal Play Collection)",
+          "query": "nars blush amuse de",
+          "price": 36.96,
+          "src": "oliveyoung.co.kr / NARS Petal Play Collection, ₩51,000 (≈US$36.96 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "SHEGLAM",
+          "name": "Color Bloom Liquid Blush — Love Cake",
+          "price": 6.99,
+          "retailer": "amazon",
+          "query": "korean liquid blush",
+          "src": "amazon.com US$6.99"
+        },
+        "note": "NARS's Amuse de shade from the Petal Play collection is the one blush she would buy in December. SHEGLAM's Color Bloom Liquid Blush — Love Cake is the $29.97-cheaper liquid blush in this edit.",
+        "matchScore": "74% Colour Match",
+        "compareNote": "Same: a rosy pink blush with a soft satin finish on the cheek · Diff: NARS is a pressed powder blush, the dupe is a buildable liquid blush",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Vitamin C balm",
+        "original": {
+          "brand": "Isa Knox",
+          "name": "Vitamin C 42% Mela-Off Balm — 15g",
+          "query": "isa knox vitamin c mela off balm",
+          "price": 42.75,
+          "src": "oliveyoung.co.kr / Isa Knox, ₩59,000 (≈US$42.75 @ ₩1,380/$)",
+          "retailer": "stylevana"
+        },
+        "dupe": {
+          "brand": "Arencia",
+          "name": "Vitamin C Booster Shot Serum with Glutathione",
+          "price": 14.9,
+          "retailer": "amazon",
+          "query": "vitamin c serum",
+          "src": "amazon.com US$14.90"
+        },
+        "note": "The 42% vitamin C balm stick she says is the most surprising of the eight year-end launches. Arencia's Vitamin C Booster Shot Serum with Glutathione is the $27.85-cheaper vitamin C brightening stick in this edit.",
+        "matchScore": "70% Formula Match",
+        "compareNote": "Same: a high-strength vitamin C brightening layer for dull winter skin · Diff: Isa Knox is a 42% vitamin C balm stick, the dupe is a vitamin C booster serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Sheer blur pot",
+        "original": {
+          "brand": "Banila Co",
+          "name": "Baby Glam Edition — Sheer Blur Pot",
+          "query": "banila co sheer blur pot",
+          "price": 13.04,
+          "src": "oliveyoung.co.kr / Banila Co, ₩18,000 (≈US$13.04 @ ₩1,380/$)",
+          "retailer": "stylevana"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Monochromatic Multi Stick — Dazzling Peony",
+          "price": 6.0,
+          "retailer": "amazon",
+          "query": "cream blush",
+          "src": "amazon.com US$6.00"
+        },
+        "note": "The Sheer Blur Pot from Banila Co's Baby Glam holiday edition is the blush she keeps using all through the video. e.l.f.'s Monochromatic Multi Stick — Dazzling Peony is the $7.04-cheaper cream-to-powder blush pot in this edit.",
+        "matchScore": "76% Finish Match",
+        "compareNote": "Same: a sheer, blurred cream blush that melts in with a fingertip · Diff: Banila Co is a mousse blur pot, the dupe is a cream-to-powder multi stick",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Krave Beauty glass-skin barrier routine",
+    "shopQuery": {
+      "amazon": "krave beauty skincare",
+      "yesstyle": "krave beauty",
+      "stylevana": "krave beauty"
+    },
+    "eyebrow": "US K-Beauty Cult",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "krave-beauty",
+      "barrier",
+      "sensitive-skin",
+      "us-favorite"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "cozy"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "barrier",
+      "dryness",
+      "sensitivity"
+    ],
+    "skinTypes": [
+      "dry",
+      "sensitive",
+      "normal"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "beauty",
+    "slug": "krave-beauty-barrier-reset-routine",
+    "title": "Krave Beauty Barrier Reset: Matcha Hemp Cleanser, Great Barrier Relief, Kale-Lalu-yAHA & Oat So Simple",
+    "image": "assets/img/look-krave-beauty-barrier-reset-routine.jpg",
+    "alt": "Krave Beauty Great Barrier Relief serum with the Matcha Hemp cleanser and Kale-Lalu-yAHA toner",
+    "credit": "Amazon — Krave Beauty product listings",
+    "blurb": "Krave Beauty's four-step barrier reset starts with Matcha Hemp Hydrating Cleanser ($16.00), follows with Great Barrier Relief ($29.00), adds Kale-Lalu-yAHA toner ($25.00) once or twice a week and seals it with Oat So Simple Water Cream ($28.00). The four come to about $98 at list and $50 with the dupes below.",
+    "items": [
+      {
+        "role": "Matcha hemp cleanser",
+        "original": {
+          "brand": "Krave Beauty",
+          "name": "Matcha Hemp Hydrating Cleanser — 120 mL",
+          "query": "krave beauty matcha hemp cleanser",
+          "price": 16.0,
+          "src": "amazon.com US$16.00"
+        },
+        "dupe": {
+          "brand": "COSRX",
+          "name": "Low pH Good Morning Gel Cleanser",
+          "price": 9.8,
+          "retailer": "amazon",
+          "query": "cosrx low ph good morning gel cleanser",
+          "src": "amazon.com US$9.80"
+        },
+        "note": "The gentle gel cleanser that starts Krave's barrier routine is Matcha Hemp. COSRX's Low pH Good Morning Gel Cleanser is the $6.20-cheaper low-pH gel cleanser in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a non-stripping gel cleanser for sensitive skin · Diff: Krave is a matcha-and-hemp seed gel, the dupe is COSRX's tea-tree low-pH gel",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Barrier serum",
+        "original": {
+          "brand": "Krave Beauty",
+          "name": "Great Barrier Relief — 45 mL",
+          "query": "krave beauty great barrier relief",
+          "price": 29.0,
+          "src": "amazon.com US$29.00"
+        },
+        "dupe": {
+          "brand": "Purito",
+          "name": "Centella Unscented Serum — 2 fl oz",
+          "price": 16.95,
+          "retailer": "amazon",
+          "query": "purito centella unscented serum",
+          "src": "amazon.com US$16.95"
+        },
+        "note": "Great Barrier Relief is the barrier-repair serum Krave is known for, built around tamanu and ceramides. Purito's Centella Unscented Serum — 2 fl oz is the $12.05-cheaper barrier repair serum in this edit.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: a ceramide and soothing serum that calms a stressed barrier · Diff: Krave is a yellow tamanu cream-serum, the dupe is a centella unscented serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Glycolic toner",
+        "original": {
+          "brand": "Krave Beauty",
+          "name": "Kale-Lalu-yAHA 5.25% Glycolic Acid Toner — 200 mL",
+          "query": "krave beauty kale lalu yaha",
+          "price": 25.0,
+          "src": "amazon.com US$25.00"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Glycolic Acid 7% Exfoliating Toner",
+          "price": 9.0,
+          "retailer": "amazon",
+          "query": "aha toner",
+          "src": "amazon.com US$9.00"
+        },
+        "note": "The weekly exfoliating step in the routine is Kale-Lalu-yAHA. The Ordinary's Glycolic Acid 7% Exfoliating Toner is the $16.00-cheaper AHA exfoliating toner in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a gentle glycolic acid toner that smooths texture once or twice a week · Diff: Krave is a 5.25% glycolic toner with kale and spinach, the dupe is The Ordinary's 7% glycolic toner",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Oat water cream",
+        "original": {
+          "brand": "Krave Beauty",
+          "name": "Oat So Simple Water Cream — 80 mL",
+          "query": "krave beauty oat so simple water cream",
+          "price": 28.0,
+          "src": "amazon.com US$28.00"
+        },
+        "dupe": {
+          "brand": "IsNtree",
+          "name": "Hyaluronic Acid Aqua Gel Cream",
+          "price": 14.1,
+          "retailer": "amazon",
+          "query": "isntree hyaluronic acid moist cream",
+          "src": "amazon.com US$14.10"
+        },
+        "note": "The light water cream that seals the routine without oil is Oat So Simple. IsNtree's Hyaluronic Acid Aqua Gel Cream is the $13.90-cheaper water-gel moisturizer in this edit.",
+        "matchScore": "80% Texture Match",
+        "compareNote": "Same: a lightweight oil-free gel cream for hydrated but calm skin · Diff: Krave is an oat water cream, the dupe is IsNtree's hyaluronic aqua gel cream",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Glow Recipe watermelon glow routine",
+    "shopQuery": {
+      "amazon": "glow recipe skincare",
+      "yesstyle": "glow recipe",
+      "stylevana": "glow recipe"
+    },
+    "eyebrow": "US K-Beauty Cult",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "glow-recipe",
+      "niacinamide",
+      "glass-skin",
+      "us-favorite"
+    ],
+    "styles": [
+      "glass-skin"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter",
+      "spring"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "dullness",
+      "pores",
+      "uneven-tone"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "beauty",
+    "slug": "glow-recipe-watermelon-glow-routine",
+    "title": "Glow Recipe Watermelon Glow Routine: Niacinamide Dew Drops, PHA+BHA Toner, Avocado Ceramide & Plum Plump",
+    "image": "assets/img/look-glow-recipe-watermelon-glow-routine.jpg",
+    "alt": "Glow Recipe Watermelon Glow Niacinamide Dew Drops bottle with the pink watermelon glow serum",
+    "credit": "Amazon — Glow Recipe product listings",
+    "blurb": "Glow Recipe's watermelon glow routine pairs Watermelon Glow PHA+BHA Pore-Tight Toner ($34.84), Watermelon Glow Niacinamide Dew Drops ($36.00), Avocado Ceramide Serum ($45.00) and Plum Plump Hyaluronic Acid Face Cream ($40.00). The four come to about $156 at list and $62 with the dupes below.",
+    "items": [
+      {
+        "role": "Niacinamide dew drops",
+        "original": {
+          "brand": "Glow Recipe",
+          "name": "Watermelon Glow Niacinamide Dew Drops — 40 ml",
+          "query": "glow recipe watermelon glow niacinamide dew drops",
+          "price": 36.0,
+          "src": "amazon.com US$36.00"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Niacinamide Serum 10%",
+          "price": 5.97,
+          "retailer": "amazon",
+          "query": "niacinamide serum",
+          "src": "amazon.com US$5.97"
+        },
+        "note": "Dew Drops is the watermelon niacinamide serum that gives the wet glass glow. Good Molecules's Niacinamide Serum 10% is the $30.03-cheaper niacinamide glow serum in this edit.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: a dewy niacinamide serum that leaves a lit-from-within finish · Diff: Glow Recipe is a gel serum with hyaluronic acid and watermelon, the dupe is a plain 10% niacinamide serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Plum plump cream",
+        "original": {
+          "brand": "Glow Recipe",
+          "name": "Plum Plump Hyaluronic Acid Face Cream — 50 mL",
+          "query": "glow recipe plum plump hyaluronic cream",
+          "price": 40.0,
+          "src": "amazon.com US$40.00"
+        },
+        "dupe": {
+          "brand": "innisfree",
+          "name": "Green Tea Seed Hyaluronic Cream",
+          "price": 30.0,
+          "retailer": "amazon",
+          "query": "innisfree green tea seed cream",
+          "src": "amazon.com US$30.00"
+        },
+        "note": "Plum Plump is the whipped gel cream that holds the glow overnight. innisfree's Green Tea Seed Hyaluronic Cream is the $10.00-cheaper hyaluronic gel cream in this edit.",
+        "matchScore": "76% Texture Match",
+        "compareNote": "Same: a plumping hyaluronic moisturizer with a light gel-cream feel · Diff: Glow Recipe is a plum-and-hyaluronic whipped gel, the dupe is innisfree's green tea seed cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Avocado ceramide serum",
+        "original": {
+          "brand": "Glow Recipe",
+          "name": "Avocado Ceramide Serum — 40 ml",
+          "query": "glow recipe avocado ceramide recovery serum",
+          "price": 45.0,
+          "src": "amazon.com US$45.00"
+        },
+        "dupe": {
+          "brand": "Cetaphil",
+          "name": "Ceramide Serum Skin Barrier Repair — 1 oz",
+          "price": 14.99,
+          "retailer": "amazon",
+          "query": "ceramide serum",
+          "src": "amazon.com US$14.99"
+        },
+        "note": "The Avocado Ceramide Serum is the soothing step that calms redness from actives. Cetaphil's Ceramide Serum Skin Barrier Repair — 1 oz is the $30.01-cheaper ceramide barrier serum in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a ceramide-rich serum that repairs a sensitive barrier and calms red patches · Diff: Glow Recipe is an avocado-ceramide milky serum, the dupe is Cetaphil's ceramide serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "PHA+BHA pore toner",
+        "original": {
+          "brand": "Glow Recipe",
+          "name": "Watermelon Glow PHA + BHA Pore-Tight Toner — 150 ml",
+          "query": "glow recipe watermelon glow pha bha pore tight toner",
+          "price": 34.84,
+          "src": "amazon.com US$34.84"
+        },
+        "dupe": {
+          "brand": "SOME BY MI",
+          "name": "AHA BHA PHA 30 Days Miracle Toner — 150 ml",
+          "price": 11.07,
+          "retailer": "amazon",
+          "query": "aha toner",
+          "src": "amazon.com US$11.07"
+        },
+        "note": "The PHA+BHA pore-tight toner is the weekly smoothing step of the watermelon line. SOME BY MI's AHA BHA PHA 30 Days Miracle Toner — 150 ml is the $23.77-cheaper PHA+BHA exfoliating toner in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a gentle multi-acid toner that tightens pores and smooths texture · Diff: Glow Recipe is a watermelon PHA+BHA toner, the dupe is Some By Mi's 30 Days Miracle toner",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Peach & Lily glass skin routine",
+    "shopQuery": {
+      "amazon": "peach and lily skincare",
+      "yesstyle": "peach and lily",
+      "stylevana": "peach and lily"
+    },
+    "eyebrow": "US K-Beauty Cult",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "peach-and-lily",
+      "glass-skin",
+      "lactic-acid",
+      "us-favorite"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "evening"
+    ],
+    "concern": [
+      "dullness",
+      "texture",
+      "dryness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "beauty",
+    "slug": "peach-and-lily-glass-skin-routine",
+    "title": "Peach & Lily Glass Skin Routine: Refining Serum, Power Cocktail Lactic Acid, Matcha Pudding & Water-Gel",
+    "image": "assets/img/look-peach-and-lily-glass-skin-routine.jpg",
+    "alt": "Peach & Lily Glass Skin Refining Serum bottle in front of the glass skin routine line-up",
+    "credit": "Amazon — Peach & Lily product listings",
+    "blurb": "Peach & Lily's glass skin routine layers Glass Skin Refining Serum ($39.00), Power Cocktail Lactic Acid Repair Serum ($51.00), Matcha Pudding Antioxidant Cream ($43.00) and Glass Skin Water-Gel Moisturizer ($43.00). The four come to about $176 at list and $49 with the dupes below.",
+    "items": [
+      {
+        "role": "Glass skin serum",
+        "original": {
+          "brand": "Peach & Lily",
+          "name": "Glass Skin Refining Serum — 1.35 oz",
+          "query": "peach and lily glass skin refining serum",
+          "price": 39.0,
+          "src": "amazon.com US$39.00"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Hyaluronic Acid 2% + B5",
+          "price": 9.9,
+          "retailer": "amazon",
+          "query": "hyaluronic acid serum",
+          "src": "amazon.com US$9.90"
+        },
+        "note": "The Glass Skin Refining Serum is Peach & Lily's signature niacinamide and hyaluronic serum. The Ordinary's Hyaluronic Acid 2% + B5 is the $29.10-cheaper glass skin serum in this edit.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: a hyaluronic and niacinamide serum that gives a plump, dewy glass finish · Diff: Peach & Lily is a Korean peach-extract refining serum, the dupe is The Ordinary's hyaluronic serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Power cocktail serum",
+        "original": {
+          "brand": "Peach & Lily",
+          "name": "Power Cocktail Lactic Acid Repair Serum",
+          "query": "peach and lily power cocktail",
+          "price": 51.0,
+          "src": "amazon.com US$51.00"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Lactic Acid 5% + Hyaluronic Acid 2%",
+          "price": 8.1,
+          "retailer": "amazon",
+          "query": "lactic acid serum",
+          "src": "amazon.com US$8.10"
+        },
+        "note": "The Power Cocktail Lactic Acid serum is the overnight resurfacing step. The Ordinary's Lactic Acid 5% + Hyaluronic Acid 2% is the $42.90-cheaper lactic acid repair serum in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a gentle lactic acid serum that resurfaces and hydrates at the same time · Diff: Peach & Lily is a 10% lactic acid cocktail serum, the dupe is The Ordinary's 5% lactic acid serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Matcha pudding cream",
+        "original": {
+          "brand": "Peach & Lily",
+          "name": "Matcha Pudding Antioxidant Cream — 1.69 fl oz",
+          "query": "peach and lily matcha pudding cream",
+          "price": 43.0,
+          "src": "amazon.com US$43.00"
+        },
+        "dupe": {
+          "brand": "iUNIK",
+          "name": "Oat Calming Gel Cream — 3.38 fl oz",
+          "price": 14.45,
+          "retailer": "amazon",
+          "query": "iunik centella calming gel cream",
+          "src": "amazon.com US$14.45"
+        },
+        "note": "The Matcha Pudding Cream is the bouncy, antioxidant gel-cream step. iUNIK's Oat Calming Gel Cream — 3.38 fl oz is the $28.55-cheaper antioxidant gel cream in this edit.",
+        "matchScore": "76% Texture Match",
+        "compareNote": "Same: a soothing, pudding-texture gel cream for calm, hydrated skin · Diff: Peach & Lily is a matcha pudding cream, the dupe is iUNIK's oat calming gel cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Water-gel moisturizer",
+        "original": {
+          "brand": "Peach & Lily",
+          "name": "Glass Skin Water-Gel Moisturizer — 1.69 oz",
+          "query": "peach and lily glass skin water gel moisturizer",
+          "price": 43.0,
+          "src": "amazon.com US$43.00"
+        },
+        "dupe": {
+          "brand": "iUNIK",
+          "name": "Centella Calming Gel Cream — 2.02 fl oz",
+          "price": 16.59,
+          "retailer": "amazon",
+          "query": "iunik centella calming gel cream",
+          "src": "amazon.com US$16.59"
+        },
+        "note": "The Glass Skin Water-Gel is the light hydrating layer that finishes the routine. iUNIK's Centella Calming Gel Cream — 2.02 fl oz is the $26.41-cheaper water-gel moisturizer in this edit.",
+        "matchScore": "80% Texture Match",
+        "compareNote": "Same: an oil-free water-gel moisturizer that calms and hydrates without weight · Diff: Peach & Lily is a hyaluronic water-gel, the dupe is iUNIK's centella calming gel cream",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Heimish All Clean routine",
+    "shopQuery": {
+      "amazon": "heimish skincare",
+      "yesstyle": "heimish",
+      "stylevana": "heimish"
+    },
+    "eyebrow": "K-Beauty Cleansing Routine",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "heimish",
+      "cleansing-balm",
+      "calming",
+      "everyday"
+    ],
+    "styles": [
+      "clean-girl",
+      "glass-skin"
+    ],
+    "mood": [
+      "cozy"
+    ],
+    "season": [
+      "winter",
+      "all-season"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "sensitivity",
+      "pores",
+      "barrier"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "beauty",
+    "slug": "heimish-all-clean-matcha-routine",
+    "title": "Heimish All Clean Routine: Cleansing Balm Mandarin, Matcha Biome Gel, Marine Care Retinol Eye Serum & Glow Base",
+    "image": "assets/img/look-heimish-all-clean-matcha-routine.jpg",
+    "alt": "Heimish All Clean Balm Mandarin cleansing balm jar with the Matcha Biome gel moisturizer",
+    "credit": "Amazon — Heimish product listings",
+    "blurb": "Heimish doubles down on cleansing and calming: All Clean Balm Mandarin ($20.00), Matcha Biome Oil-free Calming Gel ($16.99), Marine Care Retinol 0.1% Eye Serum ($18.99) and Artless Glow Base SPF 50+ ($22.00). The four come to about $78 at list and $54 with the dupes below.",
+    "items": [
+      {
+        "role": "Cleansing balm",
+        "original": {
+          "brand": "Heimish",
+          "name": "All Clean Balm Mandarin — 120 ml",
+          "query": "heimish all clean balm",
+          "price": 20.0,
+          "src": "amazon.com US$20.00"
+        },
+        "dupe": {
+          "brand": "Banila Co",
+          "name": "Clean it Zero Original Cleansing Balm — 100 ml",
+          "price": 17.99,
+          "retailer": "amazon",
+          "query": "korean oil cleanser",
+          "src": "amazon.com US$17.99"
+        },
+        "note": "All Clean Balm Mandarin is the sherbet cleansing balm that melts makeup and sunscreen. Banila Co's Clean it Zero Original Cleansing Balm — 100 ml is the $2.01-cheaper cleansing balm in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a sherbet balm that melts waterproof makeup and rinses clean without film · Diff: Heimish is a mandarin-scented sherbet balm, the dupe is Banila Co's Clean it Zero balm",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Matcha biome gel",
+        "original": {
+          "brand": "Heimish",
+          "name": "Matcha Biome Oil-free Calming Gel Moisturizer",
+          "query": "heimish matcha biome cream",
+          "price": 16.99,
+          "src": "amazon.com US$16.99"
+        },
+        "dupe": {
+          "brand": "A'PIEU",
+          "name": "Madecassoside Gel Cream",
+          "price": 15.0,
+          "retailer": "amazon",
+          "query": "apieu madecassoside cream",
+          "src": "amazon.com US$15.00"
+        },
+        "note": "The Matcha Biome gel is the oil-free calming moisturizer for acne-prone skin. A'PIEU's Madecassoside Gel Cream is the $1.99-cheaper oil-free calming gel in this edit.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: a light gel moisturizer that calms redness without oil · Diff: Heimish is a matcha-biome gel, the dupe is A'PIEU's madecassoside gel cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Marine eye serum",
+        "original": {
+          "brand": "Heimish",
+          "name": "Marine Care Retinol 0.1% Eye Serum",
+          "query": "heimish marine care eye cream",
+          "price": 18.99,
+          "src": "amazon.com US$18.99"
+        },
+        "dupe": {
+          "brand": "COSRX",
+          "name": "Snail Mucin Nicotinamide Peptide Under Eye Cream — 0.57 fl oz",
+          "price": 9.79,
+          "retailer": "amazon",
+          "query": "cosrx snail peptide eye cream",
+          "src": "amazon.com US$9.79"
+        },
+        "note": "The Marine Care Retinol eye serum is the firming step under the eyes. COSRX's Snail Mucin Nicotinamide Peptide Under Eye Cream — 0.57 fl oz is the $9.20-cheaper retinol eye serum in this edit.",
+        "matchScore": "76% Formula Match",
+        "compareNote": "Same: a gentle retinol eye serum for firming and fine lines · Diff: Heimish is a marine retinol eye serum, the dupe is COSRX's snail peptide eye cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Glow base primer",
+        "original": {
+          "brand": "Heimish",
+          "name": "Artless Glow Base SPF 50+ PA++++",
+          "query": "heimish artless glow base",
+          "price": 22.0,
+          "src": "amazon.com US$22.00"
+        },
+        "dupe": {
+          "brand": "MISSHA",
+          "name": "M BB Boomer Face Primer",
+          "price": 11.5,
+          "retailer": "amazon",
+          "query": "heimish artless glow base",
+          "src": "amazon.com US$11.50"
+        },
+        "note": "The Artless Glow Base is the dewy SPF primer that gives makeup its glass base. MISSHA's M BB Boomer Face Primer is the $10.50-cheaper glow primer with SPF in this edit.",
+        "matchScore": "78% Finish Match",
+        "compareNote": "Same: a dewy, pearlescent makeup base with high sun protection · Diff: Heimish is a glow primer with SPF 50+, the dupe is MISSHA's BB Boomer primer",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "IOPE PDRN & retinol routine",
+    "shopQuery": {
+      "amazon": "iope skincare",
+      "yesstyle": "iope",
+      "stylevana": "iope"
+    },
+    "eyebrow": "Korean Clinical Anti-Aging",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "iope",
+      "pdrn",
+      "retinol",
+      "anti-aging"
+    ],
+    "styles": [
+      "glass-skin"
+    ],
+    "mood": [
+      "elegant"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "evening"
+    ],
+    "concern": [
+      "anti-aging",
+      "puffiness",
+      "firmness"
+    ],
+    "skinTypes": [
+      "dry",
+      "normal",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "beauty",
+    "slug": "iope-pdrn-caffeine-eye-shot-routine",
+    "title": "IOPE PDRN & Retinol Routine: Expert Caffeine Shot Serum, Stem III Recovery Toner & Cream, Retinol RX 1%",
+    "image": "assets/img/look-iope-pdrn-caffeine-eye-shot-routine.jpg",
+    "alt": "IOPE Expert PDRN Caffeine Shot Serum bottle beside the Stem III recovery cream",
+    "credit": "Amazon — IOPE product listings",
+    "blurb": "IOPE pairs PDRN and retinol: Expert PDRN Caffeine Shot Serum ($43.00), XMD Stem III Clinical Recovery Essence Toner ($49.00), XMD Stem III Clinical Recovery Cream ($69.00) and Expert Retinol RX 1% Super Bounce Serum ($49.00). The four come to about $210 at list and $61 with the dupes below.",
+    "items": [
+      {
+        "role": "PDRN caffeine shot",
+        "original": {
+          "brand": "IOPE",
+          "name": "Expert PDRN Caffeine Shot Serum — 1.01 fl oz",
+          "query": "iope pdrn caffeine eye shot",
+          "price": 43.0,
+          "src": "amazon.com US$43.00"
+        },
+        "dupe": {
+          "brand": "Dr.Reju-All",
+          "name": "PDRN Eye Serum with Caffeine and Cooling Roller — 0.51 fl oz",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "iope pdrn caffeine eye shot",
+          "src": "amazon.com US$9.99"
+        },
+        "note": "The Expert PDRN Caffeine Shot Serum is IOPE's depuffing, firming shot for tired eye and face skin. Dr.Reju-All's PDRN Eye Serum with Caffeine and Cooling Roller — 0.51 fl oz is the $33.01-cheaper PDRN caffeine serum in this edit.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: a caffeine PDRN serum that wakes up puffy, tired skin · Diff: IOPE is a 1.01 fl oz PDRN caffeine shot, the dupe is a smaller roller PDRN eye serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Stem III toner",
+        "original": {
+          "brand": "IOPE",
+          "name": "XMD Stem III Clinical Recovery Essence Toner — 4.39 fl oz",
+          "query": "iope bio conditioning essence",
+          "price": 49.0,
+          "src": "amazon.com US$49.00"
+        },
+        "dupe": {
+          "brand": "Haruharu Wonder",
+          "name": "Black Rice Probiotics Barrier Essence — 4.05 fl oz",
+          "price": 16.99,
+          "retailer": "amazon",
+          "query": "haruharu wonder black rice probiotics essence",
+          "src": "amazon.com US$16.99"
+        },
+        "note": "The XMD Stem III toner is the first ferment essence step of the IOPE routine. Haruharu Wonder's Black Rice Probiotics Barrier Essence — 4.05 fl oz is the $32.01-cheaper ferment essence toner in this edit.",
+        "matchScore": "76% Formula Match",
+        "compareNote": "Same: a ferment-rich essence toner that preps a barrier-compromised skin · Diff: IOPE is a Stem III clinical recovery toner, the dupe is Haruharu's black rice probiotic essence",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Stem III cream",
+        "original": {
+          "brand": "IOPE",
+          "name": "XMD Stem III Clinical Recovery Cream — 1.69 fl oz",
+          "query": "iope stem iii cream",
+          "price": 69.0,
+          "src": "amazon.com US$69.00"
+        },
+        "dupe": {
+          "brand": "AESTURA",
+          "name": "Atobarrier 365 Cream",
+          "price": 24.0,
+          "retailer": "amazon",
+          "query": "aestura atobarrier 365 cream",
+          "src": "amazon.com US$24.00"
+        },
+        "note": "The Stem III Clinical Recovery Cream is the rich ceramide barrier cream that closes the routine. AESTURA's Atobarrier 365 Cream is the $45.00-cheaper barrier recovery cream in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a rich ceramide cream that rebuilds a weakened skin barrier · Diff: IOPE is a Stem III recovery cream, the dupe is AESTURA's Atobarrier 365 cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Retinol RX serum",
+        "original": {
+          "brand": "IOPE",
+          "name": "Expert Retinol RX 1% Super Bounce Serum",
+          "query": "iope retinol expert",
+          "price": 49.0,
+          "src": "amazon.com US$49.00"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Retinol 1% in Squalane",
+          "price": 9.9,
+          "retailer": "amazon",
+          "query": "retinol serum",
+          "src": "amazon.com US$9.90"
+        },
+        "note": "The Expert Retinol RX 1% serum is the nighttime firming step in the IOPE line. The Ordinary's Retinol 1% in Squalane is the $39.10-cheaper retinol anti-aging serum in this edit.",
+        "matchScore": "76% Formula Match",
+        "compareNote": "Same: a beginner-friendly retinol serum for texture and fine lines · Diff: IOPE is a retinol RX super bounce serum, the dupe is The Ordinary's 1% retinol in squalane",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "The History of Whoo Cheongidan ritual",
+    "shopQuery": {
+      "amazon": "the history of whoo skincare",
+      "yesstyle": "the history of whoo",
+      "stylevana": "the history of whoo"
+    },
+    "eyebrow": "Luxury Hanbang Gift Edit",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "luxury",
+      "the-history-of-whoo",
+      "hanbang",
+      "gift",
+      "anti-aging"
+    ],
+    "styles": [
+      "glass-skin"
+    ],
+    "mood": [
+      "elegant",
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "evening",
+      "everyday"
+    ],
+    "concern": [
+      "anti-aging",
+      "dullness",
+      "firmness"
+    ],
+    "skinTypes": [
+      "dry",
+      "normal",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "beauty",
+    "slug": "the-history-of-whoo-cheongidan-luxury-routine",
+    "title": "The History of Whoo Cheongidan Luxury Routine: Bichup Youth Serum, Pro-Repair Serum, Radiance Cream & Eye Cream",
+    "image": "assets/img/look-the-history-of-whoo-cheongidan-luxury-routine.jpg",
+    "alt": "The History of Whoo Cheongidan Pro-Repair Serum in its gold luxury bottle",
+    "credit": "Amazon — The History of Whoo product listings",
+    "blurb": "The History of Whoo's royal-line ritual pairs Bichup Ultimate Recovery Youth Serum ($165.00), Cheongidan Pro-Repair Serum ($280.00), Cheongidan Pro-Radiance Cream ($360.00) and Cheongidan Rejuvenating Pro-Radiance Eye Cream ($210.00). The four come to about $1,015 at list and $74 with the dupes below.",
+    "items": [
+      {
+        "role": "Bichup youth serum",
+        "original": {
+          "brand": "THE WHOO",
+          "name": "Bichup Ultimate Recovery Youth Serum",
+          "query": "the history of whoo bichup essence",
+          "price": 165.0,
+          "src": "amazon.com US$165.00"
+        },
+        "dupe": {
+          "brand": "COSRX",
+          "name": "Peptide Collagen Serum Toner — 5.07 fl oz",
+          "price": 14.7,
+          "retailer": "amazon",
+          "query": "korean peptide serum",
+          "src": "amazon.com US$14.70"
+        },
+        "note": "The Bichup Ultimate Recovery Youth Serum is the first-step anti-aging serum of the gifting set. COSRX's Peptide Collagen Serum Toner — 5.07 fl oz is the $150.30-cheaper first-step youth serum in this edit.",
+        "matchScore": "70% Formula Match",
+        "compareNote": "Same: a peptide-boosting first serum that preps and firms the skin · Diff: THE WHOO is a luxurious NAD+ youth serum, the dupe is COSRX's peptide collagen serum toner",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Cheongidan repair serum",
+        "original": {
+          "brand": "THE WHOO",
+          "name": "Cheongidan Pro-Repair Serum",
+          "query": "the history of whoo cheongidan",
+          "price": 280.0,
+          "src": "amazon.com US$280.00"
+        },
+        "dupe": {
+          "brand": "Missha",
+          "name": "Time Revolution Night Repair Face Serum 5X — 1.69 oz",
+          "price": 31.1,
+          "retailer": "amazon",
+          "query": "missha time revolution night repair ampoule",
+          "src": "amazon.com US$31.10"
+        },
+        "note": "The Cheongidan Pro-Repair Serum is the glow-repair essence of the royal-line gift set. Missha's Time Revolution Night Repair Face Serum 5X — 1.69 oz is the $248.90-cheaper glow repair essence in this edit.",
+        "matchScore": "74% Formula Match",
+        "compareNote": "Same: a ferment repair serum for glow and elasticity · Diff: THE WHOO is a Cheongidan glow-repair serum, the dupe is Missha's Night Repair 5X serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Cheongidan radiance cream",
+        "original": {
+          "brand": "THE WHOO",
+          "name": "Cheongidan Pro-Radiance Cream",
+          "query": "the history of whoo cheongidan",
+          "price": 360.0,
+          "src": "amazon.com US$360.00"
+        },
+        "dupe": {
+          "brand": "Beauty of Joseon",
+          "name": "Dynasty Cream Hydrating Moisturizer",
+          "price": 18.0,
+          "retailer": "amazon",
+          "query": "korean face cream",
+          "src": "amazon.com US$18.00"
+        },
+        "note": "The Cheongidan Pro-Radiance Cream is the rich, glowing moisturizer in the set. Beauty of Joseon's Dynasty Cream Hydrating Moisturizer is the $342.00-cheaper radiance anti-aging cream in this edit.",
+        "matchScore": "72% Formula Match",
+        "compareNote": "Same: a rich ginseng-and-niacinamide cream for glow and firmness · Diff: THE WHOO is a luxury Cheongidan cream, the dupe is Beauty of Joseon's Dynasty Cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Cheongidan eye cream",
+        "original": {
+          "brand": "THE WHOO",
+          "name": "Cheongidan Rejuvenating Pro-Radiance Eye Cream",
+          "query": "the history of whoo cheongidan",
+          "price": 210.0,
+          "src": "amazon.com US$210.00"
+        },
+        "dupe": {
+          "brand": "haruharu wonder",
+          "name": "Black Rice Bakuchiol Eye Cream — 0.67 fl oz",
+          "price": 10.39,
+          "retailer": "amazon",
+          "query": "korean eye cream",
+          "src": "amazon.com US$10.39"
+        },
+        "note": "The Cheongidan eye cream is the firming step that finishes the routine. haruharu wonder's Black Rice Bakuchiol Eye Cream — 0.67 fl oz is the $199.61-cheaper firming eye cream in this edit.",
+        "matchScore": "70% Formula Match",
+        "compareNote": "Same: a rich eye cream that brightens and firms the eye area · Diff: THE WHOO is a luxury Cheongidan eye cream, the dupe is Haruharu's bakuchiol eye cream",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "O HUI Miracle Moisture Ceramide routine",
+    "shopQuery": {
+      "amazon": "o hui skincare",
+      "yesstyle": "o hui",
+      "stylevana": "o hui"
+    },
+    "eyebrow": "Korean Luxury Skincare",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "o-hui",
+      "ceramide",
+      "barrier",
+      "anti-aging"
+    ],
+    "styles": [
+      "glass-skin"
+    ],
+    "mood": [
+      "elegant"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday",
+      "evening"
+    ],
+    "concern": [
+      "dryness",
+      "barrier",
+      "anti-aging"
+    ],
+    "skinTypes": [
+      "dry",
+      "normal",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "beauty",
+    "slug": "o-hui-miracle-moisture-ceramide-routine",
+    "title": "O HUI Miracle Moisture Ceramide Routine: Boosting Cream, Toner, Emulsion & Age Recovery Softener",
+    "image": "assets/img/look-o-hui-miracle-moisture-ceramide-routine.jpg",
+    "alt": "O HUI Miracle Moisture Ceramide Boosting Cream jar with the ceramide toner and emulsion",
+    "credit": "Amazon — O HUI product listings",
+    "blurb": "O HUI's Miracle Moisture line layers Ceramide Toner ($45.00), Ceramide Emulsion ($50.00) and Ceramide Boosting Cream ($78.00) with Age Recovery Skin Softener ($57.00). The four come to about $230 at list and $84 with the dupes below.",
+    "items": [
+      {
+        "role": "Ceramide boosting cream",
+        "original": {
+          "brand": "O HUI",
+          "name": "Miracle Moisture Ceramide Boosting Cream",
+          "query": "o hui miracle moisture cream",
+          "price": 78.0,
+          "src": "amazon.com US$78.00"
+        },
+        "dupe": {
+          "brand": "Dr.Jart+",
+          "name": "Ceramidin Skin Barrier Cream Moisturizer",
+          "price": 20.0,
+          "retailer": "amazon",
+          "query": "dr jart ceramidin cream",
+          "src": "amazon.com US$20.00"
+        },
+        "note": "The Miracle Moisture Ceramide Boosting Cream is the rich ceramide step of O HUI's moisture line. Dr.Jart+'s Ceramidin Skin Barrier Cream Moisturizer is the $58.00-cheaper ceramide booster cream in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a ceramide cream that strengthens the moisture barrier · Diff: O HUI is a ceramide boosting cream, the dupe is Dr.Jart+'s Ceramidin barrier cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Ceramide toner",
+        "original": {
+          "brand": "O HUI",
+          "name": "Miracle Moisture Ceramide Toner",
+          "query": "o hui miracle moisture cream",
+          "price": 45.0,
+          "src": "amazon.com US$45.00"
+        },
+        "dupe": {
+          "brand": "LANEIGE",
+          "name": "Cream Skin Korean Milky Toner & Moisturizer",
+          "price": 16.0,
+          "retailer": "amazon",
+          "query": "laneige cream skin milky toner",
+          "src": "amazon.com US$16.00"
+        },
+        "note": "The Miracle Moisture Ceramide Toner is the milky first step that softens the skin. LANEIGE's Cream Skin Korean Milky Toner & Moisturizer is the $29.00-cheaper milky ceramide toner in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a milky toner that hydrates and prepares the skin for cream · Diff: O HUI is a ceramide toner, the dupe is LANEIGE's Cream Skin milky toner",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Ceramide emulsion",
+        "original": {
+          "brand": "O HUI",
+          "name": "Miracle Moisture Ceramide Emulsion",
+          "query": "o hui miracle moisture cream",
+          "price": 50.0,
+          "src": "amazon.com US$50.00"
+        },
+        "dupe": {
+          "brand": "Haruharu Wonder",
+          "name": "Black Rice Probiotics Barrier Essence — 4.05 fl oz",
+          "price": 16.99,
+          "retailer": "amazon",
+          "query": "haruharu wonder black rice probiotics essence",
+          "src": "amazon.com US$16.99"
+        },
+        "note": "The Miracle Moisture Ceramide Emulsion is the light lotion that locks in the toner. Haruharu Wonder's Black Rice Probiotics Barrier Essence — 4.05 fl oz is the $33.01-cheaper moisture emulsion in this edit.",
+        "matchScore": "74% Texture Match",
+        "compareNote": "Same: a light barrier lotion for dry, tight winter skin · Diff: O HUI is a ceramide emulsion, the dupe is Haruharu's barrier essence",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Age recovery softener",
+        "original": {
+          "brand": "O HUI",
+          "name": "Age Recovery Skin Softener",
+          "query": "o hui the first geniture essence",
+          "price": 57.0,
+          "src": "amazon.com US$57.00"
+        },
+        "dupe": {
+          "brand": "Missha",
+          "name": "Time Revolution Night Repair Face Serum 5X — 1.69 oz",
+          "price": 31.1,
+          "retailer": "amazon",
+          "query": "missha time revolution night repair ampoule",
+          "src": "amazon.com US$31.10"
+        },
+        "note": "The Age Recovery Skin Softener is the anti-aging toner that starts the O HUI routine. Missha's Time Revolution Night Repair Face Serum 5X — 1.69 oz is the $25.90-cheaper anti-aging softener in this edit.",
+        "matchScore": "74% Formula Match",
+        "compareNote": "Same: a ferment anti-aging essence that softens and firms the skin · Diff: O HUI is an age-recovery softener, the dupe is Missha's Night Repair 5X serum",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Centellian24 Madeca Cream routine",
+    "shopQuery": {
+      "amazon": "centellian24 madeca cream",
+      "yesstyle": "centellian24",
+      "stylevana": "centellian24"
+    },
+    "eyebrow": "Olive Young Bestseller",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "centellian24",
+      "madeca",
+      "cica",
+      "pdrn"
+    ],
+    "styles": [
+      "glass-skin"
+    ],
+    "mood": [
+      "cozy"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "dryness",
+      "sensitivity",
+      "anti-aging"
+    ],
+    "skinTypes": [
+      "dry",
+      "sensitive",
+      "normal"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "beauty",
+    "slug": "centellian24-madeca-cream-routine",
+    "title": "Centellian24 Madeca Cream Routine: Time Reverse, Active Renew PDRN & the 2-Pack Gift Set",
+    "image": "assets/img/look-centellian24-madeca-cream-routine.jpg",
+    "alt": "Centellian24 Madeca Cream Time Reverse tube with the Madeca PDRN cream",
+    "credit": "Amazon — Centellian24 product listings",
+    "blurb": "Centellian24's Madeca line builds its winter edit around TECA: Madeca Cream Time Reverse ($29.90), the Time Reverse two-pack gift set ($52.00) and Expert Madeca Cream Active Renew PDRN ($28.76). The three come to about $111 at list and $58 with the dupes below.",
+    "items": [
+      {
+        "role": "Madeca time reverse cream",
+        "original": {
+          "brand": "CENTELLIAN24",
+          "name": "Madeca Cream Time Reverse — TECA Anti-Aging Moisturizer",
+          "query": "centellian24 madeca cream",
+          "price": 29.9,
+          "src": "amazon.com US$29.90"
+        },
+        "dupe": {
+          "brand": "A'PIEU",
+          "name": "Madecassoside Gel Cream",
+          "price": 15.0,
+          "retailer": "amazon",
+          "query": "apieu madecassoside cream",
+          "src": "amazon.com US$15.00"
+        },
+        "note": "Madeca Cream Time Reverse is the TECA cream that put Centellian24 on the US side of Olive Young shelves. A'PIEU's Madecassoside Gel Cream is the $14.90-cheaper TECA anti-aging cream in this edit.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: a centella TECA cream that calms and firms dry, tired skin · Diff: Centellian24 is a TECA anti-aging cream, the dupe is A'PIEU's madecassoside gel cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Madeca gift set",
+        "original": {
+          "brand": "CENTELLIAN24",
+          "name": "Madeca Cream Time Reverse Gift Set — 2-Pack",
+          "query": "centellian24 madeca cream",
+          "price": 52.0,
+          "src": "amazon.com US$52.00"
+        },
+        "dupe": {
+          "brand": "AESTURA",
+          "name": "Atobarrier 365 Cream",
+          "price": 24.0,
+          "retailer": "amazon",
+          "query": "aestura atobarrier 365 cream",
+          "src": "amazon.com US$24.00"
+        },
+        "note": "The two-pack gift set is the holiday value buy of the Madeca line. AESTURA's Atobarrier 365 Cream is the $28.00-cheaper ceramide barrier cream in this edit.",
+        "matchScore": "76% Formula Match",
+        "compareNote": "Same: a ceramide cream that repairs and holds the barrier through winter · Diff: Centellian24 is a TECA cream two-pack, the dupe is AESTURA's Atobarrier 365 cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Madeca active renew PDRN",
+        "original": {
+          "brand": "CENTELLIAN24",
+          "name": "Expert Madeca Cream Active Renew PDRN",
+          "query": "centellian24 madeca cream",
+          "price": 28.76,
+          "src": "amazon.com US$28.76"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Probio-Cica Enrich Cream — 1.69 fl oz",
+          "price": 18.99,
+          "retailer": "amazon",
+          "query": "korean cica cream",
+          "src": "amazon.com US$18.99"
+        },
+        "note": "The Expert Madeca Active Renew adds PDRN to the TECA formula for firming. SKIN1004's Probio-Cica Enrich Cream — 1.69 fl oz is the $9.77-cheaper PDRN cica cream in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a PDRN and centella cream for firmness and glow · Diff: Centellian24 is a TECA PDRN cream, the dupe is SKIN1004's Probio-Cica enrich cream",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "AGE 20's Signature Essence Pact",
+    "shopQuery": {
+      "amazon": "age 20s cushion",
+      "yesstyle": "age 20s",
+      "stylevana": "age 20s"
+    },
+    "eyebrow": "Korean Cushion Staple",
+    "cat": "makeup",
+    "tags": [
+      "kbeauty",
+      "makeup",
+      "cushion",
+      "age-20s",
+      "base",
+      "spf"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter",
+      "all-season"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "dullness",
+      "dryness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "beauty",
+    "slug": "age-20s-signature-essence-pact-cushion",
+    "title": "AGE 20's Signature Essence Pact: The Dewy Essence Cushion in 23W, 21N & 25N Sand",
+    "image": "assets/img/look-age-20s-signature-essence-pact-cushion.jpg",
+    "alt": "AGE 20's Signature Essence Pact cushion compact in cream and gold",
+    "credit": "Amazon — AGE 20's product listings",
+    "blurb": "AGE 20's Signature Essence Pact is the dewy essence cushion that stays on Korean bestseller lists: the single 23W pact ($28.99), the 21N two-pack ($38.99) and the 25N Sand pact ($28.99). The three come to about $97 at list and $43 with the dupes below.",
+    "items": [
+      {
+        "role": "Essence pact 23W",
+        "original": {
+          "brand": "AGE 20's",
+          "name": "Signature Essence Pact SPF 50+ — 23W Beige",
+          "query": "age 20s signature essence cover pact",
+          "price": 28.99,
+          "src": "amazon.com US$28.99"
+        },
+        "dupe": {
+          "brand": "MISSHA",
+          "name": "Magic Cushion Foundation No.21 Light Beige",
+          "price": 12.1,
+          "retailer": "amazon",
+          "query": "korean cushion",
+          "src": "amazon.com US$12.10"
+        },
+        "note": "The Signature Essence Pact is the essence-glow cushion that has been an Olive Young bestseller for years. MISSHA's Magic Cushion Foundation No.21 Light Beige is the $16.89-cheaper essence cushion pact in this edit.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: a dewy essence cushion that melts into skin with buildable coverage · Diff: AGE 20's is an essence pact in a compact, the dupe is MISSHA's Magic Cushion",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Essence pact 21N set",
+        "original": {
+          "brand": "AGE 20's",
+          "name": "Signature Essence Pact SPF 50+ — Pack of 2 in 21N",
+          "query": "age 20s cushion compact",
+          "price": 38.99,
+          "src": "amazon.com US$38.99"
+        },
+        "dupe": {
+          "brand": "CLIO",
+          "name": "Kill Cover Mesh Glow Essential Cushion Foundation",
+          "price": 18.38,
+          "retailer": "amazon",
+          "query": "korean cushion",
+          "src": "amazon.com US$18.38"
+        },
+        "note": "The two-pack in 21N is the shade US shoppers stock up on. CLIO's Kill Cover Mesh Glow Essential Cushion Foundation is the $20.61-cheaper glow cushion foundation in this edit.",
+        "matchScore": "78% Finish Match",
+        "compareNote": "Same: a glowy cushion foundation with a mesh filter for even coverage · Diff: AGE 20's is an essence pact, the dupe is CLIO's Kill Cover Mesh Glow cushion",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Essence pact 25N",
+        "original": {
+          "brand": "AGE 20's",
+          "name": "Signature Essence Pact SPF 50+ — 25N Sand",
+          "query": "age 20s cushion compact",
+          "price": 28.99,
+          "src": "amazon.com US$28.99"
+        },
+        "dupe": {
+          "brand": "MISSHA",
+          "name": "Magic Cushion Foundation No.23 Natural Beige",
+          "price": 12.1,
+          "retailer": "amazon",
+          "query": "korean cushion",
+          "src": "amazon.com US$12.10"
+        },
+        "note": "25N Sand is the deeper warm neutral shade of the pact. MISSHA's Magic Cushion Foundation No.23 Natural Beige is the $16.89-cheaper essence cushion pact in this edit.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: a dewy essence cushion for a natural warm-beige finish · Diff: AGE 20's is an essence pact, the dupe is MISSHA's Magic Cushion No.23",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Rejuran c-PDRN routine",
+    "shopQuery": {
+      "amazon": "rejuran skincare",
+      "yesstyle": "rejuran",
+      "stylevana": "rejuran"
+    },
+    "eyebrow": "PDRN Skincare Edit",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "rejuran",
+      "pdrn",
+      "anti-aging",
+      "firming"
+    ],
+    "styles": [
+      "glass-skin"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "evening"
+    ],
+    "concern": [
+      "firmness",
+      "anti-aging",
+      "dullness"
+    ],
+    "skinTypes": [
+      "dry",
+      "normal",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "beauty",
+    "slug": "rejuran-turnover-ampoule-routine",
+    "title": "Rejuran c-PDRN Routine: Turnover Ampoule, Dual Effect Ampoule & Nutritive Cream",
+    "image": "assets/img/look-rejuran-turnover-ampoule-routine.jpg",
+    "alt": "Rejuran Turnover Ampoule c-PDRN serum bottle with the Nutritive Cream tube",
+    "credit": "Amazon — Rejuran product listings",
+    "blurb": "Rejuran's c-PDRN routine runs Turnover Ampoule ($52.00), Dual Effect Ampoule ($55.00) and Nutritive Cream ($54.00). The three come to about $161 at list and $48 with the dupes below.",
+    "items": [
+      {
+        "role": "Turnover ampoule",
+        "original": {
+          "brand": "Rejuran",
+          "name": "Turnover Ampoule — Patented c-PDRN Face Serum, 1.01 fl oz",
+          "query": "rejuran turnover ampoule",
+          "price": 52.0,
+          "src": "amazon.com US$52.00"
+        },
+        "dupe": {
+          "brand": "NIDA",
+          "name": "Salmon PDRN Peptide Serum",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "korean pdrn serum",
+          "src": "amazon.com US$9.99"
+        },
+        "note": "The Turnover Ampoule is Rejuran's c-PDRN serum for turnover and elasticity. NIDA's Salmon PDRN Peptide Serum is the $42.01-cheaper c-PDRN face serum in this edit.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: a salmon PDRN serum that supports skin turnover and firmness · Diff: Rejuran is a patented c-PDRN turnover ampoule, the dupe is a salmon PDRN peptide serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Dual effect ampoule",
+        "original": {
+          "brand": "Rejuran",
+          "name": "Dual Effect Ampoule — Patented c-PDRN Face Serum, 1.01 fl oz",
+          "query": "rejuran turnover ampoule",
+          "price": 55.0,
+          "src": "amazon.com US$55.00"
+        },
+        "dupe": {
+          "brand": "medicube",
+          "name": "PDRN Pink Peptide Serum with Salmon DNA",
+          "price": 18.9,
+          "retailer": "amazon",
+          "query": "korean pdrn serum",
+          "src": "amazon.com US$18.90"
+        },
+        "note": "The Dual Effect Ampoule pairs c-PDRN with brightening actives for a glow finish. medicube's PDRN Pink Peptide Serum with Salmon DNA is the $36.10-cheaper PDRN glow serum in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a PDRN peptide serum for glow and elasticity · Diff: Rejuran is a dual-effect c-PDRN ampoule, the dupe is medicube's PDRN Pink Peptide serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Nutritive cream",
+        "original": {
+          "brand": "Rejuran",
+          "name": "Nutritive Cream — Patented c-PDRN Hydrating Moisturizer, 1.69 fl oz",
+          "query": "rejuran healer cream",
+          "price": 54.0,
+          "src": "amazon.com US$54.00"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Probio-Cica Enrich Cream — 1.69 fl oz",
+          "price": 18.99,
+          "retailer": "amazon",
+          "query": "korean cica cream",
+          "src": "amazon.com US$18.99"
+        },
+        "note": "The Nutritive Cream is the rich c-PDRN moisturizer that locks in the ampoules. SKIN1004's Probio-Cica Enrich Cream — 1.69 fl oz is the $35.01-cheaper PDRN hydrating cream in this edit.",
+        "matchScore": "76% Formula Match",
+        "compareNote": "Same: a rich calming cream that supports the barrier after PDRN serum · Diff: Rejuran is a c-PDRN nutritive cream, the dupe is SKIN1004's Probio-Cica enrich cream",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Dr.Melaxin Calcium routine",
+    "shopQuery": {
+      "amazon": "dr melaxin cream",
+      "yesstyle": "dr melaxin",
+      "stylevana": "dr melaxin"
+    },
+    "eyebrow": "Korean Firming Care",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "dr-melaxin",
+      "firming",
+      "dark-spots",
+      "calcium"
+    ],
+    "styles": [
+      "glass-skin"
+    ],
+    "mood": [
+      "elegant"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "evening"
+    ],
+    "concern": [
+      "firmness",
+      "dark-spots",
+      "anti-aging"
+    ],
+    "skinTypes": [
+      "dry",
+      "normal",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "beauty",
+    "slug": "dr-melaxin-calcium-firming-routine",
+    "title": "Dr.Melaxin Calcium Routine: Bonding Cream, Intense Firming Cream, TXA Cream & Dark Spot Eye Cream",
+    "image": "assets/img/look-dr-melaxin-calcium-firming-routine.jpg",
+    "alt": "Dr.Melaxin Calcium Bonding Facial Cream jar with the Calcium firming line",
+    "credit": "Amazon — Dr.Melaxin product listings",
+    "blurb": "Dr.Melaxin's calcium line targets density and spots: Calcium Bonding Facial Cream ($24.00), Calcium Intense Firming Cream ($15.40), TXA Tranexamic Acid Cream ($17.40) and Calcium Dark Spot Eye Cream ($13.20). The four come to about $70 at list and $48 with the dupes below.",
+    "items": [
+      {
+        "role": "Calcium bonding cream",
+        "original": {
+          "brand": "Dr.Melaxin",
+          "name": "Calcium Bonding Facial Cream — 3.38 fl oz",
+          "query": "dr melaxin calcium cream",
+          "price": 24.0,
+          "src": "amazon.com US$24.00"
+        },
+        "dupe": {
+          "brand": "EQQUALBERRY",
+          "name": "NAD+ Peptide Boosting Firming Cream",
+          "price": 18.99,
+          "retailer": "amazon",
+          "query": "korean firming cream",
+          "src": "amazon.com US$18.99"
+        },
+        "note": "Dr.Melaxin's Calcium Bonding Facial Cream is the density-boosting cream of the line. EQQUALBERRY's NAD+ Peptide Boosting Firming Cream is the $5.01-cheaper calcium firming cream in this edit.",
+        "matchScore": "76% Formula Match",
+        "compareNote": "Same: a firming cream for sagging, low-density skin · Diff: Dr.Melaxin is a calcium bonding cream, the dupe is EQQUALBERRY's NAD+ peptide firming cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Calcium intense firming cream",
+        "original": {
+          "brand": "Dr.Melaxin",
+          "name": "Calcium Intense Firming Cream for Sagging Skin — 1.69 fl oz",
+          "query": "dr melaxin calcium cream",
+          "price": 15.4,
+          "src": "amazon.com US$15.40"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Gentle Retinol Cream",
+          "price": 7.97,
+          "retailer": "amazon",
+          "query": "korean retinol cream",
+          "src": "amazon.com US$7.97"
+        },
+        "note": "The Calcium Intense Firming Cream is the targeted version for smile lines and jawline. Good Molecules's Gentle Retinol Cream is the $7.43-cheaper firming cream in this edit.",
+        "matchScore": "72% Formula Match",
+        "compareNote": "Same: a firming night cream that smooths fine lines and supports skin density · Diff: Dr.Melaxin is a calcium firming cream, the dupe is Good Molecules' gentle retinol cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "TXA tranexamic cream",
+        "original": {
+          "brand": "Dr.Melaxin",
+          "name": "TXA Tranexamic Acid Cream for Dark Spots — 1.7 fl oz",
+          "query": "dr melaxin calf cream",
+          "price": 17.4,
+          "src": "amazon.com US$17.40"
+        },
+        "dupe": {
+          "brand": "AXIS-Y",
+          "name": "Dark Spot Correcting Glow Serum — 5% Niacinamide",
+          "price": 12.99,
+          "retailer": "amazon",
+          "query": "korean dark spot serum",
+          "src": "amazon.com US$12.99"
+        },
+        "note": "The TXA cream is the dark-spot and freckle step of the Dr.Melaxin routine. AXIS-Y's Dark Spot Correcting Glow Serum — 5% Niacinamide is the $4.41-cheaper tranexamic acid brightening cream in this edit.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: a tranexamic acid cream that fades dark spots and freckles · Diff: Dr.Melaxin is a TXA cream, the dupe is AXIS-Y's dark spot correcting serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Dark spot eye cream",
+        "original": {
+          "brand": "Dr.Melaxin",
+          "name": "Calcium Dark Spot Eye Cream — 0.52 oz",
+          "query": "dr melaxin calf cream",
+          "price": 13.2,
+          "src": "amazon.com US$13.20"
+        },
+        "dupe": {
+          "brand": "SOME BY MI",
+          "name": "Retinol Intense Trial Kit — Serum and Eye Cream",
+          "price": 8.55,
+          "retailer": "amazon",
+          "query": "some by mi retinol eye cream",
+          "src": "amazon.com US$8.55"
+        },
+        "note": "The Calcium Dark Spot Eye Cream is the brightening and firming eye step. SOME BY MI's Retinol Intense Trial Kit — Serum and Eye Cream is the $4.65-cheaper brightening eye cream in this edit.",
+        "matchScore": "74% Formula Match",
+        "compareNote": "Same: a firming eye cream for dark circles and fine lines · Diff: Dr.Melaxin is a calcium dark spot eye cream, the dupe is Some By Mi's retinol eye cream kit",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Song Hye-kyo",
+    "show": "Off-Duty Vlog",
+    "episode": "YouTube 걍밍경 — Song Hye-kyo's Gyeongju travel vlog (Dec 17, 2026)",
+    "shopQuery": {
+      "amazon": "striped fleece jacket women",
+      "yesstyle": "striped fleece jacket"
+    },
+    "eyebrow": "K-Drama Star Off-Duty",
+    "cat": "drama",
+    "tags": [
+      "womenswear",
+      "vlog",
+      "off-duty",
+      "fleece",
+      "ball-cap",
+      "winter"
+    ],
+    "styles": [
+      "seoul-street"
+    ],
+    "mood": [
+      "cozy"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday",
+      "travel"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Song Hye-kyo",
+    "section": "fashion",
+    "slug": "song-hyekyo-gyeongju-vlog-clove-striped-fleece",
+    "title": "Song Hye-kyo's Gyeongju Vlog Look: CLOVE Striped Fleece Jacket, LLEGE Ball Cap & Clear Acetate Glasses",
+    "image": "assets/img/look-song-hyekyo-gyeongju-vlog-clove-striped-fleece.jpg",
+    "alt": "Song Hye-kyo in a camel striped fleece high-neck jacket and blue ball cap on her Gyeongju walk vlog, December 17, 2026",
+    "credit": "READY TO FASHION — Song Hye-kyo's CLOVE Striped Fleece High-Neck Jacket (Camel) (readytofashion.com)",
+    "blurb": "Song Hye-kyo's December 17 Gyeongju vlog is cozy layered fleece: CLOVE's Striped Fleece High-Neck Jacket ($62.04), LLEGE's JUBANGWOL Outline Cap ($47.10), AVIE MUAH's Abie Applique Vintage Cap ($50.00) and WEATHER HAUS's SIENNE acetate glasses ($71.74). The four come to about $231 at list and $85 with the dupes below.",
+    "items": [
+      {
+        "role": "Striped fleece high-neck jacket",
+        "original": {
+          "brand": "CLOVE",
+          "name": "Striped Fleece High-Neck Jacket — Camel",
+          "query": "clove striped fleece high neck jacket camel",
+          "price": 62.04,
+          "src": "readytofashion.com / CLOVE, ₩85,610 (≈US$62.04 @ ₩1,380/$)",
+          "officialUrl": "https://clove.kr/product/striped-fleece-high-neck-jacket-camel/2708/category/88/display/1/"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women Striped Fleece Sherpa Jacket Color Block Quarter Zip",
+          "price": 40.99,
+          "retailer": "amazon",
+          "query": "striped fleece jacket women",
+          "src": "amazon.com US$40.99"
+        },
+        "note": "The camel fleece with brown and sky-blue stripes that Song Hye-kyo wore on her Gyeongju walk is CLOVE's Striped Fleece High-Neck Jacket. Amazon's Women Striped Fleece Sherpa Jacket Color Block Quarter Zip is the $21.05-cheaper striped fleece jacket in this edit.",
+        "matchScore": "82% Silhouette Match",
+        "compareNote": "Same: camel fleece jacket with horizontal stripes and a high neck · Diff: CLOVE is a snap-button high-neck with banded cuffs, the dupe is a quarter-zip colour-block fleece",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Blue outline ball cap",
+        "original": {
+          "brand": "LLEGE",
+          "name": "JUBANGWOL OUTLINE CAP — Blue",
+          "query": "llege jubangwol outline cap",
+          "price": 47.1,
+          "src": "readytofashion.com / LLEGE, ₩65,000 (≈US$47.10 @ ₩1,380/$)",
+          "officialUrl": "https://llege.co/products/jubangwol-outline-cap"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "5/6 Packs Vintage Washed Plain Baseball Cap Distressed",
+          "price": 18.99,
+          "retailer": "amazon",
+          "query": "washed baseball cap women",
+          "src": "amazon.com US$18.99"
+        },
+        "note": "The blue-green ball cap she pulled on to match the jacket's sky-blue stripes is LLEGE's JUBANGWOL Outline Cap. Amazon's 5/6 Packs Vintage Washed Plain Baseball Cap Distressed is the $28.11-cheaper washed ball cap in this edit.",
+        "matchScore": "84% Colour Match",
+        "compareNote": "Same: a washed cotton ball cap in a muted blue-green tone · Diff: LLEGE is an embroidered outline cap, the dupe is a plain washed multi-pack",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Vintage applique cap",
+        "original": {
+          "brand": "AVIE MUAH",
+          "name": "Abie Applique Vintage Cap — Grey",
+          "query": "avie muah applique vintage cap grey",
+          "price": 50.0,
+          "src": "readytofashion.com / ÀVIE MUAH, ₩69,000 (≈US$50.00 @ ₩1,380/$)",
+          "officialUrl": "https://aviemuah.com/product/detail.html?product_no=2760"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Solid Corduroy 100% Cotton Vintage Unisex Baseball Cap — Brown",
+          "price": 14.99,
+          "retailer": "amazon",
+          "query": "vintage corduroy baseball cap",
+          "src": "amazon.com US$14.99"
+        },
+        "note": "The second cap from the same vlog — a grey vintage-washed cap with a small applique — is AVIE MUAH's Abie cap. Amazon's Solid Corduroy 100% Cotton Vintage Unisex Baseball Cap — Brown is the $35.01-cheaper vintage applique cap in this edit.",
+        "matchScore": "78% Style Match",
+        "compareNote": "Same: a washed, unstructured vintage ball cap with a small front patch · Diff: AVIE MUAH is an applique vintage cap, the dupe is a plain corduroy vintage cap",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Clear acetate glasses",
+        "original": {
+          "brand": "WEATHER HAUS",
+          "name": "SIENNE Acetate Glasses",
+          "query": "weather haus sienne acetate glasses",
+          "price": 71.74,
+          "src": "readytofashion.com / WEATHER HAUS, ₩99,000 (≈US$71.74 @ ₩1,380/$)",
+          "officialUrl": "https://www.weatherhaus.com/eyeglass/?idx=101"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Classic Clear Lens Glasses for Women Men Thick Square Frame — 2 Pack",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "acetate glasses frames women",
+          "src": "amazon.com US$9.99"
+        },
+        "note": "The clear-frame acetate glasses she wears in the vlog are WEATHER HAUS's SIENNE. Amazon's Classic Clear Lens Glasses for Women Men Thick Square Frame — 2 Pack is the $61.75-cheaper clear acetate glasses in this edit.",
+        "matchScore": "80% Silhouette Match",
+        "compareNote": "Same: a thick clear acetate square frame that reads as a fashion pair · Diff: WEATHER HAUS is a SIENNE acetate frame, the dupe is a clear-lens square fashion pair",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Karina (aespa)",
+    "show": "Airport Fashion",
+    "episode": "Incheon International Airport — November 9, 2026 · departing for Atlanta",
+    "shopQuery": {
+      "amazon": "reversible down jacket women",
+      "yesstyle": "puffer jacket"
+    },
+    "eyebrow": "K-Idol Airport & Stage",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "airport",
+      "winter",
+      "puffer",
+      "prada",
+      "aespa"
+    ],
+    "styles": [
+      "seoul-street"
+    ],
+    "mood": [
+      "glam",
+      "cozy"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "airport"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Karina",
+    "section": "fashion",
+    "slug": "karina-incheon-airport-prada-reversible-down-jacket",
+    "title": "Karina's Incheon Airport Look: Prada Reversible Re-Nylon Down Jacket, Route Tote & Black Wide Denim",
+    "image": "assets/img/look-karina-incheon-airport-prada-reversible-down-jacket.jpg",
+    "alt": "aespa's Karina at Incheon Airport in the Prada blue reversible re-nylon down jacket carrying the Route tote, November 9, 2026",
+    "credit": "READY TO FASHION — Karina's Prada Reversible Re-Nylon Down Jacket (Blue) (readytofashion.com)",
+    "blurb": "Karina's November 9 airport look is luxury outerwear worn casually: Prada's Reversible Re-Nylon Down Jacket in blue ($4,021.74), the Route Large Leather Tote in black ($5,144.93) and a pair of black wide-leg jeans ($44.97). The three come to about $9,212 at list and $209 with the dupes below.",
+    "items": [
+      {
+        "role": "Reversible nylon down jacket",
+        "original": {
+          "brand": "Prada",
+          "name": "Reversible Re-Nylon Down Jacket — Blue",
+          "query": "prada reversible re-nylon down jacket",
+          "price": 4021.74,
+          "src": "readytofashion.com / Prada, ₩5,550,000 (≈US$4,021.74 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Polar Women's Packable Down Jacket",
+          "price": 99.99,
+          "retailer": "amazon",
+          "query": "reversible down jacket women",
+          "src": "amazon.com US$99.99"
+        },
+        "note": "The navy-and-brown reversible down jacket Karina wore leaving for Atlanta is Prada's Reversible Re-Nylon Down Jacket. Amazon's Polar Women's Packable Down Jacket is the $3921.75-cheaper reversible down jacket in this edit.",
+        "matchScore": "76% Silhouette Match",
+        "compareNote": "Same: a short, volume-sleeve down jacket worn open over a cropped tee · Diff: Prada is a reversible re-nylon goose-down jacket, the dupe is a packable down jacket",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Large leather tote",
+        "original": {
+          "brand": "Prada",
+          "name": "Route Large Leather Tote Bag — Black",
+          "query": "prada route large leather tote",
+          "price": 5144.93,
+          "src": "readytofashion.com / Prada, ₩7,100,000 (≈US$5,144.93 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Genuine Leather Work Tote Bag for Women Leather Purse Handbags",
+          "price": 69.99,
+          "retailer": "amazon",
+          "query": "black leather tote bag women",
+          "src": "amazon.com US$69.99"
+        },
+        "note": "The black leather tote she carried with the down jacket is Prada's Route Large Leather Tote. Amazon's Genuine Leather Work Tote Bag for Women Leather Purse Handbags is the $5074.94-cheaper black leather tote in this edit.",
+        "matchScore": "78% Silhouette Match",
+        "compareNote": "Same: a large black leather tote that fits a weekend for a long-haul flight · Diff: Prada is the soft Route leather tote, the dupe is a structured leather work tote",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Black wide-leg jeans",
+        "original": {
+          "brand": "Levi's",
+          "name": "318 Shaping Wide-Leg Jeans — Black",
+          "query": "levi 318 shaping wide leg jeans black",
+          "price": 44.97,
+          "src": "amazon.com US$44.97 (look-alike)"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Casual High Waisted Jeans Stretch Wide Leg Loose Denim Pants",
+          "price": 38.83,
+          "retailer": "amazon",
+          "query": "black wide leg jeans women",
+          "src": "amazon.com US$38.83"
+        },
+        "note": "The black wide jeans that balance the puffy jacket are a close look-alike pair. Amazon's Women's Casual High Waisted Jeans Stretch Wide Leg Loose Denim Pants is the $6.14-cheaper black wide-leg denim in this edit.",
+        "matchScore": "78% Silhouette Match",
+        "compareNote": "Same: high-waisted black wide-leg jeans belted under a cropped puffer · Diff: Levi's 318 is a shaping wide-leg jean, the dupe is a stretch wide-leg loose jean",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Wonyoung (IVE)",
+    "show": "Pop-up Event",
+    "episode": "Dr. Althea Seongsu pop-up — November 10, 2026 (Instagram, Nov 11)",
+    "shopQuery": {
+      "amazon": "black ribbed knit top white collar",
+      "yesstyle": "collar knit top"
+    },
+    "eyebrow": "K-Idol Pop-up Style",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "popup",
+      "preppy",
+      "rib-knit",
+      "pleated-skirt",
+      "ive"
+    ],
+    "styles": [
+      "office-chic"
+    ],
+    "mood": [
+      "elegant"
+    ],
+    "season": [
+      "fall",
+      "winter"
+    ],
+    "occasion": [
+      "event",
+      "everyday"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Wonyoung",
+    "section": "fashion",
+    "slug": "wonyoung-dr-althea-popup-nana-jacqueline-collar-knit",
+    "title": "Wonyoung's Dr. Althea Pop-up Look: NANA JACQUELINE Collar Rib Knit, BLACKUP Check Pleats & Black Loafers",
+    "image": "assets/img/look-wonyoung-dr-althea-popup-nana-jacqueline-collar-knit.jpg",
+    "alt": "IVE's Wonyoung at the Dr. Althea Seongsu pop-up in a black NANA JACQUELINE rib knit with white collar and a grey check pleated skirt, November 10, 2026",
+    "credit": "READY TO FASHION — Wonyoung's NANA JACQUELINE Claudette Contrast Collar Rib Knit Top (readytofashion.com)",
+    "blurb": "Wonyoung's Dr. Althea pop-up look is preppy in black and grey: NANA JACQUELINE's Claudette Contrast Collar Rib Knit Top ($269.57), BLACKUP's Delo Check Pleats Mini Skirt Pants ($20.87) and a pair of black loafers ($51.53). The three come to about $342 at list and $65 with the dupes below.",
+    "items": [
+      {
+        "role": "Contrast-collar rib knit top",
+        "original": {
+          "brand": "NANA JACQUELINE",
+          "name": "Claudette Contrast Collar Rib Knit Black Top",
+          "query": "nana jacqueline claudette contrast collar rib knit black",
+          "price": 269.57,
+          "src": "readytofashion.com / NANA JACQUELINE, ₩372,000 (≈US$269.57 @ ₩1,380/$)",
+          "officialUrl": "https://nanajacqueline.com/en-kr/products/claudette-contrast-collar-rib-knit-black-top"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Knitted Collared Sweaters Long Sleeve V-Neck Polo Shirts",
+          "price": 14.99,
+          "retailer": "amazon",
+          "query": "black ribbed knit top white collar",
+          "src": "amazon.com US$14.99"
+        },
+        "note": "The black rib knit with a white satin shirt collar and cuffs that Wonyoung wore to the Dr. Althea pop-up is NANA JACQUELINE's Claudette top. Amazon's Women's Knitted Collared Sweaters Long Sleeve V-Neck Polo Shirts is the $254.58-cheaper contrast-collar rib knit in this edit.",
+        "matchScore": "84% Style Match",
+        "compareNote": "Same: a fitted black rib knit with a white contrast collar and cuffs · Diff: NANA JACQUELINE is a satin-collar rib knit, the dupe is a collared V-neck knit polo",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Check pleated mini skirt",
+        "original": {
+          "brand": "BLACKUP",
+          "name": "[MADE] Delo Check Pleats Mini Skirt Pants",
+          "query": "grey check pleated mini skirt",
+          "price": 20.87,
+          "src": "readytofashion.com / BLACKUP, ₩28,800 (≈US$20.87 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Mini Skirts for Women Casual Micro Y2K Pleated Skirt",
+          "price": 16.99,
+          "retailer": "amazon",
+          "query": "grey plaid pleated mini skirt",
+          "src": "amazon.com US$16.99"
+        },
+        "note": "The grey check pleated skirt that turns the knit into a preppy look is BLACKUP's Delo skirt — built with hidden shorts. Amazon's Mini Skirts for Women Casual Micro Y2K Pleated Skirt is the $3.88-cheaper check pleated skirt in this edit.",
+        "matchScore": "80% Silhouette Match",
+        "compareNote": "Same: a grey check pleated mini skirt with a clean school-uniform line · Diff: BLACKUP is a check pleated skort, the dupe is a plain pleated micro skirt",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Black loafers",
+        "original": {
+          "brand": "Rezzi",
+          "name": "Rezzi Perforated Loafer",
+          "query": "rezzi perforated loafer black",
+          "price": 51.53,
+          "src": "amazon.com US$51.53 (look-alike)"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Loafers for Women Comfortable Wide Width Business Work Flats Shoes",
+          "price": 32.99,
+          "retailer": "amazon",
+          "query": "black loafers women",
+          "src": "amazon.com US$32.99"
+        },
+        "note": "The black loafers that finish the preppy line are a close look-alike pair. Amazon's Loafers for Women Comfortable Wide Width Business Work Flats Shoes is the $18.54-cheaper black loafers in this edit.",
+        "matchScore": "74% Style Match",
+        "compareNote": "Same: a black leather penny-style loafer worn with a pleated skirt · Diff: Rezzi is a perforated leather loafer, the dupe is a comfort work loafer",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Winter (aespa)",
+    "show": "Dance Challenge",
+    "episode": "aespa official short — 'KISS N TELL' challenge with Karina (Nov 28, 2026)",
+    "shopQuery": {
+      "amazon": "reversible fur trim blouson jacket",
+      "yesstyle": "fur trim blouson"
+    },
+    "eyebrow": "K-Idol Stage & Street",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "challenge",
+      "winter",
+      "blouson",
+      "fur-trim",
+      "aespa"
+    ],
+    "styles": [
+      "seoul-street"
+    ],
+    "mood": [
+      "cozy",
+      "street"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "stage",
+      "everyday"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Winter",
+    "section": "fashion",
+    "slug": "winter-kiss-n-tell-atelier-nain-reversible-blouson",
+    "title": "aespa Winter's KISS N TELL Look: ATELIER NAIN Reversible Fur Trim Blouson, DAUSPICE Track Pants & White Tee",
+    "image": "assets/img/look-winter-kiss-n-tell-atelier-nain-reversible-blouson.jpg",
+    "alt": "aespa's Winter in the ATELIER NAIN light grey reversible fur-trim blouson and black wide track pants in the KISS N TELL challenge, November 28, 2026",
+    "credit": "READY TO FASHION — Winter's ATELIER NAIN (JP-626) Reversible Fur Trim Blouson Jumper (Light Grey) (readytofashion.com)",
+    "blurb": "Winter's KISS N TELL challenge look pairs a puffy top with wide track pants: ATELIER NAIN's Reversible Fur Trim Blouson Jumper in light grey ($182.10), DAUSPICE's Hooligan Wide Track Pants in black ($51.59) and a plain white inner tee ($9.33). The three come to about $243 at list and $92 with the dupes below.",
+    "items": [
+      {
+        "role": "Reversible fur-trim blouson",
+        "original": {
+          "brand": "ATELIER NAIN",
+          "name": "(JP-626) Reversible Fur Trim Blouson Jumper — Light Grey",
+          "query": "atelier nain jp-626 reversible fur trim blouson",
+          "price": 182.1,
+          "src": "readytofashion.com / ATELIER NAIN, ₩251,300 (≈US$182.10 @ ₩1,380/$)",
+          "officialUrl": "https://www.nain.co.kr/shop/shopdetail.html?branduid=2312622"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women Reversible Puffer Faux Fur Winter Jacket",
+          "price": 65.99,
+          "retailer": "amazon",
+          "query": "reversible fur trim blouson jacket",
+          "src": "amazon.com US$65.99"
+        },
+        "note": "The light grey reversible blouson Winter zipped up for the KISS N TELL challenge is ATELIER NAIN's JP-626. Amazon's Women Reversible Puffer Faux Fur Winter Jacket is the $116.11-cheaper reversible fur-trim blouson in this edit.",
+        "matchScore": "80% Silhouette Match",
+        "compareNote": "Same: a short, puffy reversible blouson with a fur-trim collar and cuffs · Diff: ATELIER NAIN is a nylon-and-fur reversible blouson, the dupe is a reversible faux-fur puffer",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Black wide track pants",
+        "original": {
+          "brand": "DAUSPICE",
+          "name": "(DUC) Hooligan Wide Track Pants — Black",
+          "query": "dauspice hooligan wide track pants black",
+          "price": 51.59,
+          "src": "readytofashion.com / DAUSPICE, ₩71,200 (≈US$51.59 @ ₩1,380/$)",
+          "officialUrl": "https://dauspice.com/product/detail.html?product_no=639"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's pants Wide Leg High Waist with Pockets Loose Stretch Casual",
+          "price": 19.99,
+          "retailer": "amazon",
+          "query": "black wide track pants women",
+          "src": "amazon.com US$19.99"
+        },
+        "note": "The black wide track pants that ground the puffy top are DAUSPICE's Hooligan Wide Track Pants. Amazon's Women's pants Wide Leg High Waist with Pockets Loose Stretch Casual is the $31.60-cheaper wide track pants in this edit.",
+        "matchScore": "78% Silhouette Match",
+        "compareNote": "Same: a loose, wide black track pant that runs long under a short blouson · Diff: DAUSPICE is a wide track pant with side striping, the dupe is a plain wide-leg pant",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "White inner tee",
+        "original": {
+          "brand": "Amazon Essentials",
+          "name": "Cotton Basic T Shirts for Women — Crew Neck Short Sleeve",
+          "query": "white tee women",
+          "price": 9.33,
+          "src": "amazon.com US$9.33 (look-alike)"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Womens Short Sleeve T Shirt Basic Summer Top",
+          "price": 5.59,
+          "retailer": "amazon",
+          "query": "white fitted t shirt women",
+          "src": "amazon.com US$5.59"
+        },
+        "note": "The plain white tee that shows at the stand collar is a simple cotton look-alike. Amazon's Womens Short Sleeve T Shirt Basic Summer Top is the $3.74-cheaper white crew-neck tee in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a plain white crew-neck tee worn under an open blouson collar · Diff: Amazon Essentials is a basic cotton tee, the dupe is a fitted basic short-sleeve top",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Wonhee (ILLIT)",
+    "show": "Dance Challenge",
+    "episode": "TWICE Nayeon 'BABY ANGEL' challenge video (Nov 25, 2026) — TWICE official X",
+    "shopQuery": {
+      "amazon": "oatmeal deep v neck knit sweater",
+      "yesstyle": "deep v neck sweater"
+    },
+    "eyebrow": "K-Idol Challenge Style",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "challenge",
+      "knit",
+      "tone-on-tone",
+      "illit",
+      "winter"
+    ],
+    "styles": [
+      "clean-girl",
+      "seoul-street"
+    ],
+    "mood": [
+      "cozy",
+      "elegant"
+    ],
+    "season": [
+      "fall",
+      "winter"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Wonhee",
+    "section": "fashion",
+    "slug": "wonhee-baby-angel-challenge-glowny-deep-vneck-knit",
+    "title": "ILLIT Wonhee's BABY ANGEL Challenge Look: GLOWNY Deep V-Neck Knit, White Wide Pants & Black Belt",
+    "image": "assets/img/look-wonhee-baby-angel-challenge-glowny-deep-vneck-knit.jpg",
+    "alt": "ILLIT's Wonhee in the GLOWNY oatmeal loose deep V-neck knit and white wide pants in the BABY ANGEL challenge video, November 25, 2026",
+    "credit": "READY TO FASHION — Wonhee's GLOWNY G Loose Deep V-Neck Knit (Oatmeal) (readytofashion.com)",
+    "blurb": "Wonhee's BABY ANGEL challenge look is soft oatmeal on white: GLOWNY's G Loose Deep V-Neck Knit ($103.04), white wide-leg pants ($39.99) and a thin black belt ($22.50). The three come to about $166 at list and $76 with the dupes below.",
+    "items": [
+      {
+        "role": "Loose deep V-neck knit",
+        "original": {
+          "brand": "GLOWNY",
+          "name": "G Loose Deep V-Neck Knit — Oatmeal",
+          "query": "glowny g loose deep v-neck knit oatmeal",
+          "price": 103.04,
+          "src": "readytofashion.com / GLOWNY, ₩142,200 (≈US$103.04 @ ₩1,380/$)",
+          "officialUrl": "https://glowny.co.kr/product/g-loose-deep-v-neck-knit-oatmeal/6187/display/1"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Deep V Neck Sweaters Loose Bishop Sleeve Knit Pullovers",
+          "price": 35.99,
+          "retailer": "amazon",
+          "query": "oatmeal deep v neck knit sweater",
+          "src": "amazon.com US$35.99"
+        },
+        "note": "The oatmeal knit with a deep V layered over a white tee that Wonhee wore in the BABY ANGEL challenge is GLOWNY's G Loose Deep V-Neck Knit. Amazon's Women's Deep V Neck Sweaters Loose Bishop Sleeve Knit Pullovers is the $67.05-cheaper deep V-neck knit in this edit.",
+        "matchScore": "82% Silhouette Match",
+        "compareNote": "Same: a loose oatmeal knit with a deep V-neck worn over a white tee · Diff: GLOWNY is a wool-blend deep V knit, the dupe is a loose bishop-sleeve V-neck sweater",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "White wide-leg pants",
+        "original": {
+          "brand": "Amazon",
+          "name": "Women's High Waisted Wide Leg Dress Pants — White",
+          "query": "white wide leg dress pants women",
+          "price": 39.99,
+          "src": "amazon.com US$39.99 (look-alike)"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Wide Leg Jeans High Waisted Stretchy Denim Pants",
+          "price": 31.49,
+          "retailer": "amazon",
+          "query": "white wide leg pants women",
+          "src": "amazon.com US$31.49"
+        },
+        "note": "The white wide pants that keep the outfit tone-on-tone are a clean look-alike pair. Amazon's Women's Wide Leg Jeans High Waisted Stretchy Denim Pants is the $8.50-cheaper white wide-leg pants in this edit.",
+        "matchScore": "76% Silhouette Match",
+        "compareNote": "Same: high-waisted white wide-leg pants worn with a black belt · Diff: the look-alike is a tailored dress pant, the dupe is a stretch wide-leg jean",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Black leather belt",
+        "original": {
+          "brand": "Amazon",
+          "name": "Women's Genuine Leather Casual Jean Round Buckle Belt",
+          "query": "black leather round buckle belt women",
+          "price": 22.5,
+          "src": "amazon.com US$22.50 (look-alike)"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women Leather Belt for Jeans Dresses Pants — Gold Buckle",
+          "price": 8.99,
+          "retailer": "amazon",
+          "query": "black leather belt women",
+          "src": "amazon.com US$8.99"
+        },
+        "note": "The thin black belt that marks the waist over the white pants is a simple leather look-alike. Amazon's Women Leather Belt for Jeans Dresses Pants — Gold Buckle is the $13.51-cheaper black leather belt in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a slim black leather belt with a round buckle · Diff: the look-alike is a genuine leather round-buckle belt, the dupe is a gold-buckle waist belt",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Seulgi (Red Velvet)",
+    "show": "Brand Event",
+    "episode": "Marie Claire Seongsu Marche opening event — December 22, 2026",
+    "shopQuery": {
+      "amazon": "rabbit jacquard knit zip up",
+      "yesstyle": "jacquard knit zip cardigan"
+    },
+    "eyebrow": "K-Idol Event Style",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "event",
+      "jacquard",
+      "muffler",
+      "winter",
+      "red-velvet"
+    ],
+    "styles": [
+      "seoul-street"
+    ],
+    "mood": [
+      "sweet",
+      "cozy"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "event"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Seulgi",
+    "section": "fashion",
+    "slug": "seulgi-marieclaire-rabbit-jacquard-zipup",
+    "title": "Red Velvet Seulgi's Marie Claire Event Look: Rabbit Jacquard Zip-Up, Red Fuzzy Muffler, Leg Warmers & Platform Boots",
+    "image": "assets/img/look-seulgi-marieclaire-rabbit-jacquard-zipup.jpg",
+    "alt": "Red Velvet's Seulgi at the Marie Claire Seongsu Marche opening in an ivory rabbit jacquard knit zip-up with a red muffler and black skirt, December 22, 2026",
+    "credit": "READY TO FASHION — Seulgi's MARIE CLAIRE Rabbit Jacquard Wool Knit Zip-Up (readytofashion.com)",
+    "blurb": "Seulgi's December 22 Marie Claire event look keeps the jacquard zip-up as the hero: MARIE CLAIRE's Rabbit Jacquard Wool Knit Zip-Up ($53.12), her red Fuzzy Solid Muffler ($42.75), a black mini skirt ($17.99), white leg warmers ($12.99) and black platform boots ($58.41). The five come to about $185 at list and $118 with the dupes below.",
+    "items": [
+      {
+        "role": "Rabbit jacquard zip-up knit",
+        "original": {
+          "brand": "MARIE CLAIRE",
+          "name": "Rabbit Jacquard Wool Knit Zip-Up — Ivory",
+          "query": "marie claire rabbit jacquard wool knit zip up",
+          "price": 53.12,
+          "src": "readytofashion.com / MARIE CLAIRE, ₩73,300 (≈US$53.12 @ ₩1,380/$)",
+          "officialUrl": "https://themarieclaire.com/product/%EB%9E%98%EB%B9%97-%EC%9E%90%EC%B9%B4%EB%93%9C-%EC%9A%B8-%EB%8B%88%ED%8A%B8-%EC%A7%91%EC%97%85/6218/category/1565/d"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Womens Fair Isle Rabbit Motif Zip Cardigan Sweater",
+          "price": 37.99,
+          "retailer": "amazon",
+          "query": "rabbit jacquard knit zip up",
+          "src": "amazon.com US$37.99"
+        },
+        "note": "The ivory zip-up with black ribboned rabbits and hearts that Seulgi zipped to the collar is MARIE CLAIRE's Rabbit Jacquard Wool Knit Zip-Up. Amazon's Womens Fair Isle Rabbit Motif Zip Cardigan Sweater is the $15.13-cheaper rabbit jacquard zip-up in this edit.",
+        "matchScore": "84% Style Match",
+        "compareNote": "Same: an ivory fair-isle zip cardigan with rabbit and heart motifs and red accents · Diff: MARIE CLAIRE is a rabbit jacquard wool-blend zip-up, the dupe is a Fair Isle rabbit zip cardigan",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Fuzzy solid muffler",
+        "original": {
+          "brand": "MARIE CLAIRE",
+          "name": "Fuzzy Solid Muffler — Red",
+          "query": "marie claire fuzzy solid muffler red",
+          "price": 42.75,
+          "src": "readytofashion.com / MARIE CLAIRE, ₩59,000 (≈US$42.75 @ ₩1,380/$)",
+          "officialUrl": "https://themarieclaire.com/product/%ED%8D%BC%EC%A7%80-%EC%86%94%EB%A6%AC%EB%93%9C-%EB%A8%B8%ED%94%8C%EB%9F%AC/"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Long Women's Faux Fur Collar Scarf Wrap for Winter",
+          "price": 18.99,
+          "retailer": "amazon",
+          "query": "red faux fur muffler",
+          "src": "amazon.com US$18.99"
+        },
+        "note": "The red muffler she wrapped around her neck matches the red motifs on the zip-up — MARIE CLAIRE's Fuzzy Solid Muffler. Amazon's Long Women's Faux Fur Collar Scarf Wrap for Winter is the $23.76-cheaper fuzzy muffler in this edit.",
+        "matchScore": "82% Colour Match",
+        "compareNote": "Same: a soft red fuzzy scarf that echoes the red jacquard accents · Diff: MARIE CLAIRE is a fluffy solid muffler, the dupe is a faux-fur collar scarf",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Black mini skirt",
+        "original": {
+          "brand": "Amazon",
+          "name": "Women's Slit High Waisted Mini Skirt Y2K Club Skort",
+          "query": "black high waisted mini skirt",
+          "price": 17.99,
+          "src": "amazon.com US$17.99 (look-alike)"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Mini Skirt for Women with Shorts Underneath Stretchy Low Rise Y2k Skorts",
+          "price": 13.99,
+          "retailer": "amazon",
+          "query": "black mini skirt",
+          "src": "amazon.com US$13.99"
+        },
+        "note": "The black mini skirt that keeps the ivory knit as the hero is a plain look-alike. Amazon's Mini Skirt for Women with Shorts Underneath Stretchy Low Rise Y2k Skorts is the $4.00-cheaper black mini skirt in this edit.",
+        "matchScore": "78% Style Match",
+        "compareNote": "Same: a short black skirt worn with black tights and white leg warmers · Diff: the look-alike is a slit high-waisted skort, the dupe is a low-rise stretch skort",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "White leg warmers",
+        "original": {
+          "brand": "Amazon",
+          "name": "Winter Fleece Lined Leg Warmers for Women",
+          "query": "white fleece leg warmers",
+          "price": 12.99,
+          "src": "amazon.com US$12.99 (look-alike)"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "2 Pcs Leg Warmers Y2k — Cute Kawaii Cream Legwarmers",
+          "price": 5.99,
+          "retailer": "amazon",
+          "query": "white leg warmers",
+          "src": "amazon.com US$5.99"
+        },
+        "note": "The white leg warmers over black tights are the balletcore touch Seulgi added below the knee. Amazon's 2 Pcs Leg Warmers Y2k — Cute Kawaii Cream Legwarmers is the $7.00-cheaper white leg warmers in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: white knit leg warmers worn over black tights and under black boots · Diff: the look-alike is a fleece-lined winter leg warmer, the dupe is a 2-pack Y2K cream leg warmer",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Black platform boots",
+        "original": {
+          "brand": "Amazon",
+          "name": "Women's Platform Combat Boots — Lace Up Chunky Ankle Booties",
+          "query": "black platform combat boots women",
+          "price": 58.41,
+          "src": "amazon.com US$58.41 (look-alike)"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women Platform Combat Goth Lace Up Ankle Boots",
+          "price": 40.99,
+          "retailer": "amazon",
+          "query": "platform boots women",
+          "src": "amazon.com US$40.99"
+        },
+        "note": "The black lug-sole boots that finish the look are a close look-alike pair. Amazon's Women Platform Combat Goth Lace Up Ankle Boots is the $17.42-cheaper black platform boots in this edit.",
+        "matchScore": "80% Silhouette Match",
+        "compareNote": "Same: black chunky platform ankle boots worn under white leg warmers · Diff: the look-alike is a zippered chunky combat boot, the dupe is a goth lace-up platform ankle boot",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Gawon (MEOVV)",
+    "show": "Instagram Look",
+    "episode": "MEOVV Gawon — Instagram photo, December 21, 2026",
+    "shopQuery": {
+      "amazon": "beige faux fur half coat women",
+      "yesstyle": "fur coat"
+    },
+    "eyebrow": "K-Idol Street Style",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "instagram",
+      "fur-coat",
+      "cable-knit",
+      "meovv",
+      "winter"
+    ],
+    "styles": [
+      "seoul-street"
+    ],
+    "mood": [
+      "glam",
+      "cozy"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Gawon",
+    "section": "fashion",
+    "slug": "gawon-franticservice-mellow-half-fur-coat",
+    "title": "MEOVV Gawon's Fur Coat Look: FRANTICSERVICE Mellow Half Fur Coat, ETMON Cable Knit & Light Wide Jeans",
+    "image": "assets/img/look-gawon-franticservice-mellow-half-fur-coat.jpg",
+    "alt": "MEOVV's Gawon in the FRANTICSERVICE beige Mellow Half Fur Coat over an ETMON cable knit with light wide jeans, December 21, 2026",
+    "credit": "READY TO FASHION — Gawon's FRANTICSERVICE Mellow Half Fur Coat (Beige) (readytofashion.com)",
+    "blurb": "Gawon's December 21 Instagram look is a soft beige fur coat over knit: FRANTICSERVICE's Mellow Half Fur Coat ($288.41), ETMON's Boat-Neck Cable Knit Pullover ($65.22) and light-wash wide jeans ($38.99). The three come to about $393 at list and $119 with the dupes below.",
+    "items": [
+      {
+        "role": "Half fur coat",
+        "original": {
+          "brand": "FRANTICSERVICE",
+          "name": "Mellow Half Fur Coat — Beige",
+          "query": "franticservice mellow half fur coat beige",
+          "price": 288.41,
+          "src": "readytofashion.com / FRANTICSERVICE, ₩398,000 (≈US$288.41 @ ₩1,380/$)",
+          "officialUrl": "https://franticservice.com/product/3rd-re-%EB%A9%9C%EB%A1%9C%EC%9A%B0-%ED%95%98%ED%94%84-%ED%8D%BC-%EC%BD%94%ED%8A%B8-%EB%B2%A0%EC%9D%B4%EC%A7%80/291/"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Womens Faux Fur Coat Long Sleeve Fluffy Lapel Shaggy Jacket — Short Outerwear",
+          "price": 42.99,
+          "retailer": "amazon",
+          "query": "beige faux fur half coat women",
+          "src": "amazon.com US$42.99"
+        },
+        "note": "The beige-and-ivory half fur coat Gawon posed in for her December 21 Instagram photo is FRANTICSERVICE's Mellow Half Fur Coat. Amazon's Womens Faux Fur Coat Long Sleeve Fluffy Lapel Shaggy Jacket — Short Outerwear is the $245.42-cheaper half fur coat in this edit.",
+        "matchScore": "78% Silhouette Match",
+        "compareNote": "Same: a hip-length shaggy beige fur coat with a collarless V neck · Diff: FRANTICSERVICE is a shaggy half fur coat, the dupe is a fuzzy short faux-fur jacket",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Boat-neck cable knit",
+        "original": {
+          "brand": "ETMON",
+          "name": "Boat-Neck Cable Knit Pullover",
+          "query": "etmon boat neck cable knit pullover",
+          "price": 65.22,
+          "src": "readytofashion.com / ETMON, ₩90,000 (≈US$65.22 @ ₩1,380/$)",
+          "officialUrl": "https://etmon.co.kr/product/detail.html?product_no=3028&cate_no=103&display_group=1"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Oversized Cable Knit Sweaters 2026 Fall Outfits",
+          "price": 39.99,
+          "retailer": "amazon",
+          "query": "white cable knit sweater",
+          "src": "amazon.com US$39.99"
+        },
+        "note": "The cable knit peeking through the coat's open V neck is ETMON's Boat-Neck Cable Knit Pullover. Amazon's Women's Oversized Cable Knit Sweaters 2026 Fall Outfits is the $25.23-cheaper cable knit pullover in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a boat-neck cable knit pullover layered under the fur coat · Diff: ETMON is a boat-neck cable knit, the dupe is an oversized cable knit sweater",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Light-wash wide jeans",
+        "original": {
+          "brand": "Amazon",
+          "name": "Womens Wide Leg Jeans Lightweight Soft Denim Pants with Pockets",
+          "query": "light blue wide leg jeans women",
+          "price": 38.99,
+          "src": "amazon.com US$38.99 (look-alike)"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Womens High Waisted Wide Leg Jeans Stretchy Distressed Denim Pants",
+          "price": 35.99,
+          "retailer": "amazon",
+          "query": "light blue wide leg jeans women",
+          "src": "amazon.com US$35.99"
+        },
+        "note": "The light-wash wide jeans she paired with the beige coat are a relaxed look-alike pair. Amazon's Womens High Waisted Wide Leg Jeans Stretchy Distressed Denim Pants is the $3.00-cheaper light-wash wide jeans in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: light-blue wide-leg jeans that keep the whole outfit in a bright tone · Diff: the look-alike is a lightweight soft wide-leg jean, the dupe is a high-waisted stretch wide-leg jean",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Suzy",
+    "show": "You Quiz on the Block",
+    "episode": "tvN You Quiz on the Block — recording Dec 9, aired Dec 23, 2026",
+    "shopQuery": {
+      "amazon": "floral embroidered cardigan women",
+      "yesstyle": "floral embroidered cardigan"
+    },
+    "eyebrow": "K-Idol/TV Guest Style",
+    "cat": "idol",
+    "tags": [
+      "womenswear",
+      "tv",
+      "cardigan",
+      "floral",
+      "blush",
+      "winter"
+    ],
+    "styles": [
+      "clean-girl"
+    ],
+    "mood": [
+      "elegant"
+    ],
+    "season": [
+      "winter",
+      "spring"
+    ],
+    "occasion": [
+      "event",
+      "everyday"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Suzy",
+    "section": "fashion",
+    "slug": "suzy-you-quiz-erdem-floral-cardigan",
+    "title": "Suzy's You Quiz Look: ERDEM Floral Embroidered Cardigan, Blush Satin Midi Skirt & Pearl Studs",
+    "image": "assets/img/look-suzy-you-quiz-erdem-floral-cardigan.jpg",
+    "alt": "Suzy at her tvN You Quiz on the Block recording in the ERDEM blush floral embroidered cardigan, December 2026",
+    "credit": "READY TO FASHION — Suzy's ERDEM Floral Embroidered Cardigan (Blush) (readytofashion.com)",
+    "blurb": "Suzy's You Quiz recording look is a blush floral cardigan matched to a satin skirt: ERDEM's Floral Embroidered Cardigan ($920.58), a blush satin midi skirt ($39.99) and small pearl stud earrings ($15.99). The three come to about $977 at list and $78 with the dupes below.",
+    "items": [
+      {
+        "role": "Floral embroidered cardigan",
+        "original": {
+          "brand": "Erdem",
+          "name": "Floral Embroidered Cardigan — Blush",
+          "query": "erdem floral embroidered cardigan blush",
+          "price": 920.58,
+          "src": "readytofashion.com / ERDEM, ₩1,270,400 (≈US$920.58 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Floral Cardigan Sweaters Button Down Wool Blend",
+          "price": 33.99,
+          "retailer": "amazon",
+          "query": "floral embroidered cardigan women",
+          "src": "amazon.com US$33.99"
+        },
+        "note": "The blush cardigan with burgundy poppies embroidered down the front that Suzy wore for her You Quiz recording is ERDEM's Floral Embroidered Cardigan. Amazon's Women's Floral Cardigan Sweaters Button Down Wool Blend is the $886.59-cheaper embroidered cardigan in this edit.",
+        "matchScore": "76% Style Match",
+        "compareNote": "Same: a blush-pink knit cardigan with floral embroidery and covered buttons · Diff: Erdem is a wool-blend embroidered cardigan, the dupe is a floral button-down cardigan",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Blush satin midi skirt",
+        "original": {
+          "brand": "Amazon",
+          "name": "Women's Satin High Waisted Maxi Skirts A Line Silk Long Skirt — Blush",
+          "query": "pink satin midi skirt",
+          "price": 39.99,
+          "src": "amazon.com US$39.99 (look-alike)"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "Women's Satin Midi Skirt High Waisted A Line Silk Long Skirts",
+          "price": 33.99,
+          "retailer": "amazon",
+          "query": "pink satin midi skirt",
+          "src": "amazon.com US$33.99"
+        },
+        "note": "The blush-tone satin skirt she matched to the cardigan is a look-alike piece in the same pink family. Amazon's Women's Satin Midi Skirt High Waisted A Line Silk Long Skirts is the $6.00-cheaper satin midi skirt in this edit.",
+        "matchScore": "76% Colour Match",
+        "compareNote": "Same: a pale blush satin midi skirt that keeps the cardigan's pink tone in one line · Diff: the look-alike is a high-waisted satin maxi skirt, the dupe is a satin A-line midi skirt",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Pearl stud earrings",
+        "original": {
+          "brand": "Amazon",
+          "name": "4 Pairs Pearl Stud Earrings — Sterling Silver Earring Set",
+          "query": "pearl stud earrings",
+          "price": 15.99,
+          "src": "amazon.com US$15.99 (look-alike)"
+        },
+        "dupe": {
+          "brand": "Amazon",
+          "name": "5 Pairs Pearl Earrings Small Ball Stud Earrings for Women",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "pearl stud earrings",
+          "src": "amazon.com US$9.99"
+        },
+        "note": "Small pearl studs keep the neckline clean with the cardigan's covered buttons — a look-alike pair. Amazon's 5 Pairs Pearl Earrings Small Ball Stud Earrings for Women is the $6.00-cheaper pearl stud earrings in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: small pearl stud earrings that read clean and polished on the You Quiz set · Diff: the look-alike is a sterling silver pearl stud set of four, the dupe is a five-pair small pearl set",
         "checkedAt": "Checked Dec 2026"
       }
     ]
