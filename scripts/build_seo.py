@@ -5090,7 +5090,7 @@ def comparison_static_rows(site: Site) -> str:
         retailer = du.get("retailer", "amazon")
         item_name = f'{du.get("brand", "")} {du.get("name", "")}'
         query = du.get("query") or item_name
-        href = site.affiliate_url(retailer, query)
+        href = du.get("url") or site.affiliate_url(retailer, query)
         attrs = site.link_attrs(site.is_live(retailer))
         look_link = ""
         if look_slug and look_idx:

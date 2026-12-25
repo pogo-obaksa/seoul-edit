@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261225e";
+const ASSET_V = "20261225f";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -1702,7 +1702,8 @@ const LOOKS = [
           price: 19.0,
           retailer: "amazon",
           query: "sungboon editor deep collagen overnight mask",
-          src: "amazon.com US$19.00"
+          src: "amazon.com US$19.00",
+          url: "https://www.amazon.com/dp/B0CJFFR574?tag=kim09f4-20"
         },
         note: "The overnight collagen mask people film: leave it on for at least four hours as the gel sinks in. SUNGBOON EDITOR's Deep Collagen Overnight Mask is the $19-cheaper 4-pack of hydrogel masks for the same overnight seal.",
         matchScore: "84% Formula Match",
@@ -1869,7 +1870,8 @@ const LOOKS = [
           price: 8.99,
           retailer: "amazon",
           query: "holika holika aloe 99 soothing gel",
-          src: "amazon.com US$8.99 (list US$9.45, Dec 25, 2026); 4.6 stars, 9,683 ratings"
+          src: "amazon.com US$8.99 (list US$9.45, Dec 25, 2026); 4.6 stars, 9,683 ratings",
+          url: "https://www.amazon.com/dp/B00K3KYTLI?tag=kim09f4-20"
         },
         note: "The device needs a slick layer to glide without dragging. Medicube's gel serum is made for it; Holika Holika's 99% aloe soothing gel is the budget slip layer — 8.45 fl oz (250 ml) at $0.04/ml against $0.15/ml for Medicube's 100 ml, with a little more re-wetting mid-routine.",
         matchScore: "66% Formula Match",
@@ -5680,7 +5682,7 @@ const LOOKS = [
       {
         role: "Snail all-in-one cream",
         original: { brand: "COSRX", name: "Advanced Snail 92 All in One Cream 100 ml", query: "cosrx snail 92 all in one cream", price: 18, src: "cosrx.com US$18" },
-        dupe: { brand: "Cetaphil", name: "Moisturizing Cream, Face & Body — 16 oz", price: 14.44, retailer: "amazon", query: "cetaphil moisturizing cream", src: "amazon.com US$14.44 (Dec 25, 2026); 4.8 stars, 42,614 ratings" },
+        dupe: { brand: "Cetaphil", name: "Moisturizing Cream, Face & Body — 16 oz", price: 14.44, retailer: "amazon", query: "cetaphil moisturizing cream", src: "amazon.com US$14.44 (Dec 25, 2026); 4.8 stars, 42,614 ratings", url: "https://www.amazon.com/dp/B00BMJTOZK?tag=kim09f4-20" },
         note: "The gel-cream that seals the essence without grease. Cetaphil is not snail, but it is the same fragrance-free barrier-repair finish for very dry, sensitive skin — a 16 oz tub (473 ml) at $0.03/ml against COSRX's $0.18/ml for 100 ml.",
         matchScore: "76% Formula Match",
         compareNote: "Same: lightweight barrier cream that seals hydration · Diff: Cetaphil has ceramides and petrolatum instead of snail filtrate, a thicker cream — 16 oz at $0.03/ml vs 100 ml at $0.18/ml",
@@ -5689,7 +5691,7 @@ const LOOKS = [
       {
         role: "Six-peptide booster",
         original: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum 150 ml", query: "cosrx 6 peptide skin booster serum", retailer: "stylevana", price: 22, src: "cosrx.com US$22" },
-        dupe: { brand: "Jumiso", name: "Snail Mucin 95% + 5 Peptide Essence — 4.73 fl oz", price: 18.2, retailer: "amazon", query: "jumiso snail mucin 95 5 peptide essence", src: "amazon.com US$18.20 (list US$26.00, 30% off, Dec 25, 2026); 4.6 stars, 558 ratings" },
+        dupe: { brand: "Jumiso", name: "Snail Mucin 95% + 5 Peptide Essence — 4.73 fl oz", price: 18.2, retailer: "amazon", query: "jumiso snail mucin 95 5 peptide essence", src: "amazon.com US$18.20 (list US$26.00, 30% off, Dec 25, 2026); 4.6 stars, 558 ratings", url: "https://www.amazon.com/dp/B0C61B962G?tag=kim09f4-20" },
         note: "The newer RX Lab step: a watery peptide essence layered before moisturiser. Jumiso's Snail Mucin 95% + 5 Peptide Essence is the $3.80-cheaper firming step in a 140 ml bottle — $0.13/ml against COSRX's $0.15/ml for 150 ml.",
         matchScore: "78% Formula Match",
         compareNote: "Same: watery peptide essence for firm, plump skin · Diff: COSRX packs six peptides into a 150 ml booster; Jumiso pairs five peptides with 95% snail mucin in 140 ml ($0.13/ml vs $0.15/ml)",
@@ -6891,7 +6893,8 @@ const LOOKS = [
           price: 9.2,
           retailer: "amazon",
           query: "the ordinary caffeine solution 5 egcg",
-          src: "amazon.com US$9.20 (Dec 25, 2026); 4.4 stars, 20,795 ratings"
+          src: "amazon.com US$9.20 (Dec 25, 2026); 4.4 stars, 20,795 ratings",
+          url: "https://www.amazon.com/dp/B01MUZVE1C?tag=kim09f4-20"
         },
         note: "The stick reviewers glide under the eye without fingers: PDRN extract in a twist-up balm. Its 3.7 stars (746 ratings) come with a common complaint that it is pricey for the size; The Ordinary's caffeine eye serum is the $12.79-cheaper depuffing step — 1 fl oz (30 ml) at $0.31/ml against $0.53/ml for the 1.41 oz stick.",
         matchScore: "72% Formula Match",
@@ -7066,7 +7069,7 @@ const LOOKS = [
       {
         role: "PDRN glow jelly serum",
         original: { brand: "Medicube", name: "PDRN Pink Collagen Glow Jelly Serum", query: "medicube pdrn pink collagen jelly serum", price: 24, src: "medicube.us US$24.00 (Amazon US$14.60)" },
-        dupe: { brand: "COSRX", name: "5 PDRN Collagen Serum — 3.38 fl oz", price: 17.5, retailer: "amazon", query: "cosrx 5 pdrn collagen serum", src: "amazon.com US$17.50" },
+        dupe: { brand: "COSRX", name: "5 PDRN Collagen Serum — 3.38 fl oz", price: 17.5, retailer: "amazon", query: "cosrx 5 pdrn collagen serum", src: "amazon.com US$17.50", url: "https://www.amazon.com/dp/B0FT7YLV43?tag=kim09f4-20" },
         note: "The jelly serum that leaves the wet pink film in every Medicube video. COSRX's 5 PDRN Collagen Serum is the $6.50-cheaper salmon-DNA glow step in a 100 ml bottle.",
         matchScore: "84% Formula Match",
         compareNote: "Same: PDRN collagen serum for a glass-skin glow and bounce · Diff: Medicube is a pink jelly serum; COSRX is a watery PDRN collagen serum in a 100 ml bottle",
@@ -7084,7 +7087,7 @@ const LOOKS = [
       {
         role: "PDRN exosome shot",
         original: { brand: "Medicube", name: "PDRN Pink Collagen Exosome Shot — MILD (2000)", query: "medicube pdrn exosome shot", price: 22, src: "medicube.us US$22.00 (Amazon US$14.20)" },
-        dupe: { brand: "VT COSMETICS", name: "CICA Reedle Shot 50 Microneedling Serum", price: 17.99, retailer: "amazon", query: "vt reedle shot 50", src: "amazon.com US$17.99" },
+        dupe: { brand: "VT COSMETICS", name: "CICA Reedle Shot 50 Microneedling Serum", price: 17.99, retailer: "amazon", query: "vt reedle shot 50", src: "amazon.com US$17.99", url: "https://www.amazon.com/dp/B0CPY3Y418?tag=kim09f4-20" },
         note: "The strongest step in the range: a spiky exosome shot that tingles. VT's CICA Reedle Shot 50 is the $4.01-cheaper mild spicule serum for that same tingle without the Exosome Shot sting.",
         matchScore: "80% Formula Match",
         compareNote: "Same: spicule booster serum that tingles and pushes the next steps in · Diff: Medicube's Exosome Shot is a PDRN exosome booster; Reedle Shot 50 is VT's milder cica spicule serum",
@@ -7093,7 +7096,7 @@ const LOOKS = [
       {
         role: "PDRN gel toner pad",
         original: { brand: "Medicube", name: "PDRN Pink Collagen Gel Toner Pad", query: "medicube pdrn toner pad", price: 26, src: "medicube.us US$26.00 (Amazon US$15.30)" },
-        dupe: { brand: "celimax", name: "Pore+Dark Spot Brightening Pad — 40 pads", price: 15.11, retailer: "amazon", query: "celimax pore dark spot brightening pad", src: "amazon.com US$15.11" },
+        dupe: { brand: "celimax", name: "Pore+Dark Spot Brightening Pad — 40 pads", price: 15.11, retailer: "amazon", query: "celimax pore dark spot brightening pad", src: "amazon.com US$15.11", url: "https://www.amazon.com/dp/B0CGJBNV5C?tag=kim09f4-20" },
         note: "A gel pad that doubles as a ten-minute mask on the cheeks. celimax's Pore+Dark Spot Brightening Pad is the $10.89-cheaper toner pad, loaded with TXA and niacinamide for an even glow.",
         matchScore: "80% Formula Match",
         compareNote: "Same: Korean toner pad for a glowy, even finish before serum · Diff: Medicube's pad is a PDRN collagen gel pad; celimax is a TXA and niacinamide brightening pad",
@@ -7233,7 +7236,7 @@ const LOOKS = [
       {
         role: "Brightening collagen mask",
         original: { brand: "Anua", name: "Peach 70 Niacin Brightening Collagen Mask", query: "anua peach 70 niacin collagen mask", retailer: "stylevana", price: 22, src: "anua.com US$22.00 (Amazon US$17.84)" },
-        dupe: { brand: "celimax", name: "Pore+Dark Spot Cream Mask — 4 sheets", price: 18.5, retailer: "amazon", query: "celimax pore dark spot cream mask", src: "amazon.com US$18.50" },
+        dupe: { brand: "celimax", name: "Pore+Dark Spot Cream Mask — 4 sheets", price: 18.5, retailer: "amazon", query: "celimax pore dark spot cream mask", src: "amazon.com US$18.50", url: "https://www.amazon.com/dp/B0FLCQBR82?tag=kim09f4-20" },
         note: "The hydrogel mask from the campaign for a wet-look glow after a long night. celimax's Pore+Dark Spot Cream Mask is the $3.50-cheaper brightening sheet mask with TXA and niacinamide.",
         matchScore: "80% Formula Match",
         compareNote: "Same: niacinamide brightening sheet mask for dull, uneven tone · Diff: Anua is a peach niacin collagen gel mask; celimax is a TXA and niacinamide cream-coated sheet mask",
@@ -7452,7 +7455,7 @@ const LOOKS = [
       {
         role: "Ginseng retinal eye serum",
         original: { brand: "Beauty of Joseon", name: "Revive Eye Serum : Ginseng + Retinal", query: "beauty of joseon revive eye serum", price: 17, src: "beautyofjoseon.com US$17.00 (Amazon US$11.90)" },
-        dupe: { brand: "Haruharu Wonder", name: "Black Rice Bakuchiol Eye Cream — 0.67 fl oz", price: 10.39, retailer: "amazon", query: "haruharu wonder black rice bakuchiol eye cream", src: "amazon.com US$10.39" },
+        dupe: { brand: "Haruharu Wonder", name: "Black Rice Bakuchiol Eye Cream — 0.67 fl oz", price: 10.39, retailer: "amazon", query: "haruharu wonder black rice bakuchiol eye cream", src: "amazon.com US$10.39", url: "https://www.amazon.com/dp/B09ZB7GDJL?tag=kim09f4-20" },
         note: "A gentle retinal eye serum with ginseng that BoJ sells at $17. Haruharu Wonder's Black Rice Bakuchiol Eye Cream is the $6.61-cheaper Korean eye cream — a retinol-alternative bakuchiol formula for sensitive eyes.",
         matchScore: "82% Formula Match",
         compareNote: "Same: gentle Korean anti-aging eye cream for fine lines under the eye · Diff: Beauty of Joseon uses ginseng and retinal; Haruharu Wonder uses black rice bakuchiol, a retinol alternative",
@@ -7495,7 +7498,7 @@ const LOOKS = [
       {
         role: "White truffle spray serum",
         original: { brand: "d'Alba", name: "White Truffle First Spray Serum — 180 ml + 100 ml", query: "dalba white truffle first spray serum", price: 62, src: "dalba.com US$62.00 (100 ml single US$21.00)" },
-        dupe: { brand: "Medicube", name: "Jelly Mist Serum with PDRN Collagen — 2.02 fl oz", price: 14.9, retailer: "amazon", query: "medicube jelly mist serum", src: "amazon.com US$14.90" },
+        dupe: { brand: "Medicube", name: "Jelly Mist Serum with PDRN Collagen — 2.02 fl oz", price: 14.9, retailer: "amazon", query: "medicube jelly mist serum", src: "amazon.com US$14.90", url: "https://www.amazon.com/dp/B0FYN9CJKC?tag=kim09f4-20" },
         note: "The two-layer oil mist to shake and spray after makeup. Medicube's Jelly Mist Serum is the $47.10-cheaper PDRN collagen glow mist — 60 ml of dual-texture spray for a wet finish.",
         matchScore: "80% Formula Match",
         compareNote: "Same: glow serum mist sprayed over makeup for a wet, dewy finish · Diff: d'Alba is a two-layer white truffle oil mist; Medicube is a dual-texture PDRN collagen jelly mist",
@@ -7504,7 +7507,7 @@ const LOOKS = [
       {
         role: "Double serum & cream",
         original: { brand: "d'Alba", name: "White Truffle Double Serum & Cream — 70 g", query: "dalba white truffle double serum", price: 29, src: "dalba.com US$29.00" },
-        dupe: { brand: "Good Molecules", name: "Super Peptide Serum — 1 fl oz", price: 12, retailer: "amazon", query: "good molecules super peptide serum", src: "amazon.com US$12.00 (Dec 25, 2026); 4.6 stars, 4,587 ratings" },
+        dupe: { brand: "Good Molecules", name: "Super Peptide Serum — 1 fl oz", price: 12, retailer: "amazon", query: "good molecules super peptide serum", src: "amazon.com US$12.00 (Dec 25, 2026); 4.6 stars, 4,587 ratings", url: "https://www.amazon.com/dp/B091MTKS35?tag=kim09f4-20" },
         note: "A dual-chamber serum and cream pumped together for the night step. Good Molecules' Super Peptide Serum is the $17-cheaper firming peptide step if you only want the serum half — 1 fl oz at $0.41/ml against $0.41/g for d'Alba's 70 g duo.",
         matchScore: "78% Formula Match",
         compareNote: "Same: firming peptide serum step for bounce and smoothness · Diff: d'Alba pumps a white truffle serum and cream together; Good Molecules is a single peptide and copper-tripeptide serum — 1 fl oz at $0.41/ml vs 70 g at $0.41/g",
@@ -7513,7 +7516,7 @@ const LOOKS = [
       {
         role: "Vita toning capsule serum",
         original: { brand: "d'Alba", name: "Vita Toning Capsule Serum — 100 ml", query: "dalba vita toning capsule serum", price: 25.99, src: "dalba.com US$25.99" },
-        dupe: { brand: "Advanced Clinicals", name: "Brightening Vitamin C Serum — 1.75 fl oz", price: 9.46, retailer: "amazon", query: "advanced clinicals vitamin c serum", src: "amazon.com US$9.46 (Dec 25, 2026); 4.5 stars, 1,718 ratings" },
+        dupe: { brand: "Advanced Clinicals", name: "Brightening Vitamin C Serum — 1.75 fl oz", price: 9.46, retailer: "amazon", query: "advanced clinicals vitamin c serum", src: "amazon.com US$9.46 (Dec 25, 2026); 4.5 stars, 1,718 ratings", url: "https://www.amazon.com/dp/B013RJ8804?tag=kim09f4-20" },
         note: "The yellow-capsule vitamin serum that d'Alba launched as the first tone-up step. Advanced Clinicals' Brightening Vitamin C Serum is the $16.53-cheaper vitamin C step — 1.75 fl oz (52 ml) at $0.18/ml against $0.26/ml for d'Alba's 100 ml.",
         matchScore: "76% Formula Match",
         compareNote: "Same: vitamin C brightening serum for a toned, glowing face · Diff: d'Alba's Vita Toning capsule serum is a yellow tone-up step; Advanced Clinicals is a vitamin C serum with glycolic and lactic acid — 1.75 fl oz at $0.18/ml vs 100 ml at $0.26/ml",
@@ -7653,7 +7656,7 @@ const LOOKS = [
       {
         role: "Quick sunstick",
         original: { brand: "Abib", name: "Quick Sunstick Protection Bar SPF50+", query: "abib quick sunstick", price: 13.72, src: "amazon.com US$13.72" },
-        dupe: { brand: "TOCOBO", name: "Cotton Airy Sun Stick SPF50 — 0.67 oz", price: 11.99, retailer: "amazon", query: "tocobo cotton airy sun stick", src: "amazon.com US$11.99" },
+        dupe: { brand: "TOCOBO", name: "Cotton Airy Sun Stick SPF50 — 0.67 oz", price: 11.99, retailer: "amazon", query: "tocobo cotton airy sun stick", src: "amazon.com US$11.99", url: "https://www.amazon.com/dp/B0GMWMMMDL?tag=kim09f4-20" },
         note: "The glowy stick that melts on the skin, unlike the powdery matte sticks. TOCOBO's Cotton Airy sun stick is the $1.73-cheaper Korean SPF50 stick — a soft-matte finish for days you want pores blurred instead of dewy.",
         matchScore: "84% Formula Match",
         compareNote: "Same: SPF50 Korean sun stick in a twist bar · Diff: Abib Quick is a dewy, glowy finish; TOCOBO Cotton Airy sets soft-matte with a pore-blurring powder",
@@ -8077,7 +8080,7 @@ const LOOKS = [
       {
         role: "Black Mary Janes",
         original: { brand: "DREAM PAIRS", name: "Black Mary Jane Shoes Women", query: "black mary jane shoes women", price: 39.59, src: "amazon.com US$39.59 (second listing)" },
-        dupe: { brand: "OKJ", name: "Mary Jane Shoes for Women — Black Leather Flats", price: 20.95, retailer: "amazon", query: "okj mary jane shoes women black", src: "amazon.com US$20.95" },
+        dupe: { brand: "OKJ", name: "Mary Jane Shoes for Women — Black Leather Flats", price: 20.95, retailer: "amazon", query: "okj mary jane shoes women black", src: "amazon.com US$20.95", url: "https://www.amazon.com/dp/B0GHLM6RRM?tag=kim09f4-20" },
         note: "The classic black Mary Jane under white socks — the 1970s schoolgirl finish. OKJ's black leather Mary Jane is the $18.64-cheaper flat with a 1.5-inch platform sole and memory foam insole.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: black round-toe Mary Jane with a strap and low platform · Diff: DREAM PAIRS is a plain Mary Jane flat; OKJ adds a 1.5-inch platform sole and memory foam insole",
@@ -8357,7 +8360,7 @@ const LOOKS = [
       {
         role: "Black heeled boots",
         original: { brand: "DREAM PAIRS", name: "Black Heeled Ankle Boots", query: "black heeled ankle boots", price: 33.24, src: "amazon.com US$33.24" },
-        dupe: { brand: "Amazon Essentials", name: "Women's Low Heel Ankle Boots with Side Zipper — Black Microsuede", price: 30.8, retailer: "amazon", query: "amazon essentials low heel ankle boots", src: "amazon.com US$30.80" },
+        dupe: { brand: "Amazon Essentials", name: "Women's Low Heel Ankle Boots with Side Zipper — Black Microsuede", price: 30.8, retailer: "amazon", query: "amazon essentials low heel ankle boots", src: "amazon.com US$30.80", url: "https://www.amazon.com/dp/B07PJ7PWHF?tag=kim09f4-20" },
         note: "Black platform heels that finish the striped-sock look. Amazon Essentials' low-heel ankle boot is the $2.44-cheaper black bootie with the same side zip and stacked block heel.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: black ankle boot with a stacked block heel and side zipper · Diff: DREAM PAIRS is a platform-heeled bootie; Amazon Essentials is a lower stacked block heel in black microsuede",
@@ -9457,7 +9460,8 @@ const LOOKS = [
         "price": 9.99,
         "retailer": "amazon",
         "query": "round lab birch juice mild up uv lock",
-        "src": "amazon.com US$9.99"
+        "src": "amazon.com US$9.99",
+        "url": "https://www.amazon.com/dp/B0DK4MXPMD?tag=kim09f4-20"
       },
       "note": "A pink-beige tone-up SPF that brightens the face like a tinted base. ROUND LAB's Birch Juice Mild-up is the $6-cheaper mineral tone-up sunscreen for sensitive skin.",
       "matchScore": "82% Formula Match",
@@ -11391,7 +11395,8 @@ const LOOKS = [
         "price": 62.24,
         "retailer": "amazon",
         "query": "adidas run 70s 2.0 women",
-        "src": "amazon.com US$62.24"
+        "src": "amazon.com US$62.24",
+        "url": "https://www.amazon.com/dp/B0CYQ724T4?tag=kim09f4-20"
       },
       "note": "The grey-beige 574 that grounds the anorak look. adidas Run 70s 2.0 is the $35.76-cheaper retro runner with suede overlays and a low, vintage profile.",
       "matchScore": "86% Silhouette Match",
@@ -11773,7 +11778,8 @@ const LOOKS = [
         "price": 59.99,
         "retailer": "amazon",
         "query": "new balance 608 v5 men",
-        "src": "amazon.com US$59.99"
+        "src": "amazon.com US$59.99",
+        "url": "https://www.amazon.com/dp/B07B416XXD?tag=kim09f4-20"
       },
       "note": "Sion's chunky Nike x Martine Rose Air Monarch 4 — the dad-shoe collab that anchors the retro-sporty look. New Balance's 608 V5 cross trainer is the $255.01-cheaper chunky leather dad sneaker.",
       "matchScore": "88% Silhouette Match",
@@ -12703,7 +12709,8 @@ const LOOKS = [
         "price": 1.94,
         "retailer": "amazon",
         "query": "wet n wild color icon multistick snowy skies",
-        "src": "amazon.com US$1.94 (list US$4.99)"
+        "src": "amazon.com US$1.94 (list US$4.99)",
+        "url": "https://www.amazon.com/dp/B0CQMXZ3L2?tag=kim09f4-20"
       },
       "note": "The double-ended pencil she shades under the lash line and lifts with the pearl end. wet n wild's Snowy Skies multi-stick is the $3.65-cheaper creamy shimmer for the pearl pop — cool white instead of peach.",
       "matchScore": "78% Formula Match",
@@ -13065,7 +13072,8 @@ const LOOKS = [
         "price": 13.0,
         "retailer": "amazon",
         "query": "sungboon editor deep collagen 7gf night cream",
-        "src": "amazon.com US$13.00"
+        "src": "amazon.com US$13.00",
+        "url": "https://www.amazon.com/dp/B0G3PBBTQ5?tag=kim09f4-20"
       },
       "note": "The bouncy jelly cream that seals the collagen routine. SUNGBOON EDITOR's Deep Collagen 7GF Night Cream is the $2.40-cheaper Korean collagen night cream for face and neck.",
       "matchScore": "80% Texture Match",
@@ -13193,7 +13201,8 @@ const LOOKS = [
         "price": 9.99,
         "retailer": "amazon",
         "query": "kose softymo speedy cleansing oil refill",
-        "src": "amazon.com US$9.99"
+        "src": "amazon.com US$9.99",
+        "url": "https://www.amazon.com/dp/B002IT6GTU?tag=kim09f4-20"
       },
       "note": "The light oil cleanser that breaks down sunscreen without stinging the eyes. KOSE's Softymo Speedy is the $4.01-cheaper cleansing oil — a fast-rinsing Japanese drugstore favourite sold as a 200 ml refill pouch.",
       "matchScore": "84% Formula Match",
@@ -13617,7 +13626,8 @@ const LOOKS = [
         "price": 15.3,
         "retailer": "amazon",
         "query": "benton snail bee high content essence",
-        "src": "amazon.com US$15.30"
+        "src": "amazon.com US$15.30",
+        "url": "https://www.amazon.com/dp/B0C3FQ2VMS?tag=kim09f4-20"
       },
       "note": "The 96% snail-mucin essence she pats in for plumped, glassy skin. BENTON's Snail Bee High Content Essence is the $11.69-cheaper Korean snail essence, with bee venom and niacinamide in a 100 ml bottle.",
       "matchScore": "84% Formula Match",
@@ -15764,7 +15774,8 @@ const LOOKS = [
           "price": 9.0,
           "retailer": "amazon",
           "query": "elf contour palette light medium",
-          "src": "amazon.com US$9.00"
+          "src": "amazon.com US$9.00",
+          "url": "https://www.amazon.com/dp/B01D1DRCTY?tag=kim09f4-20"
         },
         "note": "The grey-cool contour she sweeps under the cheekbone and along the nose bridge to carve a clean shadow under the sparkle. e.l.f.'s 4-shade contour palette is the $5.93-cheaper pressed powder — mix the deeper shades for a softer neutral shadow.",
         "matchScore": "80% Shade Match",
@@ -15808,7 +15819,8 @@ const LOOKS = [
           "price": 3.75,
           "retailer": "amazon",
           "query": "milani brow tint stay put brow mousse",
-          "src": "amazon.com US$3.75"
+          "src": "amazon.com US$3.75",
+          "url": "https://www.amazon.com/dp/B0DHHVL1SL?tag=kim09f4-20"
         },
         "note": "A milky-ash brow mascara that lightens the tail so the brow does not fight the pale glitter lid. Milani's Brow Tint Stay Put mousse is the $1.68-cheaper tinted brow gel that builds a fuller brow.",
         "matchScore": "82% Formula Match",
@@ -16457,7 +16469,8 @@ const LOOKS = [
           "price": 13.99,
           "retailer": "amazon",
           "query": "pyunkang yul calming moisture serum",
-          "src": "amazon.com US$13.99"
+          "src": "amazon.com US$13.99",
+          "url": "https://www.amazon.com/dp/B09JYP1Z31?tag=kim09f4-20"
         },
         "note": "A green-tea and panthenol serum for reactive, flushed skin. Pyunkang Yul's Calming Moisture Serum is the $3.01-cheaper centella and tea tree serum for redness-prone skin.",
         "matchScore": "80% Formula Match",
@@ -16523,7 +16536,8 @@ const LOOKS = [
           "price": 9.99,
           "retailer": "amazon",
           "query": "nacific rice pepta collagen gelato pack",
-          "src": "amazon.com US$9.99"
+          "src": "amazon.com US$9.99",
+          "url": "https://www.amazon.com/dp/B0H47SPP1M?tag=kim09f4-20"
         },
         "note": "A ground-rice and honey wash-off mask she leaves on for ten minutes before a night out for an instant glow. NACIFIC's Rice Pepta Collagen Gelato Pack is the $1.70-cheaper 150 g rice mask that rinses off as a gentle cleanser.",
         "matchScore": "80% Step Match",
@@ -16826,7 +16840,8 @@ const LOOKS = [
           "price": 11.99,
           "retailer": "amazon",
           "query": "good molecules copper peptide serum",
-          "src": "amazon.com US$11.99"
+          "src": "amazon.com US$11.99",
+          "url": "https://www.amazon.com/dp/B0HHGBJ65Z?tag=kim09f4-20"
         },
         "note": "A copper-peptide and bakuchiol serum that plumps and smooths without retinol irritation. Good Molecules' Copper Peptide Serum is the $6.91-cheaper GHK-Cu serum with PDRN added, but a smaller size: 1 fl oz at $0.41/ml against $0.38/ml for COSRX's 1.69 fl oz.",
         "matchScore": "82% Formula Match",
@@ -17474,7 +17489,8 @@ const LOOKS = [
           "price": 11.99,
           "retailer": "amazon",
           "query": "tocobo cotton airy sun stick",
-          "src": "amazon.com US$11.99"
+          "src": "amazon.com US$11.99",
+          "url": "https://www.amazon.com/dp/B0GMWMMMDL?tag=kim09f4-20"
         },
         "note": "The semi-matte stick she swipes over the cheekbones and nose for an invisible winter reapply. TOCOBO's Cotton Airy sun stick is the $2.01-cheaper soft-matte Korean SPF50 stick.",
         "matchScore": "86% Formula Match",
@@ -20020,7 +20036,8 @@ const LOOKS = [
           "price": 8.39,
           "retailer": "amazon",
           "query": "queen helene mint julep masque",
-          "src": "amazon.com US$8.39 (8 oz / 236.5 ml, Dec 25, 2026); 4.7 stars, 9,795 ratings"
+          "src": "amazon.com US$8.39 (8 oz / 236.5 ml, Dec 25, 2026); 4.7 stars, 9,795 ratings",
+          "url": "https://www.amazon.com/dp/B0014272VI?tag=kim09f4-20"
         },
         "note": "A two-in-one clay mask cleanser she massages over the T-zone to pull out sebum. Queen Helene's Mint Julep Masque is the $6-cheaper classic kaolin clay mask — an 8 oz tube at $0.04/ml against Sungboon Editor's 4.05 fl oz at $0.12/ml.",
         "matchScore": "70% Formula Match",
@@ -32431,7 +32448,8 @@ const LOOKS = [
           "price": 5.97,
           "retailer": "amazon",
           "query": "vaseline petroleum jelly original",
-          "src": "amazon.com US$5.97 (list US$9.71, Dec 25, 2026); 4.8 stars, 24,169 ratings"
+          "src": "amazon.com US$5.97 (list US$9.71, Dec 25, 2026); 4.8 stars, 24,169 ratings",
+          "url": "https://www.amazon.com/dp/B007E62538?tag=kim09f4-20"
         },
         "note": "The last step of Mia's night lip routine is Etude's ginger-sugar overnight mask, 23 g at $0.61/g. Plain petroleum jelly is the dermatologist's version of the same overnight seal — a 13 oz jar of Vaseline's triple-purified jelly is $5.97 ($0.02/g), so the saving is in the bulk jar, not the formula.",
         "matchScore": "68% Formula Match",
@@ -36681,7 +36699,7 @@ function comparisonMarkup(row) {
       <td data-label="You save"><span class="cmp-save">${save}%</span></td>
       <td data-label="Shop">
         <span class="cmp-links">
-          <a class="cmp-link" href="${affiliateUrl(row.dupe.retailer, row.dupe.query)}"${affiliateLinkAttrs(row.dupe.retailer)} data-affiliate="${row.dupe.retailer}" data-shop="dupe" data-look-slug="${row.look || "dupe-table"}" data-brand-name="${row.dupe.brand}" data-item="${row.dupe.brand} ${row.dupe.name}" data-query="${row.dupe.query}">${retailerLabel(row.dupe.retailer)} <span aria-hidden="true">→</span></a>
+          <a class="cmp-link" href="${row.dupe.url || affiliateUrl(row.dupe.retailer, row.dupe.query)}"${affiliateLinkAttrs(row.dupe.retailer)} data-affiliate="${row.dupe.retailer}" data-shop="dupe" data-look-slug="${row.look || "dupe-table"}" data-brand-name="${row.dupe.brand}" data-item="${row.dupe.brand} ${row.dupe.name}" data-query="${row.dupe.query}">${retailerLabel(row.dupe.retailer)} <span aria-hidden="true">→</span></a>
           ${look ? `<a class="cmp-link is-look" href="#look-${look.slug}">Styled in Look ${String(LOOKS.indexOf(look) + 1).padStart(2, "0")} <span aria-hidden="true">→</span></a>` : ""}
         </span>
       </td>
