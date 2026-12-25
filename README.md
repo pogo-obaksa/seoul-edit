@@ -84,9 +84,9 @@ python3 -m http.server 8765
 - 아이템 40개(룩당 4개) 추가. 원본 가격은 브랜드·리테일러 페이지 `src` 기록, 듀프는 Amazon/YesStyle 검색 가격대 `src` 기록.
 - **링크 검증**: 새 룩의 Amazon 검색어 71개 + 룩별 `shopQuery.amazon` 10개 = 81개 전부 결과 1건 이상(Playwright, amazon.com `tag=kim09f4-20`, Dec 2026). YesStyle 검색어는 `retailer: "yesstyle"` 듀프 9건 + `shopQuery.yesstyle` 10건 모두 US 로케일 1건 이상 확인. 기존 10개 룩에서 US 로케일 0건이던 YesStyle 검색어 5개(`wool coat`→`coat`, `wide leg pants`→`pants`, `turtleneck`→`knit`, `knit sweater`→`knit`, `trench coat`→`coat`)도 함께 교체했습니다.
 
-### 2. 저작권 방어선 (`/copyright.html`)
-- `copyright.html` — **Image Rights & Takedown**: 공식 브랜드·방송·매거진의 공개 영상 스틸을 참조·비평 목적으로 인용, 저작권은 각 권리자에게 귀속, 권리자 요청 시 **영업일 2일 이내 삭제**, `hello@unsegol.com`(제목 “Image Takedown”), `contact.html`·`affiliate-disclosure.html` 연결.
-- `index.html`·`affiliate-disclosure.html`·`privacy.html`·`contact.html`·`guides/*.html` 푸터에 `Image Rights`(`/copyright.html`) 링크, `sitemap.xml`에 `copyright.html` 추가.
+### 2. 저작권 방어선 (`/copyright/`)
+- `copyright/index.html` — **Image Rights & Takedown** (2026-12-25 `/copyright/`로 이전, 구 `copyright.html`은 `/copyright/` 리다이렉트 스텁): 공식 브랜드·방송·매거진의 공개 영상 스틸을 참조·비평 목적으로 인용, 독립 에디토리얼(셀럽·에이전시·브랜드·방송사와 제휴·후원·승인 관계 없음), 저작권·상표권은 각 권리자에게 귀속, 제휴 링크 고지(Amazon·AWIN·Rakuten), 권리자 요청 시 **신속히 검토·삭제** (처리 기한 약속 없음, ‘promptly review / as soon as possible’), `hello@unsegol.com`(제목 “Image Takedown”), `contact.html`·`affiliate-disclosure.html`·`privacy.html` 연결, OG·Twitter 카드·canonical `https://unsegol.com/copyright/`.
+- `scripts/build_seo.py`의 `footer_html()`·`LEGAL_SLUGS`가 `copyright/` 링크와 사이트맵 URL을 생성해 전 페이지 푸터(`index.html`·정책·가이드·생성 페이지)와 `sitemap.xml`에 반영된다. `audit_canonicals()`의 `NO_CANONICAL_FILES`에 구 `copyright.html` 리다이렉트 스텁을 예외로 둔다.
 
 ### 3. 가격 비교 표시
 - 5차 개편에서 카드 캡션을 2줄(`이름 | from $154` / `장면 | SAVE 84%`)로 압축하면서 원본가·타이틀·크레딧은 카드 위가 아니라 모달 안에서 보여 줍니다(같은 정보는 `.sr-only`로 카드에도 유지).

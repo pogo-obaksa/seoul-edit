@@ -1196,7 +1196,7 @@ def footer_html(prefix: str) -> str:
         <a href="{prefix}guides/">Editorial Guides</a>
         <a href="{prefix}affiliate-disclosure.html">Affiliate Disclosure</a>
         <a href="{prefix}privacy.html">Privacy Policy</a>
-        <a href="{prefix}copyright.html">Image Rights</a>
+        <a href="{prefix}copyright/">Image Rights</a>
         <a href="{prefix}contact.html">Contact</a>
       </div>
     </div>
@@ -4743,7 +4743,7 @@ LEGAL_SLUGS = [
     ("affiliate-disclosure.html", "0.4"),
     ("privacy.html", "0.3"),
     ("contact.html", "0.3"),
-    ("copyright.html", "0.3"),
+    ("copyright/", "0.3"),
 ]
 
 
@@ -4831,10 +4831,11 @@ def _write_pages(dir_path: Path, pages: dict):
 
 CANONICAL_RE = re.compile(r'<link rel="canonical" href="([^"]+)"')
 NOINDEX_RE = re.compile(r'<meta\s+name="robots"\s+content="[^"]*noindex', re.I)
-# Root files that intentionally carry no canonical: the GitHub Pages 404 page
-# (noindex), the Search page (noindex, follow — search results are not indexable)
-# and the Google Search Console HTML verification file.
-NO_CANONICAL_FILES = {"404.html", "84c19c8cc1fe5c46d777db0081ccabe9.html", "search.html"}
+# Root files that are exempt from the self-canonical check: the GitHub Pages
+# 404 page (noindex), the Search page (noindex, follow — search results are not
+# indexable), the Google Search Console HTML verification file, and the legacy
+# /copyright.html redirect stub that points crawlers to /copyright/.
+NO_CANONICAL_FILES = {"404.html", "84c19c8cc1fe5c46d777db0081ccabe9.html", "search.html", "copyright.html"}
 
 
 def expected_canonical(root: Path, page: Path) -> str:
