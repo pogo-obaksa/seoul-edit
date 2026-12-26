@@ -4306,3 +4306,199 @@ a.brand-link:hover { border-color: currentColor; color: var(--ink); }
   .brand-letter-grid b { font-size: 16px; }
   .brand-empty { padding: 18px 16px; font-size: 13.5px; }
 }
+
+/* ---------- as seen on Reels / Shorts (home top strip) ------------------- */
+
+.reels {
+  background: var(--wash);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  padding: clamp(12px, 1.3vw, 18px) 0 clamp(13px, 1.4vw, 18px);
+}
+.reels-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2px 18px;
+  margin-bottom: clamp(8px, 0.9vw, 12px);
+}
+.reels-title {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(20px, 1.9vw, 25px);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.reels-title em { font-style: italic; color: var(--accent); }
+.reels-sub {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.reels-track {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(10px, 1.1vw, 16px);
+}
+.reel-card {
+  display: flex;
+  flex-direction: row;
+  min-width: 0;
+  min-height: 84px;
+  border: 1px solid var(--rule-2);
+  background: var(--paper);
+  color: var(--ink);
+}
+.reel-card:hover { border-color: var(--ink); }
+.reel-media {
+  display: block;
+  flex: 0 0 76px;
+  width: 76px;
+  overflow: hidden;
+  background: #f1efeb;
+}
+.reel-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transition: opacity 0.35s ease;
+}
+.reel-card:hover .reel-media img { opacity: 0.94; }
+.reel-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  padding: 8px 11px;
+  min-width: 0;
+}
+.reel-kicker {
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  color: var(--accent);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.reel-name {
+  align-self: flex-start;
+  max-width: 100%;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink);
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 1px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.reel-card:hover .reel-name { color: var(--accent); border-color: var(--accent); }
+.reel-prices {
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.reel-prices s { color: var(--muted-2); }
+.reel-prices b { font-weight: 600; color: var(--ink); }
+
+/* colour-quiz card — ink block with a four-season swatch spine */
+.reel-quiz { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.reel-quiz:hover { border-color: var(--accent); }
+.reel-swatches {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  flex: 0 0 76px;
+  width: 76px;
+  min-height: 84px;
+}
+.reel-swatches i { display: block; }
+.reel-quiz .reel-kicker { color: #e3ac9f; }
+.reel-quiz .reel-name { color: var(--paper); border-color: var(--paper); }
+.reel-quiz:hover .reel-name { color: #e3ac9f; border-color: #e3ac9f; }
+.reel-line {
+  font-size: 10.5px;
+  line-height: 1.4;
+  color: #cfc9c0;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.reel-cta {
+  margin-top: 2px;
+  align-self: flex-start;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--paper);
+  border-bottom: 1px solid var(--paper);
+  padding-bottom: 1px;
+  white-space: nowrap;
+}
+.reel-quiz:hover .reel-cta { color: #e3ac9f; border-color: #e3ac9f; }
+
+@media (max-width: 1024px) {
+  .reels-track {
+    display: flex;
+    gap: 10px;
+    margin-inline: calc(var(--gutter) * -1);
+    padding: 2px var(--gutter) 4px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: var(--gutter);
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+  .reels-track::-webkit-scrollbar { display: none; }
+  .reel-card {
+    flex: 0 0 auto;
+    flex-direction: column;
+    width: calc((100vw - var(--gutter) - 10px) / 2.15);
+    max-width: 300px;
+    min-height: 0;
+    scroll-snap-align: start;
+  }
+  .reel-media {
+    flex: none;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+  }
+  .reel-body { justify-content: flex-start; gap: 3px; padding: 9px 11px 11px; }
+  .reel-kicker { font-size: 9.5px; letter-spacing: 0.18em; }
+  .reel-name { font-size: 13.5px; white-space: normal; overflow: visible; text-overflow: clip; }
+  .reel-prices { font-size: 11.5px; }
+  .reel-swatches {
+    flex: 1 1 auto;
+    width: auto;
+    min-height: 120px;
+  }
+  .reel-line { font-size: 11.5px; line-height: 1.45; }
+  .reel-cta { font-size: 10px; letter-spacing: 0.18em; }
+}
+
+@media (max-width: 780px) {
+  .reels { padding: 11px 0 13px; }
+  .reels-head { margin-bottom: 8px; }
+  .reels-title { font-size: 19px; }
+  .reels-sub { font-size: 11px; }
+  .reel-media { aspect-ratio: 1 / 1; }
+  .reel-body { padding: 8px 9px 10px; }
+  .reel-kicker { font-size: 9px; letter-spacing: 0.14em; }
+  .reel-name { font-size: 12.5px; }
+  .reel-prices, .reel-line { font-size: 11px; }
+  .reel-swatches { min-height: 72px; }
+}

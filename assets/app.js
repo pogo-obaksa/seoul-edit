@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261226c";
+const ASSET_V = "20261226d";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -553,15 +553,16 @@ const LOOKS = [
         },
         dupe: {
           brand: "The Ordinary",
-          name: "Hyaluronic Acid 2% + B5 30 ml",
-          price: 8.9,
+          name: "Hyaluronic Acid 2% + B5 (with Ceramides) — 30 ml",
+          price: 9.9,
           retailer: "amazon",
           query: "the ordinary hyaluronic acid 2 b5",
-          src: "theordinary.com US$8.90"
+          src: "amazon.com US$9.90 (Dec 26, 2026); 4.7 stars, 45,688 ratings",
+          "url": "https://www.amazon.com/dp/B01MYEZPC8?tag=kim09f4-20"
         },
         note: "Hydration first. The Innisfree serum brings green tea and hyaluronic acid; the Ordinary one is the plain hyaluronic layer underneath.",
         matchScore: "78% Formula Match",
-        compareNote: "Same: hydration layer that preps damp skin · Diff: no green tea or niacinamide — just hyaluronic acid and B5",
+        compareNote: "Same: hydration layer that preps damp skin · Diff: no green tea or niacinamide — just hyaluronic acid and B5, smaller size ($0.33/ml vs $0.31/ml)",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -573,7 +574,7 @@ const LOOKS = [
           price: 23,
           src: "innisfree.com, KRW 32,000"
         },
-        dupe: { brand: "The Ordinary", name: "Vitamin C Suspension 23% + HA Spheres 2% 30 ml", price: 8.1, retailer: "amazon", query: "the ordinary vitamin c suspension 23", src: "amazon.com US$8.10 (Dec 23, 2026)" },
+        dupe: { brand: "The Ordinary", name: "Vitamin C Suspension 23% + HA Spheres 2% — 30 ml", price: 8.1, retailer: "amazon", query: "the ordinary vitamin c suspension 23", src: "amazon.com US$8.10 (Dec 26, 2026); 4.3 stars, 2,303 ratings", url: "https://www.amazon.com/dp/B07Y556CPP?tag=kim09f4-20" },
         note: "Vitamin C goes on before moisturiser, not after. The Ordinary's 23% suspension is the $15-cheaper brightening swap — start every other morning and dilute it in moisturiser if it tingles.",
         matchScore: "76% Formula Match",
         compareNote: "Same: vitamin C brightening step before moisturiser · Diff: Innisfree is a tone-up serum with a gentle derivative; The Ordinary is a pure 23% L-ascorbic acid suspension with no tint",
@@ -590,11 +591,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "CeraVe",
-          name: "Resurfacing Retinol Serum 30 ml",
-          price: 21.99,
+          name: "Resurfacing Retinol Serum — 30 ml",
+          price: 16.49,
           retailer: "amazon",
           query: "cerave resurfacing retinol serum",
-          src: "Amazon list price, Dec 2026"
+          src: "amazon.com US$16.49 (Dec 26, 2026); 4.6 stars, 58,005 ratings",
+          "url": "https://www.amazon.com/dp/B07VWSN95S?tag=kim09f4-20"
         },
         note: "Retinol is the night step — two pumps, then cream. Both formulas are gentle enough for a first retinoid.",
         matchScore: "72% Formula Match",
@@ -612,11 +614,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "COSRX",
-          name: "Low pH Good Morning Gel Cleanser 150 ml",
-          price: 11,
+          name: "Low pH Good Morning Gel Cleanser — 150 ml",
+          price: 12,
           retailer: "amazon",
           query: "cosrx low ph good morning gel cleanser",
-          src: "Amazon list price, Dec 2026"
+          src: "amazon.com US$12.00 (Dec 26, 2026); 4.5 stars, 23,396 ratings",
+          "url": "https://www.amazon.com/dp/B016NRXO06?tag=kim09f4-20"
         },
         note: "A low-pH foam keeps the barrier intact — worth having if you double cleanse.",
         matchScore: "80% Formula Match",
@@ -944,11 +947,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "e.l.f.",
-          name: "Halo Glow Liquid Filter",
+          name: "Halo Glow Liquid Filter — 3 Light/Medium",
           price: 15,
           retailer: "amazon",
           query: "elf halo glow liquid filter",
-          src: "elfcosmetics.com US$15"
+          src: "amazon.com US$15.00 (Dec 26, 2026); 4.5 stars, 22,292 ratings",
+          "url": "https://www.amazon.com/dp/B0B5MGBDHZ?tag=kim09f4-20"
         },
         note: "A tint, not a foundation: one pump, warmed between the fingers, then pressed on. The glow filter is the closest drugstore texture.",
         matchScore: "82% Formula Match",
@@ -966,11 +970,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "e.l.f.",
-          name: "Halo Glow Beauty Wand",
+          name: "Halo Glow Highlight Beauty Wand — Champagne Campaign",
           price: 10,
           retailer: "amazon",
           query: "elf halo glow beauty wand",
-          src: "elfcosmetics.com US$10"
+          src: "amazon.com US$10.00 (Dec 26, 2026); 4.5 stars, 4,894 ratings",
+          "url": "https://www.amazon.com/dp/B0C6V67KJW?tag=kim09f4-20"
         },
         note: "Tap along the top of the cheekbone and the bridge of the nose. Nowhere else, or it turns into stage makeup.",
         matchScore: "80% Formula Match",
@@ -990,11 +995,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "rom&nd",
-          name: "Glasting Melting Balm 3.5 g",
+          name: "Glasting Melting Balm — 12 Veiled Rose, 3.5 g",
           price: 14,
           retailer: "amazon",
           query: "romand glasting melting balm",
-          src: "yesstyle.com US$14.00 (list)"
+          src: "amazon.com US$14.00 (Dec 26, 2026); 4.5 stars, 6,547 ratings",
+          "url": "https://www.amazon.com/dp/B0CL9YVWZW?tag=kim09f4-20"
         },
         note: "The sheer red is the point: one swipe from the centre out, so the edge stays softer than the middle.",
         matchScore: "78% Shade Match",
@@ -1014,11 +1020,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "Maybelline",
-          name: "Lash Sensational Sky High Mascara",
-          price: 13.99,
+          name: "Lash Sensational Sky High Mascara — Blackest Black",
+          price: 10.82,
           retailer: "amazon",
           query: "maybelline lash sensational sky high mascara",
-          src: "Amazon list price, Dec 2026"
+          src: "amazon.com US$10.82 (Dec 26, 2026); 4.5 stars, 194,741 ratings",
+          "url": "https://www.amazon.com/dp/B08H3JPH74?tag=kim09f4-20"
         },
         note: "Two coats at the outer lashes only — the length is what reads from the front row.",
         matchScore: "75% Formula Match",
@@ -1197,11 +1204,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "MISSHA",
-          name: "M Perfect Cover BB Cream 50 ml",
-          price: 19,
+          name: "M Perfect Cover BB Cream — No.23 Natural Beige, 50 ml",
+          price: 14.9,
           retailer: "amazon",
           query: "missha m perfect cover bb cream",
-          src: "Amazon list price, Dec 2026"
+          src: "amazon.com US$14.90 (Dec 26, 2026); 4.4 stars, 32,688 ratings",
+          "url": "https://www.amazon.com/dp/B002BADJVE?tag=kim09f4-20"
         },
         note: "Press, don't swipe. The velvet cushion sets matte; the BB cream is the creamier drugstore version with the same full-cover finish.",
         matchScore: "76% Formula Match",
@@ -1219,11 +1227,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "Peripera",
-          name: "Ink Mood Glowy Tint 4 g",
-          price: 9.7,
+          name: "Ink Mood Glowy Tint — 14 Rosy Wish, 4 g",
+          price: 8.88,
           retailer: "amazon",
           query: "peripera ink mood glowy tint",
-          src: "yesstyle.com US$9.70 (list)"
+          src: "amazon.com US$8.88 (Dec 26, 2026); 4.3 stars, 2,323 ratings",
+          "url": "https://www.amazon.com/dp/B0GFGRKPQ2?tag=kim09f4-20"
         },
         note: "One coat, pressed into the centre of the lip. The glaze gives the wet shine; the tint underneath is what lasts through the encore.",
         matchScore: "80% Shade Match",
@@ -1243,15 +1252,16 @@ const LOOKS = [
         },
         dupe: {
           brand: "e.l.f.",
-          name: "Bite-Size Eyeshadow 3.5 g",
-          price: 4,
+          name: "Perfect 10 Eyeshadow Palette — Nude Rose Gold",
+          price: 11,
           retailer: "amazon",
           query: "elf bite size eyeshadow",
-          src: "elfcosmetics.com US$4"
+          src: "amazon.com US$11.00 (Dec 26, 2026); 4.5 stars, 8,953 ratings",
+          "url": "https://www.amazon.com/dp/B07CS2ZKQ3?tag=kim09f4-20"
         },
         note: "Keep to the two mid-tones and the shimmer on the lid only — the palette's rose-browns are the whole point.",
         matchScore: "78% Shade Match",
-        compareNote: "Same: rose-brown mid-tones plus one shimmer · Diff: fewer pans, slightly more fallout",
+        compareNote: "Same: rose-brown mid-tones plus one shimmer · Diff: ten-pan neutral rose gold, slightly more fallout — build in two thin passes",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -1265,11 +1275,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "L'Oréal Paris",
-          name: "True Match Nude Tinted Serum 30 ml",
-          price: 15.99,
+          name: "True Match Nude Hyaluronic Tinted Serum — Light-Medium 3-4, 30 ml",
+          price: 15.82,
           retailer: "amazon",
           query: "loreal true match nude tinted serum",
-          src: "Amazon list price, Dec 2026"
+          src: "amazon.com US$15.82 (Dec 26, 2026); 4.4 stars, 20,077 ratings",
+          "url": "https://www.amazon.com/dp/B091DBGM91?tag=kim09f4-20"
         },
         note: "Lay the glow base underneath the velvet cushion only on the high points — the cheeks, the bridge of the nose.",
         matchScore: "82% Formula Match",
@@ -1576,11 +1587,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "NYX",
-          name: "Slim Lip Pencil — Nude",
-          price: 5,
+          name: "Slim Lip Pencil — Peakaboo Neutral",
+          price: 5.97,
           retailer: "amazon",
           query: "nyx slim lip pencil nude",
-          src: "Amazon list price, Dec 2026"
+          src: "amazon.com US$5.97 (Dec 26, 2026); 4.5 stars, 55,307 ratings",
+          "url": "https://www.amazon.com/dp/B07B16HMSM?tag=kim09f4-20"
         },
         note: "Draw a hair outside the Cupid's bow and blur the line inward with the brush end. Kaya Beige is the shadow shade Korean makeup artists put under a rose tint; the NYX nude runs a touch warmer, so keep the line soft.",
         matchScore: "90% Shade Match",
@@ -1600,11 +1612,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "e.l.f.",
-          name: "Glossy Lip Stain",
-          price: 6,
+          name: "Glossy Lip Stain — Pinkies Up",
+          price: 7,
           retailer: "amazon",
           query: "elf glossy lip stain",
-          src: "elfcosmetics.com US$6"
+          src: "amazon.com US$7.00 (Dec 26, 2026); 4.0 stars, 12,452 ratings",
+          "url": "https://www.amazon.com/dp/B0B4F9PBQB?tag=kim09f4-20"
         },
         note: "Press one coat into the centre and leave the outer edge soft. Nucadamia is the warm brown-rose that reads like your own lips but better; the e.l.f. stain is sheerer, so build it in two passes.",
         matchScore: "86% Shade Match",
@@ -1624,11 +1637,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "NYX",
-          name: "Butter Gloss — Praline",
-          price: 5.99,
+          name: "Butter Gloss — Praline, Deep Nude",
+          price: 5.97,
           retailer: "amazon",
           query: "nyx butter gloss",
-          src: "Amazon list price, Dec 2026"
+          src: "amazon.com US$5.97 (Dec 26, 2026); 4.5 stars, 126,144 ratings",
+          "url": "https://www.amazon.com/dp/B00ICU1JIC?tag=kim09f4-20"
         },
         note: "The balm step is what makes the over-lip look glassy rather than matte. Bondi is a rosy nude with fine shimmer; NYX Butter Gloss is the closest cheap finish and comfortable enough to reapply.",
         matchScore: "84% Shade Match",
@@ -1648,11 +1662,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "e.l.f.",
-          name: "Glow Reviver Lip Oil",
+          name: "Glow Reviver Lip Oil — Pink Quartz",
           price: 9,
           retailer: "amazon",
           query: "elf glow reviver lip oil",
-          src: "elfcosmetics.com US$9"
+          src: "amazon.com US$9.00 (Dec 26, 2026); 4.6 stars, 38,614 ratings",
+          "url": "https://www.amazon.com/dp/B0CL8W1HZQ?tag=kim09f4-20"
         },
         note: "Finish with a clear coat on the centre only, so the liner stays readable at the edge. Lovey Pink is a milky rose balm; the e.l.f. lip oil gives the same shine with a thinner film.",
         matchScore: "82% Shade Match",
@@ -2211,7 +2226,7 @@ const LOOKS = [
       {
         role: "Glossy lip serum",
         original: { brand: "Laneige", name: "Glaze Craze Tinted Lip Serum", query: "laneige glaze craze lip serum", price: 24, src: "us.laneige.com US$24" },
-        dupe: { brand: "e.l.f.", name: "Glow Reviver Lip Oil", price: 9, retailer: "amazon", query: "elf glow reviver lip oil", src: "elfcosmetics.com US$9" },
+        dupe: { brand: "e.l.f.", name: "Glow Reviver Lip Oil — Pink Quartz", price: 9, retailer: "amazon", query: "elf glow reviver lip oil", src: "amazon.com US$9.00 (Dec 26, 2026); 4.6 stars, 38,614 ratings", url: "https://www.amazon.com/dp/B0CL8W1HZQ?tag=kim09f4-20" },
         note: "One coat on bare lips, then a second on the centre. The serum tints a little harder; the oil wins on shine.",
         matchScore: "80% Shade Match",
         compareNote: "Same: glossy oil-serum finish with a sheer tint · Diff: lighter tint, more shine, needs more reapplying",
@@ -2222,7 +2237,7 @@ const LOOKS = [
       {
         role: "Glow cushion",
         original: { brand: "CLIO", name: "Kill Cover Mesh Glow Cushion Set", query: "clio kill cover mesh glow cushion", price: 27.7, src: "yesstyle.com US$27.70 (list)" },
-        dupe: { brand: "e.l.f.", name: "Halo Glow Liquid Filter", price: 15, retailer: "amazon", query: "elf halo glow liquid filter", src: "elfcosmetics.com US$15" },
+        dupe: { brand: "e.l.f.", name: "Halo Glow Liquid Filter — 3 Light/Medium", price: 15, retailer: "amazon", query: "elf halo glow liquid filter", src: "amazon.com US$15.00 (Dec 26, 2026); 4.5 stars, 22,292 ratings", url: "https://www.amazon.com/dp/B0B5MGBDHZ?tag=kim09f4-20" },
         note: "Mix the halo filter into a thin base rather than wearing it alone. The mesh cushion keeps the finish wet-looking, not sticky.",
         matchScore: "74% Formula Match",
         compareNote: "Same: wet-looking glass glow · Diff: liquid filter to mix into base — no coverage, no refill",
@@ -2231,7 +2246,7 @@ const LOOKS = [
       {
         role: "Soft pink blush",
         original: { brand: "dasique", name: "Blending Mood Cheek", query: "dasique blending mood cheek", price: 22, src: "yesstyle.com US$22.00 (list)" },
-        dupe: { brand: "e.l.f.", name: "Putty Blush", price: 8, retailer: "amazon", query: "elf putty blush", src: "amazon.com US$8.00" },
+        dupe: { brand: "e.l.f.", name: "Putty Blush — Bora Bora", price: 8, retailer: "amazon", query: "elf putty blush", src: "amazon.com US$8.00 (Dec 26, 2026); 4.4 stars, 11,863 ratings", url: "https://www.amazon.com/dp/B08T7CY6JC?tag=kim09f4-20" },
         note: "Swipe it across the cheekbones and the tip of the nose with the same brush. A cream or putty formula melts in instead of sitting on top.",
         matchScore: "84% Shade Match",
         compareNote: "Same: soft cool-pink flush on cheeks and nose tip · Diff: putty cream instead of powder, blends sheerer",
@@ -2242,7 +2257,7 @@ const LOOKS = [
       {
         role: "Crystal hair clip",
         original: { brand: "Miu Miu", name: "Crystal Hair Clip", query: "miu miu crystal hair clip", price: 479, src: "wconcept.co.kr, KRW 671,000" },
-        dupe: { brand: "Amazon", name: "Crystal Hair Clip", price: 9, retailer: "amazon", query: "crystal hair clip", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Deoot", name: "4 Pcs Rhinestone Hair Clips — Crystal & Metal Alloy", price: 9.99, retailer: "amazon", query: "crystal hair clip", src: "amazon.com US$9.99 (Dec 26, 2026); 4.5 stars, 497 ratings", url: "https://www.amazon.com/dp/B0C5SFBG3X?tag=kim09f4-20" },
         note: "Pin everything back on one side so one ear and one earring show. The rhinestones read from the stage and from a phone screen.",
         matchScore: "86% Style Match",
         compareNote: "Same: crystal-embellished clip, pinned to one side · Diff: costume rhinestones, weaker clasp",
@@ -2288,7 +2303,7 @@ const LOOKS = [
       {
         role: "Gel eyeliner",
         original: { brand: "Bobbi Brown", name: "Long-Wear Gel Eyeliner", query: "bobbi brown long wear gel eyeliner", price: 40, src: "bobbibrown.co.kr, KRW 56,000" },
-        dupe: { brand: "e.l.f.", name: "No Budge Retractable Eyeliner", price: 5, retailer: "amazon", query: "elf no budge eyeliner", src: "Amazon list price, Dec 2026" },
+        dupe: { brand: "e.l.f.", name: "No Budge Retractable Eyeliner — Black", price: 6, retailer: "amazon", query: "elf no budge eyeliner", src: "amazon.com US$6.00 (Dec 26, 2026); 4.4 stars, 37,023 ratings", url: "https://www.amazon.com/dp/B07MWSXPT1?tag=kim09f4-20" },
         note: "Draw the wing first with your eye open, then fill along the lash line. A gel pot stays put on the outer corner where a pencil slides.",
         matchScore: "72% Formula Match",
         compareNote: "Same: sharp black wing that holds its point · Diff: retractable pencil, softens faster on the outer corner",
@@ -2297,7 +2312,7 @@ const LOOKS = [
       {
         role: "Glass lip gloss",
         original: { brand: "MAC", name: "Lipglass", query: "mac lipglass", price: 24, src: "maccosmetics.com US$24" },
-        dupe: { brand: "NYX", name: "Butter Gloss", price: 5.99, retailer: "amazon", query: "nyx butter gloss", src: "Amazon list price, Dec 2026" },
+        dupe: { brand: "NYX", name: "Butter Gloss — Sugar Glass, Clear", price: 5.97, retailer: "amazon", query: "nyx butter gloss", src: "amazon.com US$5.97 (Dec 26, 2026); 4.5 stars, 126,144 ratings", url: "https://www.amazon.com/dp/B09SP2XHKT?tag=kim09f4-20" },
         note: "Line the lip in a deeper red first, then gloss the centre. Clear gloss over a stain gives the glass finish without the weight.",
         matchScore: "82% Shade Match",
         compareNote: "Same: glassy shine over a deeper lip stain · Diff: sweeter scent, less sticky, slightly thinner film",
@@ -2308,7 +2323,7 @@ const LOOKS = [
       {
         role: "Liquid highlighter",
         original: { brand: "Rare Beauty", name: "Positive Light Silky Touch Highlighter", query: "rare beauty positive light highlighter", price: 35, src: "jelly-pop.com, KRW 49,300" },
-        dupe: { brand: "e.l.f.", name: "Halo Glow Beauty Wand", price: 10, retailer: "amazon", query: "elf halo glow beauty wand", src: "elfcosmetics.com US$10" },
+        dupe: { brand: "e.l.f.", name: "Halo Glow Highlight Beauty Wand — Champagne Campaign", price: 10, retailer: "amazon", query: "elf halo glow beauty wand", src: "amazon.com US$10.00 (Dec 26, 2026); 4.5 stars, 4,894 ratings", url: "https://www.amazon.com/dp/B0C6V67KJW?tag=kim09f4-20" },
         note: "One line on the cheekbone, one on the nose bridge, blended upward. Powder highlight photographs flatter; liquid catches stage light.",
         matchScore: "82% Formula Match",
         compareNote: "Same: liquid sheen on cheekbone and nose bridge · Diff: more sparkle, warmer golden shift",
@@ -2317,7 +2332,7 @@ const LOOKS = [
       {
         role: "Second-skin foundation",
         original: { brand: "NARS", name: "Light Reflecting Foundation", query: "nars light reflecting foundation", price: 52, src: "narscosmetics.com US$52" },
-        dupe: { brand: "Maybelline", name: "Fit Me Matte + Poreless Foundation", price: 8.99, retailer: "amazon", query: "maybelline fit me foundation", src: "Amazon list price, Dec 2026" },
+        dupe: { brand: "Maybelline", name: "Fit Me Matte + Poreless Foundation — Natural Beige, 30 ml", price: 8.98, retailer: "amazon", query: "maybelline fit me foundation", src: "amazon.com US$8.98 (Dec 26, 2026); 4.6 stars, 156,566 ratings", url: "https://www.amazon.com/dp/B00PFCSURS?tag=kim09f4-20" },
         note: "Keep it sheer and let the liner and lip carry the look. The NARS leaves a soft glow; the Maybelline is the matte version of the same coverage.",
         matchScore: "78% Formula Match",
         compareNote: "Same: medium buildable coverage · Diff: matte finish, no light-reflecting softness, thicker texture",
@@ -2570,34 +2585,34 @@ const LOOKS = [
       {
         role: "Heartleaf 77% Soothing Toner",
         original: { brand: "Anua", name: "Heartleaf 77% Soothing Toner 250 ml", query: "anua heartleaf 77 soothing toner", price: 23, src: "anua.com US$23.00" },
-        dupe: { brand: "Amazon", name: "Heartleaf Soothing Toner", price: 16, retailer: "amazon", query: "heartleaf toner", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "JMsolution", name: "Heartleaf 88 Toner — 8.45 fl oz", price: 8.9, retailer: "amazon", query: "heartleaf toner", src: "amazon.com US$8.90 (Dec 26, 2026); 3.9 stars, 40 ratings", url: "https://www.amazon.com/dp/B0D5CQMZFB?tag=kim09f4-20" },
         note: "Pour a few drops into the palm and press in twice. It is the calming layer that makes the actives after it sting less.",
         matchScore: "84% Formula Match",
-        compareNote: "Same: heartleaf houttuynia calming toner · Diff: lower actives, thinner texture",
+        compareNote: "Same: heartleaf houttuynia calming toner · Diff: JMsolution leans on 88% heartleaf in a simpler base, thinner texture",
         checkedAt: "Checked Dec 2026"
       },
       {
         role: "Niacinamide 10 + TXA 4 Serum",
         original: { brand: "Anua", name: "Niacinamide 10 + TXA 4 Serum 30 ml", query: "anua niacinamide 10 txa 4 serum", price: 28, src: "anua.com US$28.00" },
-        dupe: { brand: "Amazon", name: "Niacinamide Tranexamic Acid Serum", price: 15, retailer: "amazon", query: "niacinamide txa serum", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Purito Seoul", name: "TXA 6% + Niacinamide 10% Serum — 1.01 fl oz", price: 17, retailer: "amazon", query: "niacinamide txa serum", src: "amazon.com US$17.00 (Dec 26, 2026); 4.3 stars, 1,357 ratings", url: "https://www.amazon.com/dp/B0FP1J7B35?tag=kim09f4-20" },
         note: "The dark-spot serum. Two drops after the toner at night; layer sunscreen on top in the morning.",
         matchScore: "88% Formula Match",
-        compareNote: "Same: niacinamide plus tranexamic acid for dark spots · Diff: unbranded formula — check the ingredient order on the label",
+        compareNote: "Same: niacinamide plus tranexamic acid for dark spots · Diff: PURITO pairs 6% TXA with 10% niacinamide in a sensitive-skin base, 30 ml",
         checkedAt: "Checked Dec 2026"
       },
       {
         role: "Rice 70 Glow Milky Toner",
         original: { brand: "Anua", name: "Rice 70 Glow Milky Toner 250 ml", query: "anua rice 70 glow milky toner", price: 23, src: "anua.com US$23.00" },
-        dupe: { brand: "Amazon", name: "Rice Milky Toner", price: 14, retailer: "amazon", query: "rice toner korean", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "THE FACE SHOP", name: "Rice Ceramide Moisturizing Toner — 5.0 fl oz", price: 14, retailer: "amazon", query: "rice toner korean", src: "amazon.com US$14.00 (Dec 26, 2026); 4.5 stars, 3,368 ratings", url: "https://www.amazon.com/dp/B00HV6TSP4?tag=kim09f4-20" },
         note: "Thicker and milkier than the heartleaf toner — use it in the morning for the dewy base, or layer the two for a glass finish.",
         matchScore: "84% Formula Match",
-        compareNote: "Same: milky rice brightening toner · Diff: thinner milkiness, less niacinamide",
+        compareNote: "Same: milky rice brightening toner · Diff: rice water and ceramide instead of niacinamide, thinner milkiness",
         checkedAt: "Checked Dec 2026"
       },
       {
         role: "Heartleaf Quercetinol Cleansing Foam",
         original: { brand: "Anua", name: "Heartleaf Quercetinol Pore Deep Cleansing Foam 150 ml", query: "anua heartleaf quercetinol cleansing foam", price: 20, src: "anua.com US$20.00" },
-        dupe: { brand: "Amazon", name: "Salicylic Acid Cleanser", price: 11, retailer: "amazon", query: "salicylic acid cleanser", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "CeraVe", name: "Renewing Salicylic Acid Cleanser — 16 oz", price: 15.97, retailer: "amazon", query: "salicylic acid cleanser", src: "amazon.com US$15.97 (Dec 26, 2026); 4.7 stars, 85,093 ratings", url: "https://www.amazon.com/dp/B08CQ9T6KN?tag=kim09f4-20" },
         note: "Massage it on dry skin with a little water for 30 seconds, then rinse. The heartleaf cuts the tight feeling salicylic cleansers leave.",
         matchScore: "80% Formula Match",
         compareNote: "Same: salicylic acid pore cleanse · Diff: no heartleaf, leaves skin slightly tighter",
@@ -2643,7 +2658,7 @@ const LOOKS = [
       {
         role: "Care & Tint Balm Keyring",
         original: { brand: "Amuse", name: "Care & Tint Balm Keyring", query: "amuse care and tint balm keyring", price: 14, src: "amuseseoulmakeup.com US$14.00" },
-        dupe: { brand: "Amazon", name: "Tinted Lip Balm", price: 6, retailer: "amazon", query: "tinted lip balm", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Burt's Bees", name: "100% Natural Tinted Lip Balm — Pink Blossom, 0.15 oz", price: 4.99, retailer: "amazon", query: "tinted lip balm", src: "amazon.com US$4.99 (Dec 26, 2026); 4.6 stars, 1,740 ratings", url: "https://www.amazon.com/dp/B00F9P55UQ?tag=kim09f4-20" },
         note: "The version Wonyoung is holding. A ring clip puts it on one finger, which is the whole reason it went viral.",
         matchScore: "78% Shade Match",
         compareNote: "Same: tinted balm in a soft pink wash · Diff: no ring keyring, tube format, less glossy",
@@ -2665,7 +2680,7 @@ const LOOKS = [
       {
         role: "Powder Velvet Tint",
         original: { brand: "Amuse", name: "Powder Velvet Tint", query: "amuse powder velvet tint", price: 18, src: "amuseseoulmakeup.com US$18.00" },
-        dupe: { brand: "Amazon", name: "Velvet Lip Tint", price: 9, retailer: "amazon", query: "velvet lip tint", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Peripera", name: "Ink The Velvet Lip Tint — 017 Rosy Nude", price: 9.9, retailer: "amazon", query: "velvet lip tint", src: "amazon.com US$9.90 (Dec 26, 2026); 4.1 stars, 43,017 ratings", url: "https://www.amazon.com/dp/B0F242ZPX5?tag=kim09f4-20" },
         note: "The matte twin of the Dew Tint, with a blurred lip line. Blot your lips before applying so it does not clump.",
         matchScore: "84% Shade Match",
         compareNote: "Same: soft-matte velvet tint with a blurred edge · Diff: dries quicker, less blurring",
@@ -2676,7 +2691,7 @@ const LOOKS = [
       {
         role: "Lip and Cheek Healthy Balm",
         original: { brand: "Amuse", name: "Lip And Cheek Healthy Balm", query: "amuse lip and cheek healthy balm", price: 20, src: "amuseseoulmakeup.com US$20.00" },
-        dupe: { brand: "Amazon", name: "Cream Blush Stick", price: 9, retailer: "amazon", query: "cream blush stick", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "e.l.f.", name: "Monochromatic Multi Stick — Dazzling Peony", price: 6, retailer: "amazon", query: "cream blush stick", src: "amazon.com US$6.00 (Dec 26, 2026); 4.4 stars, 100,975 ratings", url: "https://www.amazon.com/dp/B088W7L534?tag=kim09f4-20" },
         note: "One balm for the cheek and lip keeps the flush the same colour across the face. The pink in the film is the cool-toned shade.",
         matchScore: "82% Shade Match",
         compareNote: "Same: one cream balm for lip and cheek · Diff: stick format, drier finish, fewer cool-pink shades",
@@ -2894,12 +2909,13 @@ const LOOKS = [
           src: "miumiu.com KR, KRW 1,070,000"
         },
         dupe: {
-          brand: "Amazon",
-          name: "Crystal Drop Earrings",
-          price: 14,
+          brand: "REASAYLL",
+          name: "Silver Diamond Dangle Earrings — Rhinestone Teardrop Crystal Drop",
+          price: 8.99,
           retailer: "amazon",
           query: "crystal drop earrings silver",
-          src: "Amazon search, Dec 2026 range"
+          src: "amazon.com US$8.99 (Dec 26, 2026); 4.6 stars, 316 ratings",
+          "url": "https://www.amazon.com/dp/B0FB8WSYQF?tag=kim09f4-20"
         },
         note: "Long, thin and all crystal. Hair tucked behind the ear is the rest of it.",
         matchScore: "84% Style Match",
@@ -2916,12 +2932,13 @@ const LOOKS = [
           src: "miumiu.com US$2,320"
         },
         dupe: {
-          brand: "Amazon",
-          name: "Quilted Vegan Leather Mini Bag",
-          price: 27,
+          brand: "BOSTANTEN",
+          name: "Quilted Small Crossbody Bag — Vegan Leather",
+          price: 29.69,
           retailer: "amazon",
           query: "quilted vegan leather mini bag",
-          src: "Amazon search, Dec 2026 range"
+          src: "amazon.com US$29.69 (Dec 26, 2026); 4.7 stars, 6,436 ratings",
+          "url": "https://www.amazon.com/dp/B0FLD67XNS?tag=kim09f4-20"
         },
         note: "Matelassé, small enough to hold a phone and a card holder, carried high under the arm.",
         matchScore: "85% Style Match",
@@ -3342,15 +3359,16 @@ const LOOKS = [
         },
         dupe: {
           brand: "CeraVe",
-          name: "Hydrating Face Toner",
+          name: "Hydrating Face Toner with Hyaluronic Acid & Niacinamide — 6.8 fl oz",
           price: 10.87,
           retailer: "amazon",
           query: "cerave hydrating toner",
-          src: "amazon.com US$10.87"
+          src: "amazon.com US$10.87 (Dec 26, 2026); 4.6 stars, 13,632 ratings",
+          "url": "https://www.amazon.com/dp/B09LKXR62L?tag=kim09f4-20"
         },
         note: "Press in two thin layers before makeup instead of wiping with a pad. The toner is the first thing that goes on in the video; the CeraVe does the same prep step for about half.",
         matchScore: "80% Formula Match",
-        compareNote: "Same: hydrating prep layer pressed in before makeup · Diff: no rice ferment, plainer glycerin base",
+        compareNote: "Same: hydrating prep layer pressed in before makeup · Diff: no rice ferment — hyaluronic acid, niacinamide and ceramides",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -3364,11 +3382,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "e.l.f.",
-          name: "Hydrating Camo Concealer",
+          name: "Hydrating Camo Concealer — Fair Warm",
           price: 8,
           retailer: "amazon",
           query: "elf hydrating camo concealer",
-          src: "amazon.com US$8.00"
+          src: "amazon.com US$8.00 (Dec 26, 2026); 4.5 stars, 66,821 ratings",
+          "url": "https://www.amazon.com/dp/B07ZR1DXGX?tag=kim09f4-20"
         },
         note: "One dot under the eye, tap out with a fingertip, then pat the edge with the sponge. Full coverage both ways; the Huda is thicker, the e.l.f. is wetter and easier to blend.",
         matchScore: "76% Formula Match",
@@ -3386,11 +3405,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "e.l.f.",
-          name: "Lash ’N Roll Mascara",
+          name: "Lash 'N Roll Mascara — Black",
           price: 7,
           retailer: "amazon",
           query: "elf lash n roll mascara",
-          src: "amazon.com US$7.00"
+          src: "amazon.com US$7.00 (Dec 26, 2026); 4.4 stars, 12,472 ratings",
+          "url": "https://www.amazon.com/dp/B0BT1PMM5J?tag=kim09f4-20"
         },
         note: "Wiggle the wand at the root and let it set for a second before the second coat. The Peripera curls straighter Asian lashes harder; the e.l.f. brush is the same idea at two-thirds of the price.",
         matchScore: "78% Formula Match",
@@ -3408,11 +3428,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "e.l.f.",
-          name: "Primer-Infused Matte Blush",
-          price: 13.5,
+          name: "Primer-Infused Matte Blush — Always Crushing",
+          price: 7,
           retailer: "amazon",
           query: "elf powder blush",
-          src: "amazon.com US$13.50"
+          src: "amazon.com US$7.00 (Dec 26, 2026); 4.6 stars, 7,831 ratings",
+          "url": "https://www.amazon.com/dp/B0CPFWJJQJ?tag=kim09f4-20"
         },
         note: "Dust it on the apple of the cheek and sweep upward, not down. The Benefit is the cooler baby pink; the e.l.f. reads a shade warmer and needs a lighter hand.",
         matchScore: "82% Shade Match",
@@ -3473,11 +3494,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "TIRTIR",
-          name: "Mask Fit Red Cushion",
-          price: 22.5,
+          name: "Mask Fit Red Cushion Foundation — #21N Ivory, 0.63 fl oz",
+          price: 17.5,
           retailer: "amazon",
           query: "tirtir mask fit red cushion",
-          src: "amazon.com US$22.50"
+          src: "amazon.com US$17.50 (Dec 26, 2026); 4.2 stars, 42,365 ratings",
+          "url": "https://www.amazon.com/dp/B09LCMQM44?tag=kim09f4-20"
         },
         note: "Tap the puff flat over the centre of the face and roll out to the edges. The d’Alba is the wetter serum finish; TIRTIR is a touch more matte but holds longer on a long night.",
         matchScore: "78% Formula Match",
@@ -3495,11 +3517,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "Maybelline",
-          name: "Super Stay Matte Ink Liquid Lipstick",
+          name: "Super Stay Matte Ink Liquid Lipstick — Mover",
           price: 9.82,
           retailer: "amazon",
           query: "maybelline super stay matte ink",
-          src: "amazon.com US$9.82"
+          src: "amazon.com US$9.82 (Dec 26, 2026); 4.4 stars, 179,761 ratings",
+          "url": "https://www.amazon.com/dp/B07W59CNXQ?tag=kim09f4-20"
         },
         note: "Blot once and reapply at the centre so the colour stays put through dinner. The rom&nd is a soft, weightless matte; the Maybelline is liquid and locks harder.",
         matchScore: "82% Shade Match",
@@ -3520,11 +3543,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "Maybelline",
-          name: "Lash Sensational Washable Mascara",
-          price: 9.99,
+          name: "Lash Sensational Washable Mascara — Blackest Black",
+          price: 10.44,
           retailer: "amazon",
           query: "maybelline lash sensational mascara",
-          src: "amazon.com US$9.99"
+          src: "amazon.com US$10.44 (Dec 26, 2026); 4.5 stars, 119,800 ratings",
+          "url": "https://www.amazon.com/dp/B00PFCT2R0?tag=kim09f4-20"
         },
         note: "The Espoir is the waterproof one if you are crying at the ending; the Maybelline washes off with warm water and gives the same separated fan.",
         matchScore: "72% Formula Match",
@@ -3542,11 +3566,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "Milani",
-          name: "Baked Blush",
+          name: "Baked Blush — Dolce Pink",
           price: 9.09,
           retailer: "amazon",
           query: "milani baked blush",
-          src: "amazon.com US$9.09"
+          src: "amazon.com US$9.09 (Dec 26, 2026); 4.6 stars, 31,463 ratings",
+          "url": "https://www.amazon.com/dp/B0G59S2VNY?tag=kim09f4-20"
         },
         note: "A cool rose on the high cheek, blended up toward the temple. The Dior is finely milled and barely there; the Milani has more shimmer, so pick a shade one step lighter.",
         matchScore: "76% Shade Match",
@@ -3601,11 +3626,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "e.l.f.",
-          name: "Halo Glow Liquid Filter",
+          name: "Halo Glow Liquid Filter — 3 Light/Medium",
           price: 15,
           retailer: "amazon",
           query: "elf halo glow liquid filter",
-          src: "elfcosmetics.com US$15"
+          src: "amazon.com US$15.00 (Dec 26, 2026); 4.5 stars, 22,292 ratings",
+          "url": "https://www.amazon.com/dp/B0B5MGBDHZ?tag=kim09f4-20"
         },
         note: "Mix a drop of the glow filter into your foundation rather than layering it on top. The Chanel gives the second-skin sheen on its own; the e.l.f. needs a real foundation underneath.",
         matchScore: "74% Formula Match",
@@ -3623,11 +3649,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "e.l.f.",
-          name: "Putty Blush",
+          name: "Putty Blush — Bora Bora",
           price: 8,
           retailer: "amazon",
           query: "elf putty blush",
-          src: "amazon.com US$8.00"
+          src: "amazon.com US$8.00 (Dec 26, 2026); 4.4 stars, 11,863 ratings",
+          "url": "https://www.amazon.com/dp/B08T7CY6JC?tag=kim09f4-20"
         },
         note: "A cool lilac-rose placed high on the cheek and under the eye. The dasique compact is a soft powder; the e.l.f. putty is cream, so use a tapping brush and less than you think.",
         matchScore: "78% Shade Match",
@@ -3647,15 +3674,16 @@ const LOOKS = [
         },
         dupe: {
           brand: "e.l.f.",
-          name: "Bite-Size Eyeshadow Palette",
-          price: 7.66,
+          name: "Perfect 10 Eyeshadow Palette — Nude Rose Gold",
+          price: 11,
           retailer: "amazon",
           query: "elf bite size eyeshadow palette",
-          src: "amazon.com US$7.66"
+          src: "amazon.com US$11.00 (Dec 26, 2026); 4.5 stars, 8,953 ratings",
+          "url": "https://www.amazon.com/dp/B07CS2ZKQ3?tag=kim09f4-20"
         },
         note: "Keep the shimmer on the lid centre only and smoke the matte brown along the lash line. The dasique blend is softer; build the e.l.f. in two thin passes.",
         matchScore: "80% Shade Match",
-        compareNote: "Same: soft beige-brown mattes plus one shimmer · Diff: less slip, build in two thin passes",
+        compareNote: "Same: soft beige-brown mattes plus one shimmer · Diff: ten-pan neutral rose gold, less slip — build in two thin passes",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -3930,7 +3958,7 @@ const LOOKS = [
       {
         role: "Porcelain matte base",
         original: { brand: "CHANEL", name: "Les Beiges Healthy Glow Foundation", query: "chanel les beiges healthy glow foundation", price: 69, src: "macys.com US$69" },
-        dupe: { brand: "Maybelline", name: "Fit Me Matte + Poreless Foundation", price: 8.99, retailer: "amazon", query: "maybelline fit me foundation", src: "Amazon list price, Dec 2026" },
+        dupe: { brand: "Maybelline", name: "Fit Me Matte + Poreless Foundation — Classic Ivory, 30 ml", price: 8.98, retailer: "amazon", query: "maybelline fit me foundation", src: "amazon.com US$8.98 (Dec 26, 2026); 4.6 stars, 156,566 ratings", url: "https://www.amazon.com/dp/B00PFCSX7U?tag=kim09f4-20" },
         note: "Set only the T-zone so the skin keeps a little life. The CHANEL has the finer pigment; the Maybelline needs a lighter hand at the nose.",
         matchScore: "76% Formula Match",
         compareNote: "Same: porcelain matte base, T-zone set only · Diff: thicker texture, lighter hand at the nose, less refined pigment",
@@ -3939,7 +3967,7 @@ const LOOKS = [
       {
         role: "Rose blush",
         original: { brand: "Dior", name: "Rouge Blush — 353 Rose Frisson", query: "dior rouge blush rose frisson", price: 49, src: "amazon.com US$49.00 (list)" },
-        dupe: { brand: "Milani", name: "Baked Blush", price: 9.09, retailer: "amazon", query: "milani baked blush", src: "amazon.com US$9.09" },
+        dupe: { brand: "Milani", name: "Baked Blush — Dolce Pink", price: 9.09, retailer: "amazon", query: "milani baked blush", src: "amazon.com US$9.09 (Dec 26, 2026); 4.6 stars, 31,463 ratings", url: "https://www.amazon.com/dp/B0G59S2VNY?tag=kim09f4-20" },
         note: "Dust it under the cheekbone, not on the apple — period makeup reads better low on the face. Both are baked, both need a light brush.",
         matchScore: "76% Shade Match",
         compareNote: "Same: baked rose, low on the cheekbone · Diff: more shimmer, use a lighter brush",
@@ -3950,7 +3978,7 @@ const LOOKS = [
       {
         role: "Groomed brow",
         original: { brand: "Anastasia Beverly Hills", name: "Brow Wiz", query: "anastasia beverly hills brow wiz", price: 25, src: "brand retail US$25" },
-        dupe: { brand: "e.l.f.", name: "Instant Lift Brow Pencil", price: 3, retailer: "amazon", query: "elf instant lift brow pencil", src: "Amazon list price, Dec 2026" },
+        dupe: { brand: "e.l.f.", name: "Instant Lift Brow Pencil — Neutral Brown", price: 4, retailer: "amazon", query: "elf instant lift brow pencil", src: "amazon.com US$4.00 (Dec 26, 2026); 4.6 stars, 79,046 ratings", url: "https://www.amazon.com/dp/B00WAJAKOU?tag=kim09f4-20" },
         note: "Draw the tail first, then fill toward the front with short strokes. A hair-thin pencil keeps the brow from looking stamped on.",
         matchScore: "84% Style Match",
         compareNote: "Same: hair-thin pencil for feathered strokes · Diff: softer wax core, less spoolie control",
@@ -4925,19 +4953,19 @@ const LOOKS = [
       {
         role: "Relief Sun SPF 50+",
         original: { brand: "Beauty of Joseon", name: "Relief Sun : Rice + Probiotics SPF50+ 50 ml", query: "beauty of joseon relief sun spf50", retailer: "stylevana", price: 16.2, src: "beautyofjoseon.com US$16.20" },
-        dupe: { brand: "Amazon", name: "Korean Rice Sunscreen SPF 50", price: 12, retailer: "amazon", query: "korean sunscreen spf 50", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "mixsoon", name: "Bean Sunscreen SPF 50 — 1.69 fl oz", price: 14.4, retailer: "amazon", query: "korean sunscreen spf 50", src: "amazon.com US$14.40 (Dec 26, 2026); 4.6 stars, 3,764 ratings", url: "https://www.amazon.com/dp/B0DSHX7242?tag=kim09f4-20" },
         note: "No white cast, no pilling. Two fingers every morning, and again before the walk home if you are near a window all day.",
         matchScore: "82% Formula Match",
-        compareNote: "Same: Korean chemical sunscreen, SPF 50, no white cast · Diff: no rice or probiotics, thicker cream",
+        compareNote: "Same: Korean chemical sunscreen, SPF 50, no white cast · Diff: no rice or probiotics, a lighter lotion texture",
         checkedAt: "Checked Dec 2026"
       },
       {
         role: "Glow Deep Serum",
         original: { brand: "Beauty of Joseon", name: "Glow Deep Serum : Rice + Alpha-Arbutin 30 ml", query: "beauty of joseon glow deep serum", price: 17, src: "beautyofjoseon.com US$17.00" },
-        dupe: { brand: "Amazon", name: "Rice Serum", price: 12, retailer: "amazon", query: "rice serum", src: "Amazon search, Dec 2026 range" },
-        note: "Rice water and arbutin for uneven tone. The watery texture layers straight after the toner.",
+        dupe: { brand: "SKINFOOD", name: "Rice Serum, 48 Hours Fermented Rice Water — 1 fl oz", price: 15.99, retailer: "amazon", query: "rice serum", src: "amazon.com US$15.99 (Dec 26, 2026); 4.6 stars, 346 ratings", url: "https://www.amazon.com/dp/B0DLG1HB9Z?tag=kim09f4-20" },
+        note: "Rice water for uneven tone. The watery texture layers straight after the toner.",
         matchScore: "80% Formula Match",
-        compareNote: "Same: rice and arbutin brightening serum · Diff: simpler formula, thinner texture",
+        compareNote: "Same: rice brightening serum for uneven tone · Diff: fermented rice water instead of alpha-arbutin, simpler formula",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -4952,10 +4980,10 @@ const LOOKS = [
       {
         role: "Revive Eye Serum",
         original: { brand: "Beauty of Joseon", name: "Revive Eye Serum : Ginseng + Retinal 30 ml", query: "beauty of joseon revive eye serum", price: 17, src: "beautyofjoseon.com US$17.00" },
-        dupe: { brand: "Amazon", name: "Retinal Eye Serum", price: 12, retailer: "amazon", query: "retinal eye serum", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "numbuzin", name: "No.9 NAD+ Retinal Eye Cream — 0.67 fl oz", price: 15.8, retailer: "amazon", query: "retinal eye serum", src: "amazon.com US$15.80 (Dec 26, 2026); 4.6 stars, 833 ratings", url: "https://www.amazon.com/dp/B0GR1491KV?tag=kim09f4-20" },
         note: "Retinal in a gentle gel-serum, so it needs a little patience at first. Alternate nights for two weeks, then use it nightly.",
         matchScore: "80% Formula Match",
-        compareNote: "Same: retinal eye gel-serum · Diff: weaker retinal concentration, simpler gel",
+        compareNote: "Same: retinal eye cream for fine lines · Diff: 20 ml tube — smaller size ($0.79/ml vs $0.57/ml), simpler gel",
         checkedAt: "Checked Dec 2026"
       }
     ]
@@ -5008,11 +5036,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "L'Oréal Paris",
-          name: "True Match Nude Tinted Serum",
-          price: 15.99,
+          name: "True Match Nude Hyaluronic Tinted Serum — Light-Medium 3-4, 30 ml",
+          price: 15.82,
           retailer: "amazon",
           query: "loreal true match nude tinted serum",
-          src: "Amazon list price, Dec 2026"
+          src: "amazon.com US$15.82 (Dec 26, 2026); 4.4 stars, 20,077 ratings",
+          "url": "https://www.amazon.com/dp/B091DBGM91?tag=kim09f4-20"
         },
         note: "Sheer coverage with a skin-like finish. Apply with fingers, not the puff, for the clean-girl version.",
         matchScore: "78% Formula Match",
@@ -5030,11 +5059,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "e.l.f.",
-          name: "Instant Lift Brow Pencil",
-          price: 3,
+          name: "Instant Lift Brow Pencil — Neutral Brown",
+          price: 4,
           retailer: "amazon",
           query: "elf instant lift brow pencil",
-          src: "elfcosmetics.com US$3"
+          src: "amazon.com US$4.00 (Dec 26, 2026); 4.6 stars, 79,046 ratings",
+          "url": "https://www.amazon.com/dp/B00WAJAKOU?tag=kim09f4-20"
         },
         note: "Use it on the sparse spots only, then brush up with clear gel. Full brows read older.",
         matchScore: "84% Style Match",
@@ -5052,11 +5082,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "e.l.f.",
-          name: "Glossy Lip Stain",
-          price: 6,
+          name: "Glossy Lip Stain — Pinkies Up",
+          price: 7,
           retailer: "amazon",
           query: "elf glossy lip stain",
-          src: "elfcosmetics.com US$6"
+          src: "amazon.com US$7.00 (Dec 26, 2026); 4.0 stars, 12,452 ratings",
+          "url": "https://www.amazon.com/dp/B0B4F9PBQB?tag=kim09f4-20"
         },
         note: "Peach or rose, never red. Same product goes on the cheeks — that is why the tones always match.",
         matchScore: "82% Shade Match",
@@ -5076,11 +5107,12 @@ const LOOKS = [
         },
         dupe: {
           brand: "e.l.f.",
-          name: "Putty Blush",
-          price: 7,
+          name: "Putty Blush — Bora Bora",
+          price: 8,
           retailer: "amazon",
           query: "elf putty blush",
-          src: "elfcosmetics.com US$7"
+          src: "amazon.com US$8.00 (Dec 26, 2026); 4.4 stars, 11,863 ratings",
+          "url": "https://www.amazon.com/dp/B08T7CY6JC?tag=kim09f4-20"
         },
         note: "One dot on each cheekbone, blended up and out. Stop before the temple.",
         matchScore: "80% Shade Match",
@@ -5405,7 +5437,7 @@ const LOOKS = [
       {
         role: "Jelly lip gloss",
         original: { brand: "Laka", name: "Jelling Nude Gloss", query: "laka jelling nude gloss", price: 27, src: "dodoskin.com US$27.00" },
-        dupe: { brand: "Amazon", name: "Jelly Lip Gloss", price: 8, retailer: "amazon", query: "jelly lip gloss", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "NYX", name: "Jelly Job Lip Gloss — Just Jelly, Clear", price: 7.33, retailer: "amazon", query: "jelly lip gloss", src: "amazon.com US$7.33 (Dec 26, 2026); 4.4 stars, 2,102 ratings", url: "https://www.amazon.com/dp/B0FT5JV5PJ?tag=kim09f4-20" },
         note: "She layers it over the tint on the centre of the lip. It is the shine, not the colour, so a cheaper gloss does the same job.",
         matchScore: "82% Shade Match",
         compareNote: "Same: clear jelly shine layered on the lip centre · Diff: slightly thicker, warmer scent",
@@ -5416,7 +5448,7 @@ const LOOKS = [
       {
         role: "Shading stick",
         original: { brand: "Too Cool for School", name: "Artclass by Rodin Shading", query: "too cool for school artclass by rodin shading", price: 11.89, src: "hwahae.com, KRW MSRP US$11.89" },
-        dupe: { brand: "Amazon", name: "Cream Contour Stick", price: 10, retailer: "amazon", query: "contour stick", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "wet n wild", name: "MegaGlo Dual-Ended Contour Stick — Light Medium", price: 5.47, retailer: "amazon", query: "contour stick", src: "amazon.com US$5.47 (Dec 26, 2026); 4.3 stars, 14,037 ratings", url: "https://www.amazon.com/dp/B01D8BV4VG?tag=kim09f4-20" },
         note: "Sweep it along the jawline and the side of the nose before foundation. The grey-brown shade is the one that reads as shadow.",
         matchScore: "86% Style Match",
         compareNote: "Same: grey-brown contour for jawline and nose side · Diff: cream stick instead of powder stick, blend faster",
@@ -5425,10 +5457,10 @@ const LOOKS = [
       {
         role: "Dewy skin prep",
         original: { brand: "Laneige", name: "Cream Skin Refiner 170 ml", query: "laneige cream skin refiner", price: 33.6, src: "stylekorean.com US$33.60" },
-        dupe: { brand: "The Ordinary", name: "Hyaluronic Acid 2% + B5", price: 8.9, retailer: "amazon", query: "the ordinary hyaluronic acid 2 b5", src: "theordinary.com US$8.90" },
+        dupe: { brand: "CeraVe", name: "Hydrating Face Toner with Hyaluronic Acid & Niacinamide — 6.8 fl oz", price: 10.87, retailer: "amazon", query: "the ordinary hyaluronic acid 2 b5", src: "amazon.com US$10.87 (Dec 26, 2026); 4.6 stars, 13,632 ratings", url: "https://www.amazon.com/dp/B09LKXR62L?tag=kim09f4-20" },
         note: "The winter trick: a hydrating toner pressed in three times before any makeup, then a hyaluronic layer on the cheeks while skin is still damp.",
         matchScore: "68% Formula Match",
-        compareNote: "Same: hydrating prep pressed in damp before makeup · Diff: serum texture, no milky lipids — layer under moisturiser",
+        compareNote: "Same: hydrating prep pressed in damp before makeup · Diff: toner texture with hyaluronic acid and niacinamide, no milky lipids — layer under moisturiser",
         checkedAt: "Checked Dec 2026"
       }
     ]
@@ -6756,8 +6788,8 @@ const LOOKS = [
       {
         role: "Blue ribbed crop top",
         original: { brand: "Reformation", name: "Tori Knit Top", query: "reformation knit top", price: 98, src: "reformation.com US$98" },
-        dupe: { brand: "Amazon", name: "Ribbed Crop Top", price: 15, retailer: "amazon", query: "ribbed crop top", src: "Amazon search, Dec 2026 range" },
-        note: "The fitted blue ribbed tee is cropped at the waist. The Amazon crop top is thinner and more cropped, so size up for the same line.",
+        dupe: { brand: "Ovanviso", name: "Ribbed Crewneck Short Sleeve Crop Top", price: 17.99, retailer: "amazon", query: "ribbed crop top", src: "amazon.com US$17.99 (Dec 26, 2026); 4.5 stars, 444 ratings", url: "https://www.amazon.com/dp/B0BYNQXGF2?tag=kim09f4-20" },
+        note: "The fitted blue ribbed tee is cropped at the waist. The Ovanviso crop top is thinner and more cropped, so size up for the same line.",
         matchScore: "86% Silhouette Match",
         compareNote: "Same: fitted ribbed short-sleeve crop top · Diff: dupe knit is thinner and shrinks more in the wash",
         checkedAt: "Checked Dec 2026"
@@ -6765,8 +6797,8 @@ const LOOKS = [
       {
         role: "Plaid pleated mini skirt",
         original: { brand: "Miu Miu", name: "Pleated Pinstripe Miniskirt", query: "miu miu pleated miniskirt", price: 2150, src: "miumiu.com US$2,150" },
-        dupe: { brand: "Amazon", name: "Plaid Pleated Skirt", price: 22, retailer: "amazon", query: "plaid mini skirt women pleated school", src: "Amazon search, Dec 2026 range" },
-        note: "The blue-and-tan plaid pleated mini is the centre of the look. The Miu Miu original is a pinstripe; the Amazon plaid skirt gets the exact school-uniform colour block.",
+        dupe: { brand: "Floerns", name: "Plaid Print Pleated Skirt — Tartan School Uniform Mini Skirt", price: 29.99, retailer: "amazon", query: "plaid mini skirt women pleated school", src: "amazon.com US$29.99 (Dec 26, 2026); 4.1 stars, 216 ratings", url: "https://www.amazon.com/dp/B0BJCS9HSK?tag=kim09f4-20" },
+        note: "The blue-and-tan plaid pleated mini is the centre of the look. The Miu Miu original is a pinstripe; the Floerns plaid skirt gets the exact school-uniform colour block.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: high-waisted pleated mini skirt with a knife pleat · Diff: dupe is a cheaper poly-plaid and the pleats press out",
         checkedAt: "Checked Dec 2026"
@@ -6774,8 +6806,8 @@ const LOOKS = [
       {
         role: "Striped necktie",
         original: { brand: "Ralph Lauren", name: "Striped Silk Tie", query: "ralph lauren striped silk tie", price: 195, src: "ralphlauren.com US$195" },
-        dupe: { brand: "Amazon", name: "Striped Necktie", price: 10, retailer: "amazon", query: "striped necktie", src: "Amazon search, Dec 2026 range" },
-        note: "Rosé's tie is slim and striped in burgundy and cream, worn loose on the cropped collar. Any slim striped tie from Amazon gives the same uniform joke.",
+        dupe: { brand: "Passabin", name: "Striped Ties for Men — Woven Necktie", price: 6.9, retailer: "amazon", query: "striped necktie", src: "amazon.com US$6.90 (Dec 26, 2026); 4.8 stars, 158 ratings", url: "https://www.amazon.com/dp/B0H2ZN3BRT?tag=kim09f4-20" },
+        note: "Rosé's tie is slim and striped in burgundy and cream, worn loose on the cropped collar. Passabin's striped tie gives the same uniform joke.",
         matchScore: "85% Silhouette Match",
         compareNote: "Same: slim striped necktie knotted loose at the collar · Diff: dupe is polyester and the stripe is bolder",
         checkedAt: "Checked Dec 2026"
@@ -6783,8 +6815,8 @@ const LOOKS = [
       {
         role: "Black backpack",
         original: { brand: "Prada", name: "Nylon Backpack", query: "prada nylon backpack", price: 1890, src: "prada.com US$1,890" },
-        dupe: { brand: "Amazon", name: "Black Nylon Backpack", price: 25, retailer: "amazon", query: "black nylon backpack", src: "Amazon search, Dec 2026 range" },
-        note: "The black nylon backpack lying beside her in the shot. The Amazon backpack is the same nylon-and-leather-trim shape at a fraction of the price.",
+        dupe: { brand: "Tanweibago", name: "Mini Nylon Women Backpack Purse — Multi-Pockets", price: 22.99, retailer: "amazon", query: "black nylon backpack", src: "amazon.com US$22.99 (Dec 26, 2026); 4.6 stars, 1,375 ratings", url: "https://www.amazon.com/dp/B0D1R6VW28?tag=kim09f4-20" },
+        note: "The black nylon backpack lying beside her in the shot. Tanweibago's mini nylon backpack is the same nylon-and-leather-trim shape at a fraction of the price.",
         matchScore: "80% Silhouette Match",
         compareNote: "Same: black nylon backpack with front zip pockets · Diff: dupe has plainer hardware and lighter padding",
         checkedAt: "Checked Dec 2026"
@@ -29148,16 +29180,17 @@ const LOOKS = [
           "src": "inkistyle.com / Maison Margiela, US$5,315"
         },
         "dupe": {
-          "brand": "Amazon",
-          "name": "Women's Chic Shawl Collar Double Breasted Midi Long Wool Pea Coat",
-          "price": 62.99,
+          "brand": "chouyatou",
+          "name": "Womens Herringbone Double Breasted Long Wool Trench Coat Overcoat",
+          "price": 53.99,
           "retailer": "amazon",
           "query": "grey long wool coat women",
-          "src": "amazon.com US$62.99"
+          "src": "amazon.com US$53.99 (Dec 26, 2026); 4.6 stars, 376 ratings",
+          "url": "https://www.amazon.com/dp/B0DNQ9FYBP?tag=kim09f4-20"
         },
-        "note": "The herringbone coat that is the whole airport look — long, double-breasted and roomy enough to layer a hood under. The $63 shawl-collar wool pea coat is the $5,252-cheaper grey long coat.",
+        "note": "The herringbone coat that is the whole airport look — long, double-breasted and roomy enough to layer a hood under. chouyatou's herringbone double-breasted wool trench is the $5,261.01-cheaper grey long coat.",
         "matchScore": "76% Silhouette Match",
-        "compareNote": "Same: long double-breasted wool-look coat worn open over layers · Diff: Maison Margiela is a herringbone double-breasted coat, the dupe is a shawl-collar midi pea coat",
+        "compareNote": "Same: long double-breasted wool-look coat worn open over layers · Diff: Maison Margiela is a herringbone double-breasted coat, the dupe is a herringbone double-breasted wool trench coat",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -29170,12 +29203,13 @@ const LOOKS = [
           "src": "inkistyle.com / Maison Margiela, US$1,105"
         },
         "dupe": {
-          "brand": "Amazon",
+          "brand": "Karlywindow",
           "name": "Mens Cardigan Sweater Cable Knit Shawl Collar Cardigans",
           "price": 42.99,
           "retailer": "amazon",
           "query": "cable knit cardigan men",
-          "src": "amazon.com US$42.99"
+          "src": "amazon.com US$42.99 (Dec 26, 2026); 4.4 stars, 5,114 ratings",
+          "url": "https://www.amazon.com/dp/B08D6B1G2J?tag=kim09f4-20"
         },
         "note": "The relaxed knit jumper with elbow patches Jennie layers under the coat. The $43 cable-knit cardigan is the $1,062-cheaper chunky knit in the same loose shape.",
         "matchScore": "72% Silhouette Match",
@@ -29192,12 +29226,13 @@ const LOOKS = [
           "src": "inkistyle.com / Maison Margiela, US$555"
         },
         "dupe": {
-          "brand": "Amazon",
+          "brand": "Mars power",
           "name": "Straight Leg Jeans for Women High Waisted Wide Leg Denim Pants",
           "price": 37.98,
           "retailer": "amazon",
           "query": "wide leg jeans women",
-          "src": "amazon.com US$37.98"
+          "src": "amazon.com US$37.98 (Dec 26, 2026); 4.2 stars, 2,008 ratings",
+          "url": "https://www.amazon.com/dp/B0DT63VW3J?tag=kim09f4-20"
         },
         "note": "The straight-leg jeans with contrast pockets that keep the airport look relaxed. The $38 high-waisted straight jean is the $517-cheaper denim.",
         "matchScore": "78% Silhouette Match",
@@ -29214,12 +29249,13 @@ const LOOKS = [
           "src": "inkistyle.com / Maison Margiela, US$2,290"
         },
         "dupe": {
-          "brand": "Amazon",
+          "brand": "FITORY",
           "name": "Womens Combat Boots Ankle Booties Lace up High Heel Chunky Platform",
           "price": 69.99,
           "retailer": "amazon",
           "query": "platform boots women",
-          "src": "amazon.com US$69.99"
+          "src": "amazon.com US$69.99 (Dec 26, 2026); 4.3 stars, 715 ratings",
+          "url": "https://www.amazon.com/dp/B0D5L9GP1H?tag=kim09f4-20"
         },
         "note": "The split-toe Tabi ankle boots with a buckle strap that give the look its edge. The $70 chunky lace-up ankle boot is the $2,220-cheaper black boot.",
         "matchScore": "70% Silhouette Match",
@@ -29236,12 +29272,13 @@ const LOOKS = [
           "src": "inkistyle.com / Maison Margiela, US$4,650"
         },
         "dupe": {
-          "brand": "Amazon",
+          "brand": "befen",
           "name": "Genuine Leather Work Tote Bag for Women Leather Purse Handbags",
           "price": 69.99,
           "retailer": "amazon",
           "query": "black leather tote bag women",
-          "src": "amazon.com US$69.99"
+          "src": "amazon.com US$69.99 (Dec 26, 2026); 4.5 stars, 145 ratings",
+          "url": "https://www.amazon.com/dp/B0FPQJWD2R?tag=kim09f4-20"
         },
         "note": "The oversized Dress-age tote she carries on the arm as the carry-on. The $70 genuine leather work tote is the $4,580-cheaper large black leather bag.",
         "matchScore": "76% Silhouette Match",
@@ -31434,14 +31471,15 @@ const LOOKS = [
           "src": "readytofashion.com / MATIN KIM, US$127.92"
         },
         "dupe": {
-          "brand": "Amazon",
+          "brand": "Trendy Queen",
           "name": "Women's Oversized Zip Up Hoodies Y2K Fall Sweatshirts",
           "price": 27.99,
           "retailer": "amazon",
           "query": "grey zip up hoodie women",
-          "src": "amazon.com US$27.99"
+          "src": "amazon.com US$27.99 (Dec 26, 2026); 4.3 stars, 7,098 ratings",
+          "url": "https://www.amazon.com/dp/B09DPGCRFT?tag=kim09f4-20"
         },
-        "note": "The brushed-fleece grey hoodie Chaewon zipped up under her puffer is the MATIN KIM Warm Touch Hoodie. Amazon's Women's Oversized Zip Up Hoodies Y2K Fall Sweatshirts is the $99.93-cheaper grey zip-up hoodie.",
+        "note": "The brushed-fleece grey hoodie Chaewon zipped up under her puffer is the MATIN KIM Warm Touch Hoodie. Trendy Queen's Women's Oversized Zip Up Hoodies Y2K Fall Sweatshirts is the $99.93-cheaper grey zip-up hoodie.",
         "matchScore": "80% Silhouette Match",
         "compareNote": "Same: oversized grey zip-up hoodie with a relaxed hooded fit · Diff: MATIN KIM is a brushed French-terry hoodie with a chest logo, the dupe is a basic oversized fleece zip-up",
         "checkedAt": "Checked Dec 2026"
@@ -31456,14 +31494,15 @@ const LOOKS = [
           "src": "readytofashion.com / MATIN KIM, US$253.33"
         },
         "dupe": {
-          "brand": "Amazon",
+          "brand": "Gihuo",
           "name": "Women's Winter Cropped Puffer Jacket Coat Short Warm Quilted Jacket",
           "price": 50.99,
           "retailer": "amazon",
           "query": "light beige puffer jacket women",
-          "src": "amazon.com US$50.99"
+          "src": "amazon.com US$50.99 (Dec 26, 2026); 4.4 stars, 1,938 ratings",
+          "url": "https://www.amazon.com/dp/B0CDKR4TP9?tag=kim09f4-20"
         },
-        "note": "The glossy light-beige short puffer she clutched at the airport is MATIN KIM's Icon Logo Down Jumper. Amazon's Women's Winter Cropped Puffer Jacket Coat Short Warm Quilted Jacket is the $202.34-cheaper cropped down puffer.",
+        "note": "The glossy light-beige short puffer she clutched at the airport is MATIN KIM's Icon Logo Down Jumper. Gihuo's Women's Winter Cropped Puffer Jacket Coat Short Warm Quilted Jacket is the $202.34-cheaper cropped down puffer.",
         "matchScore": "78% Silhouette Match",
         "compareNote": "Same: cropped light-beige puffer jacket for winter layering · Diff: MATIN KIM is a glossy down-filled cropped jumper with a stand collar, the dupe is a matte quilted short puffer",
         "checkedAt": "Checked Dec 2026"
@@ -31478,14 +31517,15 @@ const LOOKS = [
           "src": "readytofashion.com / MATIN KIM, ₩58,000 (≈US$42.03 @ ₩1,380/$)"
         },
         "dupe": {
-          "brand": "Amazon",
+          "brand": "JOEYOUNG",
           "name": "Fleece Ear Warmers for Men Women Kids — Winter Headband Ear Muffs",
           "price": 8.88,
           "retailer": "amazon",
           "query": "ear warmers women",
-          "src": "amazon.com US$8.88"
+          "src": "amazon.com US$8.88 (Dec 26, 2026); 4.4 stars, 6,791 ratings",
+          "url": "https://www.amazon.com/dp/B075DW87S9?tag=kim09f4-20"
         },
-        "note": "The ivory fur-like ear warmers that frame her face are MATIN KIM's Fluffy Fold Ear Warmers. Amazon's Fleece Ear Warmers for Men Women Kids — Winter Headband Ear Muffs is the $33.15-cheaper ivory ear warmers.",
+        "note": "The ivory fur-like ear warmers that frame her face are MATIN KIM's Fluffy Fold Ear Warmers. JOEYOUNG's Fleece Ear Warmers for Men Women Kids — Winter Headband Ear Muffs is the $33.15-cheaper ivory ear warmers.",
         "matchScore": "76% Style Match",
         "compareNote": "Same: fluffy ivory ear warmers or headband for cold-weather flights · Diff: MATIN KIM is a faux-fur foldable ear warmer, the dupe is a fleece behind-the-head headband",
         "checkedAt": "Checked Dec 2026"
@@ -35158,14 +35198,15 @@ const LOOKS = [
           "src": "readytofashion.com / ERDEM, ₩1,270,400 (≈US$920.58 @ ₩1,380/$)"
         },
         "dupe": {
-          "brand": "Amazon",
-          "name": "Women's Floral Cardigan Sweaters Button Down Wool Blend",
+          "brand": "CIDER",
+          "name": "Women's Floral Cardigan Sweaters Button Down Wool Blend Cozy Sweaters",
           "price": 33.99,
           "retailer": "amazon",
           "query": "floral embroidered cardigan women",
-          "src": "amazon.com US$33.99"
+          "src": "amazon.com US$33.99 (Dec 26, 2026); 4.6 stars, 28 ratings",
+          "url": "https://www.amazon.com/dp/B0H2YXNPK7?tag=kim09f4-20"
         },
-        "note": "The blush cardigan with burgundy poppies embroidered down the front that Suzy wore for her You Quiz recording is ERDEM's Floral Embroidered Cardigan. Amazon's Women's Floral Cardigan Sweaters Button Down Wool Blend is the $886.59-cheaper embroidered cardigan in this edit.",
+        "note": "The blush cardigan with burgundy poppies embroidered down the front that Suzy wore for her You Quiz recording is ERDEM's Floral Embroidered Cardigan. CIDER's Women's Floral Cardigan Sweaters Button Down Wool Blend Cozy Sweaters is the $886.59-cheaper embroidered cardigan in this edit.",
         "matchScore": "76% Style Match",
         "compareNote": "Same: a blush-pink knit cardigan with floral embroidery and covered buttons · Diff: Erdem is a wool-blend embroidered cardigan, the dupe is a floral button-down cardigan",
         "checkedAt": "Checked Dec 2026"
@@ -35180,14 +35221,15 @@ const LOOKS = [
           "src": "amazon.com US$39.99 (look-alike)"
         },
         "dupe": {
-          "brand": "Amazon",
-          "name": "Women's Satin Midi Skirt High Waisted A Line Silk Long Skirts",
+          "brand": "Outoshe",
+          "name": "Women's Satin Midi Skirt High Waisted A Line White Silk Long Skirts",
           "price": 33.99,
           "retailer": "amazon",
           "query": "pink satin midi skirt",
-          "src": "amazon.com US$33.99"
+          "src": "amazon.com US$33.99 (Dec 26, 2026); 4.4 stars, 390 ratings",
+          "url": "https://www.amazon.com/dp/B0GS7SBQWP?tag=kim09f4-20"
         },
-        "note": "The blush-tone satin skirt she matched to the cardigan is a look-alike piece in the same pink family. Amazon's Women's Satin Midi Skirt High Waisted A Line Silk Long Skirts is the $6.00-cheaper satin midi skirt in this edit.",
+        "note": "The blush-tone satin skirt she matched to the cardigan is a look-alike piece in the same pink family. Outoshe's Women's Satin Midi Skirt High Waisted A Line White Silk Long Skirts is the $6.00-cheaper satin midi skirt in this edit.",
         "matchScore": "76% Colour Match",
         "compareNote": "Same: a pale blush satin midi skirt that keeps the cardigan's pink tone in one line · Diff: the look-alike is a high-waisted satin maxi skirt, the dupe is a satin A-line midi skirt",
         "checkedAt": "Checked Dec 2026"
@@ -35202,14 +35244,15 @@ const LOOKS = [
           "src": "amazon.com US$15.99 (look-alike)"
         },
         "dupe": {
-          "brand": "Amazon",
-          "name": "5 Pairs Pearl Earrings Small Ball Stud Earrings for Women",
+          "brand": "JINEAR",
+          "name": "5 Pairs Pearl Earrings Small Ball Stud Earrings for Women Set",
           "price": 9.99,
           "retailer": "amazon",
           "query": "pearl stud earrings",
-          "src": "amazon.com US$9.99"
+          "src": "amazon.com US$9.99 (Dec 26, 2026); 4.4 stars, 1,273 ratings",
+          "url": "https://www.amazon.com/dp/B0D2N3M421?tag=kim09f4-20"
         },
-        "note": "Small pearl studs keep the neckline clean with the cardigan's covered buttons — a look-alike pair. Amazon's 5 Pairs Pearl Earrings Small Ball Stud Earrings for Women is the $6.00-cheaper pearl stud earrings in this edit.",
+        "note": "Small pearl studs keep the neckline clean with the cardigan's covered buttons — a look-alike pair. JINEAR's 5 Pairs Pearl Earrings Small Ball Stud Earrings for Women Set is the $6.00-cheaper pearl stud earrings in this edit.",
         "matchScore": "80% Style Match",
         "compareNote": "Same: small pearl stud earrings that read clean and polished on the You Quiz set · Diff: the look-alike is a sterling silver pearl stud set of four, the dupe is a five-pair small pearl set",
         "checkedAt": "Checked Dec 2026"
