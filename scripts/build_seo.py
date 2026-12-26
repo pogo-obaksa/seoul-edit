@@ -1217,13 +1217,35 @@ def footer_html(prefix: str) -> str:
 # Look page
 # --------------------------------------------------------------------------
 
+LOOK_TITLE_COLLISIONS = set()
+
+
 def seo_title(look, save_pct: int) -> str:
-    if look.get("celebrity"):
+    if look.get("celebrity") and look.get("slug") not in LOOK_TITLE_COLLISIONS:
         if look.get("character"):
             return (f"{look['celebrity']} as {look['character']} ({look['show']}) "
                     f"Outfit & Makeup Dupes — Save {save_pct}% | SEOUL EDIT")
         return f"{look['celebrity']} {look['show']} Outfit & Makeup Dupes — Save {save_pct}% | SEOUL EDIT"
     return f"{look['title']} — Dupes & Prices, Save {save_pct}% | SEOUL EDIT"
+
+
+def mark_look_title_collisions(site: "Site") -> list:
+    """Celebrity-template titles collide when two looks share celebrity, show and save%.
+
+    Those looks fall back to their own (unique) look title — the same shape the
+    non-celebrity looks already use — so no two look pages ship the same <title>.
+    Returns the collided slugs for the build log.
+    """
+    LOOK_TITLE_COLLISIONS.clear()
+    buckets = {}
+    for look in site.looks:
+        base = seo_title(look, totals(look)["save"])
+        buckets.setdefault(base, []).append(look)
+    for base, group in buckets.items():
+        if len(group) > 1:
+            for look in group:
+                LOOK_TITLE_COLLISIONS.add(look["slug"])
+    return sorted(LOOK_TITLE_COLLISIONS)
 
 
 def meta_description(look, t) -> str:
@@ -2308,6 +2330,7 @@ def build_report_page(site: Site, today: str) -> str:
 <meta property="og:description" content="{attr(desc)}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:image" content="{site.abs_image(hero)}">
+<meta property="og:image:alt" content="{attr(hero["alt"])}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{attr(headline)}">
 <meta name="twitter:description" content="{attr(desc)}">
@@ -2881,7 +2904,7 @@ def breadcrumb_jsonld(crumbs):
     }
 
 
-def render_hub_page(site: Site, *, title_tag, desc, canonical, abs_img, blocks, crumbs, eyebrow, h1, lede, body, prefix="../", noindex=False, scripts=""):
+def render_hub_page(site: Site, *, title_tag, desc, canonical, abs_img, abs_img_alt, blocks, crumbs, eyebrow, h1, lede, body, prefix="../", noindex=False, scripts=""):
     jsonld = "\n".join(jsonld_block(b) for b in blocks)
     robots = '\n<meta name="robots" content="noindex, follow">' if noindex else ""
     return f'''<!DOCTYPE html>
@@ -2900,6 +2923,7 @@ def render_hub_page(site: Site, *, title_tag, desc, canonical, abs_img, blocks, 
 <meta property="og:description" content="{attr(desc)}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:image" content="{abs_img}">
+<meta property="og:image:alt" content="{attr(abs_img_alt)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{attr(title_tag)}">
 <meta name="twitter:description" content="{attr(desc)}">
@@ -3097,7 +3121,7 @@ def build_celeb_page(site: Site, hub: HubIndex, entry, today: str) -> str:
     ]
     crumbs = f'<a href="../">SEOUL EDIT</a><span>/</span><a href="./">Celebrities</a><span>/</span>{esc(name)}'
     return render_hub_page(
-        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]),
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]), abs_img_alt=looks[0]["alt"],
         blocks=blocks, crumbs=crumbs, eyebrow=f"Celebrity edit · {n} look{pl} · {pieces} pieces",
         h1=esc(f"{name} looks, outfits & beauty dupes"), lede=lede, body=body,
         noindex=is_thin_hub(n),
@@ -3228,7 +3252,7 @@ def build_show_page(site: Site, hub: HubIndex, entry, today: str) -> str:
     ]
     crumbs = f'<a href="../">SEOUL EDIT</a><span>/</span><a href="./">Shows &amp; scenes</a><span>/</span>{esc(show)}'
     return render_hub_page(
-        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]),
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]), abs_img_alt=looks[0]["alt"],
         blocks=blocks, crumbs=crumbs, eyebrow=f"Show & scene · {n} look{pl} · {pieces} pieces",
         h1=esc(f"{show} looks, outfits & beauty dupes"), lede=lede, body=body,
         noindex=is_thin_hub(n),
@@ -3345,7 +3369,7 @@ def build_brand_page(site: Site, hub: HubIndex, entry, today: str) -> str:
     ]
     crumbs = f'<a href="../">SEOUL EDIT</a><span>/</span><a href="./">Brands</a><span>/</span>{esc(name)}'
     return render_hub_page(
-        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]),
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]), abs_img_alt=looks[0]["alt"],
         blocks=blocks, crumbs=crumbs,
         eyebrow=f"Brand edit · {total} piece{"s" if total != 1 else ""} · {n_looks} look{pl_l}",
         h1=esc(f"{name} looks, dupes & where to buy"), lede=lede, body=body,
@@ -3441,7 +3465,7 @@ def build_item_page(site: Site, hub: HubIndex, entry, today: str) -> str:
     ]
     crumbs = f'<a href="../">SEOUL EDIT</a><span>/</span><a href="./">Shop by item</a><span>/</span>{esc(label)}'
     return render_hub_page(
-        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]),
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]), abs_img_alt=looks[0]["alt"],
         blocks=blocks, crumbs=crumbs,
         eyebrow=f"Shop by item · {vlabel} · {n} piece{pl_i} · {n_looks} look{pl_l}",
         h1=esc(label), lede=lede, body=body,
@@ -3475,7 +3499,7 @@ def build_celeb_index_page(site: Site, hub: HubIndex, today: str) -> str:
     ]
     crumbs = '<a href="../">SEOUL EDIT</a><span>/</span>Celebrities'
     return render_hub_page(
-        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]),
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]), abs_img_alt=site.looks[0]["alt"],
         blocks=blocks, crumbs=crumbs, eyebrow=f"Directory · {len(entries)} celebrities",
         h1="Browse by celebrity",
         lede=("Every celebrity, actor, idol group and beauty creator in the archive — open a name for their looks, "
@@ -3514,7 +3538,7 @@ def build_show_index_page(site: Site, hub: HubIndex, today: str) -> str:
     ]
     crumbs = '<a href="../">SEOUL EDIT</a><span>/</span>Shows &amp; scenes'
     return render_hub_page(
-        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]),
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]), abs_img_alt=site.looks[0]["alt"],
         blocks=blocks, crumbs=crumbs, eyebrow=f"Directory · {len(entries)} shows & scenes",
         h1="Browse by show & scene",
         lede=("K-dramas, airport departures, music videos, brand campaigns and the Olive Young shelf — pick a show "
@@ -3641,7 +3665,7 @@ def build_brand_index_page(site: Site, hub: HubIndex, today: str) -> str:
     crumbs = '<a href="../">SEOUL EDIT</a><span>/</span>Brands'
     scripts = f'<script src="../assets/brands.js?v={site.asset_v}" defer></script>\n'
     return render_hub_page(
-        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]),
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]), abs_img_alt=site.looks[0]["alt"],
         blocks=blocks, crumbs=crumbs, eyebrow=f"Directory · {len(entries)} brands",
         h1="Browse by brand",
         lede=("Every original and dupe brand in the archive, counted straight from the lookbook — search by "
@@ -3678,7 +3702,7 @@ def build_item_index_page(site: Site, hub: HubIndex, today: str) -> str:
     ]
     crumbs = '<a href="../">SEOUL EDIT</a><span>/</span>Shop by item'
     return render_hub_page(
-        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]),
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]), abs_img_alt=site.looks[0]["alt"],
         blocks=blocks, crumbs=crumbs, eyebrow=f"Directory · {len(entries)} item categories",
         h1="Shop by item",
         lede=("Start from the piece you are actually shopping for — a coat, a bag, a cushion, a lip tint — and see "
@@ -3732,6 +3756,51 @@ def product_title_tag(site: Site, p) -> str:
     if len(title) > 78:
         title = truncate(base, 58) + " | SEOUL EDIT"
     return title
+
+
+def disambiguate_product_titles(site: Site, products: "ProductIndex") -> list:
+    """Give every product page a unique <title>.
+
+    product_title_tag() clamps long brand+name strings to 58 chars, which makes
+    two size/colour variants collapse onto the same title. For those groups the
+    words that differ are put back after the clamped stem (still <= 78 chars).
+    Sets p["title_tag"] on every product and returns the fixed slugs.
+    """
+    fixed = []
+    groups = {}
+    for p in products.products:
+        groups.setdefault(product_title_tag(site, p), []).append(p)
+    for title, group in groups.items():
+        if len(group) == 1:
+            group[0]["title_tag"] = title
+            continue
+        word_lists = [f"{p['brand']} {p['name']}".split() for p in group]
+        common = []
+        for words in zip(*word_lists):
+            if len(set(words)) == 1:
+                common.append(words[0])
+            else:
+                break
+        for p, words in zip(group, word_lists):
+            base = " ".join(words)
+            tail = " ".join(w for w in words[len(common):] if w not in "—–-").strip()
+            if not tail:
+                p["title_tag"] = title
+                continue
+            tail_words = tail.split()
+            while len(tail_words) > 1 and len(" ".join(tail_words)) > 26:
+                tail_words = tail_words[1:]
+            tail = " ".join(tail_words)
+            room = max(12, 78 - len(" | SEOUL EDIT") - len(tail) - 4)
+            stem = truncate(base, room)
+            stem_words = stem.rstrip("…").split()
+            if stem_words and tail_words and (
+                    stem_words[-1].lower() == tail_words[0].lower()
+                    or tail_words[0].lower().startswith(stem_words[-1].lower() + "-")):
+                stem = truncate(base, max(12, room - len(stem_words[-1]) - 2))
+            p["title_tag"] = stem + " " + tail + " | SEOUL EDIT"
+            fixed.append(p["slug"])
+    return sorted(fixed)
 
 
 def product_offer_rows(offers, prefix_look=True):
@@ -3874,7 +3943,7 @@ def product_jsonld(site: Site, p, canonical, desc) -> dict:
 
 def build_product_page(site: Site, products: "ProductIndex", p, today: str) -> str:
     canonical = f"{SITE}/products/{p['slug']}.html"
-    title_tag = product_title_tag(site, p)
+    title_tag = p.get("title_tag") or product_title_tag(site, p)
     full_desc = product_desc(site, p)
     meta_desc = product_desc(site, p, limit=156)
     image = site.image_url(p["look"], "../")
@@ -4045,7 +4114,7 @@ def build_products_index_page(site: Site, products: "ProductIndex", today: str) 
     ]
     crumbs = '<a href="../">SEOUL EDIT</a><span>/</span>Products'
     return render_hub_page(
-        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]),
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]), abs_img_alt=site.looks[0]["alt"],
         blocks=blocks, crumbs=crumbs, eyebrow=f"Directory · {n} products",
         h1="All products A–Z",
         lede=("Every product that appears in the SEOUL EDIT archive, grouped by the piece it is — each page lists "
@@ -4274,7 +4343,7 @@ def build_mood_page(site: Site, facets: "FacetIndex", key: str, today: str) -> s
     ]
     crumbs = f'<a href="../">SEOUL EDIT</a><span>/</span><a href="./">Style edits</a><span>/</span>{esc(label)}'
     return render_hub_page(
-        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]),
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]), abs_img_alt=looks[0]["alt"],
         blocks=blocks, crumbs=crumbs,
         eyebrow=f"Style edit · Mood · {n} look{'s' if n != 1 else ''}",
         h1=esc(f"{label} style"), lede=lede, body=body,
@@ -4358,7 +4427,7 @@ def build_season_page(site: Site, facets: "FacetIndex", key: str, today: str) ->
     ]
     crumbs = f'<a href="../">SEOUL EDIT</a><span>/</span><a href="./">Style edits</a><span>/</span>{esc(label)}'
     return render_hub_page(
-        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]),
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]), abs_img_alt=looks[0]["alt"],
         blocks=blocks, crumbs=crumbs,
         eyebrow=f"Style edit · Season · {n} look{'s' if n != 1 else ''}",
         h1=esc(f"{label} looks"), lede=lede, body=body,
@@ -4429,7 +4498,7 @@ def build_concern_page(site: Site, facets: "FacetIndex", key: str, today: str) -
     ]
     crumbs = f'<a href="../../">SEOUL EDIT</a><span>/</span><a href="./">Skin concerns</a><span>/</span>{esc(label)}'
     return render_hub_page(
-        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]),
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]), abs_img_alt=looks[0]["alt"],
         blocks=blocks, crumbs=crumbs, prefix="../../",
         eyebrow=f"Beauty concern · {n} look{'s' if n != 1 else ''}",
         h1=esc(f"{label} K-beauty"), lede=lede, body=body,
@@ -4508,7 +4577,7 @@ def build_celeb_mood_page(site: Site, facets: "FacetIndex", entry, today: str) -
     ]
     crumbs = f'<a href="../../">SEOUL EDIT</a><span>/</span><a href="../">{esc(name)}</a><span>/</span>{esc(label)}'
     return render_hub_page(
-        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]),
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(looks[0]), abs_img_alt=looks[0]["alt"],
         blocks=blocks, crumbs=crumbs, prefix="../../",
         eyebrow=f"Celebrity edit · {name} · {label} · {n} look{'s' if n != 1 else ''}",
         h1=esc(f"{name} in {label}"), lede=lede, body=body,
@@ -4558,7 +4627,7 @@ def build_style_index_page(site: Site, facets: "FacetIndex", today: str) -> str:
     ]
     crumbs = '<a href="../">SEOUL EDIT</a><span>/</span>Style edits'
     return render_hub_page(
-        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]),
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]), abs_img_alt=site.looks[0]["alt"],
         blocks=blocks, crumbs=crumbs, eyebrow=f"Directory · {n_mood} moods · {n_season} seasons",
         h1="Style edits", lede=("Pick a mood or a season — every look in it is split into the original piece and the "
                                "cheaper dupe that photographs the same."), body=body,
@@ -4591,7 +4660,7 @@ def build_concern_index_page(site: Site, facets: "FacetIndex", today: str) -> st
     ]
     crumbs = '<a href="../../">SEOUL EDIT</a><span>/</span>Skin concerns'
     return render_hub_page(
-        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]),
+        site, title_tag=title_tag, desc=desc, canonical=canonical, abs_img=site.abs_image(site.looks[0]), abs_img_alt=site.looks[0]["alt"],
         blocks=blocks, crumbs=crumbs, prefix="../../", eyebrow=f"Directory · {n} skin concerns",
         h1="K-beauty by skin concern", lede=("Start from what your skin is doing — dryness, redness, dark spots, "
                                               "firmness — and see the K-beauty looks and dupes that target it."),
@@ -4641,12 +4710,19 @@ def build_search_page(site: Site, today: str) -> str:
 <meta property="og:site_name" content="SEOUL EDIT">
 <meta property="og:title" content="{attr(title_tag)}">
 <meta property="og:description" content="{attr(desc)}">
+<meta property="og:url" content="{SITE}/search.html">
+<meta property="og:image" content="{SITE}/assets/img/og-seoul-edit-20261219.jpg">
+<meta property="og:image:alt" content="SEOUL EDIT editorial card: Wonyoung for Amuse, Jennie for Chanel and Karina for Chanel beside the masthead SEOUL EDIT — K-Beauty Dupes &amp; Korean Celebrity Style">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{attr(title_tag)}">
+<meta name="twitter:description" content="{attr(desc)}">
+<meta name="twitter:image" content="{SITE}/assets/img/og-seoul-edit-20261219.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/fonts.css?v={site.asset_v}">
 <link rel="stylesheet" href="assets/style.css?v={site.asset_v}">
 </head>
 <body>
-{header_html("")}
+{header_html("./")}
 
 <main class="page-main search-main" id="main">
   <div class="wrap">
@@ -4681,7 +4757,7 @@ def build_search_page(site: Site, today: str) -> str:
   </div>
 </main>
 
-{footer_html("")}
+{footer_html("./")}
 <script src="assets/app.js?v={site.asset_v}" defer></script>
 <script src="assets/facets.js?v={site.asset_v}" defer></script>
 <script src="assets/search.js?v={site.asset_v}" defer></script>
@@ -5253,6 +5329,8 @@ def main() -> int:
     facets = FacetIndex(site, hub)
     LOOKS_TITLES.clear()
     LOOKS_TITLES.update({l["slug"]: l["title"] for l in site.looks})
+    look_title_fixes = mark_look_title_collisions(site)
+    product_title_fixes = disambiguate_product_titles(site, products)
 
     looks_dir = root / "looks"
     looks_dir.mkdir(exist_ok=True)
@@ -5367,6 +5445,8 @@ def main() -> int:
     else:
         print("index home looks: unchanged")
     print(f"look count ({len(site.looks)}): {', '.join(count_updated) if count_updated else 'unchanged'}")
+    print(f"look titles: {'all unique' if not look_title_fixes else 'collision fallback — ' + ', '.join(look_title_fixes)}")
+    print(f"product titles: {'all unique' if not product_title_fixes else 'disambiguated — ' + ', '.join(product_title_fixes)}")
     print(f"canonical audit: {'OK' if not canon_problems else str(len(canon_problems)) + ' problem(s)'}")
     return 1 if canon_problems else 0
 

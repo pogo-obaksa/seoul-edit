@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261226e";
+const ASSET_V = "20261226f";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -34930,7 +34930,7 @@ const LOOKS = [
           "query": "marie claire fuzzy solid muffler red",
           "price": 42.75,
           "src": "readytofashion.com / MARIE CLAIRE, ₩59,000 (≈US$42.75 @ ₩1,380/$)",
-          "officialUrl": "https://themarieclaire.com/product/%ED%8D%BC%EC%A7%80-%EC%86%94%EB%A6%AC%EB%93%9C-%EB%A8%B8%ED%94%8C%EB%9F%AC/"
+          "officialUrl": "https://themarieclaire.com/product/%ED%8D%BC%EC%A7%80-%EC%86%94%EB%A6%AC%EB%93%9C-%EB%A8%B8%ED%94%8C%EB%9F%AC/5851/category/908/display/1/"
         },
         "dupe": {
           "brand": "Amazon",
