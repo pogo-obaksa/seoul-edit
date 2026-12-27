@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261226g";
+const ASSET_V = "20261227a";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -254,7 +254,11 @@ const BRAND_STORES = {
   "sweetchilling": { "name": "SWEETCHILLING", "url": "https://sweetchilling.com/" },
   "rockfish weatherwear": { "name": "ROCKFISH WEATHERWEAR", "url": "https://rockfish-weatherwear.co.kr/" },
   "jaded london": { "name": "JADED LONDON", "url": "https://jadedldn.com/" },
-  "satur": { "name": "SATUR", "url": "https://www.satur.co.kr/" }
+  "satur": { "name": "SATUR", "url": "https://www.satur.co.kr/" },
+  "1jinn studio": { "name": "1JINN STUDIO", "url": "https://1jinnstudio.co.kr/" },
+  "new balance": { "name": "NEW BALANCE", "url": "https://www.newbalance.com/" },
+  "themuseumvisitor": { "name": "THEMUSEUMVISITOR", "url": "https://the--museum--visitor.com/" },
+  "urbanic30": { "name": "Urbanic30", "url": "https://www.urbanic30.com/" }
 };
 
 const brandStore = (brand) =>
@@ -38247,6 +38251,1459 @@ const LOOKS = [
         "note": "She wore the blue beanie inside the fur-lined hood of a black puffer jacket with white fur — a look-alike pairing. Wefebi Womens Dolman Quilted Lightweight Jackets — Full-zip Stand Collar Loose Warm Coat is the $10.15-cheaper black quilted puffer in this edit.",
         "matchScore": "78% Silhouette Match",
         "compareNote": "Same: a black quilted puffer worn with a white fur-trim hood over a knit beanie · Diff: the look-alike is a diamond-quilted button-down puffer jacket, the dupe is a light dolman quilted jacket",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "Hong's MakeuPlay (홍이모)",
+    "show": "Creator Video",
+    "episode": "Hong's MakeuPlay 홍이모 — 프로 메이크업 아티스트의 BEST OF BEST 2026 뷰티 연말결산 (YouTube, Dec 26 2026)",
+    "shopQuery": {
+      "amazon": "korean makeup",
+      "yesstyle": "korean makeup",
+      "stylevana": "korean makeup"
+    },
+    "eyebrow": "Creator Picks",
+    "cat": "creator",
+    "tags": [
+      "creator",
+      "kbeauty",
+      "makeup",
+      "year-end",
+      "best-of-2026",
+      "skincare",
+      "lip"
+    ],
+    "styles": [
+      "clean-girl",
+      "glass-skin"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday",
+      "evening"
+    ],
+    "concern": [
+      "dryness",
+      "dullness",
+      "fine-lines"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "홍이모",
+    "section": "creator",
+    "slug": "creator-hongsmakeuplay-2026-best-of-best",
+    "title": "Hong's MakeuPlay 2026 Best of Best: Shiseido Glow Foundation, COSRX Blue Peptide Serum, Hourglass Glossy Balm & CANMAKE Liner",
+    "image": "assets/img/look-creator-hongsmakeuplay-2026-best-of-best.jpg",
+    "alt": "Makeup artist Hong's 2026 best-of picks: Shiseido RevitalEssence Skin Glow Foundation, COSRX Blue Copper Peptide Bakuchiol Serum and Hourglass Phantom Volumizing Glossy Balm",
+    "credit": "Hong's MakeuPlay 홍이모 — 프로 메이크업 아티스트의 BEST OF BEST 2026 뷰티 연말결산 (YouTube) · product imagery via Amazon listings",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@hongsmakeup",
+      "caption": "Hong's MakeuPlay's 2026 year-end roundup walks through the 14 products she reached for most: MAKE UP FOR EVER HD Skin Perfecting Glow Cushion, SHISEIDO RevitalEssence Skin Glow Foundation, COSRX The Blue Copper Peptide Bakuchiol Plump Glow Serum, The Ordinary Lacto-PDRN 4% + B9 Eye Cream, goodal Heartleaf Soothing Zinc 100 Mineral Sunscreen, Paula's Choice Vitamin C Sheer Protection Sunscreen, medicube Super Cica Deep Cleansing Balm, UNLEASHIA Mood Shower Face Palette No.3 Nude Shower, CANMAKE Creamy Touch Liner 02, Heart Percent Dote On Mood Lip Pencil, PRADA Reflection Glossy Liquid Balm, HOURGLASS Phantom Volumizing Glossy Balm and le'nect Dual Highlighter.",
+      "embedUrl": "https://www.youtube.com/embed/tgYCBJEZbS4",
+      "postUrl": "https://www.youtube.com/watch?v=tgYCBJEZbS4"
+    },
+    "blurb": "Makeup artist Hong's 2026 \"Best of Best\" roundup ($161,335 views in one day) lists the 14 products she used most this year. Eight of them are on Amazon US: SHISEIDO RevitalEssence Skin Glow Foundation ($60.00), COSRX The Blue Copper Peptide Bakuchiol Plump Glow Serum ($27.00), The Ordinary Lacto-PDRN 4% + B9 Eye Cream ($17.51), goodal Heartleaf Soothing Zinc 100 Mineral Sunscreen ($22.00), UNLEASHIA Mood Shower Face Palette No.3 Nude Shower ($17.90), CANMAKE Creamy Touch Liner 02 Medium Brown ($12.00), Heart Percent Dote On Mood Lip Liner Pencil #20 Salmon Beige ($13.99) and HOURGLASS Phantom Volumizing Glossy Balm ($38.00). The eight come to about $208 at list and $80 with the dupes below.",
+    "items": [
+      {
+        "role": "Glow foundation",
+        "original": {
+          "brand": "SHISEIDO",
+          "name": "RevitalEssence Skin Glow Foundation SPF 30 — 1 fl oz",
+          "query": "shiseido revitalessence skin glow foundation",
+          "price": 60.0,
+          "src": "amazon.com US$60.00 (Dec 26, 2026); 4.4 stars, 311 ratings",
+          "url": "https://www.amazon.com/dp/B0C9S4WWPK?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "L'Oréal Paris",
+          "name": "True Match Nude Hyaluronic Tinted Serum Foundation — Light-Medium 3-4, 1 fl. oz",
+          "price": 15.82,
+          "retailer": "amazon",
+          "query": "loreal true match nude tinted serum",
+          "src": "amazon.com US$15.82 (Dec 26, 2026); 4.4 stars, 20,082 ratings",
+          "url": "https://www.amazon.com/dp/B091DBGM91?tag=kim09f4-20"
+        },
+        "note": "The second base Hong reaches for is SHISEIDO's RevitalEssence Skin Glow Foundation, a serum-in-foundation for a lit-from-within finish. L'Oréal Paris True Match Nude Hyaluronic Tinted Serum Foundation — Light-Medium 3-4, 1 fl. oz is the $44.18-cheaper glow foundation in this edit.",
+        "matchScore": "78% Finish Match",
+        "compareNote": "Same: a serum-infused base with buildable medium coverage that keeps a dewy glow all day · Diff: SHISEIDO is a liquid serum foundation with SPF 30 in 1 fl oz, the dupe is a 1% hyaluronic tinted serum foundation in the same 1 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Bakuchiol glow serum",
+        "original": {
+          "brand": "COSRX",
+          "name": "The Blue Copper Peptide Bakuchiol Plump Glow Serum — 1.69 fl oz",
+          "query": "cosrx the blue peptide bakuchiol plump glow serum",
+          "price": 27.0,
+          "src": "amazon.com US$27.00 (Dec 26, 2026); 4.5 stars, 1,662 ratings",
+          "url": "https://www.amazon.com/dp/B0GWPQ7FS4?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "APLB",
+          "name": "Bakuchiol Propolis Ampoule Serum — 1.35 fl oz",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "aplb bakuchiol propolis ampoule serum",
+          "src": "amazon.com US$9.99 (Dec 26, 2026); 3.8 stars, 38 ratings",
+          "url": "https://www.amazon.com/dp/B0D6R7FS83?tag=kim09f4-20"
+        },
+        "note": "Her serum pick of the year is COSRX's The Blue Copper Peptide Bakuchiol Plump Glow Serum, a retinol-free plumping serum. APLB Bakuchiol Propolis Ampoule Serum — 1.35 fl oz is the $17.01-cheaper bakuchiol plumping serum in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a bakuchiol-led plumping serum that firms and adds glow without retinol · Diff: COSRX pairs blue copper peptide with bakuchiol in 1.69 fl oz, the dupe is a bakuchiol propolis ampoule in 1.35 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "PDRN eye cream",
+        "original": {
+          "brand": "The Ordinary",
+          "name": "Lacto-PDRN 4% + B9 Eye Cream — Nourishing Eye Cream",
+          "query": "the ordinary lacto-pdrn 4% + b9 eye cream",
+          "price": 17.51,
+          "src": "amazon.com US$17.51 (Dec 26, 2026); 4.4 stars, 449 ratings",
+          "url": "https://www.amazon.com/dp/B0HLWF1ZT3?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "haruharu wonder",
+          "name": "Black Rice Bakuchiol Eye Cream — 0.67 fl. oz",
+          "price": 10.39,
+          "retailer": "amazon",
+          "query": "haruharu wonder black rice bakuchiol eye cream",
+          "src": "amazon.com US$10.39 (Dec 26, 2026); 4.4 4.4 out of 5 stars stars, 6,536 ratings",
+          "url": "https://www.amazon.com/dp/B09ZB7GDJL?tag=kim09f4-20"
+        },
+        "note": "The eye cream she keeps going back to is The Ordinary's Lacto-PDRN 4% + B9 Eye Cream. haruharu wonder Black Rice Bakuchiol Eye Cream — 0.67 fl. oz is the $7.12-cheaper firming eye cream in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a firming eye cream that targets fine lines and dryness around the eye · Diff: The Ordinary uses lacto-PDRN 4% with vitamin B9, the dupe is a black rice bakuchiol eye cream in 0.67 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Mineral sunscreen",
+        "original": {
+          "brand": "goodal",
+          "name": "Heartleaf Soothing Zinc 100 Mineral Sunscreen SPF 50",
+          "query": "goodal houttuynia cordata calming mineral sunscreen",
+          "price": 22.0,
+          "src": "amazon.com US$22.00 (Dec 26, 2026); 4.4 stars, 299 ratings",
+          "url": "https://www.amazon.com/dp/B0GQXQDM19?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "ROUND LAB",
+          "name": "Birch Juice Mild-up UV LOCK SPF 50+ — 1.69 fl oz",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "round lab birch juice mild-up uv lock",
+          "src": "amazon.com US$9.99 (Dec 26, 2026); 4.3 stars, 887 ratings",
+          "url": "https://www.amazon.com/dp/B0DK4MXPMD?tag=kim09f4-20"
+        },
+        "note": "Her day sunscreen of the year is goodal's Heartleaf Soothing Zinc 100 Mineral Sunscreen, a zinc-only SPF 50 for sensitive skin. ROUND LAB Birch Juice Mild-up UV LOCK SPF 50+ — 1.69 fl oz is the $12.01-cheaper mineral SPF 50 sunscreen in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a gentle mineral SPF 50 face sunscreen that finishes without a white cast on sensitive skin · Diff: goodal is a zinc-only heartleaf mineral sunscreen, the dupe is a birch juice mild-up UV lock in 1.69 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Nude eye palette",
+        "original": {
+          "brand": "UNLEASHIA",
+          "name": "Mood Shower Face Palette — No.3 Nude Shower",
+          "query": "unleashia mood shower eye palette nude shower",
+          "price": 17.9,
+          "src": "amazon.com US$17.90 (Dec 26, 2026); 4.0 stars, 31 ratings",
+          "url": "https://www.amazon.com/dp/B0CC247ZSV?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "ColourPop",
+          "name": "Nude Mood Eyeshadow Palette — Brown & Copper, 10-pan",
+          "price": 14.0,
+          "retailer": "amazon",
+          "query": "colourpop nude mood eyeshadow palette",
+          "src": "amazon.com US$14.00 (Dec 26, 2026); 4.5 stars, 5,704 ratings",
+          "url": "https://www.amazon.com/dp/B089GBFM7G?tag=kim09f4-20"
+        },
+        "note": "The palette she couldn't stop using this year is UNLEASHIA's Mood Shower Face Palette in No.3 Nude Shower. ColourPop Nude Mood Eyeshadow Palette — Brown & Copper, 10-pan is the $3.90-cheaper nude eye palette in this edit.",
+        "matchScore": "80% Color Match",
+        "compareNote": "Same: a warm nude multi-shade palette that builds from soft matte to soft shimmer · Diff: UNLEASHIA is a face-and-eye shower palette in No.3 Nude Shower, the dupe is ColourPop's brown-and-copper Nude Mood eyeshadow palette",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Creamy gel liner",
+        "original": {
+          "brand": "CANMAKE",
+          "name": "Creamy Touch Liner 1.5mm Slim Eyeliner — 02 Medium Brown, 0.09 g",
+          "query": "canmake creamy touch liner 02 medium brown",
+          "price": 12.0,
+          "src": "amazon.com US$12.00 (Dec 26, 2026); 4.4 stars, 12,858 ratings",
+          "url": "https://www.amazon.com/dp/B07B456KKP?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "No Budge Retractable Eyeliner — Coffee",
+          "price": 6.0,
+          "retailer": "amazon",
+          "query": "elf no budge retractable eyeliner brown",
+          "src": "amazon.com US$6.00 (Dec 26, 2026); 4.4 stars, 37,031 ratings",
+          "url": "https://www.amazon.com/dp/B07X7KMGBX?tag=kim09f4-20"
+        },
+        "note": "The liner she draws the outer corner with is CANMAKE's Creamy Touch Liner in 02 Medium Brown. e.l.f. No Budge Retractable Eyeliner — Coffee is the $6.00-cheaper creamy gel eyeliner pencil in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a slim creamy pencil that glides on the waterline and sets without smudging · Diff: CANMAKE is a 1.5 mm Japanese gel pencil in 02 Medium Brown, the dupe is a retractable no-budge liner in Coffee",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Lip liner pencil",
+        "original": {
+          "brand": "Heart Percent",
+          "name": "Dote On Mood Lip Liner Pencil — #20 Salmon Beige, 0.8 g",
+          "query": "heart percent dote on mood lip pencil",
+          "price": 13.99,
+          "src": "amazon.com US$13.99 (Dec 26, 2026); 4.3 stars, 832 ratings",
+          "url": "https://www.amazon.com/dp/B0CPSS5TJR?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Love Triangle Lip Filler Liner — Mauve",
+          "price": 5.0,
+          "retailer": "amazon",
+          "query": "elf love triangle lip liner",
+          "src": "amazon.com US$5.00 (Dec 26, 2026); 4.4 stars, 7,983 ratings",
+          "url": "https://www.amazon.com/dp/B09XMWCY5L?tag=kim09f4-20"
+        },
+        "note": "Both lip pencils in her top picks are Heart Percent's Dote On Mood Lip Liner Pencil, and she keeps #20 Salmon Beige in daily rotation. e.l.f. Love Triangle Lip Filler Liner — Mauve is the $8.99-cheaper creamy lip liner pencil in this edit.",
+        "matchScore": "78% Color Match",
+        "compareNote": "Same: a creamy lip pencil that defines and fills the lip line before gloss · Diff: Heart Percent is a Korean over-lip pencil in #20 Salmon Beige, the dupe is e.l.f.'s 2-in-1 lip filler liner in Mauve",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Glossy lip balm",
+        "original": {
+          "brand": "HOURGLASS",
+          "name": "Phantom Volumizing Glossy Balm",
+          "query": "hourglass phantom volumizing glossy balm",
+          "price": 38.0,
+          "src": "amazon.com US$38.00 (Dec 26, 2026); 4.3 stars, 624 ratings",
+          "url": "https://www.amazon.com/dp/B0C82T972F?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Glow Reviver Lip Oil — Pink Quartz",
+          "price": 9.0,
+          "retailer": "amazon",
+          "query": "elf glow reviver lip oil",
+          "src": "amazon.com US$9.00 (Dec 26, 2026); 4.6 stars, 38,640 ratings",
+          "url": "https://www.amazon.com/dp/B0CL8W1HZQ?tag=kim09f4-20"
+        },
+        "note": "The glossy balm she layers over the lip liner is HOURGLASS's Phantom Volumizing Glossy Balm. e.l.f. Glow Reviver Lip Oil — Pink Quartz is the $29.00-cheaper glossy lip balm in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: a sheer glossy balm that plumps with a wet shine and a hint of tint · Diff: HOURGLASS is a luxury volumizing glossy balm stick, the dupe is a tinted lip oil in Pink Quartz",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "EQQUALBERRY bakuchiol & NAD+ peptide winter routine",
+    "shopQuery": {
+      "amazon": "eqqualberry",
+      "yesstyle": "eqqualberry",
+      "stylevana": "eqqualberry"
+    },
+    "eyebrow": "K-Beauty Bakuchiol & NAD+",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "eqqualberry",
+      "bakuchiol",
+      "nad-peptide",
+      "brightening",
+      "winter"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "fresh"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "dullness",
+      "pores",
+      "fine-lines"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "beauty",
+    "slug": "eqqualberry-nad-peptide-bakuchiol-routine",
+    "title": "EQQUALBERRY Routine: Bakuchiol Plumping Serum, NAD+ Peptide Serum, Capsule Cream & Vitamin C TXA Serum",
+    "image": "assets/img/look-eqqualberry-nad-peptide-bakuchiol-routine.jpg",
+    "alt": "EQQUALBERRY Bakuchiol Plumping Serum, NAD+ Peptide Boosting Facial Serum, Bakuchiol Plumping Capsule Cream and Vitamin C TXA Serum",
+    "credit": "Amazon — EQQUALBERRY product listings",
+    "blurb": "EQQUALBERRY's winter glow routine stacks four steps: Bakuchiol Plumping Serum ($20.99), NAD+ Peptide Boosting Facial Serum ($16.99), Bakuchiol Plumping Capsule Cream ($21.99) and Vitamin C Serum with Niacinamide & TXA ($19.99). The four come to about $80 at list and $52 with the dupes below.",
+    "items": [
+      {
+        "role": "Bakuchiol plumping serum",
+        "original": {
+          "brand": "EQQUALBERRY",
+          "name": "Bakuchiol Plumping Serum — Pore Minimizer, 1.01 fl oz",
+          "query": "eqqualberry bakuchiol glow serum",
+          "price": 20.99,
+          "src": "amazon.com US$20.99 (Dec 26, 2026); 4.3 stars, 4,905 ratings",
+          "url": "https://www.amazon.com/dp/B0D8W2W8C2?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "APLB",
+          "name": "Bakuchiol Propolis Ampoule Serum — 1.35 fl oz",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "aplb bakuchiol propolis ampoule serum",
+          "src": "amazon.com US$9.99 (Dec 26, 2026); 3.8 stars, 38 ratings",
+          "url": "https://www.amazon.com/dp/B0D6R7FS83?tag=kim09f4-20"
+        },
+        "note": "The hero step of the routine is EQQUALBERRY's Bakuchiol Plumping Serum, a gentle pore-tightening glow serum. APLB Bakuchiol Propolis Ampoule Serum — 1.35 fl oz is the $11.00-cheaper bakuchiol plumping serum in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a bakuchiol-led serum that plumps pores and adds a soft glow without retinol · Diff: EQQUALBERRY pairs bakuchiol with pore-minimizing extracts in 1.01 fl oz, the dupe is a bakuchiol propolis ampoule in 1.35 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "NAD+ peptide serum",
+        "original": {
+          "brand": "EQQUALBERRY",
+          "name": "NAD+ Peptide Boosting Facial Serum — 1.01 fl oz",
+          "query": "eqqualberry nad peptide serum",
+          "price": 16.99,
+          "src": "amazon.com US$16.99 (Dec 26, 2026); 4.2 stars, 9,255 ratings",
+          "url": "https://www.amazon.com/dp/B0FGQ3J31K?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Super Peptide Serum — Anti-Aging Facial Serum, 1 fl oz",
+          "price": 12.0,
+          "retailer": "amazon",
+          "query": "good molecules super peptide serum",
+          "src": "amazon.com US$12.00 (Dec 26, 2026); 4.6 4.6 out of 5 stars stars, 4,590 ratings",
+          "url": "https://www.amazon.com/dp/B091MTKS35?tag=kim09f4-20"
+        },
+        "note": "Layered after the bakuchiol serum for firmness is EQQUALBERRY's NAD+ Peptide Boosting Facial Serum with 13 peptides. Good Molecules Super Peptide Serum — Anti-Aging Facial Serum, 1 fl oz is the $4.99-cheaper peptide firming serum in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a multi-peptide serum that plumps and firms tired skin around the eyes and cheeks · Diff: EQQUALBERRY adds NAD+ to 13 peptides in 1.01 fl oz, the dupe is a copper-tripeptide Super Peptide Serum in 1 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Bakuchiol capsule cream",
+        "original": {
+          "brand": "EQQUALBERRY",
+          "name": "Bakuchiol Plumping Capsule Cream — 1.69 fl oz",
+          "query": "eqqualberry bakuchiol capsule cream",
+          "price": 21.99,
+          "src": "amazon.com US$21.99 (Dec 26, 2026); 4.5 stars, 575 ratings",
+          "url": "https://www.amazon.com/dp/B0F4QXKJCW?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "medicube",
+          "name": "Collagen Jelly Cream — Moisturizing Cream for Plump Skin, 3.71 fl oz",
+          "price": 19.98,
+          "retailer": "amazon",
+          "query": "medicube collagen jelly cream",
+          "src": "amazon.com US$19.98 (Dec 26, 2026); 4.5 stars, 47,953 ratings",
+          "url": "https://www.amazon.com/dp/B0CM2PPNMW?tag=kim09f4-20"
+        },
+        "note": "The cream that seals the routine is EQQUALBERRY's Bakuchiol Plumping Capsule Cream, a light jelly texture in a 1.69 fl oz jar. medicube Collagen Jelly Cream — Moisturizing Cream for Plump Skin, 3.71 fl oz is the $2.01-cheaper plumping capsule cream in this edit.",
+        "matchScore": "80% Texture Match",
+        "compareNote": "Same: a bouncy jelly cream that plumps tired skin and gives a glassy, dewy finish · Diff: EQQUALBERRY is a bakuchiol capsule cream in 1.69 fl oz, the dupe is medicube's collagen jelly cream in a 3.71 fl oz jar",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Vitamin C TXA serum",
+        "original": {
+          "brand": "EQQUALBERRY",
+          "name": "Vitamin C Serum with Niacinamide & TXA — 30ml / 1.01 fl.oz",
+          "query": "eqqualberry vitamin c serum txa",
+          "price": 19.99,
+          "src": "amazon.com US$19.99 (Dec 26, 2026); 4.2 stars, 21,972 ratings",
+          "url": "https://www.amazon.com/dp/B0D8W1YVBX?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "APLB",
+          "name": "Tranexamic Acid Niacinamide Ampoule Serum — 1.35 fl oz",
+          "price": 9.8,
+          "retailer": "amazon",
+          "query": "aplb tranexamic acid niacinamide ampoule serum",
+          "src": "amazon.com US$9.80 (Dec 26, 2026); 4.5 stars, 61 ratings",
+          "url": "https://www.amazon.com/dp/B0D6Y69867?tag=kim09f4-20"
+        },
+        "note": "For dark spots the line adds EQQUALBERRY's Vitamin C Serum with Niacinamide & TXA. APLB Tranexamic Acid Niacinamide Ampoule Serum — 1.35 fl oz is the $10.19-cheaper niacinamide brightening serum in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a niacinamide-led serum that fades dark spots and evens out dull tone · Diff: EQQUALBERRY combines vitamin C, niacinamide and tranexamic acid in 1.01 fl oz, the dupe is a tranexamic acid niacinamide ampoule in 1.35 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "ONGREDIENTS Skin Barrier Calming routine (winter)",
+    "shopQuery": {
+      "amazon": "ongredients skincare",
+      "yesstyle": "ongredients",
+      "stylevana": "ongredients"
+    },
+    "eyebrow": "K-Beauty Barrier Calm",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "ongredients",
+      "sensitive-skin",
+      "barrier",
+      "centella",
+      "winter"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "fresh"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "sensitivity",
+      "redness",
+      "dryness"
+    ],
+    "skinTypes": [
+      "dry",
+      "sensitive",
+      "oily"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "beauty",
+    "slug": "ongredients-calming-barrier-routine",
+    "title": "ONGREDIENTS Calming Routine: Skin Barrier Softener, Calming Lotion, Deep Calming Cream & Fresh Soothing Cream",
+    "image": "assets/img/look-ongredients-calming-barrier-routine.jpg",
+    "alt": "ONGREDIENTS Skin Barrier Calming Softener, Skin Barrier Calming Lotion, Deep Calming Cream and Fresh Soothing Cream",
+    "credit": "Amazon — ONGREDIENTS product listings",
+    "blurb": "ONGREDIENTS' calming line for reactive winter skin: Skin Barrier Calming Softener 250ml ($16.99), Skin Barrier Calming Lotion 220ml ($19.54), Deep Calming Cream ($14.44) and Fresh Soothing Cream 50ml ($20.39). The four come to about $71 at list and $52 with the dupes below.",
+    "items": [
+      {
+        "role": "Calming softener toner",
+        "original": {
+          "brand": "ONGREDIENTS",
+          "name": "Skin Barrier Calming Softener — 250ml",
+          "query": "ongredients skin barrier calming softener",
+          "price": 16.99,
+          "src": "amazon.com US$16.99 (Dec 26, 2026); 4.5 stars, 102 ratings",
+          "url": "https://www.amazon.com/dp/B0DB7267WQ?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "ROUND LAB",
+          "name": "1025 Dokdo Toner — 6.76 Fl Oz",
+          "price": 11.19,
+          "retailer": "amazon",
+          "query": "round lab 1025 dokdo toner",
+          "src": "amazon.com US$11.19 (Dec 26, 2026); 4.7 4.7 out of 5 stars stars, 1,977 ratings",
+          "url": "https://www.amazon.com/dp/B08FM5BTF6?tag=kim09f4-20"
+        },
+        "note": "The first watery step that calms a stressed barrier is ONGREDIENTS' Skin Barrier Calming Softener with panthenol and ceramides. ROUND LAB 1025 Dokdo Toner — 6.76 Fl Oz is the $5.80-cheaper calming barrier toner in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a low-pH watery toner that preps dry, sensitive skin and calms redness after cleansing · Diff: ONGREDIENTS is a panthenol-ceramide calming softener in 250ml, the dupe is the gentle 1025 Dokdo Toner in 6.76 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Barrier calming lotion",
+        "original": {
+          "brand": "ONGREDIENTS",
+          "name": "Skin Barrier Calming Lotion — 220ml",
+          "query": "ongredients skin barrier calming lotion",
+          "price": 19.54,
+          "src": "amazon.com US$19.54 (Dec 26, 2026); 4.5 stars, 1,108 ratings",
+          "url": "https://www.amazon.com/dp/B0CNJ3HG8S?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Illiyoon",
+          "name": "Ceramide Ato Lotion — Lightweight Moisturizer for Dry & Sensitive Skin",
+          "price": 13.99,
+          "retailer": "amazon",
+          "query": "illiyoon ceramide ato lotion",
+          "src": "amazon.com US$13.99 (Dec 26, 2026); 4.7 stars, 3,834 ratings",
+          "url": "https://www.amazon.com/dp/B0BW8P86YY?tag=kim09f4-20"
+        },
+        "note": "The milky lotion that locks the toner in is ONGREDIENTS' Skin Barrier Calming Lotion with a 9-peptide complex. Illiyoon Ceramide Ato Lotion — Lightweight Moisturizer for Dry & Sensitive Skin is the $5.55-cheaper lightweight barrier lotion in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a ceramide-rich lightweight lotion for dry, sensitive skin that repairs the barrier · Diff: ONGREDIENTS builds its lotion on centella and a 9-peptide complex in 220ml, the dupe is Illiyoon's ceramide Ato lotion",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Deep calming cream",
+        "original": {
+          "brand": "ONGREDIENTS",
+          "name": "Deep Calming Cream — Daily Face Moisturizer for Dry, Sensitive Skin",
+          "query": "ongredients deep calming cream",
+          "price": 14.44,
+          "src": "amazon.com US$14.44 (Dec 26, 2026); 4.3 stars, 67 ratings",
+          "url": "https://www.amazon.com/dp/B09BF4DM6L?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "THESAEM",
+          "name": "Jeju Fresh Aloe Soothing Gel 99% — 10.14 fl oz",
+          "price": 10.5,
+          "retailer": "amazon",
+          "query": "the saem jeju fresh aloe soothing gel",
+          "src": "amazon.com US$10.50 (Dec 26, 2026); 4.6 4.6 out of 5 stars stars, 1,204 ratings",
+          "url": "https://www.amazon.com/dp/B011S44TWQ?tag=kim09f4-20"
+        },
+        "note": "Where skin feels hot or tight, she presses on a layer of ONGREDIENTS' Deep Calming Cream with centella and ceramide. THESAEM Jeju Fresh Aloe Soothing Gel 99% — 10.14 fl oz is the $3.94-cheaper soothing calming cream in this edit.",
+        "matchScore": "76% Formula Match",
+        "compareNote": "Same: a cooling, calming layer for red, irritated skin that sinks in without stickiness · Diff: ONGREDIENTS is a centella-ceramide calming cream, the dupe is a 99% aloe soothing gel in 10.14 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Fresh soothing cream",
+        "original": {
+          "brand": "ONGREDIENTS",
+          "name": "Fresh Soothing Cream — 50ml",
+          "query": "ongredients fresh soothing cream",
+          "price": 20.39,
+          "src": "amazon.com US$20.39 (Dec 26, 2026); 4.1 stars, 34 ratings",
+          "url": "https://www.amazon.com/dp/B0BYNFGSLQ?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Centella Soothing Cream — Korean Face Moisturizer, 2.53 fl.oz",
+          "price": 16.0,
+          "retailer": "amazon",
+          "query": "skin1004 centella soothing cream",
+          "src": "amazon.com US$16.00 (Dec 26, 2026); 4.6 stars, 12,537 ratings",
+          "url": "https://www.amazon.com/dp/B09B221Q7K?tag=kim09f4-20"
+        },
+        "note": "For daytime she switches to ONGREDIENTS' Fresh Soothing Cream, a niacinamide and heartleaf gel-cream. SKIN1004 Centella Soothing Cream — Korean Face Moisturizer, 2.53 fl.oz is the $4.39-cheaper centella soothing cream in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a light centella moisturizer that soothes redness and hydrates without a greasy film · Diff: ONGREDIENTS is a niacinamide-heartleaf soothing cream in 50ml, the dupe is SKIN1004's centella soothing cream in 2.53 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "MEDI-PEEL Peptide 9 volume routine",
+    "shopQuery": {
+      "amazon": "medi-peel peptide 9",
+      "yesstyle": "medi-peel",
+      "stylevana": "medi-peel"
+    },
+    "eyebrow": "K-Beauty Peptide 9 Volume",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "medi-peel",
+      "peptide",
+      "anti-aging",
+      "firming",
+      "winter"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "fine-lines",
+      "firmness",
+      "dryness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "beauty",
+    "slug": "medi-peel-peptide-9-volume-routine",
+    "title": "MEDI-PEEL Peptide 9 Routine: Volume Tox Cream, All-in-One Essence, White Cica Essence & Hyaluronic Eye Cream",
+    "image": "assets/img/look-medi-peel-peptide-9-volume-routine.jpg",
+    "alt": "MEDI-PEEL Peptide 9 Volume Tox Cream, Peptide 9 Volume All in One Essence, White Cica Essence and Peptide9 Hyaluronic Volumy Eye Cream",
+    "credit": "Amazon — MEDI-PEEL product listings",
+    "blurb": "MEDI-PEEL's peptide line for firmer winter skin: Peptide 9 Volume Tox Cream ($18.10), Peptide 9 Volume All in One Essence 100ml ($30.00), Peptide 9 Volume White Cica Essence 100ml ($25.40) and Peptide9 Hyaluronic Volumy Eye Cream ($15.74). The four come to about $89 at list and $68 with the dupes below.",
+    "items": [
+      {
+        "role": "Peptide 9 volume cream",
+        "original": {
+          "brand": "MEDI-PEEL",
+          "name": "Peptide 9 Volume Tox Cream — 1.76 oz (50 g)",
+          "query": "medi-peel peptide 9 volume tox cream",
+          "price": 18.1,
+          "src": "amazon.com US$18.10 (Dec 26, 2026); 4.6 stars, 88 ratings",
+          "url": "https://www.amazon.com/dp/B08LMLC16K?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "PENEBELLA",
+          "name": "Korean Face & Neck Cream — Lift & Firm Peptide Complex, 7% Collagen",
+          "price": 15.95,
+          "retailer": "amazon",
+          "query": "korean peptide cream firming",
+          "src": "amazon.com US$15.95 (Dec 26, 2026); 4.1 stars, 5,847 ratings",
+          "url": "https://www.amazon.com/dp/B09M6ZKZVG?tag=kim09f4-20"
+        },
+        "note": "The firming cream at the centre of the line is MEDI-PEEL's Peptide 9 Volume Tox Cream with collagen and hyaluronic acid. PENEBELLA Korean Face & Neck Cream — Lift & Firm Peptide Complex, 7% Collagen is the $2.15-cheaper peptide firming cream in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a peptide-and-collagen firming cream that targets smile lines, neck creases and sagging skin · Diff: MEDI-PEEL is a Korean peptide 9 volume tox cream in 50 g, the dupe is a 7% collagen peptide face and neck cream with 5,800+ ratings",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "All-in-one peptide essence",
+        "original": {
+          "brand": "MEDI-PEEL",
+          "name": "Peptide 9 Volume All in One Essence — 3.38 fl.oz. / 100ml",
+          "query": "medi-peel peptide 9 ampoule",
+          "price": 30.0,
+          "src": "amazon.com US$30.00 (Dec 26, 2026); 4.5 stars, 462 ratings",
+          "url": "https://www.amazon.com/dp/B083G4SWS4?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "COSRX",
+          "name": "Peptide Collagen Serum Toner — 5.07 Fl Oz",
+          "price": 21.0,
+          "retailer": "amazon",
+          "query": "cosrx peptide collagen serum toner",
+          "src": "amazon.com US$21.00 (Dec 26, 2026); 4.6 stars, 14,853 ratings",
+          "url": "https://www.amazon.com/dp/B0CCJ3SRB9?tag=kim09f4-20"
+        },
+        "note": "The toner-essence step she pats in is MEDI-PEEL's Peptide 9 Volume All in One Essence, 100ml of collagen and peptides. COSRX Peptide Collagen Serum Toner — 5.07 Fl Oz is the $9.00-cheaper peptide essence toner in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a collagen-peptide essence that preps skin and boosts elasticity in one step · Diff: MEDI-PEEL is a 100ml all-in-one peptide essence, the dupe is COSRX's peptide collagen serum toner in 5.07 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "White cica peptide essence",
+        "original": {
+          "brand": "MEDI-PEEL",
+          "name": "Peptide 9 Volume White Cica Essence — 3.38 fl.oz. / 100ml",
+          "query": "medi-peel peptide 9 white cica essence",
+          "price": 25.4,
+          "src": "amazon.com US$25.40 (Dec 26, 2026); 4.7 stars, 27 ratings",
+          "url": "https://www.amazon.com/dp/B08FM3218S?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "PURITO",
+          "name": "Centella Unscented Serum — 2.00 fl.oz",
+          "price": 16.95,
+          "retailer": "amazon",
+          "query": "purito centella unscented serum",
+          "src": "amazon.com US$16.95 (Dec 26, 2026); 4.5 stars, 3,284 ratings",
+          "url": "https://www.amazon.com/dp/B0CST174J1?tag=kim09f4-20"
+        },
+        "note": "For redness and brightening she adds MEDI-PEEL's Peptide 9 Volume White Cica Essence. PURITO Centella Unscented Serum — 2.00 fl.oz is the $8.45-cheaper cica peptide essence in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a centella essence that calms redness while peptides support bounce and brightening · Diff: MEDI-PEEL is a 100ml white cica peptide essence, the dupe is PURITO's centella unscented serum in 2.00 oz (smaller size: $0.28/ml vs $0.25/ml)",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Hyaluronic peptide eye cream",
+        "original": {
+          "brand": "MEDI-PEEL",
+          "name": "Peptide9 Hyaluronic Volumy Eye Cream — Anti-Aging Under Eye Cream",
+          "query": "medi-peel peptide 9 eye cream",
+          "price": 15.74,
+          "src": "amazon.com US$15.74 (Dec 26, 2026); 4.4 stars, 203 ratings",
+          "url": "https://www.amazon.com/dp/B07P83M6VQ?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "GOODAL",
+          "name": "Green Tangerine Vitamin C Dark Circle Eye Cream — 30ml",
+          "price": 13.86,
+          "retailer": "amazon",
+          "query": "goodal green tangerine eye cream",
+          "src": "amazon.com US$13.86 (Dec 26, 2026); 4.2 stars, 547 ratings",
+          "url": "https://www.amazon.com/dp/B0GFVL9ZLK?tag=kim09f4-20"
+        },
+        "note": "The eye cream she taps around the sockets is MEDI-PEEL's Peptide9 Hyaluronic Volumy Eye Cream. GOODAL Green Tangerine Vitamin C Dark Circle Eye Cream — 30ml is the $1.88-cheaper peptide eye cream in this edit.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: a firming eye cream that targets wrinkles, puffiness and dark circles under the eyes · Diff: MEDI-PEEL pairs peptide 9 with hyaluronic acid, the dupe is goodal's green tangerine vitamin C dark circle eye cream in 30 ml",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "3CE Mood Recipe makeup edit (winter 2026)",
+    "shopQuery": {
+      "amazon": "3ce makeup",
+      "yesstyle": "3ce",
+      "stylevana": "3ce"
+    },
+    "eyebrow": "K-Beauty Mood Recipe",
+    "cat": "makeup",
+    "tags": [
+      "kbeauty",
+      "makeup",
+      "3ce",
+      "eyeshadow",
+      "lip-tint",
+      "blush",
+      "korean-makeup"
+    ],
+    "styles": [
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "evening"
+    ],
+    "concern": [
+      "dullness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "beauty",
+    "slug": "3ce-mood-recipe-makeup-edit",
+    "title": "3CE Makeup Edit: Multi Eye Color Palette #OVERTAKE, Blur Water Tint, Velvet Lip Tint & Mood Recipe Blush",
+    "image": "assets/img/look-3ce-mood-recipe-makeup-edit.jpg",
+    "alt": "3CE Multi Eye Color Palette #OVERTAKE, Blur Water Tint #DOUBLE WIND, Velvet Lip Tint #DAFFODIL and NEW Mood Recipe Face Blush Mono Pink",
+    "credit": "Amazon — 3CE product listings",
+    "blurb": "3CE's Mood Recipe makeup for winter: Multi Eye Color Palette #OVERTAKE ($42.99), Blur Water Tint #DOUBLE WIND ($23.00), Velvet Lip Tint #DAFFODIL ($28.99) and NEW Mood Recipe Face Blush Mono Pink ($19.99). The four come to about $115 at list and $53 with the dupes below.",
+    "items": [
+      {
+        "role": "9-shade eye palette",
+        "original": {
+          "brand": "3CE",
+          "name": "Multi Eye Color Palette #OVERTAKE — 9-shade eye shadow",
+          "query": "3ce eyeshadow palette",
+          "price": 42.99,
+          "src": "amazon.com US$42.99 (Dec 26, 2026); 4.3 stars, 195 ratings",
+          "url": "https://www.amazon.com/dp/B078C7QSRY?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "dasique",
+          "name": "Eye Shadow Palette #07 Milk Latte — 9-shade neutral palette",
+          "price": 23.91,
+          "retailer": "amazon",
+          "query": "dasique eyeshadow palette",
+          "src": "amazon.com US$23.91 (Dec 26, 2026); 4.3 stars, 1,988 ratings",
+          "url": "https://www.amazon.com/dp/B08RDF5FT1?tag=kim09f4-20"
+        },
+        "note": "The everyday palette she reaches for in the Mood Recipe line is 3CE's Multi Eye Color Palette #OVERTAKE. dasique Eye Shadow Palette #07 Milk Latte — 9-shade neutral palette is the $19.08-cheaper 9-shade nude eye palette in this edit.",
+        "matchScore": "82% Color Match",
+        "compareNote": "Same: a soft brown-and-beige nine-shade palette that goes from day matte to a deeper evening crease · Diff: 3CE's #OVERTAKE is a 9-shade rose-brown palette, the dupe is dasique's 9-shade #07 Milk Latte neutral palette",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Blur water tint",
+        "original": {
+          "brand": "3CE",
+          "name": "Blur Water Tint #DOUBLE WIND — 4.6 g",
+          "query": "3ce blur water tint",
+          "price": 23.0,
+          "src": "amazon.com US$23.00 (Dec 26, 2026); 4.5 stars, 107 ratings",
+          "url": "https://www.amazon.com/dp/B09BDYPGKY?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Peripera",
+          "name": "Ink The Velvet Lip Tint — 017 Rosy Nude, 4 g",
+          "price": 9.9,
+          "retailer": "amazon",
+          "query": "peripera ink the velvet lip tint",
+          "src": "amazon.com US$9.90 (Dec 26, 2026); 4.1 stars, 43,020 ratings",
+          "url": "https://www.amazon.com/dp/B0F242ZPX5?tag=kim09f4-20"
+        },
+        "note": "The soft-matte lip she wears as a daily tint is 3CE's Blur Water Tint in #DOUBLE WIND. Peripera Ink The Velvet Lip Tint — 017 Rosy Nude, 4 g is the $13.10-cheaper blur water lip tint in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a watery matte tint that blurs lip lines into a soft, diffused stain · Diff: 3CE is a 4.6 g blur water tint in #DOUBLE WIND, the dupe is Peripera's Ink The Velvet lip tint in 017 Rosy Nude",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Velvet lip tint",
+        "original": {
+          "brand": "3CE",
+          "name": "Velvet Lip Tint #DAFFODIL — Matte lip color",
+          "query": "3ce velvet lip tint",
+          "price": 28.99,
+          "src": "amazon.com US$28.99 (Dec 26, 2026); 4.2 stars, 69 ratings",
+          "url": "https://www.amazon.com/dp/B0795G72YX?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "rom&nd",
+          "name": "Blur Fudge Tint — 02 Rosiental, 0.17 oz",
+          "price": 11.2,
+          "retailer": "amazon",
+          "query": "romand blur fudge tint",
+          "src": "amazon.com US$11.20 (Dec 26, 2026); 4.2 stars, 1,626 ratings",
+          "url": "https://www.amazon.com/dp/B09NXN2DYT?tag=kim09f4-20"
+        },
+        "note": "For a stronger lip she swaps to 3CE's Velvet Lip Tint in #DAFFODIL. rom&nd Blur Fudge Tint — 02 Rosiental, 0.17 oz is the $17.79-cheaper velvet matte lip tint in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: a creamy velvet tint that gives dense matte color with a soft edge · Diff: 3CE's #DAFFODIL is a velvet matte tint, the dupe is rom&nd's Blur Fudge Tint in 02 Rosiental, 0.17 oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Mood Recipe face blush",
+        "original": {
+          "brand": "3CE",
+          "name": "NEW Mood Recipe Face Blush — Mono Pink",
+          "query": "3ce face blush",
+          "price": 19.99,
+          "src": "amazon.com US$19.99 (Dec 26, 2026); 4.2 stars, 76 ratings",
+          "url": "https://www.amazon.com/dp/B077CMDPZB?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Putty Blush — Bora Bora",
+          "price": 8.0,
+          "retailer": "amazon",
+          "query": "elf putty blush",
+          "src": "amazon.com US$8.00 (Dec 26, 2026); 4.4 stars, 11,855 ratings",
+          "url": "https://www.amazon.com/dp/B08T7CY6JC?tag=kim09f4-20"
+        },
+        "note": "The soft cheek flush she pairs with both tints is 3CE's NEW Mood Recipe Face Blush in Mono Pink. e.l.f. Putty Blush — Bora Bora is the $11.99-cheaper soft powder blush in this edit.",
+        "matchScore": "78% Color Match",
+        "compareNote": "Same: a buildable pink cheek color that melts into the skin for a blurred flush · Diff: 3CE is a mono-pink powder blush from the Mood Recipe line, the dupe is e.l.f.'s Putty Blush in Bora Bora",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "CLIO Kill Cover Mesh Glow makeup edit",
+    "shopQuery": {
+      "amazon": "clio makeup",
+      "yesstyle": "clio",
+      "stylevana": "clio"
+    },
+    "eyebrow": "K-Beauty Mesh Glow",
+    "cat": "makeup",
+    "tags": [
+      "kbeauty",
+      "makeup",
+      "clio",
+      "cushion",
+      "eyeshadow",
+      "mascara",
+      "lip-tint"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "evening"
+    ],
+    "concern": [
+      "dryness",
+      "dullness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "beauty",
+    "slug": "clio-kill-cover-mesh-glow-edit",
+    "title": "CLIO Mesh Glow Edit: Kill Cover Cushion 21N Linen, Pro Eye Palette Air, Kill Lash Mascara & Crystal Glam Tint",
+    "image": "assets/img/look-clio-kill-cover-mesh-glow-edit.jpg",
+    "alt": "CLIO Kill Cover Mesh Glow Essential Cushion Foundation 21N Linen, Pro Eye Palette Air M20 Maehwa Ribbon, Kill Lash Superproof Mascara and Crystal Glam Tint 001 Vintage Apple",
+    "credit": "Amazon — CLIO product listings",
+    "blurb": "CLIO's mesh glow makeup edit: Kill Cover Mesh Glow Essential Cushion 21N Linen ($18.38), Pro Eye Palette Air M20 Maehwa Ribbon ($20.57), Kill Lash Superproof Mascara ($9.39) and Crystal Glam Tint 001 Vintage Apple ($8.84). The four come to about $57 at list and $32 with the dupes below.",
+    "items": [
+      {
+        "role": "Mesh glow cushion",
+        "original": {
+          "brand": "CLIO",
+          "name": "Kill Cover Mesh Glow Essential Cushion Foundation — 21N Linen",
+          "query": "clio kill cover mesh glow cushion",
+          "price": 18.38,
+          "src": "amazon.com US$18.38 (Dec 26, 2026); 4.3 stars, 1,665 ratings",
+          "url": "https://www.amazon.com/dp/B0FT28XTZ1?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "MISSHA",
+          "name": "Magic Cushion Foundation No.21 Light Beige — Dewy Coverage",
+          "price": 12.1,
+          "retailer": "amazon",
+          "query": "missha magic cushion foundation 21 light beige",
+          "src": "amazon.com US$12.10 (Dec 26, 2026); 4.3 stars, 10,510 ratings",
+          "url": "https://www.amazon.com/dp/B00U3TE9ZU?tag=kim09f4-20"
+        },
+        "note": "The dewy cushion that gives the glassy base is CLIO's Kill Cover Mesh Glow Essential Cushion in 21N Linen. MISSHA Magic Cushion Foundation No.21 Light Beige — Dewy Coverage is the $6.28-cheaper dewy glow cushion in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a mesh cushion that builds a hydrating, glowing medium coverage that wears well on dry skin · Diff: CLIO is a mesh-net glow cushion in 21N Linen, the dupe is MISSHA's Magic Cushion Foundation in No.21 Light Beige",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "12-color eye palette",
+        "original": {
+          "brand": "CLIO",
+          "name": "Pro Eye Palette Air — M20 Maehwa Ribbon, 12-Color",
+          "query": "clio pro eye palette air 02",
+          "price": 20.57,
+          "src": "amazon.com US$20.57 (Dec 26, 2026); 4.5 stars, 763 ratings",
+          "url": "https://www.amazon.com/dp/B0H3ZRR4X7?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Bite-Size Eyeshadow Palette — Berry Bad",
+          "price": 7.79,
+          "retailer": "amazon",
+          "query": "elf bite size eyeshadow palette",
+          "src": "amazon.com US$7.79 (Dec 26, 2026); 4.4 stars, 18,456 ratings",
+          "url": "https://www.amazon.com/dp/B085P2V45X?tag=kim09f4-20"
+        },
+        "note": "The palette she pairs with the cushion is CLIO's Pro Eye Palette Air in M20 Maehwa Ribbon. e.l.f. Bite-Size Eyeshadow Palette — Berry Bad is the $12.78-cheaper multi-shade eye palette in this edit.",
+        "matchScore": "78% Color Match",
+        "compareNote": "Same: a soft cool-pink neutral palette with fine matte and shimmer shades for daily eye makeup · Diff: CLIO's M20 Maehwa Ribbon is a 12-color air-fit palette, the dupe is e.l.f.'s Bite-Size eyeshadow palette in Berry Bad",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Waterproof mascara",
+        "original": {
+          "brand": "CLIO",
+          "name": "Kill Lash Superproof Mascara — Waterproof Volumizing Black",
+          "query": "clio kill lash mascara",
+          "price": 9.39,
+          "src": "amazon.com US$9.39 (Dec 26, 2026); 4.2 stars, 4,450 ratings",
+          "url": "https://www.amazon.com/dp/B07N85MRFT?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "essence",
+          "name": "Lash Princess False Lash Effect Mascara — Black",
+          "price": 4.97,
+          "retailer": "amazon",
+          "query": "essence lash princess mascara",
+          "src": "amazon.com US$4.97 (Dec 26, 2026); 4.3 stars, 422,140 ratings",
+          "url": "https://www.amazon.com/dp/B00T0C9XRK?tag=kim09f4-20"
+        },
+        "note": "The mascara that holds the lash curl all day is CLIO's Kill Lash Superproof Mascara in waterproof black. essence Lash Princess False Lash Effect Mascara — Black is the $4.42-cheaper waterproof volumizing mascara in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: a waterproof mascara that separates lashes and holds a curl through a long day · Diff: CLIO is a Korean waterproof proof mascara, the dupe is essence's Lash Princess false lash effect mascara",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Glossy lip tint",
+        "original": {
+          "brand": "CLIO",
+          "name": "Crystal Glam Tint — 001 Vintage Apple",
+          "query": "clio crystal glam tint",
+          "price": 8.84,
+          "src": "amazon.com US$8.84 (Dec 26, 2026); 4.3 stars, 401 ratings",
+          "url": "https://www.amazon.com/dp/B0C6DX63BP?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Glossy Lip Stain — Sheer, Long-Lasting",
+          "price": 7.0,
+          "retailer": "amazon",
+          "query": "elf glossy lip stain",
+          "src": "amazon.com US$7.00 (Dec 26, 2026); 4.0 stars, 12,455 ratings",
+          "url": "https://www.amazon.com/dp/B0B4F9PBQB?tag=kim09f4-20"
+        },
+        "note": "The glass-shine lip she layers over the cushion look is CLIO's Crystal Glam Tint in 001 Vintage Apple. e.l.f. Glossy Lip Stain — Sheer, Long-Lasting is the $1.84-cheaper glossy lip tint in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: a glassy, buildable lip tint that gives a wet shine with a sheer pop of color · Diff: CLIO is a glossy Korean crystal tint in 001 Vintage Apple, the dupe is e.l.f.'s Glossy Lip Stain",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Ian (Hearts2Hearts)",
+    "show": "SBS Gayo Daejeon",
+    "episode": "2026 SBS Gayo Daejeon 30th — stage, December 24, 2026",
+    "shopQuery": {
+      "amazon": "black velvet off shoulder top",
+      "yesstyle": "fur collar top"
+    },
+    "eyebrow": "K-Idol Stage Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "stage",
+      "gayo-daejeon",
+      "velvet",
+      "fur-collar",
+      "pearl-necklace",
+      "hearts2hearts"
+    ],
+    "styles": [
+      "glam",
+      "old-money"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "party",
+      "evening"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Ian",
+    "section": "fashion",
+    "slug": "ian-hearts2hearts-sbs-gayo-daejeon-1jinn-fur-collar-top",
+    "title": "Ian's SBS Gayo Daejeon Look: 1JINN Velvet Fur-Collar Top & Chanel Crystal Pearl Necklace",
+    "image": "assets/img/look-ian-hearts2hearts-sbs-gayo-daejeon-1jinn-fur-collar-top.jpg",
+    "alt": "Hearts2Hearts Ian on the SBS Gayo Daejeon stage in a black 1JINN STUDIO velvet off-shoulder top with a fur collar and a Chanel crystal pearl necklace, December 24, 2026",
+    "credit": "READY TO FASHION — Ian's 1JINN STUDIO Vintage Velvet & Lace Off-Shoulder Detachable Fur Collar Top & CHANEL Crystal and Faux Pearl CC Logo Necklace (readytofashion.com)",
+    "blurb": "Hearts2Hearts' Ian took the SBS Gayo Daejeon stage on December 24 in a black velvet off-shoulder top with a detachable fur collar by 1JINN STUDIO (₩120,000, ≈$86.96) and a CHANEL Crystal and Faux Pearl CC Logo Necklace (₩1,401,142, ≈$1,015.32). The two come to about $1,102 at list and $44 with the dupes below.",
+    "items": [
+      {
+        "role": "Velvet off-shoulder fur collar top",
+        "original": {
+          "brand": "1JINN STUDIO",
+          "name": "Vintage Velvet & Lace Off-Shoulder Detachable Fur Collar Top — Black",
+          "query": "1jinn studio velvet fur collar top",
+          "price": 86.96,
+          "src": "readytofashion.com / 1JINN STUDIO, ₩120,000 (≈US$86.96 @ ₩1,380/$)",
+          "officialUrl": "https://1jinnstudio.co.kr/product/vintage-velvet-lace-off-shoulder-detachable-fur-collar-top/688/category/42/display/1/"
+        },
+        "dupe": {
+          "brand": "ZESICA",
+          "name": "Women's Long Sleeve Wrap Off Shoulder Y2K Going Out Top",
+          "query": "black velvet off shoulder top women",
+          "price": 33.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$33.99 (Dec 26, 2026); 3.8 stars, 275 ratings",
+          "url": "https://www.amazon.com/dp/B0H14XZP3D?tag=kim09f4-20"
+        },
+        "note": "The black velvet off-shoulder top Ian wore on the SBS Gayo Daejeon stage, with a plush fur collar that sits off the shoulders, is 1JINN STUDIO's Vintage Velvet & Lace Top. ZESICA Women's Long Sleeve Wrap Off Shoulder Y2K Going Out Top is the $52.97-cheaper off-shoulder fur-collar top in this edit.",
+        "matchScore": "78% Style Match",
+        "compareNote": "Same: a black off-the-shoulder long-sleeve top with a plush fur neckline and a fitted body · Diff: 1JINN STUDIO is a vintage velvet-and-lace top with a detachable fur collar, the dupe is a wrap off-shoulder Y2K long-sleeve top",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Crystal pearl CC necklace",
+        "original": {
+          "brand": "CHANEL",
+          "name": "Crystal and Faux Pearl Leather CC Logo Necklace",
+          "query": "chanel crystal faux pearl cc logo necklace",
+          "price": 1015.32,
+          "src": "readytofashion.com / CHANEL, ₩1,401,142 (≈US$1,015.32 @ ₩1,380/$)",
+          "officialUrl": "https://www.elittleworld.com/en/hk/product/1031478254223626266"
+        },
+        "dupe": {
+          "brand": "ERLOSYA",
+          "name": "White Faux Pearl Statement Necklace — Crystal Cluster Jewelry for Women",
+          "query": "faux pearl crystal necklace",
+          "price": 9.9,
+          "retailer": "amazon",
+          "src": "amazon.com US$9.90 (Dec 26, 2026); 4.3 stars, 12 ratings",
+          "url": "https://www.amazon.com/dp/B0G693V4CH?tag=kim09f4-20"
+        },
+        "note": "The statement necklace that finishes the stage look is CHANEL's Crystal and Faux Pearl Leather CC Logo Necklace. ERLOSYA White Faux Pearl Statement Necklace — Crystal Cluster Jewelry for Women is the $1005.42-cheaper pearl crystal statement necklace in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a statement pearl necklace with crystal accents that sits on the collarbone · Diff: CHANEL is a crystal and faux pearl leather CC-logo necklace, the dupe is a white faux pearl crystal cluster statement necklace",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Seo Eun-soo",
+    "show": "Instagram Look",
+    "episode": "Seo Eun-soo Instagram post — December 23, 2026",
+    "shopQuery": {
+      "amazon": "grey wool coat women",
+      "yesstyle": "belted wool coat"
+    },
+    "eyebrow": "K-Actress Winter Edit",
+    "cat": "actress",
+    "tags": [
+      "actress",
+      "winter",
+      "wool-coat",
+      "faux-fur",
+      "grey-coat",
+      "old-money"
+    ],
+    "styles": [
+      "old-money",
+      "minimal"
+    ],
+    "mood": [
+      "cozy",
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday",
+      "evening"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Seo Eun-soo",
+    "section": "fashion",
+    "slug": "seo-eunsoo-instagram-urbanic30-belted-deck-coat",
+    "title": "Seo Eun-soo's Winter Coat Look: Urbanic30 Belted Deck Coat & AVIE MUAH Faux Fur Coat",
+    "image": "assets/img/look-seo-eunsoo-instagram-urbanic30-belted-deck-coat.jpg",
+    "alt": "Seo Eun-soo in a long grey Urbanic30 belted deck coat in a parking garage, December 23, 2026 Instagram post",
+    "credit": "READY TO FASHION — Seo Eun-soo's Urbanic30 Belted Deck Coat (Twill) & AVIE MUAH Textured Faux Fur Coat (readytofashion.com)",
+    "blurb": "Seo Eun-soo's December 23 Instagram post shows two winter coats: Urbanic30's Belted Deck Coat in twill (₩860,000, ≈$623.19) and AVIE MUAH's Textured Faux Fur Coat in beige (₩289,000, ≈$209.42). The two come to about $833 at list and $130 with the dupes below.",
+    "items": [
+      {
+        "role": "Belted deck coat",
+        "original": {
+          "brand": "Urbanic30",
+          "name": "Belted Deck Coat (Twill) — Grey",
+          "query": "urbanic30 belted deck coat twill",
+          "price": 623.19,
+          "src": "readytofashion.com / Urbanic30, ₩860,000 (≈US$623.19 @ ₩1,380/$)",
+          "officialUrl": "https://www.urbanic30.com/shop/shopdetail.html?branduid=2215101"
+        },
+        "dupe": {
+          "brand": "utcoco",
+          "name": "Women's Long Wool Coat — Elegant Lapel Double Breasted Winter Overcoat",
+          "query": "grey belted wool coat women",
+          "price": 59.86,
+          "retailer": "amazon",
+          "src": "amazon.com US$59.86 (Dec 26, 2026); 4.1 stars, 27 ratings",
+          "url": "https://www.amazon.com/dp/B0G52DKZ86?tag=kim09f4-20"
+        },
+        "note": "The long grey coat Seo Eun-soo wore in her December 23 Instagram post is Urbanic30's Belted Deck Coat in twill. utcoco Women's Long Wool Coat — Elegant Lapel Double Breasted Winter Overcoat is the $563.33-cheaper long belted wool coat in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a long tailored wool coat with double-breasted lapels worn belted over a winter outfit · Diff: Urbanic30 is a belted deck coat in twill, the dupe is a long double-breasted wool overcoat",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Textured faux fur coat",
+        "original": {
+          "brand": "AVIE MUAH",
+          "name": "Textured Faux Fur Coat — Beige",
+          "query": "avie muah textured faux fur coat beige",
+          "price": 209.42,
+          "src": "readytofashion.com / AVIE MUAH, ₩289,000 (≈US$209.42 @ ₩1,380/$)",
+          "officialUrl": "https://aviemuah.com/product/%ED%85%8D%EC%8A%A4%EC%B2%98%EB%93%9C-%ED%8E%98%EC%9D%B4%ED%81%AC-%ED%8D%BC-%EC%BD%94%ED%8A%B8/2846/"
+        },
+        "dupe": {
+          "brand": "Trendy Queen",
+          "name": "Women's Oversized Faux Fur Coat",
+          "query": "beige faux fur coat women",
+          "price": 69.98,
+          "retailer": "amazon",
+          "src": "amazon.com US$69.98 (Dec 26, 2026); 4.0 stars, 61 ratings",
+          "url": "https://www.amazon.com/dp/B0H6B3KKWS?tag=kim09f4-20"
+        },
+        "note": "The second coat in the same post is AVIE MUAH's Textured Faux Fur Coat in beige, a plush shearling-look layer. Trendy Queen Women's Oversized Faux Fur Coat is the $139.44-cheaper faux fur coat in this edit.",
+        "matchScore": "82% Style Match",
+        "compareNote": "Same: a plush beige faux-fur coat that wraps the body in soft volume · Diff: AVIE MUAH is a textured faux-fur coat in beige, the dupe is Trendy Queen's oversized faux-fur coat",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Kim Do-ah",
+    "show": "Instagram Look",
+    "episode": "Christmas selfie & Instagram post — December 25, 2026",
+    "shopQuery": {
+      "amazon": "brown puffer coat women",
+      "yesstyle": "brown down parka"
+    },
+    "eyebrow": "K-Idol Cozy Winter",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "christmas",
+      "winter",
+      "puffer",
+      "down-jacket",
+      "baseball-cap",
+      "cozy"
+    ],
+    "styles": [
+      "cozy",
+      "streetwear"
+    ],
+    "mood": [
+      "cozy"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Kim Do-ah",
+    "section": "fashion",
+    "slug": "kim-doah-christmas-newbalance-flying-77-down",
+    "title": "Kim Do-ah's Christmas Look: New Balance Flying 77 Hooded Down & THEMUSEUMVISITOR Pony Cap",
+    "image": "assets/img/look-kim-doah-christmas-newbalance-flying-77-down.jpg",
+    "alt": "Kim Do-ah's December 25 Christmas selfie in a brown NEW BALANCE Flying 77 hooded heavy down parka and a brown THEMUSEUMVISITOR pony embroidery cap",
+    "credit": "READY TO FASHION — Kim Do-ah's NEW BALANCE Flying 77 Hooded Heavy Down (Brown) & THEMUSEUMVISITOR PONY EMBROIDERY CAP (Brown) (readytofashion.com)",
+    "blurb": "Kim Do-ah's December 25 Christmas selfie pairs a brown NEW BALANCE Women's Flying 77 Hooded Heavy Down (₩359,000, ≈$260.14) with THEMUSEUMVISITOR's PONY Embroidery Cap in brown (₩63,000, ≈$45.65). The two come to about $306 at list and $69 with the dupes below.",
+    "items": [
+      {
+        "role": "Hooded heavy down parka",
+        "original": {
+          "brand": "NEW BALANCE",
+          "name": "Women's Flying 77 Hooded Heavy Down — Brown",
+          "query": "new balance flying 77 hooded heavy down brown",
+          "price": 260.14,
+          "src": "readytofashion.com / NEW BALANCE, ₩359,000 (≈US$260.14 @ ₩1,380/$)",
+          "officialUrl": "https://www.nbkorea.com/product/productDetail.action?styleCode=NBNPH1W222&colCode=85"
+        },
+        "dupe": {
+          "brand": "Jyanl",
+          "name": "Women Long Winter Puffer Coat Jacket with Removable Fur Hood",
+          "query": "brown hooded down puffer coat women",
+          "price": 54.49,
+          "retailer": "amazon",
+          "src": "amazon.com US$54.49 (Dec 26, 2026); 4.3 stars, 208 ratings",
+          "url": "https://www.amazon.com/dp/B0H5W576CX?tag=kim09f4-20"
+        },
+        "note": "The dark-brown hooded down parka Kim Do-ah wears in her December 25 Christmas selfie is NEW BALANCE's Women's Flying 77 Hooded Heavy Down. Jyanl Women Long Winter Puffer Coat Jacket with Removable Fur Hood is the $205.65-cheaper hooded down puffer coat in this edit.",
+        "matchScore": "80% Silhouette Match",
+        "compareNote": "Same: a hooded heavy down puffer in dark brown worn loose over a scarf · Diff: NEW BALANCE is a women's Flying 77 hooded heavy down in brown, the dupe is a long hooded puffer coat with a removable fur hood",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Embroidered pony cap",
+        "original": {
+          "brand": "THEMUSEUMVISITOR",
+          "name": "PONY Embroidery Cap — Brown",
+          "query": "themuseumvisitor pony embroidery cap brown",
+          "price": 45.65,
+          "src": "readytofashion.com / THEMUSEUMVISITOR, ₩63,000 (≈US$45.65 @ ₩1,380/$)",
+          "officialUrl": "https://the--museum--visitor.com/product/pony-embroidery-cap-brown/4732/"
+        },
+        "dupe": {
+          "brand": "Zando",
+          "name": "Women's Embroidered Baseball Cap — Low-Profile Dad Hat",
+          "query": "brown embroidered baseball cap",
+          "price": 14.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$14.99 (Dec 26, 2026); 4.2 stars, 762 ratings",
+          "url": "https://www.amazon.com/dp/B0HB3N9FKQ?tag=kim09f4-20"
+        },
+        "note": "The brown cap with embroidered patches in the same selfie is THEMUSEUMVISITOR's PONY Embroidery Cap. Zando Women's Embroidered Baseball Cap — Low-Profile Dad Hat is the $30.66-cheaper embroidered baseball cap in this edit.",
+        "matchScore": "78% Style Match",
+        "compareNote": "Same: a brown embroidered baseball cap that sits low and snug on the head · Diff: THEMUSEUMVISITOR is a brown pony-embroidery cap, the dupe is a low-profile embroidered dad hat",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Narin (MEOVV)",
+    "show": "Instagram Look",
+    "episode": "Christmas selfie (practice room) — December 25, 2026",
+    "shopQuery": {
+      "amazon": "plaid pleated mini skirt",
+      "yesstyle": "plaid pleated skirt"
+    },
+    "eyebrow": "K-Idol Holiday Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "christmas",
+      "plaid-skirt",
+      "pleated-skirt",
+      "rhinestone",
+      "knit-top",
+      "meovv"
+    ],
+    "styles": [
+      "preppy",
+      "cozy"
+    ],
+    "mood": [
+      "glam"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "party",
+      "everyday"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Narin",
+    "section": "fashion",
+    "slug": "narin-meovv-christmas-1jinn-plaid-pleated-mini-skirt",
+    "title": "Narin's Christmas Look: 1JINN Plaid Pleated Mini Skirt & Cat Patch Rhinestone Knit Top",
+    "image": "assets/img/look-narin-meovv-christmas-1jinn-plaid-pleated-mini-skirt.jpg",
+    "alt": "MEOVV Narin's December 25 Christmas practice-room selfie in a brown 1JINN STUDIO vintage plaid pleated mini skirt and a black cat patch rhinestone long-sleeve knit top",
+    "credit": "READY TO FASHION — Narin's 1JINN STUDIO Vintage Plaid Belt-Buckle Pleated Mini Skirt & Cat Patch Rhinestone Long-Sleeve Knit Top (readytofashion.com)",
+    "blurb": "MEOVV's Narin posted a December 25 practice-room selfie in 1JINN STUDIO's Vintage Plaid Belt-Buckle Pleated Mini Skirt (₩88,000, ≈$63.77) and matching Cat Patch Rhinestone Long-Sleeve Knit Top (₩84,000, ≈$60.87). The two come to about $125 at list and $45 with the dupes below.",
+    "items": [
+      {
+        "role": "Plaid pleated mini skirt",
+        "original": {
+          "brand": "1JINN STUDIO",
+          "name": "Vintage Plaid Belt-Buckle Pleated Mini Skirt",
+          "query": "1jinn studio vintage plaid pleated mini skirt",
+          "price": 63.77,
+          "src": "readytofashion.com / 1JINN STUDIO, ₩88,000 (≈US$63.77 @ ₩1,380/$)",
+          "officialUrl": "https://1jinnstudio.co.kr/product/vintage-plaid-belt-buckle-pleated-mini-skirt/685/"
+        },
+        "dupe": {
+          "brand": "Avidlove",
+          "name": "Mini Pleated Skirts for Women — Plaid Skirt, XS–XXL",
+          "query": "plaid pleated mini skirt",
+          "price": 19.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$19.99 (Dec 26, 2026); 4.3 stars, 2,348 ratings",
+          "url": "https://www.amazon.com/dp/B093T8GCX4?tag=kim09f4-20"
+        },
+        "note": "The brown plaid pleated mini skirt Narin wears in her Christmas practice-room selfie is 1JINN STUDIO's Vintage Plaid Belt-Buckle Pleated Mini Skirt. Avidlove Mini Pleated Skirts for Women — Plaid Skirt, XS–XXL is the $43.78-cheaper plaid pleated mini skirt in this edit.",
+        "matchScore": "82% Style Match",
+        "compareNote": "Same: a short pleated skirt in a vintage brown plaid with a waistband buckle detail · Diff: 1JINN STUDIO is a vintage plaid belt-buckle pleated mini skirt, the dupe is Avidlove's plaid mini pleated skirt",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Cat patch rhinestone knit top",
+        "original": {
+          "brand": "1JINN STUDIO",
+          "name": "Cat Patch Rhinestone Long-Sleeve Knit Top — Black",
+          "query": "1jinn studio cat patch rhinestone knit top",
+          "price": 60.87,
+          "src": "readytofashion.com / 1JINN STUDIO, ₩84,000 (≈US$60.87 @ ₩1,380/$)",
+          "officialUrl": "https://oldr.co.kr/product/1jinn-studio-%EA%B3%A0%EC%96%91%EC%9D%B4-%ED%8C%A8%EC%B9%98-%EB%9D%BC%EC%9D%B8%EC%8A%A4%ED%86%A4-%EB%A1%B1%EC%8A%AC%EB%A6%AC%EB%B8%8C-%EB%8B%88%ED%8A%B8-%ED%83%91/73316/"
+        },
+        "dupe": {
+          "brand": "ChicMe Couture",
+          "name": "Women's Rhinestone Long Sleeve Top — U Neck Ribbed Shirt",
+          "query": "black rhinestone long sleeve knit top",
+          "price": 24.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$24.99 (Dec 26, 2026); 4.2 stars, 85 ratings",
+          "url": "https://www.amazon.com/dp/B0H6WTV6GS?tag=kim09f4-20"
+        },
+        "note": "The black long-sleeve knit with cat patch and rhinestones in the same selfie is 1JINN STUDIO's Cat Patch Rhinestone Knit Top. ChicMe Couture Women's Rhinestone Long Sleeve Top — U Neck Ribbed Shirt is the $35.88-cheaper rhinestone long-sleeve knit top in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a fitted black long-sleeve knit top with sparkling rhinestone accents · Diff: 1JINN STUDIO is a black cat-patch rhinestone knit top, the dupe is a rhinestone U-neck ribbed long-sleeve top",
         "checkedAt": "Checked Dec 2026"
       }
     ]
