@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261228b";
+const ASSET_V = "20261228c";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -258,7 +258,8 @@ const BRAND_STORES = {
   "1jinn studio": { "name": "1JINN STUDIO", "url": "https://1jinnstudio.co.kr/" },
   "new balance": { "name": "NEW BALANCE", "url": "https://www.newbalance.com/" },
   "themuseumvisitor": { "name": "THEMUSEUMVISITOR", "url": "https://the--museum--visitor.com/" },
-  "urbanic30": { "name": "Urbanic30", "url": "https://www.urbanic30.com/" }
+  "urbanic30": { "name": "Urbanic30", "url": "https://www.urbanic30.com/" },
+  "musinsa standard woman": { "name": "MUSINSA STANDARD WOMAN", "url": "https://global.musinsa.com/us" }
 };
 
 const brandStore = (brand) =>
@@ -39704,6 +39705,1499 @@ const LOOKS = [
         "note": "The black long-sleeve knit with cat patch and rhinestones in the same selfie is 1JINN STUDIO's Cat Patch Rhinestone Knit Top. ChicMe Couture Women's Rhinestone Long Sleeve Top — U Neck Ribbed Shirt is the $35.88-cheaper rhinestone long-sleeve knit top in this edit.",
         "matchScore": "80% Style Match",
         "compareNote": "Same: a fitted black long-sleeve knit top with sparkling rhinestone accents · Diff: 1JINN STUDIO is a black cat-patch rhinestone knit top, the dupe is a rhinestone U-neck ribbed long-sleeve top",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "ANDA",
+    "show": "Creator Video",
+    "episode": "ANDA 안다 — My First Solo Travel Challenge: A Solo Trip to Daegu (YouTube, Dec 24 2026)",
+    "shopQuery": {
+      "amazon": "korean travel makeup",
+      "yesstyle": "korean makeup",
+      "stylevana": "korean makeup"
+    },
+    "eyebrow": "Creator Picks",
+    "cat": "creator",
+    "tags": [
+      "creator",
+      "kbeauty",
+      "makeup",
+      "skincare",
+      "travel",
+      "pouch",
+      "korean-makeup"
+    ],
+    "styles": [
+      "clean-girl",
+      "glass-skin"
+    ],
+    "mood": [
+      "fresh"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "travel",
+      "everyday"
+    ],
+    "concern": [
+      "dryness",
+      "dullness",
+      "redness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "ANDA",
+    "section": "creator",
+    "slug": "creator-anda-daegu-solo-trip-pouch",
+    "title": "ANDA's Daegu Travel Pouch: MEDIHEAL Cica Serum, VIDIVICI Cushion, Glint Highlighter & CANMAKE Liner",
+    "image": "assets/img/look-creator-anda-daegu-solo-trip-pouch.jpg",
+    "alt": "ANDA's Daegu travel makeup pouch: MEDIHEAL Madecassoside Repair Serum, COSNORI W. Dress Tone-Up Cream, VDL Rose PDRN Prep Base, VIDIVICI Cover Fit Cushion, lilybyred Luv Beam Cheek Balm, Glint Dewy Highlighter, ETUDE Curl Fix Mascara, KISSME Smooth Liquid Eyeliner, CANMAKE Creamy Touch Liner, ABOUT TONE Blur Powder Pact and Peripera Speedy Skinny Brow",
+    "credit": "ANDA 안다 — My First Solo Travel Challenge: A Solo Trip to Daegu (YouTube) · product imagery via Amazon listings",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@ANDA",
+      "caption": "ANDA's Daegu solo trip vlog lists every product she packed in the description: MEDIHEAL Nemo Madecassoside Serum, medicube PDRN Pink Collagen Capsule Cream, BRINGGREEN Tea Tree Cica toner, FATION Nosca9 pads, COSNORI W. Dress Tone-Up Cream, VDL Rose PDRN Prep Base, CHASIN RABBITS tone-up sun, VIDIVICI Black Perfection Cover Fit Cushion 21NC Ivory, lilybyred Love Beam Cheek 02 Innocent Beam, peripera Speedy Skinny Brow 09 Taupe Brown, espoir Easy Wear Eye Palette 02 Rose Latte, VDL Cheek Stain 18 Peach Cupcake, Glint Highlighter EX 03 Peach Moon, ETUDE Curl Fix Mascara, KISSME Heroine Make Smooth Liquid Eyeliner, CANMAKE Creamy Touch Liner 09, BBIA Lucky Shine Tint 02 and ABOUT TONE Blur Powder Pact 01 Fair.",
+      "embedUrl": "https://www.youtube.com/embed/onJutZZGNlA",
+      "postUrl": "https://www.youtube.com/watch?v=onJutZZGNlA"
+    },
+    "blurb": "ANDA's Daegu solo trip vlog (Dec 24, 2026) lists every product she packed for the two-day trip. Eleven of them are on Amazon US: MEDIHEAL Madecassoside Repair Serum ($18.70), COSNORI W. Dress Tone-Up Cream ($19.50), VDL Rose PDRN Prep Base Primer ($36.00), VIDIVICI Black Perfection Cover Fit Cushion ($29.00), lilybyred Luv Beam Cheek Balm ($13.99), Glint Dewy Highlighter ($16.10), ETUDE Curl Fix Mascara ($15.99), KISSME Heroine Make Smooth Liquid Eyeliner ($15.00), CANMAKE Creamy Touch Liner 09 ($10.00), ABOUT TONE Blur Powder Pact ($14.90) and Peripera Speedy Skinny Brow ($11.90). The eleven come to about $201 at list and $102 with the dupes below.",
+    "items": [
+      {
+        "role": "Cica repair serum",
+        "original": {
+          "brand": "MEDIHEAL",
+          "name": "Madecassoside Repair Serum — 1.35 fl.oz",
+          "query": "mediheal madecassoside repair serum",
+          "price": 18.7,
+          "src": "amazon.com US$18.70 (Dec 28, 2026); 4.6 stars, 298 ratings",
+          "url": "https://www.amazon.com/dp/B0D62M93QY?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Cos De BAHA",
+          "name": "Centella Serum — 1 Fl Oz",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "cos de baha centella serum",
+          "src": "amazon.com US$9.99 (Dec 28, 2026); 4.3 stars, 198 ratings",
+          "url": "https://www.amazon.com/dp/B08R8K6SRP?tag=kim09f4-20"
+        },
+        "note": "The first skincare step she packs for the Daegu trip is MEDIHEAL's Madecassoside Repair Serum, listed at 22,000 won in her video description. Cos De BAHA Centella Serum — 1 Fl Oz is the $8.71-cheaper cica repair serum in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a centella-derived soothing serum that calms redness and speeds blemish recovery · Diff: MEDIHEAL is a madecassoside repair serum in 1.35 fl oz, the dupe is Cos De BAHA's centella asiatica serum in 1 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Tone-up cream",
+        "original": {
+          "brand": "COSNORI",
+          "name": "W. Dress Tone-Up Cream — Quick Skin Tone Balancer",
+          "query": "cosnori whitening dress tone up cream",
+          "price": 19.5,
+          "src": "amazon.com US$19.50 (Dec 28, 2026); 4.1 stars, 503 ratings",
+          "url": "https://www.amazon.com/dp/B076VX66DL?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "AOU",
+          "name": "Tone-Up Dazzling Cream 01 White — Tinted Moisturizer, 3.38 fl. oz.",
+          "price": 15.99,
+          "retailer": "amazon",
+          "query": "aou tone up dazzling cream",
+          "src": "amazon.com US$15.99 (Dec 28, 2026); 4.4 stars, 52 ratings",
+          "url": "https://www.amazon.com/dp/B0GD1KKN29?tag=kim09f4-20"
+        },
+        "note": "She starts her base with COSNORI's W. Dress Tone-Up Cream, a quick tone balancer from her travel pouch. AOU Tone-Up Dazzling Cream 01 White — Tinted Moisturizer, 3.38 fl. oz. is the $3.51-cheaper tone-up cream in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: a white-cast-free tone-up cream that brightens skin before foundation · Diff: COSNORI is a quick tone-balancing cream, the dupe is AOU's tinted tone-up moisturizer in 01 White, 3.38 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "PDRN primer",
+        "original": {
+          "brand": "VDL",
+          "name": "Rose PDRN Prep Base Primer — 40ml (1.35 fl.oz)",
+          "query": "vdl rose pdrn prep base",
+          "price": 36.0,
+          "src": "amazon.com US$36.00 (Dec 28, 2026)",
+          "url": "https://www.amazon.com/dp/B0HDYJ5KSW?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Halo Glow Liquid Filter — 3 Light/Medium",
+          "price": 14.95,
+          "retailer": "amazon",
+          "query": "elf halo glow liquid filter",
+          "src": "amazon.com US$14.95 (Dec 28, 2026); 4.5 stars, 22,342 ratings",
+          "url": "https://www.amazon.com/dp/B0B5MGBDHZ?tag=kim09f4-20"
+        },
+        "note": "Her mini-kit primer is VDL's Rose PDRN Prep Base, a pore-refining pink primer that makes makeup grip and glow. e.l.f. Halo Glow Liquid Filter — 3 Light/Medium is the $21.05-cheaper rose PDRN glow primer in this edit.",
+        "matchScore": "78% Finish Match",
+        "compareNote": "Same: a pink-toned glow primer that smooths pores and adds a dewy base under makeup · Diff: VDL is a Rose PDRN Prep Base Primer in 40ml, the dupe is e.l.f.'s Halo Glow Liquid Filter in 3 Light/Medium",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Cover-fit cushion",
+        "original": {
+          "brand": "VIDIVICI",
+          "name": "Black Perfection Cover Fit Cushion — 21N Ivory",
+          "query": "vidivici black perfection cover fit cushion",
+          "price": 29.0,
+          "src": "amazon.com US$29.00 (Dec 28, 2026); 4.0 stars, 41 ratings",
+          "url": "https://www.amazon.com/dp/B0H7QLCXWV?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "MISSHA",
+          "name": "Magic Cushion Foundation No.21 Light Beige — Dewy Coverage",
+          "price": 12.1,
+          "retailer": "amazon",
+          "query": "missha magic cushion foundation 21 light beige",
+          "src": "amazon.com US$12.10 (Dec 28, 2026); 4.3 stars, 10,510 ratings",
+          "url": "https://www.amazon.com/dp/B00U3TE9ZU?tag=kim09f4-20"
+        },
+        "note": "For base she packs VIDIVICI's Black Perfection Cover Fit Cushion in 21NC Ivory, a long-wear cover cushion. MISSHA Magic Cushion Foundation No.21 Light Beige — Dewy Coverage is the $16.90-cheaper cover-fit cushion in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a high-coverage cushion that gives a satin, long-wear finish · Diff: VIDIVICI is a Black Perfection Cover Fit Cushion in 21N Ivory, the dupe is MISSHA's Magic Cushion Foundation in No.21 Light Beige",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Cream cheek balm",
+        "original": {
+          "brand": "lilybyred",
+          "name": "Luv Beam Cheek Balm — Heart-Shaped Cream Blush",
+          "query": "lilybyred luv beam cheek balm",
+          "price": 13.99,
+          "src": "amazon.com US$13.99 (Dec 28, 2026); 4.1 stars, 487 ratings",
+          "url": "https://www.amazon.com/dp/B0F1YJSX77?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Putty Blush — Creamy & High-Pigment Formula",
+          "price": 8.0,
+          "retailer": "amazon",
+          "query": "elf putty blush",
+          "src": "amazon.com US$8.00 (Dec 28, 2026); 4.4 stars, 11,855 ratings",
+          "url": "https://www.amazon.com/dp/B08T7CY6JC?tag=kim09f4-20"
+        },
+        "note": "The blush in her makeup pouch is lilybyred's Luv Beam Cheek, a heart-shaped cream cheek balm she taps on for 02 Innocent Beam. e.l.f. Putty Blush — Creamy & High-Pigment Formula is the $5.99-cheaper cream cheek blush in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a creamy balm blush that melts into skin for a soft, second-skin flush · Diff: lilybyred is a heart-shaped cheek balm stick, the dupe is e.l.f.'s Putty Blush cream-to-powder formula",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Dewy highlighter",
+        "original": {
+          "brand": "Glint by VDIVOV",
+          "name": "Dewy Highlighter — Dewy Moon, 0.08oz",
+          "query": "glint highlighter ex peach moon",
+          "price": 16.1,
+          "src": "amazon.com US$16.10 (Dec 28, 2026); 4.2 stars, 294 ratings",
+          "url": "https://www.amazon.com/dp/B0BHYQHSZF?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Halo Glow Highlight Beauty Wand — Liquid Gold",
+          "price": 8.9,
+          "retailer": "amazon",
+          "query": "elf beauty wand highlighter",
+          "src": "amazon.com US$8.90 (Dec 28, 2026); 4.5 stars, 4,898 ratings",
+          "url": "https://www.amazon.com/dp/B0C6V5WD3P?tag=kim09f4-20"
+        },
+        "note": "Her highlighter is Glint's Dewy Highlighter from the Highlighter EX line (she uses 03 Peach Moon; this listing is Dewy Moon). e.l.f. Halo Glow Highlight Beauty Wand — Liquid Gold is the $7.20-cheaper dewy cream highlighter in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: a buildable dewy highlighter that gives a wet, glassy shine on cheekbones and the nose bridge · Diff: Glint is a baked dewy highlighter in 0.08oz (listing shade Dewy Moon, her shade is Peach Moon), the dupe is e.l.f.'s liquid Halo Glow Highlight Beauty Wand in Liquid Gold",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Curl-fix mascara",
+        "original": {
+          "brand": "ETUDE",
+          "name": "Curl Fix Waterproof Mascara — Black, 0.27 fl oz",
+          "query": "etude curl fix mascara black",
+          "price": 15.99,
+          "src": "amazon.com US$15.99 (Dec 28, 2026); 3.9 stars, 7,561 ratings",
+          "url": "https://www.amazon.com/dp/B0CPYD5CFQ?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "essence",
+          "name": "Lash Princess False Lash Effect Mascara — Black",
+          "price": 4.97,
+          "retailer": "amazon",
+          "query": "essence lash princess mascara",
+          "src": "amazon.com US$4.97 (Dec 28, 2026); 4.3 stars, 422,140 ratings",
+          "url": "https://www.amazon.com/dp/B00T0C9XRK?tag=kim09f4-20"
+        },
+        "note": "Her lash pick is ETUDE's Curl Fix Waterproof Mascara in 01 Black, a curl-holding K-beauty staple. essence Lash Princess False Lash Effect Mascara — Black is the $11.02-cheaper curl-hold waterproof mascara in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: a waterproof mascara that holds a lash curl all day without smudging · Diff: ETUDE is a Curl Fix waterproof mascara in 0.27 fl oz, the dupe is essence's Lash Princess false-lash effect mascara",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Liquid eyeliner",
+        "original": {
+          "brand": "KISSME Heroine Make",
+          "name": "Smooth Liquid Eyeliner — 0.1mm tip, Jet Black",
+          "query": "kissme heroine make smooth liquid eyeliner",
+          "price": 15.0,
+          "src": "amazon.com US$15.00 (Dec 28, 2026); 4.3 stars, 5,179 ratings",
+          "url": "https://www.amazon.com/dp/B00RWME3MU?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "NYX Professional Makeup",
+          "name": "Epic Ink Eyeliner — Black",
+          "price": 9.78,
+          "retailer": "amazon",
+          "query": "nyx epic ink liner",
+          "src": "amazon.com US$9.78 (Dec 28, 2026); 4.5 stars, 109,761 ratings",
+          "url": "https://www.amazon.com/dp/B074Y8LM6T?tag=kim09f4-20"
+        },
+        "note": "She lines her eyes with KISSME Heroine Make Smooth Liquid Eyeliner in 03 Brown Black, a 0.1mm brush-tip liner. NYX Professional Makeup Epic Ink Eyeliner — Black is the $5.22-cheaper 0.1mm liquid eyeliner in this edit.",
+        "matchScore": "84% Finish Match",
+        "compareNote": "Same: a fine-tip, jet-black liquid liner that draws a sharp wing and stays put · Diff: KISSME is a 0.1mm brush-tip liner rated for sweat and tears, the dupe is NYX's Epic Ink felt-tip liner with up to 24-hour wear",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Gel liner pencil",
+        "original": {
+          "brand": "CANMAKE",
+          "name": "Creamy Touch Liner 1.5mm — 09 Darjeeling Pink, 0.09 g",
+          "query": "canmake creamy touch liner 09",
+          "price": 10.0,
+          "src": "amazon.com US$10.00 (Dec 28, 2026); 4.4 stars, 12,866 ratings",
+          "url": "https://www.amazon.com/dp/B0B36BCDV6?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "No Budge Retractable Eyeliner — Creamy & Waterproof",
+          "price": 6.0,
+          "retailer": "amazon",
+          "query": "elf no budge retractable eyeliner",
+          "src": "amazon.com US$6.00 (Dec 28, 2026); 4.4 stars, 37,005 ratings",
+          "url": "https://www.amazon.com/dp/B07MWSXPT1?tag=kim09f4-20"
+        },
+        "note": "Under the lash line she uses CANMAKE's Creamy Touch Liner in 09 Darjeeling Pink (listed as Dazzling Pink in her video). e.l.f. No Budge Retractable Eyeliner — Creamy & Waterproof is the $4.00-cheaper creamy gel liner pencil in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a slim, creamy gel pencil that glides on the waterline and sets without smudging · Diff: CANMAKE is a 1.5mm slim Japanese gel pencil in 09 Darjeeling Pink, the dupe is e.l.f.'s retractable No Budge eyeliner",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Blur powder pact",
+        "original": {
+          "brand": "ABOUT TONE",
+          "name": "Blur Powder Pact — 02 Light, High-Adhesion",
+          "query": "abouttone blur powder pact",
+          "price": 14.9,
+          "src": "amazon.com US$14.90 (Dec 28, 2026); 4.3 stars, 455 ratings",
+          "url": "https://www.amazon.com/dp/B0C4NW6G64?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SKINFOOD",
+          "name": "Peach Cotton Pore Blur Pact — Sebum Control",
+          "price": 7.5,
+          "retailer": "amazon",
+          "query": "skinfood peach cotton pore blur pact",
+          "src": "amazon.com US$7.50 (Dec 28, 2026); 4.4 stars, 4,643 ratings",
+          "url": "https://www.amazon.com/dp/B07YBQ76YW?tag=kim09f4-20"
+        },
+        "note": "To set everything she taps on ABOUT TONE's Blur Powder Pact in 01 Fair. SKINFOOD Peach Cotton Pore Blur Pact — Sebum Control is the $7.40-cheaper blur setting powder pact in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: a pressed blur powder that softens pores and keeps shine down without a cakey finish · Diff: ABOUT TONE is a high-adhesion blur powder pact in 02 Light (her shade is 01 Fair), the dupe is SKINFOOD's Peach Cotton Pore Blur Pact",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Skinny brow pencil",
+        "original": {
+          "brand": "Peripera",
+          "name": "Speedy Skinny Brow — 09 Taupe Brown, 1.5mm",
+          "query": "peripera speedy skinny brow 09",
+          "price": 11.9,
+          "src": "amazon.com US$11.90 (Dec 28, 2026); 4.3 stars, 348 ratings",
+          "url": "https://www.amazon.com/dp/B0DP71K2TM?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Instant Lift Brow Pencil — Taupe, Dual-Sided",
+          "price": 4.0,
+          "retailer": "amazon",
+          "query": "elf instant lift brow pencil",
+          "src": "amazon.com US$4.00 (Dec 28, 2026); 4.6 stars, 79,106 ratings",
+          "url": "https://www.amazon.com/dp/B00WAJAJ0K?tag=kim09f4-20"
+        },
+        "note": "Her brow pencil is Peripera's Speedy Skinny Brow in 09 Taupe Brown. e.l.f. Instant Lift Brow Pencil — Taupe, Dual-Sided is the $7.90-cheaper 1.5mm brow pencil in this edit.",
+        "matchScore": "84% Color Match",
+        "compareNote": "Same: an ultra-fine 1.5mm pencil that draws hair-like strokes and comes with a spoolie · Diff: Peripera is a 1.5mm dual-ended skinny brow in 09 Taupe Brown, the dupe is e.l.f.'s Instant Lift Brow Pencil in Taupe",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Parnell Cicamanu cushion & serum edit (winter 2026)",
+    "shopQuery": {
+      "amazon": "parnell cicamanu",
+      "yesstyle": "parnell",
+      "stylevana": "parnell"
+    },
+    "eyebrow": "K-Beauty Cicamanu Cushion",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "parnell",
+      "cicamanu",
+      "centella",
+      "cushion",
+      "winter"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "fresh"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "sensitivity",
+      "redness",
+      "dryness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "",
+    "section": "beauty",
+    "slug": "parnell-cicamanu-serum-cushion-edit",
+    "title": "Parnell Cicamanu Edit: Serum Cushion, 92 Serum & pH-Balanced Mist for Calm Glass Skin",
+    "image": "assets/img/look-parnell-cicamanu-serum-cushion-edit.jpg",
+    "alt": "Parnell Cicamanu Serum Cushion, Cicamanu 92 Serum and Cicamanu pH Balanced Body Mist",
+    "credit": "Amazon — Parnell product listings",
+    "blurb": "Parnell's Cicamanu line pairs centella with ceramide for calm, glassy skin: Cicamanu Serum Cushion ($20.40), Cicamanu 92 Serum 30ml ($22.05) and Cicamanu pH Balanced Body Mist ($22.50). The three come to about $65 at list and $44 with the dupes below.",
+    "items": [
+      {
+        "role": "Cicamanu serum cushion",
+        "original": {
+          "brand": "Parnell",
+          "name": "Cicamanu Serum Cushion — Hydrating Foundation for Glass Skin",
+          "query": "parnell cicamanu serum cushion",
+          "price": 20.4,
+          "src": "amazon.com US$20.40 (Dec 28, 2026); 4.1 stars, 647 ratings",
+          "url": "https://www.amazon.com/dp/B0DM5WJV5M?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "TIRTIR",
+          "name": "Mask Fit Red Cushion Foundation — 21N Ivory",
+          "price": 16.25,
+          "retailer": "amazon",
+          "query": "tirtir mask fit red cushion 21n",
+          "src": "amazon.com US$16.25 (Dec 28, 2026); 4.2 stars, 42,422 ratings",
+          "url": "https://www.amazon.com/dp/B09LCH86FM?tag=kim09f4-20"
+        },
+        "note": "Parnell's Cicamanu Serum Cushion sets its centella serum base inside a lightweight glass-skin cushion. TIRTIR Mask Fit Red Cushion Foundation — 21N Ivory is the $4.15-cheaper serum cushion in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a serum-infused cushion that gives buildable, dewy glass-skin coverage with skincare benefits · Diff: Parnell is a Cicamanu serum cushion with centella and ceramide, the dupe is TIRTIR's Mask Fit Red Cushion in 21N Ivory",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Cicamanu 92 serum",
+        "original": {
+          "brand": "Parnell",
+          "name": "Cicamanu 92 Serum — 1.01 Fl Oz (30ml), Centella + Ceramide",
+          "query": "parnell cicamanu 92 serum",
+          "price": 22.05,
+          "src": "amazon.com US$22.05 (Dec 28, 2026); 4.5 stars, 179 ratings",
+          "url": "https://www.amazon.com/dp/B0BDCYS5GH?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Madagascar Centella Ampoule — 55ml",
+          "price": 15.0,
+          "retailer": "amazon",
+          "query": "skin1004 centella ampoule 55ml",
+          "src": "amazon.com US$15.00 (Dec 28, 2026); 4.7 stars, 15,794 ratings",
+          "url": "https://www.amazon.com/dp/B07ZKHPV9Y?tag=kim09f4-20"
+        },
+        "note": "The serum that anchors the line is Parnell's Cicamanu 92 Serum, built on 92% cicamanu extract with melatonin and ceramide. SKIN1004 Madagascar Centella Ampoule — 55ml is the $7.05-cheaper centella barrier serum in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a lightweight centella ampoule that calms redness and strengthens a stressed skin barrier · Diff: Parnell is a Cicamanu 92 serum with ceramide in 1.01 fl oz, the dupe is SKIN1004's Madagascar Centella Ampoule in 55ml",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "pH-balanced mist",
+        "original": {
+          "brand": "Parnell",
+          "name": "Cicamanu pH Balanced Body Mist — Centella Asiatica, Hyaluronic Acid & Ceramide",
+          "query": "parnell cicamanu body mist",
+          "price": 22.5,
+          "src": "amazon.com US$22.50 (Dec 28, 2026); 4.4 stars, 130 ratings",
+          "url": "https://www.amazon.com/dp/B0BF3VM3XJ?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Neclar",
+          "name": "Centella Face Mist — Hydrating Toner Spray, 5 fl oz",
+          "price": 12.88,
+          "retailer": "amazon",
+          "query": "centella face mist korean",
+          "src": "amazon.com US$12.88 (Dec 28, 2026); 4.5 stars, 110 ratings",
+          "url": "https://www.amazon.com/dp/B0DXZ1NQXL?tag=kim09f4-20"
+        },
+        "note": "The finishing step of the line is the Cicamanu pH Balanced Body Mist with centella, hyaluronic acid and ceramide. Neclar Centella Face Mist — Hydrating Toner Spray, 5 fl oz is the $9.62-cheaper centella pH mist in this edit.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: a fine centella mist that hydrates and balances pH after cleansing or over makeup · Diff: Parnell is a pH-balanced centella mist with hyaluronic acid and ceramide, the dupe is Neclar's Centella Face Mist toner spray in 5 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "medicube Kojic Acid & Turmeric brightening edit (winter 2026)",
+    "shopQuery": {
+      "amazon": "medicube kojic acid turmeric",
+      "yesstyle": "medicube",
+      "stylevana": "medicube"
+    },
+    "eyebrow": "K-Beauty Kojic Turmeric",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "medicube",
+      "kojic-acid",
+      "turmeric",
+      "brightening",
+      "winter"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "fresh"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "dark-spots",
+      "dullness",
+      "texture"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "",
+    "section": "beauty",
+    "slug": "medicube-kojic-acid-turmeric-edit",
+    "title": "medicube Kojic Acid Turmeric Edit: Wrapping Mask, Capsule Serum, Capsule Cream & Clarifying Toner Pad",
+    "image": "assets/img/look-medicube-kojic-acid-turmeric-edit.jpg",
+    "alt": "medicube Kojic Acid Wrapping Mask and Jelly Brush Set, Kojic Acid Turmeric Clarifying Capsule Serum, Capsule Cream with Kojic Acid & Turmeric and Kojic Acid Turmeric Clarifying Toner Pads",
+    "credit": "Amazon — medicube product listings",
+    "blurb": "medicube's Kojic Acid & Turmeric line for dark spots and uneven tone: Kojic Acid Wrapping Mask and Jelly Brush Set ($24.29), Kojic Acid Turmeric Clarifying Capsule Serum ($18.90), Capsule Cream with Kojic Acid & Turmeric ($19.90) and Kojic Acid Turmeric Clarifying Toner Pads ($18.90). The four come to about $82 at list and $57 with the dupes below.",
+    "items": [
+      {
+        "role": "Kojic acid wrapping mask",
+        "original": {
+          "brand": "medicube",
+          "name": "Kojic Acid Wrapping Mask and Jelly Brush Set — Tone & Glow Care",
+          "query": "medicube kojic acid turmeric night wrapping mask",
+          "price": 24.29,
+          "src": "amazon.com US$24.29 (Dec 28, 2026); 4.8 stars, 71 ratings",
+          "url": "https://www.amazon.com/dp/B0G4L8WB8V?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "TOSOWOONG",
+          "name": "Kojic Acid Turmeric Overnight Wrapping Mask — Dark Spots & Glow",
+          "price": 15.28,
+          "retailer": "amazon",
+          "query": "kojic acid turmeric overnight wrapping mask",
+          "src": "amazon.com US$15.28 (Dec 28, 2026); 4.2 stars, 290 ratings",
+          "url": "https://www.amazon.com/dp/B0G3T97HTD?tag=kim09f4-20"
+        },
+        "note": "The hero of the line is medicube's Kojic Acid Wrapping Mask, an overnight peel-off gel mask that comes with a jelly brush. TOSOWOONG Kojic Acid Turmeric Overnight Wrapping Mask — Dark Spots & Glow is the $9.01-cheaper overnight wrapping mask in this edit.",
+        "matchScore": "88% Formula Match",
+        "compareNote": "Same: a peel-off overnight wrapping mask with kojic acid and turmeric that targets dark spots while you sleep · Diff: medicube is a kojic acid wrapping mask with a jelly brush set, the dupe is TOSOWOONG's Kojic Acid Turmeric Overnight Wrapping Mask",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Clarifying capsule serum",
+        "original": {
+          "brand": "medicube",
+          "name": "Kojic Acid Turmeric Clarifying Capsule Serum — Troubled Skin",
+          "query": "medicube kojic acid turmeric serum",
+          "price": 18.9,
+          "src": "amazon.com US$18.90 (Dec 28, 2026); 4.5 stars, 4,224 ratings",
+          "url": "https://www.amazon.com/dp/B0FG7VLJKG?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "PWPW",
+          "name": "Kojic Acid Serum with Turmeric & 5% Niacinamide — Radiant-Looking Skin",
+          "price": 16.88,
+          "retailer": "amazon",
+          "query": "kojic acid turmeric serum dark spots",
+          "src": "amazon.com US$16.88 (Dec 28, 2026); 4.4 stars, 38 ratings",
+          "url": "https://www.amazon.com/dp/B0HJPD4YZB?tag=kim09f4-20"
+        },
+        "note": "Layered before the mask is medicube's Kojic Acid Turmeric Clarifying Capsule Serum for uneven, troubled skin. PWPW Kojic Acid Serum with Turmeric & 5% Niacinamide — Radiant-Looking Skin is the $2.02-cheaper kojic acid brightening serum in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a kojic acid and turmeric serum with niacinamide that fades dark spots and evens tone · Diff: medicube pairs kojic acid with turmeric in a capsule serum, the dupe is PWPW's Kojic Acid Serum with Turmeric & 5% Niacinamide",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Kojic acid capsule cream",
+        "original": {
+          "brand": "medicube",
+          "name": "Capsule Cream with Kojic Acid & Turmeric — Uneven Skin Tone",
+          "query": "medicube kojic acid capsule cream",
+          "price": 19.9,
+          "src": "amazon.com US$19.90 (Dec 28, 2026); 4.6 stars, 35,511 ratings",
+          "url": "https://www.amazon.com/dp/B0FR91FPFS?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "The Derma Co",
+          "name": "2% Kojic Acid & Turmeric Face Cream with Vitamin C — 30ml",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "kojic acid cream face",
+          "src": "amazon.com US$9.99 (Dec 28, 2026); 3.8 stars, 5,872 ratings",
+          "url": "https://www.amazon.com/dp/B08TQTZ3TC?tag=kim09f4-20"
+        },
+        "note": "The moisturizer in the line is medicube's Capsule Cream with Kojic Acid & Turmeric. The Derma Co 2% Kojic Acid & Turmeric Face Cream with Vitamin C — 30ml is the $9.91-cheaper kojic acid brightening cream in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a brightening face cream with kojic acid, turmeric and vitamin C for uneven tone · Diff: medicube is a capsule cream with kojic acid and turmeric, the dupe is The Derma Co's 2% Kojic Acid & Turmeric Face Cream in 30ml",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Kojic clarifying toner pad",
+        "original": {
+          "brand": "medicube",
+          "name": "Toner Pads Kojic Acid Turmeric Clarifying Pad — Troubled Skin",
+          "query": "medicube kojic acid toner pad",
+          "price": 18.9,
+          "src": "amazon.com US$18.90 (Dec 28, 2026); 4.6 stars, 5,549 ratings",
+          "url": "https://www.amazon.com/dp/B0FJ21Z6BW?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "celimax",
+          "name": "Pore+Dark Spot Brightening Pad — 40 Pads, TXA & Niacinamide",
+          "price": 15.11,
+          "retailer": "amazon",
+          "query": "celimax pore dark spot brightening pad",
+          "src": "amazon.com US$15.11 (Dec 28, 2026); 4.4 stars, 785 ratings",
+          "url": "https://www.amazon.com/dp/B0CGJBNV5C?tag=kim09f4-20"
+        },
+        "note": "For the daily wipe step she keeps medicube's Kojic Acid Turmeric Clarifying Toner Pads on hand. celimax Pore+Dark Spot Brightening Pad — 40 Pads, TXA & Niacinamide is the $3.79-cheaper brightening toner pad in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a toner-soaked pad that gently exfoliates and brightens dark spots and post-blemish marks · Diff: medicube is a kojic acid turmeric clarifying pad, the dupe is celimax's Pore+Dark Spot Brightening Pad with TXA and niacinamide in 40 pads",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "BRING GREEN Tea Tree Cica calming edit (winter 2026)",
+    "shopQuery": {
+      "amazon": "bring green tea tree cica",
+      "yesstyle": "bring green",
+      "stylevana": "bring green"
+    },
+    "eyebrow": "K-Beauty Tea Tree Cica",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "bringgreen",
+      "tea-tree",
+      "cica",
+      "acne",
+      "sensitive-skin"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "calm"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "acne",
+      "redness",
+      "sensitivity"
+    ],
+    "skinTypes": [
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "",
+    "section": "beauty",
+    "slug": "bringgreen-tea-tree-cica-edit",
+    "title": "BRING GREEN Tea Tree Cica Edit: Soothing Toner Pads, Cream Plus & Deep Cleansing Foam",
+    "image": "assets/img/look-bringgreen-tea-tree-cica-edit.jpg",
+    "alt": "BRING GREEN Tea Tree Cica Soothing Toner Pads 90 Count, Tea Tree Cica Soothing Cream Plus 100ml and Tea Tree Cica Deep Cleansing Foam Twin Pack",
+    "credit": "Amazon — BRING GREEN product listings",
+    "blurb": "BRING GREEN's Tea Tree Cica line for acne-prone, sensitive skin: Tea Tree Cica Soothing Toner Pads 90 Count ($13.99), Tea Tree Cica Soothing Cream Plus 100ml ($21.99) and Tea Tree Cica Deep Cleansing Foam Twin Pack ($17.39). The three come to about $53 at list and $40 with the dupes below.",
+    "items": [
+      {
+        "role": "Tea tree cica toner pads",
+        "original": {
+          "brand": "BRING GREEN",
+          "name": "Tea Tree Cica Soothing Toner Pads — 90 Count",
+          "query": "bringgreen tea tree cica soothing toner",
+          "price": 13.99,
+          "src": "amazon.com US$13.99 (Dec 28, 2026); 4.5 stars, 103 ratings",
+          "url": "https://www.amazon.com/dp/B0DHSBBTWM?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "celimax",
+          "name": "Redness Relief Toner Pads — CICA BHA Exfoliating, 70ct",
+          "price": 13.5,
+          "retailer": "amazon",
+          "query": "celimax redness relief toner pads",
+          "src": "amazon.com US$13.50 (Dec 28, 2026); 4.8 stars, 55 ratings",
+          "url": "https://www.amazon.com/dp/B0H7WN14XM?tag=kim09f4-20"
+        },
+        "note": "The first step of the line is BRING GREEN's Tea Tree Cica Soothing Toner Pads, a double-sided pad for acne-prone skin. celimax Redness Relief Toner Pads — CICA BHA Exfoliating, 70ct is the $0.49-cheaper tea tree cica toner pad in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a calming toner pad that sweeps away dead skin and soothes red, irritated patches · Diff: BRING GREEN is a tea tree cica pad in a 90-count tub, the dupe is celimax's Redness Relief Toner Pads with CICA and BHA in 70ct — smaller size (70 pads vs 90 pads, $0.19 vs $0.16 per pad)",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Soothing cream plus",
+        "original": {
+          "brand": "BRING GREEN",
+          "name": "Tea Tree Cica Soothing Cream Plus — 100ml",
+          "query": "bringgreen tea tree cica soothing cream",
+          "price": 21.99,
+          "src": "amazon.com US$21.99 (Dec 28, 2026); 4.5 stars, 327 ratings",
+          "url": "https://www.amazon.com/dp/B0CFVX9R9N?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "celimax",
+          "name": "The Real Cica Soothing Cream — 1.69 fl.oz",
+          "price": 12.0,
+          "retailer": "amazon",
+          "query": "celimax the real cica soothing cream",
+          "src": "amazon.com US$12.00 (Dec 28, 2026); 4.4 stars, 315 ratings",
+          "url": "https://www.amazon.com/dp/B0B3RR9WQH?tag=kim09f4-20"
+        },
+        "note": "The moisturizer that seals the routine is BRING GREEN's Tea Tree Cica Soothing Cream Plus in 100ml. celimax The Real Cica Soothing Cream — 1.69 fl.oz is the $9.99-cheaper cica soothing cream in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a lightweight cica cream that calms heat, redness and breakouts on sensitive skin · Diff: BRING GREEN is a tea tree cica cream in 100ml, the dupe is celimax's The Real Cica Soothing Cream in 1.69 fl oz — smaller size ($0.24/ml vs $0.22/ml)",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Tea tree cica cleansing foam",
+        "original": {
+          "brand": "BRING GREEN",
+          "name": "Tea Tree Cica Deep Cleansing Foam — Twin Pack",
+          "query": "tea tree cica cleansing foam",
+          "price": 17.39,
+          "src": "amazon.com US$17.39 (Dec 28, 2026); 5.0 stars, 3 ratings",
+          "url": "https://www.amazon.com/dp/B0G6D93L4B?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Tea-Trica BHA Foam — Centella & Tea Tree Cleanser",
+          "price": 15.0,
+          "retailer": "amazon",
+          "query": "skin1004 tea trica bha foam",
+          "src": "amazon.com US$15.00 (Dec 28, 2026); 4.6 stars, 3,805 ratings",
+          "url": "https://www.amazon.com/dp/B0B7XFYR23?tag=kim09f4-20"
+        },
+        "note": "The wash in the line is BRING GREEN's Tea Tree Cica Deep Cleansing Foam, sold here as a twin pack. SKIN1004 Tea-Trica BHA Foam — Centella & Tea Tree Cleanser is the $2.39-cheaper tea tree cica cleansing foam in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a low-irritation tea tree and cica foam that clears excess oil from acne-prone, sensitive skin · Diff: BRING GREEN is a tea tree cica deep cleansing foam twin pack, the dupe is SKIN1004's Tea-Trica BHA Foam with centella and tea tree",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "NEEDLY toner pad edit (winter 2026)",
+    "shopQuery": {
+      "amazon": "needly toner pad",
+      "yesstyle": "needly",
+      "stylevana": "needly"
+    },
+    "eyebrow": "K-Beauty Jelly Pad",
+    "cat": "skincare",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "needly",
+      "toner-pad",
+      "vitamin-c",
+      "barrier",
+      "winter"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "fresh"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "dullness",
+      "dark-spots",
+      "texture"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "",
+    "section": "beauty",
+    "slug": "needly-vita-c-glow-jelly-pad-edit",
+    "title": "NEEDLY Edit: Vita C Glow Jelly Pad, Cicachid Chilling Toner Pads & Crossbarrier Toner",
+    "image": "assets/img/look-needly-vita-c-glow-jelly-pad-edit.jpg",
+    "alt": "NEEDLY Vita C Glow Jelly Pad, Cicachid Chilling Toner Pads 70 Pads and Crossbarrier Toner",
+    "credit": "Amazon — NEEDLY product listings",
+    "blurb": "NEEDLY's toner pad line for dull, stressed skin: Vita C Glow Jelly Pad ($21.00), Cicachid Chilling Toner Pads 70 Pads ($14.99) and Crossbarrier Toner ($25.93). The three come to about $62 at list and $50 with the dupes below.",
+    "items": [
+      {
+        "role": "Vita C glow jelly pad",
+        "original": {
+          "brand": "NEEDLY",
+          "name": "Vita C Glow Jelly Pad — Brightening Toner Pad",
+          "query": "needly vita c glow jelly pad",
+          "price": 21.0,
+          "src": "amazon.com US$21.00 (Dec 28, 2026); 4.2 stars, 81 ratings",
+          "url": "https://www.amazon.com/dp/B0C6M9YGXQ?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "medicube",
+          "name": "Toner Pads Deep Vita C — Uneven Skin Tone Care",
+          "price": 18.9,
+          "retailer": "amazon",
+          "query": "medicube deep vita c toner pad",
+          "src": "amazon.com US$18.90 (Dec 28, 2026); 4.7 stars, 6,623 ratings",
+          "url": "https://www.amazon.com/dp/B0BPLYHDPG?tag=kim09f4-20"
+        },
+        "note": "NEEDLY's Vita C Glow Jelly Pad is the brightening step, a jelly-textured pad soaked in vitamin C for dull, blemish-prone skin. medicube Toner Pads Deep Vita C — Uneven Skin Tone Care is the $2.10-cheaper vitamin C jelly toner pad in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a vitamin C toner pad that brightens dull tone and gently smooths texture · Diff: NEEDLY is a jelly-textured Vita C Glow pad, the dupe is medicube's Deep Vita C Facial Toner Pad",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Cicachid chilling toner pad",
+        "original": {
+          "brand": "NEEDLY",
+          "name": "Cicachid Chilling Toner Pads — 70 Pads",
+          "query": "needly cicachid toner pads",
+          "price": 14.99,
+          "src": "amazon.com US$14.99 (Dec 28, 2026)",
+          "url": "https://www.amazon.com/dp/B0CQHMNRZ7?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "LE GUSHE",
+          "name": "Heartleaf Face Toner Pads — 70 Count, Cica",
+          "price": 12.95,
+          "retailer": "amazon",
+          "query": "calming toner pads 70",
+          "src": "amazon.com US$12.95 (Dec 28, 2026); 4.6 stars, 66 ratings",
+          "url": "https://www.amazon.com/dp/B0DPNCDJYL?tag=kim09f4-20"
+        },
+        "note": "For hot, flushed skin she keeps NEEDLY's Cicachid Chilling Toner Pads in the fridge. LE GUSHE Heartleaf Face Toner Pads — 70 Count, Cica is the $2.04-cheaper chilling cica toner pad in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a cooling cica toner pad that brings down heat and calms red skin in seconds · Diff: NEEDLY is a chilling pad with cypress and cica in 70 pads, the dupe is LE GUSHE's Heartleaf Face Toner Pads in 70 count",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Crossbarrier toner",
+        "original": {
+          "brand": "NEEDLY",
+          "name": "Crossbarrier Toner — Intense Moisturizing Barrier Toner",
+          "query": "needly crossbarrier toner",
+          "price": 25.93,
+          "src": "amazon.com US$25.93 (Dec 28, 2026); 4.6 stars, 65 ratings",
+          "url": "https://www.amazon.com/dp/B0BPS2PRSZ?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Probio-Cica Essence Toner — 7.10 fl.oz (210ml)",
+          "price": 18.0,
+          "retailer": "amazon",
+          "query": "centella barrier toner korean",
+          "src": "amazon.com US$18.00 (Dec 28, 2026); 4.7 stars, 6,179 ratings",
+          "url": "https://www.amazon.com/dp/B0BTRWBVTH?tag=kim09f4-20"
+        },
+        "note": "The daily toner in the line is NEEDLY's Crossbarrier Toner, a milky barrier-repair toner for sensitive skin. SKIN1004 Probio-Cica Essence Toner — 7.10 fl.oz (210ml) is the $7.93-cheaper barrier repair toner in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a milky essence toner that rebuilds a damaged barrier and keeps skin comfortable all day · Diff: NEEDLY is a Crossbarrier Toner for barrier repair, the dupe is SKIN1004's Probio-Cica Essence Toner in 7.10 fl oz (210ml)",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "DINTO Blur-Glowy lip tint edit — Valentine glossy lip (winter 2026)",
+    "shopQuery": {
+      "amazon": "dinto lip tint",
+      "yesstyle": "dinto",
+      "stylevana": "dinto"
+    },
+    "eyebrow": "K-Beauty Glossy Lip",
+    "cat": "makeup",
+    "tags": [
+      "kbeauty",
+      "makeup",
+      "lip-tint",
+      "dinto",
+      "house-of-hur",
+      "valentines",
+      "glossy-lips"
+    ],
+    "styles": [
+      "clean-girl",
+      "glass-skin"
+    ],
+    "mood": [
+      "glam",
+      "sweet"
+    ],
+    "season": [
+      "winter",
+      "spring"
+    ],
+    "occasion": [
+      "date",
+      "everyday"
+    ],
+    "concern": [
+      "dryness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "",
+    "section": "beauty",
+    "slug": "dinto-valentine-glowy-lip-edit",
+    "title": "DINTO Blur-Glowy Lip Edit: 219 Ave Maria, 217 Pax Romana, 220 Deo Volente & House of Hur Ampoule Tint",
+    "image": "assets/img/look-dinto-valentine-glowy-lip-edit.jpg",
+    "alt": "DINTO Blur-Glowy Lip Tint in 219 Ave Maria, 217 Pax Romana and 220 Deo Volente, plus House of Hur Glowy Ampoule Tint in Dawn Pink",
+    "credit": "Amazon — DINTO & House of Hur product listings",
+    "blurb": "DINTO's Blur-Glowy Lip Tint in three Valentine-ready shades — 219 Ave Maria, 217 Pax Romana and 220 Deo Volente ($17.99 each) — plus House of Hur Glowy Ampoule Tint in Dawn Pink ($8.90). The four come to about $63 at list and $35 with the dupes below.",
+    "items": [
+      {
+        "role": "Blur-glowy lip tint 219",
+        "original": {
+          "brand": "DINTO",
+          "name": "Blur-Glowy Lip Tint — 219 Ave Maria, 0.11 fl oz",
+          "query": "dinto blur glowy lip tint",
+          "price": 17.99,
+          "src": "amazon.com US$17.99 (Dec 28, 2026); 4.1 stars, 725 ratings",
+          "url": "https://www.amazon.com/dp/B0CZ6CSZYY?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Peripera",
+          "name": "Mood Glowy Tint — 14 Rosy Wish",
+          "price": 12.9,
+          "retailer": "amazon",
+          "query": "peripera ink mood glowy tint",
+          "src": "amazon.com US$12.90 (Dec 28, 2026); 4.3 stars, 2,328 ratings",
+          "url": "https://www.amazon.com/dp/B0GFGRKPQ2?tag=kim09f4-20"
+        },
+        "note": "DINTO's Blur-Glowy Lip Tint in 219 Ave Maria is a muted lavender-beige that blurs the lip line and leaves a dewy stain. Peripera Mood Glowy Tint — 14 Rosy Wish is the $5.09-cheaper blur-glowy lip tint in this edit.",
+        "matchScore": "84% Finish Match",
+        "compareNote": "Same: a watery gloss tint that blurs lip texture, adds a dewy shine and leaves a long-wear stain · Diff: DINTO's 219 Ave Maria is a muted lavender beige in 0.11 fl oz, the dupe is Peripera's Mood Glowy Tint in 14 Rosy Wish",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Blur-glowy lip tint 217",
+        "original": {
+          "brand": "DINTO",
+          "name": "Blur-Glowy Lip Tint — 217 Pax Romana, 0.11 fl oz",
+          "query": "dinto blur glowy lip tint",
+          "price": 17.99,
+          "src": "amazon.com US$17.99 (Dec 28, 2026); 4.1 stars, 725 ratings",
+          "url": "https://www.amazon.com/dp/B0CZ6V65RS?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Glossy Lip Stain — Pinkies Up",
+          "price": 7.0,
+          "retailer": "amazon",
+          "query": "elf glossy lip stain",
+          "src": "amazon.com US$7.00 (Dec 28, 2026); 4.0 stars, 12,455 ratings",
+          "url": "https://www.amazon.com/dp/B0B4F9PBQB?tag=kim09f4-20"
+        },
+        "note": "217 Pax Romana is the warm soft nude in the line, a daily shade that sits close to natural lip color. e.l.f. Glossy Lip Stain — Pinkies Up is the $10.99-cheaper glossy lip stain in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: a sheer glossy stain that gives a pink flush with a soft mirror shine · Diff: DINTO's 217 Pax Romana is a warm soft nude lip tint in 0.11 fl oz, the dupe is e.l.f.'s Glossy Lip Stain in Pinkies Up",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Blur-glowy lip tint 220",
+        "original": {
+          "brand": "DINTO",
+          "name": "Blur-Glowy Lip Tint — 220 Deo Volente, 0.11 fl oz",
+          "query": "dinto blur glowy lip tint",
+          "price": 17.99,
+          "src": "amazon.com US$17.99 (Dec 28, 2026); 4.1 stars, 725 ratings",
+          "url": "https://www.amazon.com/dp/B0CZ6CQR2R?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Glow Reviver Lip Oil — Rose Envy",
+          "price": 9.0,
+          "retailer": "amazon",
+          "query": "elf glow reviver lip oil",
+          "src": "amazon.com US$9.00 (Dec 28, 2026); 4.6 stars, 38,708 ratings",
+          "url": "https://www.amazon.com/dp/B0CMJZ8G6Y?tag=kim09f4-20"
+        },
+        "note": "220 Deo Volente is the muted wine red, the deeper evening shade in the line. e.l.f. Glow Reviver Lip Oil — Rose Envy is the $8.99-cheaper tinted lip oil in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: a tinted lip oil that hydrates and adds a glassy, wine-toned shine · Diff: DINTO's 220 Deo Volente is a muted wine red lip tint in 0.11 fl oz, the dupe is e.l.f.'s Glow Reviver Lip Oil in Rose Envy",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Glowy ampoule tint",
+        "original": {
+          "brand": "House of Hur",
+          "name": "Glowy Ampoule Tint — Dawn Pink, Honey & Vitamins",
+          "query": "house of hur glowy ampoule tint",
+          "price": 8.9,
+          "src": "amazon.com US$8.90 (Dec 28, 2026); 3.5 stars, 38 ratings",
+          "url": "https://www.amazon.com/dp/B0F5W5Z98F?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "NYX Professional Makeup",
+          "name": "Butter Gloss — Praline",
+          "price": 5.97,
+          "retailer": "amazon",
+          "query": "nyx butter gloss",
+          "src": "amazon.com US$5.97 (Dec 28, 2026); 4.5 stars, 126,185 ratings",
+          "url": "https://www.amazon.com/dp/B00ICU1JIC?tag=kim09f4-20"
+        },
+        "note": "House of Hur's Glowy Ampoule Tint in Dawn Pink is the honey-and-vitamin gloss tint that rounds out the combo. NYX Professional Makeup Butter Gloss — Praline is the $2.93-cheaper glowy ampoule lip tint in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: a honey-and-vitamin lip tint that coats lips in a wet, plumping gloss · Diff: House of Hur is a Glowy Ampoule Tint in Dawn Pink, the dupe is NYX's Butter Gloss in Praline",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Han So Hee",
+    "show": "Airport Fashion",
+    "episode": "Incheon Airport departure to Manila — November 25, 2026",
+    "shopQuery": {
+      "amazon": "charcoal wool coat women",
+      "yesstyle": "wool balmacaan coat"
+    },
+    "eyebrow": "K-Actress Airport Edit",
+    "cat": "actress",
+    "tags": [
+      "airport",
+      "airport-fashion",
+      "actress",
+      "han-sohee",
+      "wool-coat",
+      "slouch-boots",
+      "hobo-bag",
+      "winter"
+    ],
+    "styles": [
+      "airport-casual",
+      "cozy",
+      "old-money"
+    ],
+    "mood": [
+      "cozy",
+      "elegant"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "airport",
+      "travel",
+      "everyday"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Han So Hee",
+    "section": "fashion",
+    "slug": "han-sohee-incheon-airport-musinsa-standard-balmacaan-coat",
+    "title": "Han So-hee's Incheon Airport Look: Musinsa Standard Balmacaan Robe Coat, Slouch Boots & Crescent Hobo Bag",
+    "image": "assets/img/look-han-sohee-incheon-airport-musinsa-standard-balmacaan-coat.jpg",
+    "alt": "Han So-hee at Incheon Airport in a charcoal MUSINSA STANDARD WOMAN cashmere-blend handmade half balmacaan robe coat, black strap slouch boots and a khaki crescent hobo bag, November 25, 2026",
+    "credit": "READY TO FASHION — Han So-hee's MUSINSA STANDARD WOMAN cashmere-blend handmade half balmacaan robe coat, strap slouch boots & crescent hobo bag (readytofashion.com)",
+    "blurb": "Han So-hee's Manila departure look from Incheon Airport is MUSINSA STANDARD WOMAN's cashmere-blend handmade half balmacaan robe coat in charcoal grey (₩159,890, ≈$115.86), tied with the matching belt and finished with black strap slouch boots (₩101,890, ≈$73.83) and a khaki-grey crescent hobo bag (₩66,500, ≈$48.19). The three come to about $238 at list and $115 with the dupes below.",
+    "items": [
+      {
+        "role": "Belted balmacaan robe coat",
+        "original": {
+          "brand": "MUSINSA STANDARD WOMAN",
+          "name": "Cashmere Blend Handmade Half Balmacaan Robe Coat — Charcoal Grey",
+          "query": "musinsa standard woman balmacaan coat",
+          "price": 115.86,
+          "src": "readytofashion.com / MUSINSA STANDARD WOMAN, ₩159,890 (≈US$115.86 @ ₩1,380/$)",
+          "officialUrl": "https://global.musinsa.com/us/products/6459302"
+        },
+        "dupe": {
+          "brand": "CHOUYATOU",
+          "name": "Women's Chic Shawl Collar Double Breasted Midi Long Wool Pea Coat",
+          "query": "charcoal gray wool blend wrap coat women belt",
+          "price": 62.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$62.99 (Dec 28, 2026); 4.3 stars, 2,345 ratings",
+          "url": "https://www.amazon.com/dp/B08J3KSX8Z?tag=kim09f4-20"
+        },
+        "note": "The charcoal coat Han So-hee wore for her Manila departure is MUSINSA STANDARD WOMAN's cashmere-blend handmade half balmacaan robe coat, cinched with its own belt. CHOUYATOU Women's Chic Shawl Collar Double Breasted Midi Long Wool Pea Coat is the $52.87-cheaper belted wool coat in this edit.",
+        "matchScore": "76% Style Match",
+        "compareNote": "Same: a mid-length charcoal wool-blend coat with a relaxed wrap silhouette that covers the hips · Diff: MUSINSA STANDARD WOMAN is a cashmere-blend handmade robe coat with a shirt collar in charcoal grey, the dupe is CHOUYATOU's shawl-collar double-breasted midi wool pea coat",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Strap slouch boots",
+        "original": {
+          "brand": "MUSINSA STANDARD WOMAN",
+          "name": "Women's Strap Slouch Boots — Black",
+          "query": "musinsa standard woman strap slouch boots",
+          "price": 73.83,
+          "src": "readytofashion.com / MUSINSA STANDARD WOMAN, ₩101,890 (≈US$73.83 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "BESTON",
+          "name": "Forever Selena-58 Women's Fashion Mid Calf Flat Heel Side Zipper Slouch Boots — Black",
+          "query": "black slouch boots women mid calf",
+          "price": 27.07,
+          "retailer": "amazon",
+          "src": "amazon.com US$27.07 (Dec 28, 2026); 4.1 stars, 5,501 ratings",
+          "url": "https://www.amazon.com/dp/B016LXEOOC?tag=kim09f4-20"
+        },
+        "note": "The boots that finish the airport look are MUSINSA STANDARD WOMAN's strap slouch boots in black. BESTON Forever Selena-58 Women's Fashion Mid Calf Flat Heel Side Zipper Slouch Boots — Black is the $46.76-cheaper slouch mid-calf boots in this edit.",
+        "matchScore": "82% Style Match",
+        "compareNote": "Same: a flat, slouchy mid-calf boot with a side zip that bunches softly above the ankle · Diff: MUSINSA STANDARD WOMAN is a leather strap-detail slouch boot, the dupe is BESTON's Forever Selena-58 mid-calf slouch boot in black",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Crescent hobo bag",
+        "original": {
+          "brand": "MUSINSA STANDARD WOMAN",
+          "name": "Women's Crescent Hobo Bag — Khaki Grey",
+          "query": "musinsa standard woman crescent hobo bag",
+          "price": 48.19,
+          "src": "readytofashion.com / MUSINSA STANDARD WOMAN, ₩66,500 (≈US$48.19 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "BAIKELI",
+          "name": "Slouchy Suede Hobo Bag — Soft Cresent Tote Purse",
+          "query": "khaki hobo bag women",
+          "price": 24.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$24.99 (Dec 28, 2026); 4.4 stars, 204 ratings",
+          "url": "https://www.amazon.com/dp/B0GRBSJ9M9?tag=kim09f4-20"
+        },
+        "note": "Her bag is MUSINSA STANDARD WOMAN's crescent hobo bag in khaki grey. BAIKELI Slouchy Suede Hobo Bag — Soft Cresent Tote Purse is the $23.20-cheaper slouchy crescent hobo bag in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a slouchy crescent-shaped shoulder bag that sits under the arm with a soft draped body · Diff: MUSINSA STANDARD WOMAN is a crescent hobo bag in khaki grey, the dupe is BAIKELI's slouchy suede crescent hobo bag",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Park Bo-young",
+    "show": "Instagram Look",
+    "episode": "Park Bo-young Instagram — New York trip, November 15, 2026",
+    "shopQuery": {
+      "amazon": "cashmere scarf red striped",
+      "yesstyle": "cashmere scarf"
+    },
+    "eyebrow": "K-Actress Luxury Edit",
+    "cat": "actress",
+    "tags": [
+      "actress",
+      "park-bo-young",
+      "prada",
+      "cashmere-scarf",
+      "winter-scarf",
+      "new-york",
+      "luxury-dupe"
+    ],
+    "styles": [
+      "old-money",
+      "elegant"
+    ],
+    "mood": [
+      "elegant",
+      "cozy"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "travel",
+      "everyday"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Park Bo-young",
+    "section": "fashion",
+    "slug": "park-boyoung-new-york-prada-cashmere-scarf",
+    "title": "Park Bo-young's New York Look: Prada Cashmere Scarf & Reversible Cashmere-Nylon Jacket",
+    "image": "assets/img/look-park-boyoung-new-york-prada-cashmere-scarf.jpg",
+    "alt": "Park Bo-young walking in New York in a dark PRADA reversible cashmere and re-nylon jacket with a burgundy striped PRADA cashmere scarf, November 15, 2026",
+    "credit": "READY TO FASHION — Park Bo-young's PRADA cashmere scarf (Amaranth Red) & reversible double cashmere and re-nylon jacket (readytofashion.com)",
+    "blurb": "Park Bo-young's New York walk pairs PRADA's Cashmere Scarf in Amaranth Red (₩1,110,000, ≈$804.35) with PRADA's reversible double cashmere and re-nylon caban jacket in ebony (₩7,700,000, ≈$5,579.71). The two come to about $6,384 at list and $80 with the dupes below.",
+    "items": [
+      {
+        "role": "Striped cashmere scarf",
+        "original": {
+          "brand": "PRADA",
+          "name": "Cashmere Scarf — Amaranth Red (60HL F0399)",
+          "query": "prada cashmere scarf amaranth red",
+          "price": 804.35,
+          "src": "readytofashion.com / PRADA, ₩1,110,000 (≈US$804.35 @ ₩1,380/$)",
+          "officialUrl": "https://www.prada.com/kr/ko/p/%EC%BA%90%EC%8B%9C%EB%AF%B8%EC%96%B4-%EC%8A%A4%EC%B9%B4%ED%94%84/1FS213_60HL_F0399_V_OOO"
+        },
+        "dupe": {
+          "brand": "TrendsBlue",
+          "name": "Premium Soft Knit Striped Scarf",
+          "query": "burgundy striped wool scarf women",
+          "price": 13.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$13.99 (Dec 28, 2026); 4.7 stars, 1,540 ratings",
+          "url": "https://www.amazon.com/dp/B01MYH87PL?tag=kim09f4-20"
+        },
+        "note": "The narrow burgundy scarf Park Bo-young wears throughout her New York photos is PRADA's Cashmere Scarf in Amaranth Red, an 8cm-wide ribbed knit with a tonal triangle logo. TrendsBlue Premium Soft Knit Striped Scarf is the $790.36-cheaper striped knit scarf in this edit.",
+        "matchScore": "78% Style Match",
+        "compareNote": "Same: a slim striped knit scarf worn long or looped once at the neck as a winter accent · Diff: PRADA is a 100% cashmere scarf in 160cm x 8cm with a tonal logo, the dupe is TrendsBlue's premium soft knit striped scarf",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Reversible cashmere-nylon jacket",
+        "original": {
+          "brand": "PRADA",
+          "name": "Reversible Double Cashmere & Re-Nylon Caban Jacket — Ebony (P651T)",
+          "query": "prada reversible cashmere re nylon jacket",
+          "price": 5579.71,
+          "src": "readytofashion.com / PRADA, ₩7,700,000 (≈US$5,579.71 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "Bellivera",
+          "name": "Women Reversible Puffer Faux Fur Winter Jacket",
+          "query": "black reversible down jacket women",
+          "price": 65.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$65.99 (Dec 28, 2026); 4.5 stars, 2,486 ratings",
+          "url": "https://www.amazon.com/dp/B07WT438QX?tag=kim09f4-20"
+        },
+        "note": "Under the scarf she wears PRADA's reversible double cashmere and re-nylon caban jacket in ebony. Bellivera Women Reversible Puffer Faux Fur Winter Jacket is the $5513.72-cheaper reversible winter jacket in this edit.",
+        "matchScore": "64% Style Match",
+        "compareNote": "Same: a reversible dark winter jacket that can be worn two ways — one side smooth, one side plush · Diff: PRADA is a double cashmere and re-nylon caban jacket in ebony, the dupe is Bellivera's reversible puffer jacket with faux fur lining",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Bang Jeemin (izna)",
+    "show": "Instagram Look",
+    "episode": "izna Bang Jeemin — Christmas tree selfie, December 26, 2026",
+    "shopQuery": {
+      "amazon": "pink plaid hoodie women",
+      "yesstyle": "plaid zip hoodie"
+    },
+    "eyebrow": "K-Idol Cozy Check",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "izna",
+      "mardi-mercredi",
+      "pink-check",
+      "zip-hoodie",
+      "tencel-tee",
+      "cozy",
+      "christmas"
+    ],
+    "styles": [
+      "cozy",
+      "sweet"
+    ],
+    "mood": [
+      "cozy",
+      "sweet"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "date"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Jeemin",
+    "section": "fashion",
+    "slug": "jeemin-izna-mardi-mercredi-check-hoodie",
+    "title": "Bang Jeemin's Cozy Pink Check Look: Mardi Mercredi Hoody Zip Up & ESIO Tencel Skin Tee",
+    "image": "assets/img/look-jeemin-izna-mardi-mercredi-check-hoodie.jpg",
+    "alt": "izna Bang Jeemin crouching by a Christmas tree in a pink check MARDI MERCREDI Hoody Zip Up and a grey ESIO Tencel Skin Tee, December 26, 2026",
+    "credit": "READY TO FASHION — izna Bang Jeemin's MARDI MERCREDI Hoody Zip Up Check Pink & ESIO Tencel Skin Tee Gray (readytofashion.com)",
+    "blurb": "izna's Bang Jeemin spent Christmas in MARDI MERCREDI's Hoody Zip Up Check Pink (₩178,000, ≈$128.99) over a grey ESIO Tencel Skin Tee (₩58,000, ≈$42.03). The two come to about $171 at list and $50 with the dupes below.",
+    "items": [
+      {
+        "role": "Pink check zip hoodie",
+        "original": {
+          "brand": "MARDI MERCREDI",
+          "name": "Hoody Zip Up Check Pink",
+          "query": "mardi mercredi check hoodie pink",
+          "price": 128.99,
+          "src": "readytofashion.com / MARDI MERCREDI, ₩178,000 (≈US$128.99 @ ₩1,380/$)",
+          "officialUrl": "https://mardimercredi.com/product/hoody-zip-up-checkpink/15898/category/325/display/1/"
+        },
+        "dupe": {
+          "brand": "Zeagoo",
+          "name": "Womens Flannel Jacket Plaid Fleece Lined Shacket Hooded Winter",
+          "query": "pink plaid hoodie women zip up",
+          "price": 35.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$35.99 (Dec 28, 2026); 4.6 stars, 318 ratings",
+          "url": "https://www.amazon.com/dp/B0GYNDZJH3?tag=kim09f4-20"
+        },
+        "note": "The pink diagonal-check hoodie Jeemin crouches by the Christmas tree in is MARDI MERCREDI's Hoody Zip Up Check Pink, with gold script embroidery on the chest. Zeagoo Womens Flannel Jacket Plaid Fleece Lined Shacket Hooded Winter is the $93.00-cheaper plaid zip-up hoodie in this edit.",
+        "matchScore": "76% Style Match",
+        "compareNote": "Same: a plaid zip-up hooded jacket with ribbed cuffs and hem that wears oversized and cozy · Diff: MARDI MERCREDI is a cotton pink diagonal-check hoodie with gold script embroidery, the dupe is Zeagoo's plaid fleece-lined hooded flannel shacket",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Grey tencel tee",
+        "original": {
+          "brand": "ESIO",
+          "name": "TENCEL SKIN TEE — Gray",
+          "query": "esio tencel skin tee gray",
+          "price": 42.03,
+          "src": "readytofashion.com / ESIO, ₩58,000 (≈US$42.03 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "Carhartt",
+          "name": "Women's Tencel Fiber Series Loose T-Shirt",
+          "query": "gray tencel t shirt women",
+          "price": 13.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$13.99 (Dec 28, 2026); 4.7 stars, 497 ratings",
+          "url": "https://www.amazon.com/dp/B0F92416W5?tag=kim09f4-20"
+        },
+        "note": "The grey layer underneath is ESIO's Tencel Skin Tee. Carhartt Women's Tencel Fiber Series Loose T-Shirt is the $28.04-cheaper tencel loose t-shirt in this edit.",
+        "matchScore": "80% Fabric Match",
+        "compareNote": "Same: a soft, breathable Tencel-blend loose tee that layers easily under a hoodie · Diff: ESIO is a Tencel skin tee in gray, the dupe is Carhartt's Tencel fiber series loose T-shirt",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Yui",
+    "show": "Solo라서 2",
+    "episode": "SBS Plus Solo라서 2 ep.3 preview (Dec 20) — studio, aired December 21, 2026",
+    "shopQuery": {
+      "amazon": "grey oversized blazer women",
+      "yesstyle": "oversized grey blazer"
+    },
+    "eyebrow": "K-Actress Studio Edit",
+    "cat": "actress",
+    "tags": [
+      "actress",
+      "yui",
+      "solo-rasseo",
+      "oversized-blazer",
+      "grey",
+      "pinstripe-shirt",
+      "office-chic"
+    ],
+    "styles": [
+      "office-chic",
+      "elegant"
+    ],
+    "mood": [
+      "office",
+      "elegant"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "office",
+      "evening",
+      "event"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Yui",
+    "section": "fashion",
+    "slug": "yui-solo-rasseo-2-rerhee-stitch-oversized-jacket",
+    "title": "Yui's Solo라서 2 Studio Look: RE RHEE Oversized Stitch Jacket & LEHAS Pinstripe Shirt",
+    "image": "assets/img/look-yui-solo-rasseo-2-rerhee-stitch-oversized-jacket.jpg",
+    "alt": "Yui in the Solo라서 2 studio wearing a grey RE RHEE Stitch Detail Oversized Jacket over a navy LEHAS Pinstripe Forward Shirt, December 2026",
+    "credit": "READY TO FASHION — Yui's RE RHEE Stitch Detail Oversized Jacket & LEHAS Pinstripe Forward Shirt Navy (readytofashion.com)",
+    "blurb": "On SBS Plus's Solo라서 2, Yui wears RE RHEE's Stitch Detail Oversized Jacket (₩468,000, ≈$339.13) over a navy LEHAS Pinstripe Forward Shirt (₩228,000, ≈$165.22), with a black cut-out inner and pleated skirt layered underneath. The two come to about $504 at list and $62 with the dupes below.",
+    "items": [
+      {
+        "role": "Grey stitch oversized jacket",
+        "original": {
+          "brand": "RE RHEE",
+          "name": "Stitch Detail Oversized Jacket — Grey",
+          "query": "rerhee stitch detail oversized jacket",
+          "price": 339.13,
+          "src": "readytofashion.com / RE RHEE, ₩468,000 (≈US$339.13 @ ₩1,380/$)",
+          "officialUrl": "https://rerhee.com/product/detail.html?product_no=1692&cate_no=219&display_group=1"
+        },
+        "dupe": {
+          "brand": "Febriajuce",
+          "name": "Womens Oversized Blazers Long Sleeve Boyfriend Suits Jackets",
+          "query": "grey oversized blazer women",
+          "price": 34.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$34.99 (Dec 28, 2026); 4.1 stars, 769 ratings",
+          "url": "https://www.amazon.com/dp/B0BB2HQ5F4?tag=kim09f4-20"
+        },
+        "note": "The structured grey jacket Yui wears in the Solo라서 2 studio is RE RHEE's Stitch Detail Oversized Jacket, with shoulder pads, wide peak lapels and white contrast stitching. Febriajuce Womens Oversized Blazers Long Sleeve Boyfriend Suits Jackets is the $304.14-cheaper oversized tailored jacket in this edit.",
+        "matchScore": "76% Style Match",
+        "compareNote": "Same: a boxy oversized blazer with strong shoulders and a long, straight cut that reads dressy over a skirt · Diff: RE RHEE is a grey oversized jacket with contrast white stitch, peak lapels and roll-up sleeve buttons, the dupe is Febriajuce's boyfriend-fit oversized blazer",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Navy pinstripe shirt",
+        "original": {
+          "brand": "LEHAS",
+          "name": "Pinstripe Forward Shirt — Navy",
+          "query": "lehas pinstripe forward shirt navy",
+          "price": 165.22,
+          "src": "readytofashion.com / LEHAS, ₩228,000 (≈US$165.22 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "siliteelon",
+          "name": "Striped Button Down Shirts for Women — Long Sleeve Cotton",
+          "query": "navy pinstripe long sleeve shirt women",
+          "price": 26.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$26.99 (Dec 28, 2026); 4.2 stars, 122 ratings",
+          "url": "https://www.amazon.com/dp/B0H2YLNSMM?tag=kim09f4-20"
+        },
+        "note": "Under the jacket she layers LEHAS's Pinstripe Forward Shirt in navy. siliteelon Striped Button Down Shirts for Women — Long Sleeve Cotton is the $138.23-cheaper pinstripe button-down shirt in this edit.",
+        "matchScore": "80% Pattern Match",
+        "compareNote": "Same: a long-sleeve pinstripe button-down that adds a sharp vertical stripe under a blazer · Diff: LEHAS is a navy pinstripe forward shirt, the dupe is siliteelon's striped cotton long-sleeve button-down shirt",
         "checkedAt": "Checked Dec 2026"
       }
     ]
