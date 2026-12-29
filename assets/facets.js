@@ -40,7 +40,7 @@ window.SEOUL_EDIT_FACETS = {
           "key": "cozy",
           "label": "Cozy Winter",
           "url": "style/cozy.html",
-          "count": 73
+          "count": 77
         }
       ]
     },
@@ -52,13 +52,13 @@ window.SEOUL_EDIT_FACETS = {
           "key": "winter",
           "label": "Winter",
           "url": "style/winter.html",
-          "count": 182
+          "count": 192
         },
         {
           "key": "fall",
           "label": "Fall",
           "url": "style/fall.html",
-          "count": 71
+          "count": 80
         },
         {
           "key": "spring",
@@ -82,7 +82,7 @@ window.SEOUL_EDIT_FACETS = {
           "key": "dryness",
           "label": "Dryness & Hydration",
           "url": "beauty/concern/dryness.html",
-          "count": 109
+          "count": 113
         },
         {
           "key": "sensitive",
@@ -112,13 +112,19 @@ window.SEOUL_EDIT_FACETS = {
           "key": "wonyoung/cozy",
           "label": "Wonyoung (IVE) · Cozy Winter",
           "url": "celebs/wonyoung/cozy.html",
-          "count": 4
+          "count": 5
         },
         {
           "key": "kim-ji-won/office",
           "label": "Kim Ji-won · Office",
           "url": "celebs/kim-ji-won/office.html",
           "count": 4
+        },
+        {
+          "key": "haeni/glam",
+          "label": "Haeni (haeni beauty) · Stage & Red Carpet",
+          "url": "celebs/haeni/glam.html",
+          "count": 3
         },
         {
           "key": "jennie/street",
@@ -130,12 +136,6 @@ window.SEOUL_EDIT_FACETS = {
           "key": "seol-in-ah/street",
           "label": "Seol In-ah · Seoul Street",
           "url": "celebs/seol-in-ah/street.html",
-          "count": 3
-        },
-        {
-          "key": "winter/glam",
-          "label": "Winter (aespa) · Stage & Red Carpet",
-          "url": "celebs/winter/glam.html",
           "count": 3
         }
       ]

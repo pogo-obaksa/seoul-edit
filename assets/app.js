@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261229a";
+const ASSET_V = "20261229b";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -41198,6 +41198,1233 @@ const LOOKS = [
         "note": "Under the jacket she layers LEHAS's Pinstripe Forward Shirt in navy. siliteelon Striped Button Down Shirts for Women — Long Sleeve Cotton is the $138.23-cheaper pinstripe button-down shirt in this edit.",
         "matchScore": "80% Pattern Match",
         "compareNote": "Same: a long-sleeve pinstripe button-down that adds a sharp vertical stripe under a blazer · Diff: LEHAS is a navy pinstripe forward shirt, the dupe is siliteelon's striped cotton long-sleeve button-down shirt",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "Haeni (haeni beauty)",
+    "show": "Creator Video",
+    "episode": "Haeni haeni beauty — The Makeup Products I Used to Death in 2026 (YouTube, Dec 28 2026)",
+    "shopQuery": {
+      "amazon": "korean makeup favorites",
+      "yesstyle": "korean makeup",
+      "stylevana": "korean makeup"
+    },
+    "eyebrow": "Creator Picks",
+    "cat": "creator",
+    "tags": [
+      "creator",
+      "kbeauty",
+      "makeup",
+      "blush",
+      "contour",
+      "lip",
+      "eyeliner",
+      "korean-makeup"
+    ],
+    "styles": [
+      "clean-girl",
+      "glass-skin"
+    ],
+    "mood": [
+      "fresh"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "dryness",
+      "dullness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "creator",
+    "cardLabel": "Haeni",
+    "slug": "creator-haeni-2026-makeup-used-to-death",
+    "title": "Haeni's 2026 Makeup Favorites: BBIA Chaltteok Blush, Amuse Balm & rom&nd Gray Cool Contour",
+    "image": "assets/img/look-creator-haeni-2026-makeup-used-to-death.jpg",
+    "alt": "Haeni's 2026 makeup favorites: BBIA Chaltteok Blush 06 Fig Chaltteok, Amuse SEOUL Lip and Cheek Healthy Balm 01 Boksoonga, rom&nd Better Than Contour 02 Gray Cool, ETUDE Drawing Show Brush Liquid Eyeliner Brown, Alternative Stereo Lip Potion Caramel Glaze and Avène Thermal Spring Water Face Mist",
+    "credit": "Haeni haeni beauty — The Makeup Products I Used to Death in 2026 (YouTube) · product imagery via Amazon listings",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@haenibeauty",
+      "caption": "Haeni's 2026 year-end roundup lists every makeup product she used to death this year with prices — BBIA Chaltteok Blush, Amuse Powder Lip & Cheek, rom&nd Better Than Contour 02 Gray Cool, Colorgram Shade Creation Liner, ETUDE Line Fix Brush Liner 02 Brown, Too Cool For School Artclass Protégé Pencil, Colorgram All-in-One Aegyo-sal Maker, Colorgram Nude Blur Tint, Alternative Stereo Lip Potion Caramel Glaze and Avène Eau Thermale Hydration Mist.",
+      "embedUrl": "https://www.youtube.com/embed/VImjJCqTdPA",
+      "postUrl": "https://www.youtube.com/watch?v=VImjJCqTdPA"
+    },
+    "blurb": "In her 2026 year-end roundup (Dec 28, 2026), Haeni walks through the makeup products she used to death this year. Six of them are on Amazon US: BBIA Chaltteok Blush 06 Fig Chaltteok ($15.90), Amuse SEOUL Lip and Cheek Healthy Balm 01 Boksoonga ($19.99), rom&nd Better Than Contour 02 Gray Cool ($53.99), ETUDE Drawing Show Brush Liquid Eyeliner in Brown ($13.99), Alternative Stereo Lip Potion Caramel Glaze No.1 Milk Caramel ($14.99) and Avène Thermal Spring Water Face Mist ($20.00). The six come to about $139 at list and $45 with the dupes below.",
+    "items": [
+      {
+        "role": "Jelly-powder blush",
+        "original": {
+          "brand": "BBIA",
+          "name": "Chaltteok Blush, Soft Jelly Powder Cheek — 06 Fig Chaltteok",
+          "query": "bbia chalktok blush",
+          "price": 15.9,
+          "src": "amazon.com US$15.90 (Dec 29, 2026); 4.2 stars, 40 ratings",
+          "url": "https://www.amazon.com/dp/B0GT4GH188?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Putty Blush — Creamy High-Pigment Blush",
+          "price": 8.0,
+          "retailer": "amazon",
+          "query": "elf putty blush",
+          "src": "amazon.com US$8.00 (Dec 29, 2026); 4.4 stars, 11,855 ratings",
+          "url": "https://www.amazon.com/dp/B08T7CY6JC?tag=kim09f4-20"
+        },
+        "note": "BBIA Chaltteok Blush is one of the products Haeni names in her 2026 year-end roundup — a soft jelly-powder cheek she keeps tapping back into. e.l.f. Putty Blush — Creamy High-Pigment Blush is the $7.90-cheaper jelly-powder blush in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a bouncy jelly-to-powder cheek that lands as a soft, blurred flush · Diff: BBIA is a soft jelly-powder blush in 06 Fig Chaltteok, the dupe is e.l.f.'s Putty Blush cream-to-powder formula",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Lip & cheek balm",
+        "original": {
+          "brand": "AMUSE",
+          "name": "SEOUL Lip and Cheek Healthy Balm — 01 Boksoonga",
+          "query": "amuse powder lip cheek",
+          "price": 19.99,
+          "src": "amazon.com US$19.99 (Dec 29, 2026); 4.1 stars, 30 ratings",
+          "url": "https://www.amazon.com/dp/B0CZ8HLVSC?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Monochromatic Multi Stick — Dazzling Peony",
+          "price": 6.0,
+          "retailer": "amazon",
+          "query": "elf monochromatic multi stick",
+          "src": "amazon.com US$6.00 (Dec 29, 2026); 4.4 stars, 100,939 ratings",
+          "url": "https://www.amazon.com/dp/B088W7L534?tag=kim09f4-20"
+        },
+        "note": "Her two-in-one pick is Amuse's SEOUL Lip and Cheek Healthy Balm in 01 Boksoonga, a sheer flush she taps onto both lips and cheeks. e.l.f. Monochromatic Multi Stick — Dazzling Peony is the $13.99-cheaper lip & cheek balm in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: a balm stick that gives the same sheer flush on lips and cheeks · Diff: Amuse is a Korean lip-and-cheek healthy balm in 01 Boksoonga, the dupe is e.l.f.'s Monochromatic Multi Stick in Dazzling Peony",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Cool-toned contour",
+        "original": {
+          "brand": "rom&nd",
+          "name": "Better Than Contour — 02 Gray Cool, 20.5g",
+          "query": "romand better than contour gray cool",
+          "price": 53.99,
+          "src": "amazon.com US$53.99 (Dec 29, 2026); 4.4 stars, 67 ratings",
+          "url": "https://www.amazon.com/dp/B0CZPBGNCP?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Noerrors",
+          "name": "Taupe to Mauve Cool Toned Contour Palette",
+          "price": 8.99,
+          "retailer": "amazon",
+          "query": "cool toned contour palette taupe",
+          "src": "amazon.com US$8.99 (Dec 29, 2026); 4.3 stars, 162 ratings",
+          "url": "https://www.amazon.com/dp/B0FYF72KSH?tag=kim09f4-20"
+        },
+        "note": "She contours with rom&nd Better Than Contour in 02 Gray Cool, a cool grey-taupe powder that shades without turning orange. Noerrors Taupe to Mauve Cool Toned Contour Palette is the $45.00-cheaper cool-toned contour in this edit.",
+        "matchScore": "84% Shade Match",
+        "compareNote": "Same: a cool grey-taupe contour that shades the jaw and nose without orange · Diff: rom&nd is a 20.5g cool-grey contour compact in 02 Gray Cool, the dupe is Noerrors' taupe-to-mauve contour palette",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Brush-tip brown liner",
+        "original": {
+          "brand": "ETUDE",
+          "name": "Drawing Show Brush Liquid Eyeliner — Brown, Waterproof",
+          "query": "etude line fix brush liner 02 brown",
+          "price": 13.99,
+          "src": "amazon.com US$13.99 (Dec 29, 2026); 4.0 stars, 224 ratings",
+          "url": "https://www.amazon.com/dp/B09NR5D2HL?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "wet n wild",
+          "name": "Mega Last Breakup Proof Liquid Eyeliner — Ultra-Fine Brush",
+          "price": 5.47,
+          "retailer": "amazon",
+          "query": "wet n wild breakup proof liquid eyeliner",
+          "src": "amazon.com US$5.47 (Dec 29, 2026); 4.4 stars, 26,302 ratings",
+          "url": "https://www.amazon.com/dp/B0CQMTLM9J?tag=kim09f4-20"
+        },
+        "note": "For the lash line she uses ETUDE's Drawing Show Brush Liquid Eyeliner in Brown, a brush-tip liner that draws a soft wing. wet n wild Mega Last Breakup Proof Liquid Eyeliner — Ultra-Fine Brush is the $8.52-cheaper brush-tip liquid liner in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: a fine brush-tip liquid liner that draws a sharp wing and stays put · Diff: ETUDE is a brush-tip waterproof liquid liner in Brown, the dupe is wet n wild's ultra-fine Breakup Proof liquid eyeliner",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Caramel glaze lip",
+        "original": {
+          "brand": "Alternative Stereo",
+          "name": "Lip Potion Caramel Glaze — No.1 Milk Caramel",
+          "query": "alternative stereo lip potion caramel glaze",
+          "price": 14.99,
+          "src": "amazon.com US$14.99 (Dec 29, 2026); 3.4 stars, 16 ratings",
+          "url": "https://www.amazon.com/dp/B0GGYXM762?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "NYX Professional Makeup",
+          "name": "Butter Gloss — Praline (Deep Nude)",
+          "price": 5.97,
+          "retailer": "amazon",
+          "query": "nyx butter gloss praline",
+          "src": "amazon.com US$5.97 (Dec 29, 2026); 4.5 stars, 126,185 ratings",
+          "url": "https://www.amazon.com/dp/B00ICU1JIC?tag=kim09f4-20"
+        },
+        "note": "The gloss in her rotation is Alternative Stereo's Lip Potion Caramel Glaze in No.1 Milk Caramel, a syrupy, non-sticky layer. NYX Professional Makeup Butter Gloss — Praline (Deep Nude) is the $9.02-cheaper caramel glaze lip gloss in this edit.",
+        "matchScore": "78% Finish Match",
+        "compareNote": "Same: a glossy caramel-nude lip layer that stays non-sticky · Diff: Alternative Stereo is a Korean caramel-glaze lip potion in No.1 Milk Caramel, the dupe is NYX's Butter Gloss in Praline",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Thermal water mist",
+        "original": {
+          "brand": "Avène",
+          "name": "Eau Thermale Hydration Mist — Thermal Spring Water Face Mist",
+          "query": "avene eau thermale spring water mist",
+          "price": 20.0,
+          "src": "amazon.com US$20.00 (Dec 29, 2026); 4.7 stars, 17,766 ratings",
+          "url": "https://www.amazon.com/dp/B002D48QUC?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "La Roche-Posay",
+          "name": "Thermal Spring Water Face Mist Hydrating Spray",
+          "price": 10.49,
+          "retailer": "amazon",
+          "query": "la roche posay thermal spring water mist",
+          "src": "amazon.com US$10.49 (Dec 29, 2026); 4.6 stars, 14,670 ratings",
+          "url": "https://www.amazon.com/dp/B002NX0B4W?tag=kim09f4-20"
+        },
+        "note": "The mist she keeps reaching for is Avène's Eau Thermale Thermal Spring Water, the soothing spray she finishes the base with. La Roche-Posay Thermal Spring Water Face Mist Hydrating Spray is the $9.51-cheaper thermal spring water mist in this edit.",
+        "matchScore": "86% Formula Match",
+        "compareNote": "Same: a fine thermal-water face mist for a quick soothing veil over makeup · Diff: Avène is a French-pharmacy Thermal Spring Water mist, the dupe is La Roche-Posay's Thermal Spring Water spray",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "medicube — PDRN hydrogel eye patches & collagen jelly line (December 2026)",
+    "shopQuery": {
+      "amazon": "medicube pdrn eye patch",
+      "yesstyle": "medicube pdrn",
+      "stylevana": "medicube"
+    },
+    "eyebrow": "K-Beauty PDRN Firming",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "medicube",
+      "pdrn",
+      "eye-patch",
+      "collagen",
+      "firming",
+      "winter"
+    ],
+    "styles": [
+      "glass-skin"
+    ],
+    "mood": [
+      "dewy"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "dryness",
+      "fine-lines",
+      "puffiness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "medicube-pdrn-eye-patch-collagen-jelly-edit",
+    "title": "medicube PDRN Eye Patch Edit: Hydrogel Eye Patches, Collagen Jelly Cream & NAD Multi Balm",
+    "image": "assets/img/look-medicube-pdrn-eye-patch-collagen-jelly-edit.jpg",
+    "alt": "medicube PDRN line: Hydrogel Eye Patches with PDRN, Caffeine & Collagen, Collagen Jelly Cream and Multi Balm Stick NAD EGF",
+    "credit": "medicube — PDRN Hydrogel Eye Patches, Collagen Jelly Cream & Multi Balm Stick NAD EGF (product imagery via Amazon listings)",
+    "blurb": "medicube's PDRN firming line goes beyond the pink serum: Hydrogel Eye Patches with PDRN, caffeine and collagen (60 counts, $21.90), Collagen Jelly Cream (3.71 fl oz, $19.98) and the Multi Balm Stick NAD EGF ($21.90). The three come to about $64 at list and $28 with the dupes below.",
+    "items": [
+      {
+        "role": "PDRN eye patches",
+        "original": {
+          "brand": "medicube",
+          "name": "Hydrogel Eye Patches with PDRN, Caffeine & Collagen — 60 Counts",
+          "query": "medicube pdrn hydrogel eye patch",
+          "price": 21.9,
+          "src": "amazon.com US$21.90 (Dec 29, 2026); 4.6 4.6 out of 5 stars stars, 3,829 ratings",
+          "url": "https://www.amazon.com/dp/B0G38FGSKL?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "haruharu wonder",
+          "name": "Black Rice Bakuchiol Eye Cream — 0.67 fl. oz",
+          "price": 10.39,
+          "retailer": "amazon",
+          "query": "haruharu wonder bakuchiol eye cream",
+          "src": "amazon.com US$10.39 (Dec 29, 2026); 4.4 4.4 out of 5 stars stars, 6,536 ratings",
+          "url": "https://www.amazon.com/dp/B09ZB7GDJL?tag=kim09f4-20"
+        },
+        "note": "medicube's Hydrogel Eye Patches pair PDRN, caffeine and collagen in a 60-count jar for puffy, tired under-eyes. haruharu wonder Black Rice Bakuchiol Eye Cream — 0.67 fl. oz is the $11.51-cheaper PDRN eye-area treatment in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a firming PDRN eye-area treatment that hydrates and de-puffs the under-eye · Diff: medicube is a 60-count hydrogel eye patch with PDRN, caffeine and collagen, the dupe is haruharu wonder's bakuchiol Black Rice eye cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Collagen jelly cream",
+        "original": {
+          "brand": "medicube",
+          "name": "Collagen Jelly Cream — 3.71 fl.oz",
+          "query": "medicube collagen jelly cream",
+          "price": 19.98,
+          "src": "amazon.com US$19.98 (Dec 29, 2026); 4.5 stars, 47,953 ratings",
+          "url": "https://www.amazon.com/dp/B0CM2PPNMW?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "ITSDAWN",
+          "name": "Snail Mucin 92% Repair Cream — 100g",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "snail mucin 92 repair cream",
+          "src": "amazon.com US$9.99 (Dec 29, 2026); 4.5 4.5 out of 5 stars stars, 944 ratings",
+          "url": "https://www.amazon.com/dp/B0DHVGWQ5L?tag=kim09f4-20"
+        },
+        "note": "The jelly cream in the line is medicube's Collagen Jelly Cream, a bouncy gel-cream that leaves skin plump and dewy. ITSDAWN Snail Mucin 92% Repair Cream — 100g is the $9.99-cheaper collagen jelly moisturizer in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a bouncy, gel-cream moisturizer that leaves a plump, dewy glass-skin finish · Diff: medicube is a collagen jelly cream in 3.71 fl oz, the dupe is a snail-mucin 92% repair cream in 100 g",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "NAD multi balm",
+        "original": {
+          "brand": "medicube",
+          "name": "Multi Balm Stick NAD EGF — Volufiline Firming & Smoothing Eye Balm",
+          "query": "medicube multi balm nad egf",
+          "price": 21.9,
+          "src": "amazon.com US$21.90 (Dec 29, 2026); 4.6 stars, 678 ratings",
+          "url": "https://www.amazon.com/dp/B0HC75TBFX?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "gcdat",
+          "name": "Wrinkle Bounce Multi Balm Stick — Collagen Moisturizing Balm",
+          "price": 7.99,
+          "retailer": "amazon",
+          "query": "wrinkle bounce multi balm stick",
+          "src": "amazon.com US$7.99 (Dec 29, 2026); 3.9 3.9 out of 5 stars stars, 343 ratings",
+          "url": "https://www.amazon.com/dp/B0DCHTDQMF?tag=kim09f4-20"
+        },
+        "note": "She smooths medicube's Multi Balm Stick (NAD EGF) around the eyes and smile lines for a quick, glowy fix. gcdat Wrinkle Bounce Multi Balm Stick — Collagen Moisturizing Balm is the $13.91-cheaper multi balm stick in this edit.",
+        "matchScore": "78% Style Match",
+        "compareNote": "Same: a twist-up multi balm for dry patches and fine lines around the eyes and mouth · Diff: medicube is an NAD-EGF firming balm stick, the dupe is a Korean wrinkle-bounce collagen multi balm",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "SKIN1004 — Probio-Cica & Centella TECA line (December 2026)",
+    "shopQuery": {
+      "amazon": "skin1004 centella toner",
+      "yesstyle": "skin1004 centella",
+      "stylevana": "skin1004"
+    },
+    "eyebrow": "K-Beauty Centella Calm",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "skin1004",
+      "centella",
+      "cica",
+      "toner",
+      "ampoule",
+      "sunscreen",
+      "sensitive-skin"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "fresh",
+      "calm"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "redness",
+      "sensitivity",
+      "dark-spots"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "skin1004-probio-cica-teca-soothing-edit",
+    "title": "SKIN1004 Probio-Cica & TECA Edit: Soothing Toner, Intensive Ampoule, Sun Serum & Capsule Ampoule",
+    "image": "assets/img/look-skin1004-probio-cica-teca-soothing-edit.jpg",
+    "alt": "SKIN1004 Centella routines: Centella TECA Soothing Toner, Probio Cica Intensive Ampoule, Hyalu-Cica Water-Fit Sun Serum and Tone Balancing Capsule Ampoule",
+    "credit": "SKIN1004 — Centella TECA Soothing Toner, Probio Cica Intensive Ampoule, Hyalu-Cica Water-Fit Sun Serum & Tone Balancing Capsule Ampoule (product imagery via Amazon listings)",
+    "blurb": "SKIN1004's calming centella shelf is a full four-step routine: Centella TECA Soothing Toner 7.10 fl oz ($13.30), Probio Cica Intensive Ampoule ($19.48), Hyalu-Cica Water-Fit Sun Serum SPF 50 1.69 fl oz ($17.25) and Tone Balancing Capsule Ampoule 1.69 fl oz ($12.99). The four come to about $63 at list and $52 with the dupes below.",
+    "items": [
+      {
+        "role": "TECA soothing toner",
+        "original": {
+          "brand": "SKIN1004",
+          "name": "Centella TECA Soothing Toner — 7.10 fl.oz",
+          "query": "skin1004 centella teca soothing toner",
+          "price": 13.3,
+          "src": "amazon.com US$13.30 (Dec 29, 2026); 4.7 stars, 6,179 ratings",
+          "url": "https://www.amazon.com/dp/B0GQ9ZBXV7?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "haruharu wonder",
+          "name": "Black Rice Hyaluronic Toner — 5.07 fl. oz",
+          "price": 10.99,
+          "retailer": "amazon",
+          "query": "haruharu wonder black rice hyaluronic toner",
+          "src": "amazon.com US$10.99 (Dec 29, 2026); 4.7 4.7 out of 5 stars stars, 4,994 ratings",
+          "url": "https://www.amazon.com/dp/B0971YC8W1?tag=kim09f4-20"
+        },
+        "note": "SKIN1004's Centella TECA Soothing Toner is the gentle first step that calms a flushed, irritated face. haruharu wonder Black Rice Hyaluronic Toner — 5.07 fl. oz is the $2.31-cheaper soothing toner in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a fragrance-free calming toner that preps damp skin after cleansing · Diff: SKIN1004 is a 7.10 fl oz Centella TECA soothing toner, the dupe is haruharu wonder's Black Rice Hyaluronic toner; smaller size ($0.073/ml vs $0.063/ml)",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Probio-Cica ampoule",
+        "original": {
+          "brand": "SKIN1004",
+          "name": "Probio Cica Intensive Ampoule — Centella Serum with Ceramide",
+          "query": "skin1004 probio cica intensive ampoule",
+          "price": 19.48,
+          "src": "amazon.com US$19.48 (Dec 29, 2026); 4.7 stars, 5,052 ratings",
+          "url": "https://www.amazon.com/dp/B0CSDMNRGM?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "PURITO",
+          "name": "Centella Unscented Serum — 2.00 fl.oz",
+          "price": 16.95,
+          "retailer": "amazon",
+          "query": "purito centella unscented serum",
+          "src": "amazon.com US$16.95 (Dec 29, 2026); 4.5 stars, 3,284 ratings",
+          "url": "https://www.amazon.com/dp/B0CST174J1?tag=kim09f4-20"
+        },
+        "note": "The Probio-Cica Intensive Ampoule pairs centella with fermented ceramide to strengthen a barrier that has been stripped by winter air. PURITO Centella Unscented Serum — 2.00 fl.oz is the $2.53-cheaper centella barrier ampoule in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a centella ampoule that soothes redness and reinforces the skin barrier · Diff: SKIN1004 is a Probio-Cica centella ampoule with ceramide, the dupe is PURITO's Centella Unscented Serum in 2.00 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Water-fit sun serum",
+        "original": {
+          "brand": "SKIN1004",
+          "name": "Hyalu-Cica Water-Fit Sun Serum UV — SPF 50, 1.69 fl.oz",
+          "query": "skin1004 hyalu cica water fit sun serum",
+          "price": 17.25,
+          "src": "amazon.com US$17.25 (Dec 29, 2026); 4.6 stars, 3,744 ratings",
+          "url": "https://www.amazon.com/dp/B0FXH5LHN8?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "mixsoon",
+          "name": "Bean Sunscreen — Lightweight Airy Texture SPF 50",
+          "price": 14.4,
+          "retailer": "amazon",
+          "query": "mixsoon bean sunscreen",
+          "src": "amazon.com US$14.40 (Dec 29, 2026); 4.6 stars, 3,764 ratings",
+          "url": "https://www.amazon.com/dp/B0DSHX7242?tag=kim09f4-20"
+        },
+        "note": "For sunscreen she uses SKIN1004's Hyalu-Cica Water-Fit Sun Serum, the watery SPF 50 that sits like a serum under makeup. mixsoon Bean Sunscreen — Lightweight Airy Texture SPF 50 is the $2.85-cheaper watery sun serum in this edit.",
+        "matchScore": "84% Finish Match",
+        "compareNote": "Same: a lightweight, no-white-cast SPF 50 serum sunscreen for everyday wear · Diff: SKIN1004 is a Hyalu-Cica Water-Fit Sun Serum UV in 1.69 fl oz, the dupe is mixsoon's Bean Sunscreen SPF 50",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Tone balancing ampoule",
+        "original": {
+          "brand": "SKIN1004",
+          "name": "Tone Balancing Capsule Ampoule — Niacinamide Face Serum, 1.69 fl.oz",
+          "query": "skin1004 tone balancing capsule ampoule",
+          "price": 12.99,
+          "src": "amazon.com US$12.99 (Dec 29, 2026); 4.6 stars, 11,891 ratings",
+          "url": "https://www.amazon.com/dp/B0DBR61WV9?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "APLB",
+          "name": "Tranexamic Acid Niacinamide Ampoule Serum — 1.35 FL.OZ",
+          "price": 9.8,
+          "retailer": "amazon",
+          "query": "aplb tranexamic acid niacinamide ampoule",
+          "src": "amazon.com US$9.80 (Dec 29, 2026); 4.5 stars, 61 ratings",
+          "url": "https://www.amazon.com/dp/B0D6Y69867?tag=kim09f4-20"
+        },
+        "note": "The Tone Balancing Capsule Ampoule brings niacinamide and TXA to fade the marks left from old breakouts. APLB Tranexamic Acid Niacinamide Ampoule Serum — 1.35 FL.OZ is the $3.19-cheaper niacinamide brightening ampoule in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a niacinamide + tranexamic acid ampoule that fades dark spots and evens tone · Diff: SKIN1004 is a Tone Balancing Capsule Ampoule in 1.69 fl oz, the dupe is APLB's Tranexamic Acid Niacinamide Ampoule Serum in 1.35 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Abib — Heartleaf & PDRN retinal line (December 2026)",
+    "shopQuery": {
+      "amazon": "abib heartleaf",
+      "yesstyle": "abib heartleaf",
+      "stylevana": "abib"
+    },
+    "eyebrow": "K-Beauty Heartleaf Calm",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "abib",
+      "heartleaf",
+      "cica",
+      "sheet-mask",
+      "eye-patch",
+      "sensitive-skin"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "calm",
+      "fresh"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "redness",
+      "sensitivity",
+      "puffiness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "abib-heartleaf-calm-edit",
+    "title": "Abib Heartleaf Calm Edit: PDRN Retinal Eye Patches, Daily Pick Sheet Masks & Calming Cream",
+    "image": "assets/img/look-abib-heartleaf-calm-edit.jpg",
+    "alt": "Abib calming routine: PDRN Retinal Eye Patches, Heartleaf Sheet Mask Daily Pick 30 sheets and Heartleaf Cream Calming Tube",
+    "credit": "Abib — PDRN Retinal Eye Patches, Heartleaf Sheet Mask Daily Pick & Heartleaf Cream Calming Tube (product imagery via Amazon listings)",
+    "blurb": "Abib's Heartleaf calm trio takes care of a red, tired face: PDRN Retinal Eye Patches (60 count, $17.00), Heartleaf Sheet Mask Daily Pick (30 sheets, $22.40) and the Heartleaf Cream Calming Tube (2.53 fl oz, $16.98). The three come to about $56 at list and $34 with the dupes below.",
+    "items": [
+      {
+        "role": "PDRN retinal eye patches",
+        "original": {
+          "brand": "Abib",
+          "name": "PDRN Retinal Eye Patches — 60 Count",
+          "query": "abib pdrn retinal eye patch",
+          "price": 17.0,
+          "src": "amazon.com US$17.00 (Dec 29, 2026); 4.6 4.6 out of 5 stars stars, 3,043 ratings",
+          "url": "https://www.amazon.com/dp/B0F8TV2MNB?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Gentle Retinol Cream — 1 fl oz",
+          "price": 7.97,
+          "retailer": "amazon",
+          "query": "good molecules gentle retinol cream",
+          "src": "amazon.com US$7.97 (Dec 29, 2026); 4.6 stars, 11,136 ratings",
+          "url": "https://www.amazon.com/dp/B09BST7MMP?tag=kim09f4-20"
+        },
+        "note": "Abib's PDRN Retinal Eye Patches pair PDRN with retinal to de-puff and smooth the under-eye in the morning. Good Molecules Gentle Retinol Cream — 1 fl oz is the $9.03-cheaper retinal eye-area treatment in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a retinal eye treatment that smooths fine lines and wakes up tired under-eyes · Diff: Abib is a 60-count PDRN retinal eye patch jar, the dupe is Good Molecules' Gentle Retinol Cream in 1 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Heartleaf sheet masks",
+        "original": {
+          "brand": "Abib",
+          "name": "Heartleaf Sheet Mask Daily Pick — 30 Sheets",
+          "query": "abib heartleaf sheet mask daily pick",
+          "price": 22.4,
+          "src": "amazon.com US$22.40 (Dec 29, 2026); 4.4 4.4 out of 5 stars stars, 26 ratings",
+          "url": "https://www.amazon.com/dp/B0G33BWJZH?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "MEDIHEAL",
+          "name": "Tea Tree Essential Face Mask — 10 Sheets",
+          "price": 13.93,
+          "retailer": "amazon",
+          "query": "mediheal tea tree sheet mask",
+          "src": "amazon.com US$13.93 (Dec 29, 2026); 4.7 stars, 3,641 ratings",
+          "url": "https://www.amazon.com/dp/B09XX2QDRQ?tag=kim09f4-20"
+        },
+        "note": "The Daily Pick Heartleaf sheet mask is Abib's quick 15-minute reset for a red, overworked face. MEDIHEAL Tea Tree Essential Face Mask — 10 Sheets is the $8.47-cheaper soothing sheet mask in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a daily soothing sheet mask for redness and post-blemish calm; smaller pack (10 vs 30 sheets) · Diff: Abib is a 30-sheet Heartleaf Daily Pick mask box, the dupe is MEDIHEAL's Tea Tree Essential mask in 10 sheets",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Heartleaf calming cream",
+        "original": {
+          "brand": "Abib",
+          "name": "Heartleaf Cream Calming Tube — 2.53 fl oz",
+          "query": "abib heartleaf cream calming tube",
+          "price": 16.98,
+          "src": "amazon.com US$16.98 (Dec 29, 2026); 4.5 stars, 613 ratings",
+          "url": "https://www.amazon.com/dp/B01CVXQGGU?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "celimax",
+          "name": "The Real Cica Soothing Cream — 1.69 fl.oz",
+          "price": 12.0,
+          "retailer": "amazon",
+          "query": "celimax real cica soothing cream",
+          "src": "amazon.com US$12.00 (Dec 29, 2026); 4.4 stars, 315 ratings",
+          "url": "https://www.amazon.com/dp/B0B3RR9WQH?tag=kim09f4-20"
+        },
+        "note": "The Heartleaf Cream Calming Tube is the light gel-cream she finishes the routine with, straight from the tube. celimax The Real Cica Soothing Cream — 1.69 fl.oz is the $4.98-cheaper soothing gel-cream in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a light cica gel-cream that calms redness and seals in moisture; smaller size ($0.240/ml vs $0.227/ml) · Diff: Abib is a 2.53 fl oz Heartleaf calming tube, the dupe is celimax's The Real Cica Soothing Cream in 1.69 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "BIODANCE — Caviar PDRN Hydrogel Eye Patches & collagen peptide line (December 2026)",
+    "shopQuery": {
+      "amazon": "biodance collagen",
+      "yesstyle": "biodance",
+      "stylevana": "biodance"
+    },
+    "eyebrow": "K-Beauty Collagen Glass",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "biodance",
+      "pdrn",
+      "collagen",
+      "eye-patch",
+      "mist",
+      "glass-skin"
+    ],
+    "styles": [
+      "glass-skin"
+    ],
+    "mood": [
+      "dewy"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "dryness",
+      "fine-lines",
+      "puffiness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "biodance-caviar-pdrn-eye-patch-edit",
+    "title": "Biodance Caviar PDRN Eye Patches & Collagen Jelly Serum Mist Edit: The 3-Step Glass Routine",
+    "image": "assets/img/look-biodance-caviar-pdrn-eye-patch-edit.jpg",
+    "alt": "BIODANCE routine: Caviar PDRN Hydrogel Eye Patches 60 count, Collagen Peptides Jelly Serum Mist and Firming Collagen Peptide Face Serum",
+    "credit": "BIODANCE — Caviar PDRN Hydrogel Eye Patches, Collagen Peptides Jelly Serum Mist & Firming Collagen Peptide Face Serum (product imagery via Amazon listings)",
+    "blurb": "BIODANCE's collagen shelf is more than the Bio-Collagen mask: Caviar PDRN Hydrogel Eye Patches (60 count, $23.00), Collagen Peptides Jelly Serum Mist (1.69 fl oz, $16.99) and the Firming Collagen Peptide Face Serum (1.01 fl oz, $18.99). The three come to about $59 at list and $32 with the dupes below.",
+    "items": [
+      {
+        "role": "Caviar PDRN eye patches",
+        "original": {
+          "brand": "BIODANCE",
+          "name": "Hydrogel Eye Patches — Caviar PDRN, 60 Count",
+          "query": "biodance caviar pdrn hydrogel eye patch",
+          "price": 23.0,
+          "src": "amazon.com US$23.00 (Dec 29, 2026); 4.5 4.5 out of 5 stars stars, 3,169 ratings",
+          "url": "https://www.amazon.com/dp/B0GD6WQZVJ?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "haruharu wonder",
+          "name": "Black Rice Bakuchiol Eye Cream — 0.67 fl. oz",
+          "price": 10.39,
+          "retailer": "amazon",
+          "query": "haruharu wonder bakuchiol eye cream",
+          "src": "amazon.com US$10.39 (Dec 29, 2026); 4.4 4.4 out of 5 stars stars, 6,536 ratings",
+          "url": "https://www.amazon.com/dp/B09ZB7GDJL?tag=kim09f4-20"
+        },
+        "note": "Biodance's Caviar PDRN Hydrogel Eye Patches are the 60-count jar for firming, de-puffing under-eyes in the morning. haruharu wonder Black Rice Bakuchiol Eye Cream — 0.67 fl. oz is the $12.61-cheaper caviar PDRN eye patch in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a firming PDRN eye-area treatment that hydrates and de-puffs the under-eye · Diff: BIODANCE is a 60-count caviar PDRN hydrogel eye patch, the dupe is haruharu wonder's bakuchiol Black Rice eye cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Collagen jelly serum mist",
+        "original": {
+          "brand": "BIODANCE",
+          "name": "Collagen Peptides Jelly Serum Mist — 1.69 fl.oz",
+          "query": "biodance collagen jelly serum mist",
+          "price": 16.99,
+          "src": "amazon.com US$16.99 (Dec 29, 2026); 4.6 stars, 6,651 ratings",
+          "url": "https://www.amazon.com/dp/B0GF86QJK7?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "HARUHARU wonder",
+          "name": "Black Bamboo Mist — 2.7 fl.oz",
+          "price": 9.49,
+          "retailer": "amazon",
+          "query": "haruharu wonder black bamboo mist",
+          "src": "amazon.com US$9.49 (Dec 29, 2026); 4.5 4.5 out of 5 stars stars, 1,049 ratings",
+          "url": "https://www.amazon.com/dp/B07THBLRCK?tag=kim09f4-20"
+        },
+        "note": "The Collagen Peptides Jelly Serum Mist is a fine, dewy mist that keeps the glow going over makeup through the day. HARUHARU wonder Black Bamboo Mist — 2.7 fl.oz is the $7.50-cheaper serum mist in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a fine hydrating face mist for a dewy refresh over makeup · Diff: BIODANCE is a collagen peptides jelly serum mist in 1.69 fl oz, the dupe is haruharu wonder's Black Bamboo Mist in 2.7 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Firming collagen serum",
+        "original": {
+          "brand": "BIODANCE",
+          "name": "Firming Collagen Peptide Face Serum — 1.01 fl. oz.",
+          "query": "biodance firming collagen peptide serum",
+          "price": 18.99,
+          "src": "amazon.com US$18.99 (Dec 29, 2026); 4.6 stars, 3,157 ratings",
+          "url": "https://www.amazon.com/dp/B0FKSM8L9H?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Super Peptide Serum — Anti-Aging Facial Serum",
+          "price": 12.0,
+          "retailer": "amazon",
+          "query": "good molecules super peptide serum",
+          "src": "amazon.com US$12.00 (Dec 29, 2026); 4.6 4.6 out of 5 stars stars, 4,590 ratings",
+          "url": "https://www.amazon.com/dp/B091MTKS35?tag=kim09f4-20"
+        },
+        "note": "To seal the line she uses Biodance's Firming Collagen Peptide Face Serum, a light anti-aging serum for a plumped look. Good Molecules Super Peptide Serum — Anti-Aging Facial Serum is the $6.99-cheaper collagen peptide serum in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a light peptide serum that plumps fine lines and supports elasticity · Diff: BIODANCE is a firming collagen peptide face serum in 1.01 fl oz, the dupe is Good Molecules' Super Peptide Serum",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Pyunkang Yul — PKY Calming Moisture line (December 2026)",
+    "shopQuery": {
+      "amazon": "pyunkang yul calming",
+      "yesstyle": "pyunkang yul",
+      "stylevana": "pyunkang yul"
+    },
+    "eyebrow": "K-Beauty Quiet Barrier",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "pyunkang-yul",
+      "calming",
+      "barrier",
+      "toner",
+      "ceramide",
+      "sensitive-skin"
+    ],
+    "styles": [
+      "clean-girl"
+    ],
+    "mood": [
+      "calm"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "dryness",
+      "sensitivity",
+      "redness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "pyunkang-yul-calming-moisture-edit",
+    "title": "Pyunkang Yul Calming Moisture Edit: Deep Moisture Toner, Barrier Cream & Nourishing Cream",
+    "image": "assets/img/look-pyunkang-yul-calming-moisture-edit.jpg",
+    "alt": "Pyunkang Yul PKY Calming Moisture routine: Deep Moisture Toner, Calming Moisture Barrier Cream and Calming Moisture Nourishing Cream",
+    "credit": "Pyunkang Yul — PKY Calming Deep Moisture Toner, Calming Moisture Barrier Cream & Calming Moisture Nourishing Cream (product imagery via Amazon listings)",
+    "blurb": "Pyunkang Yul's PKY Calming Moisture line is the minimal-ingredient fix for flushed, tight winter skin: Calming Deep Moisture Toner ($11.99), Calming Moisture Barrier Cream ($15.99) and Calming Moisture Nourishing Cream ($17.99). The three come to about $46 at list and $42 with the dupes below.",
+    "items": [
+      {
+        "role": "Calming deep moisture toner",
+        "original": {
+          "brand": "Pyunkang Yul",
+          "name": "PKY Calming Deep Moisture Toner — Face Toner with AHA & PHA",
+          "query": "pyunkang yul calming deep moisture toner",
+          "price": 11.99,
+          "src": "amazon.com US$11.99 (Dec 29, 2026); 4.5 4.5 out of 5 stars stars, 1,953 ratings",
+          "url": "https://www.amazon.com/dp/B0F5PWPWKJ?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "haruharu wonder",
+          "name": "Black Rice Hyaluronic Toner — 5.07 fl. oz",
+          "price": 10.99,
+          "retailer": "amazon",
+          "query": "haruharu wonder black rice hyaluronic toner",
+          "src": "amazon.com US$10.99 (Dec 29, 2026); 4.7 4.7 out of 5 stars stars, 4,994 ratings",
+          "url": "https://www.amazon.com/dp/B0971YC8W1?tag=kim09f4-20"
+        },
+        "note": "Pyunkang Yul's PKY Calming Deep Moisture Toner is the low-irritation first step for dry, easily flushed skin. haruharu wonder Black Rice Hyaluronic Toner — 5.07 fl. oz is the $1.00-cheaper calming toner in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a fragrance-free soothing toner that preps damp skin after cleansing · Diff: Pyunkang Yul is a PKY Calming Deep Moisture toner with AHA and PHA, the dupe is haruharu wonder's Black Rice Hyaluronic toner",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Calming moisture barrier cream",
+        "original": {
+          "brand": "Pyunkang Yul",
+          "name": "PKY Calming Moisture Barrier Cream — Hyaluronic Acid & Ceramide",
+          "query": "pyunkang yul calming moisture barrier cream",
+          "price": 15.99,
+          "src": "amazon.com US$15.99 (Dec 29, 2026); 4.4 stars, 7,559 ratings",
+          "url": "https://www.amazon.com/dp/B08Q7LYHSZ?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "PURITO",
+          "name": "Oat Calming Gel Cream — 3.38 fl.oz",
+          "price": 14.45,
+          "retailer": "amazon",
+          "query": "purito oat calming gel cream",
+          "src": "amazon.com US$14.45 (Dec 29, 2026); 4.4 stars, 10,236 ratings",
+          "url": "https://www.amazon.com/dp/B09C1LW874?tag=kim09f4-20"
+        },
+        "note": "The Barrier Cream is a ceramide-and-hyaluronic cushion that calms the tight feeling after washing your face. PURITO Oat Calming Gel Cream — 3.38 fl.oz is the $1.54-cheaper barrier calming cream in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a ceramide cream that calms redness and supports a stressed skin barrier · Diff: Pyunkang Yul is a PKY Calming Moisture Barrier Cream with hyaluronic acid and ceramide, the dupe is PURITO's Oat Calming Gel Cream in 3.38 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Calming moisture nourishing cream",
+        "original": {
+          "brand": "Pyunkang Yul",
+          "name": "PKY Calming Moisture Nourishing Cream — Heal & Moisturize",
+          "query": "pyunkang yul calming moisture nourishing cream",
+          "price": 17.99,
+          "src": "amazon.com US$17.99 (Dec 29, 2026); 4.6 stars, 722 ratings",
+          "url": "https://www.amazon.com/dp/B0BVM2HFJB?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "PURITO",
+          "name": "Panthenol 10% Barrier Cream — 3.38 fl.oz",
+          "price": 17.0,
+          "retailer": "amazon",
+          "query": "purito panthenol 10 barrier cream",
+          "src": "amazon.com US$17.00 (Dec 29, 2026); 4.4 4.4 out of 5 stars stars, 10,236 ratings",
+          "url": "https://www.amazon.com/dp/B0D4Y6MNTF?tag=kim09f4-20"
+        },
+        "note": "The Nourishing Cream is the richer sibling for night — a gel-cream that locks the moisture in until morning. PURITO Panthenol 10% Barrier Cream — 3.38 fl.oz is the $0.99-cheaper nourishing barrier cream in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a panthenol-rich barrier cream that calms redness and locks in moisture overnight · Diff: Pyunkang Yul is a PKY Calming Moisture Nourishing Cream, the dupe is PURITO's Panthenol 10% Barrier Cream in 3.38 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Jinsoul (ARTMS)",
+    "show": "X Update",
+    "episode": "Jinsoul X post — December 27, 2026 · NOCONTENT 440 Half-Zip Fleece Pullover Red",
+    "shopQuery": {
+      "amazon": "red half zip fleece pullover women",
+      "yesstyle": "half zip fleece pullover"
+    },
+    "eyebrow": "K-Idol Winter Cozy Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "artms",
+      "jinsoul",
+      "fleece",
+      "half-zip",
+      "red",
+      "winter",
+      "cozy"
+    ],
+    "styles": [
+      "cozy",
+      "airport-casual"
+    ],
+    "mood": [
+      "cozy",
+      "casual"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "travel"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Jinsoul",
+    "section": "fashion",
+    "slug": "jinsoul-artms-nocontent-440-half-zip-fleece-red",
+    "title": "Jinsoul's Cozy Red Fleece: NOCONTENT 440 Half-Zip Pullover for Less",
+    "image": "assets/img/look-jinsoul-artms-nocontent-440-half-zip-fleece-red.jpg",
+    "alt": "Jinsoul of ARTMS in a red NOCONTENT 440 Half-Zip Fleece Pullover in her December 27, 2026 X update, with a Santa hat",
+    "credit": "READY TO FASHION — Jinsoul's NOCONTENT 440 Half-Zip Fleece Pullover Red (readytofashion.com)",
+    "blurb": "Jinsoul's cozy December 27 X update is NOCONTENT's 440 Half-Zip Fleece Pullover in red (₩152,000, ≈$110.14), a high-neck fleece with a small embroidered logo and a roomy overfit. The pullover comes to about $110 at list and $50 with the dupe below.",
+    "items": [
+      {
+        "role": "Red half-zip fleece pullover",
+        "original": {
+          "brand": "NOCONTENT",
+          "name": "440 Half-Zip Fleece Pullover — Red",
+          "query": "nocontent 440 half zip fleece pullover",
+          "price": 110.14,
+          "src": "readytofashion.com / NOCONTENT, ₩152,000 (≈US$110.14 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "LAMISSCHE",
+          "name": "Women Fleece Half Zip Sweatshirt Long Sleeve Sherpa Jacket",
+          "query": "red half zip fleece pullover women",
+          "price": 49.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$49.99 (Dec 29, 2026); 4.3 stars, 418 ratings",
+          "url": "https://www.amazon.com/dp/B0FHHH595H?tag=kim09f4-20"
+        },
+        "note": "The red half-zip Jinsoul wore for her December 27 X update is NOCONTENT's 440 Half-Zip Fleece Pullover, a cozy high-neck fleece with a small embroidered logo. LAMISSCHE Women Fleece Half Zip Sweatshirt Long Sleeve Sherpa Jacket is the $60.15-cheaper red half-zip fleece in this edit.",
+        "matchScore": "82% Style Match",
+        "compareNote": "Same: a high-neck half-zip fleece pullover in red with a relaxed, roomy fit · Diff: NOCONTENT is a polyester high-neck half-zip fleece pullover in red, the dupe is LAMISSCHE's fleece half-zip sherpa sweatshirt",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Gaeul (IVE)",
+    "show": "X Update",
+    "episode": "Gaeul X post (SUNSET photo) — December 27, 2026 · SECONDSALT Aircloud Diagonal-Zip Padding Gerande Salt",
+    "shopQuery": {
+      "amazon": "diagonal zip puffer jacket women",
+      "yesstyle": "hooded puffer jacket women"
+    },
+    "eyebrow": "K-Idol Winter Puffer Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "ive",
+      "gaeul",
+      "puffer",
+      "padding",
+      "hood",
+      "winter",
+      "cozy"
+    ],
+    "styles": [
+      "cozy",
+      "sporty"
+    ],
+    "mood": [
+      "cozy",
+      "casual"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday",
+      "travel"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Gaeul",
+    "section": "fashion",
+    "slug": "gaeul-ive-secondsalt-aircloud-diagonal-zip-padding",
+    "title": "Gaeul's SECONDSALT Aircloud Puffer: The Hooded Diagonal-Zip Padding for Less",
+    "image": "assets/img/look-gaeul-ive-secondsalt-aircloud-diagonal-zip-padding.jpg",
+    "alt": "Gaeul of IVE in a pale SECONDSALT Aircloud Diagonal-Zip Padding Jacket in Gerande Salt, December 27, 2026",
+    "credit": "READY TO FASHION — Gaeul's SECONDSALT Aircloud Diagonal-Zip Padding Jacket Gerande Salt (readytofashion.com)",
+    "blurb": "Gaeul's December 27 X photo shows SECONDSALT's Aircloud Diagonal-Zip Padding Jacket in Gerande Salt (₩94,200, ≈$68.26), a hooded puffer with a slanted zip that keeps a soft, cloud-like shape. The jacket comes to about $68 at list and $53 with the dupe below.",
+    "items": [
+      {
+        "role": "Diagonal-zip puffer padding",
+        "original": {
+          "brand": "SECONDSALT",
+          "name": "Aircloud Diagonal-Zip Padding Jacket — Gerande Salt",
+          "query": "secondsalt aircloud diagonal zip padding",
+          "price": 68.26,
+          "src": "readytofashion.com / SECONDSALT, ₩94,200 (≈US$68.26 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "ZSHOW",
+          "name": "Women's Long Winter Coat Waterproof Quilted Puffer Jacket with Hood",
+          "query": "hooded quilted puffer jacket women",
+          "price": 52.98,
+          "retailer": "amazon",
+          "src": "amazon.com US$52.98 (Dec 29, 2026); 4.6 stars, 135 ratings",
+          "url": "https://www.amazon.com/dp/B0F3WMK3M6?tag=kim09f4-20"
+        },
+        "note": "The padded jacket Gaeul wore in her December 27 X photo is SECONDSALT's Aircloud Diagonal-Zip Padding Jacket in Gerande Salt, a hooded puffer with an angled zip. ZSHOW Women's Long Winter Coat Waterproof Quilted Puffer Jacket with Hood is the $15.28-cheaper hooded diagonal-zip puffer in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a lightweight hooded puffer jacket with a diagonal zip that puffs up softly · Diff: SECONDSALT is a polyester-fill high-neck hooded puffer with a diagonal zip in Gerande Salt, the dupe is ZSHOW's hooded quilted puffer jacket",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Minju (ILLIT)",
+    "show": "Official Video",
+    "episode": "ILLIT official video (X @ILLIT_twt photo) — December 27, 2026 · TTUDEMENT Muted Argyle Vest Beige",
+    "shopQuery": {
+      "amazon": "argyle sweater vest women",
+      "yesstyle": "argyle sweater vest"
+    },
+    "eyebrow": "K-Idol Preppy Knit Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "illit",
+      "minju",
+      "argyle",
+      "vest",
+      "sweater-vest",
+      "preppy",
+      "winter"
+    ],
+    "styles": [
+      "preppy",
+      "cozy"
+    ],
+    "mood": [
+      "cozy",
+      "casual"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "school"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Minju",
+    "section": "fashion",
+    "slug": "minju-illit-ttudement-muted-argyle-vest-beige",
+    "title": "Minju's TTUDEMENT Muted Argyle Vest: The Preppy ILLIT Knit Look for Less",
+    "image": "assets/img/look-minju-illit-ttudement-muted-argyle-vest-beige.jpg",
+    "alt": "Minju of ILLIT in a beige TTUDEMENT Muted Argyle Vest layered over a white shirt in the December 27, 2026 ILLIT video",
+    "credit": "READY TO FASHION — Minju's TTUDEMENT Muted Argyle Vest Beige (readytofashion.com)",
+    "blurb": "In the December 27 ILLIT video Minju layers TTUDEMENT's Muted Argyle Vest in beige (₩79,000, ≈$57.25) over a white shirt, a muted diamond-argyle knit for a preppy winter look. The vest comes to about $57 at list and $10 with the dupe below.",
+    "items": [
+      {
+        "role": "Argyle sweater vest",
+        "original": {
+          "brand": "TTUDEMENT",
+          "name": "Muted Argyle Vest — Beige",
+          "query": "ttudement muted argyle vest beige",
+          "price": 57.25,
+          "src": "readytofashion.com / TTUDEMENT, ₩79,000 (≈US$57.25 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "Saodimallsu",
+          "name": "Womens V Neck Plaid Sweater Vest Sleeveless Argyle Knit Top",
+          "query": "argyle sweater vest women beige",
+          "price": 9.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$9.99 (Dec 29, 2026); 4.5 stars, 30 ratings",
+          "url": "https://www.amazon.com/dp/B0H5C52CT3?tag=kim09f4-20"
+        },
+        "note": "The beige argyle vest Minju wears in the December 27 ILLIT video is TTUDEMENT's Muted Argyle Vest, a V-neck knit vest she layers over a white shirt. Saodimallsu Womens V Neck Plaid Sweater Vest Sleeveless Argyle Knit Top is the $47.26-cheaper argyle sweater vest in this edit.",
+        "matchScore": "82% Style Match",
+        "compareNote": "Same: a V-neck argyle knit vest worn layered over a white shirt · Diff: TTUDEMENT is a muted-colour argyle knit vest in beige, the dupe is Saodimallsu's V-neck argyle sweater vest",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Wonyoung (IVE)",
+    "show": "Fan Signing",
+    "episode": "Wonyoung fan signing event — December 27, 2026 · LANGNLU NINA Faux Fur Collar Two-Way Cardigan Light Blue",
+    "shopQuery": {
+      "amazon": "faux fur collar cardigan women",
+      "yesstyle": "faux fur collar cardigan"
+    },
+    "eyebrow": "K-Idol Cozy Cardigan Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "ive",
+      "wonyoung",
+      "cardigan",
+      "faux-fur",
+      "light-blue",
+      "winter",
+      "cozy"
+    ],
+    "styles": [
+      "cozy",
+      "elegant"
+    ],
+    "mood": [
+      "cozy",
+      "elegant"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "event"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Wonyoung",
+    "section": "fashion",
+    "slug": "wonyoung-ive-langnlu-nina-faux-fur-collar-cardigan",
+    "title": "Wonyoung's LANGNLU NINA Faux Fur Collar Cardigan: The Light-Blue Fan Signing Look",
+    "image": "assets/img/look-wonyoung-ive-langnlu-nina-faux-fur-collar-cardigan.jpg",
+    "alt": "Wonyoung of IVE in a light-blue LANGNLU NINA Faux Fur Collar Two-Way Cardigan at her December 27, 2026 fan signing",
+    "credit": "READY TO FASHION — Wonyoung's LANGNLU NINA Faux Fur Collar Two-Way Cardigan Light Blue (readytofashion.com)",
+    "blurb": "For her December 27 fan signing Wonyoung wore LANGNLU's NINA Faux Fur Collar Two-Way Cardigan in light blue (₩189,000, ≈$136.96), a ribbed zip cardigan with a plush fur collar that snaps on for a cozy look. The cardigan comes to about $137 at list and $35 with the dupe below.",
+    "items": [
+      {
+        "role": "Faux-fur collar two-way cardigan",
+        "original": {
+          "brand": "LANGNLU",
+          "name": "NINA Faux Fur Collar Two-Way Cardigan — Light Blue",
+          "query": "langnlu nina faux fur collar cardigan",
+          "price": 136.96,
+          "src": "readytofashion.com / LANGNLU, ₩189,000 (≈US$136.96 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "JURIS",
+          "name": "Faux Fur Collar Short Cardigan Jacket — Plush Jacket",
+          "query": "faux fur collar cardigan women light blue",
+          "price": 35.14,
+          "retailer": "amazon",
+          "src": "amazon.com US$35.14 (Dec 29, 2026); 4.3 stars, 435 ratings",
+          "url": "https://www.amazon.com/dp/B0CM32PRCB?tag=kim09f4-20"
+        },
+        "note": "Wonyoung wore LANGNLU's NINA Faux Fur Collar Two-Way Cardigan in light blue to her December 27 fan signing — a ribbed zip cardigan with a plush fur collar that can be worn two ways. JURIS Faux Fur Collar Short Cardigan Jacket — Plush Jacket is the $101.82-cheaper faux-fur collar cardigan in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a zip cardigan with a plush faux-fur collar that can be worn open or zipped · Diff: LANGNLU is a light-blue ribbed zip cardigan with a detachable faux-fur collar, the dupe is JURIS's faux-fur collar short cardigan jacket",
         "checkedAt": "Checked Dec 2026"
       }
     ]
