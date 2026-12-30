@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261230j";
+const ASSET_V = "20261231a";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -15461,7 +15461,8 @@ const LOOKS = [
         "price": 42.99,
         "retailer": "amazon",
         "query": "cable knit cardigan men",
-        "src": "amazon.com US$42.99"
+        "src": "amazon.com US$42.99",
+        "url": "https://www.amazon.com/dp/B08D6BP53B?tag=kim09f4-20"
       },
       "note": "The cable-knit hybrid wool shirt-cardigan he layers in Episode 8. The $43 cable-knit cardigan is the $2,072-cheaper cable knit.",
       "matchScore": "78% Silhouette Match",
@@ -15565,7 +15566,8 @@ const LOOKS = [
         "price": 42.99,
         "retailer": "amazon",
         "query": "camel suede jacket women",
-        "src": "amazon.com US$42.99"
+        "src": "amazon.com US$42.99",
+        "url": "https://www.amazon.com/dp/B0CKPZ82R5?tag=kim09f4-20"
       },
       "note": "The camel faux-suede jacket she wears with dark trousers for the Episode 7 office look. AUTOMET's faux-suede jacket is the $161-cheaper camel layer.",
       "matchScore": "82% Silhouette Match",
@@ -15587,7 +15589,8 @@ const LOOKS = [
         "price": 54.99,
         "retailer": "amazon",
         "query": "white wool coat women",
-        "src": "amazon.com US$54.99"
+        "src": "amazon.com US$54.99",
+        "url": "https://www.amazon.com/dp/B0CJFJZHMC?tag=kim09f4-20"
       },
       "note": "The tied white wool-blend coat she pairs with wide trousers in Episode 7. CHARTOU's wool coat is the $385-cheaper white belted coat.",
       "matchScore": "80% Silhouette Match",
@@ -15631,7 +15634,8 @@ const LOOKS = [
         "price": 41.99,
         "retailer": "amazon",
         "query": "black velvet dress",
-        "src": "amazon.com US$41.99"
+        "src": "amazon.com US$41.99",
+        "url": "https://www.amazon.com/dp/B0FKBCHL6N?tag=kim09f4-20"
       },
       "note": "The black velvet mini dress with puff sleeves she wears for the Episode 7 evening scene. The $42 black velvet mini is the $238-cheaper party dress.",
       "matchScore": "80% Silhouette Match",
@@ -15653,7 +15657,8 @@ const LOOKS = [
         "price": 69.99,
         "retailer": "amazon",
         "query": "cream wool jacket women",
-        "src": "amazon.com US$69.99"
+        "src": "amazon.com US$69.99",
+        "url": "https://www.amazon.com/dp/B096TS2R1H?tag=kim09f4-20"
       },
       "note": "The cream buttoned wool jacket she wears as her polished workplace layer. Allegra K's cream jacket is the $273-cheaper wool-blend jacket.",
       "matchScore": "80% Silhouette Match",
@@ -15734,7 +15739,8 @@ const LOOKS = [
         "price": 17.96,
         "retailer": "amazon",
         "query": "yellow v neck sweater women",
-        "src": "amazon.com US$17.96"
+        "src": "amazon.com US$17.96",
+        "url": "https://www.amazon.com/dp/B0H8NGP5H1?tag=kim09f4-20"
       },
       "note": "The butter-yellow V-neck sweater she wears for the Episode 1 family dinner. QUALFORT's V-neck sweater is the $30-cheaper yellow knit.",
       "matchScore": "84% Color Match",
@@ -15822,7 +15828,8 @@ const LOOKS = [
         "price": 52.99,
         "retailer": "amazon",
         "query": "brown leather trench coat women",
-        "src": "amazon.com US$52.99"
+        "src": "amazon.com US$52.99",
+        "url": "https://www.amazon.com/dp/B0D9RN65PF?tag=kim09f4-20"
       },
       "note": "The belted dark olive-brown leather coat she wears for the Episode 4 night scene. Trendy Queen's faux-leather trench is the $9,147-cheaper brown long coat.",
       "matchScore": "78% Silhouette Match",
@@ -18021,7 +18028,8 @@ const LOOKS = [
           "price": 9.98,
           "retailer": "amazon",
           "query": "pendant necklace women gold",
-          "src": "amazon.com US$9.98"
+          "src": "amazon.com US$9.98",
+          "url": "https://www.amazon.com/dp/B0FFTF9TCP?tag=kim09f4-20"
         },
         "note": "The small cat-eye pendant Jennie repeats through all five looks. The $10 dainty gold pendant is the $290-cheaper everyday necklace.",
         "matchScore": "76% Shape Match",
@@ -18043,7 +18051,8 @@ const LOOKS = [
           "price": 33.92,
           "retailer": "amazon",
           "query": "red sneakers women",
-          "src": "amazon.com US$33.92"
+          "src": "amazon.com US$33.92",
+          "url": "https://www.amazon.com/dp/B0F3J1QNTD?tag=kim09f4-20"
         },
         "note": "The red Tokyo low-top sneakers she wears to balance the ultra-feminine skirt. The $34 platform sneaker is the $56-cheaper retro trainer.",
         "matchScore": "76% Color Match",
@@ -18065,7 +18074,8 @@ const LOOKS = [
           "price": 8.97,
           "retailer": "amazon",
           "query": "gold ring women",
-          "src": "amazon.com US$8.97"
+          "src": "amazon.com US$8.97",
+          "url": "https://www.amazon.com/dp/B09C3FQD63?tag=kim09f4-20"
         },
         "note": "Her signature quilted-band Coco Crush ring, worn through the cottagecore and seaside scenes alike. The $9 gold ring stack is the $3,491-cheaper placeholder.",
         "matchScore": "70% Style Match",
@@ -18146,7 +18156,8 @@ const LOOKS = [
           "price": 45.89,
           "retailer": "amazon",
           "query": "black oversized blazer men",
-          "src": "amazon.com US$45.89"
+          "src": "amazon.com US$45.89",
+          "url": "https://www.amazon.com/dp/B0FGX7SMQ4?tag=kim09f4-20"
         },
         "note": "The dramatic dark blazer, stitched with cross patches, that opens Hyunjin's 'This & That' look. The $46 oversized black blazer is the $2,868-cheaper stand-in.",
         "matchScore": "78% Silhouette Match",
@@ -18168,7 +18179,8 @@ const LOOKS = [
           "price": 39.99,
           "retailer": "amazon",
           "query": "black high top boots men",
-          "src": "amazon.com US$39.99"
+          "src": "amazon.com US$39.99",
+          "url": "https://www.amazon.com/dp/B0CD7NCLS9?tag=kim09f4-20"
         },
         "note": "The towering high-top leather boots that ground the blazer silhouette. The $40 high-top combat boot is the $1,442-cheaper black boot.",
         "matchScore": "76% Silhouette Match",
@@ -18292,7 +18304,8 @@ const LOOKS = [
           "price": 8.99,
           "retailer": "amazon",
           "query": "white cropped tank top women",
-          "src": "amazon.com US$8.99"
+          "src": "amazon.com US$8.99",
+          "url": "https://www.amazon.com/dp/B0G13X5K6S?tag=kim09f4-20"
         },
         "note": "The zip-front scuba tank that opens Joy's all-white space-age outfit. The $9 double-lined square-neck tank is the $290-cheaper white top.",
         "matchScore": "80% Silhouette Match",
@@ -18314,7 +18327,8 @@ const LOOKS = [
           "price": 39.99,
           "retailer": "amazon",
           "query": "white wide leg trousers women",
-          "src": "amazon.com US$39.99"
+          "src": "amazon.com US$39.99",
+          "url": "https://www.amazon.com/dp/B0GMMNPFS5?tag=kim09f4-20"
         },
         "note": "The low-rise, ellipse-zipped twill trousers she wears with the scuba tank. The $40 high-waisted wide-leg trouser is the $736-cheaper white pant.",
         "matchScore": "78% Silhouette Match",
@@ -18756,7 +18770,8 @@ const LOOKS = [
           "price": 42.99,
           "retailer": "amazon",
           "query": "brown faux leather jacket women",
-          "src": "amazon.com US$42.99"
+          "src": "amazon.com US$42.99",
+          "url": "https://www.amazon.com/dp/B0CT8KNZMT?tag=kim09f4-20"
         },
         "note": "The brown leather safari jacket she wears over a cable vest for the cosy-and-edgy office look. The $43 oversized faux leather jacket is the $201-cheaper brown layer.",
         "matchScore": "80% Silhouette Match",
@@ -18882,7 +18897,8 @@ const LOOKS = [
           "price": 34.99,
           "retailer": "amazon",
           "query": "plaid shirt men",
-          "src": "amazon.com US$34.99"
+          "src": "amazon.com US$34.99",
+          "url": "https://www.amazon.com/dp/B07XF9D1Z8?tag=kim09f4-20"
         },
         "note": "The cream wool-cotton check shirt that opens episode 1 in the practice room. The $35 cotton flannel shirt is the $113-cheaper check layer.",
         "matchScore": "80% Pattern Match",
@@ -18904,7 +18920,8 @@ const LOOKS = [
           "price": 79.99,
           "retailer": "amazon",
           "query": "duffle coat men",
-          "src": "amazon.com US$79.99"
+          "src": "amazon.com US$79.99",
+          "url": "https://www.amazon.com/dp/B0HW7CT5XD?tag=kim09f4-20"
         },
         "note": "The dark navy wool hooded duffel coat he wears for the episode 3 winter tailoring scene. The $80 hooded toggle duffle coat is the $87-cheaper navy coat.",
         "matchScore": "80% Silhouette Match",
@@ -18948,7 +18965,8 @@ const LOOKS = [
           "price": 54.99,
           "retailer": "amazon",
           "query": "belted jacket men",
-          "src": "amazon.com US$54.99"
+          "src": "amazon.com US$54.99",
+          "url": "https://www.amazon.com/dp/B09J189XB7?tag=kim09f4-20"
         },
         "note": "The sharp black double-collar jacket with a belted hem from episode 6. The $55 belted trench jacket is the $228-cheaper black structured layer.",
         "matchScore": "76% Silhouette Match",
@@ -18970,7 +18988,8 @@ const LOOKS = [
           "price": 59.99,
           "retailer": "amazon",
           "query": "wool blouson jacket men",
-          "src": "amazon.com US$59.99"
+          "src": "amazon.com US$59.99",
+          "url": "https://www.amazon.com/dp/B00FX9ZQ1Q?tag=kim09f4-20"
         },
         "note": "The brown soft-grain wool blouson he wears for the utilitarian campus look. The $60 wool-blend zip jacket is the $52-cheaper brown blouson.",
         "matchScore": "80% Silhouette Match",
@@ -19052,7 +19071,8 @@ const LOOKS = [
           "price": 20.0,
           "retailer": "amazon",
           "query": "charcoal zip hoodie men",
-          "src": "amazon.com US$20.00"
+          "src": "amazon.com US$20.00",
+          "url": "https://www.amazon.com/dp/B00JUMFCDY?tag=kim09f4-20"
         },
         "note": "The charcoal rib-knit zip-up he layers for the episode 2 practice room scene. The $20 full-zip fleece hoodie is the $60-cheaper charcoal hoodie.",
         "matchScore": "80% Silhouette Match",
@@ -19074,7 +19094,8 @@ const LOOKS = [
           "price": 31.99,
           "retailer": "amazon",
           "query": "cropped bomber jacket men",
-          "src": "amazon.com US$31.99"
+          "src": "amazon.com US$31.99",
+          "url": "https://www.amazon.com/dp/B07VCJMHX4?tag=kim09f4-20"
         },
         "note": "The cropped bomber with shirred sides he pairs with the khaki messenger bag in episode 3. The $32 lightweight bomber is the $140-cheaper cropped jacket.",
         "matchScore": "78% Silhouette Match",
@@ -19096,7 +19117,8 @@ const LOOKS = [
           "price": 32.99,
           "retailer": "amazon",
           "query": "khaki messenger bag",
-          "src": "amazon.com US$32.99"
+          "src": "amazon.com US$32.99",
+          "url": "https://www.amazon.com/dp/B00DO1249C?tag=kim09f4-20"
         },
         "note": "The khaki washed-cotton messenger bag that carries his music books through episodes 3–4. The $33 canvas military satchel is the $85-cheaper khaki messenger.",
         "matchScore": "82% Silhouette Match",
@@ -19118,7 +19140,8 @@ const LOOKS = [
           "price": 39.98,
           "retailer": "amazon",
           "query": "bomber jacket men",
-          "src": "amazon.com US$39.98"
+          "src": "amazon.com US$39.98",
+          "url": "https://www.amazon.com/dp/B07VMFMGWK?tag=kim09f4-20"
         },
         "note": "The textured corduroy-collar bomber he wears for the brooding episode 4 scene. The $40 padded zip bomber is the $571-cheaper dark bomber.",
         "matchScore": "76% Silhouette Match",
@@ -19140,7 +19163,8 @@ const LOOKS = [
           "price": 39.98,
           "retailer": "amazon",
           "query": "black puffer jacket men",
-          "src": "amazon.com US$39.98"
+          "src": "amazon.com US$39.98",
+          "url": "https://www.amazon.com/dp/B08BL4J1HM?tag=kim09f4-20"
         },
         "note": "The charcoal puffer jacket that keeps his episode 5 silhouette sharp and structured outdoors. The $40 waterproof puffer is the $145-cheaper winter coat.",
         "matchScore": "80% Silhouette Match",
@@ -21571,7 +21595,8 @@ const LOOKS = [
           "price": 29.99,
           "retailer": "amazon",
           "query": "pussy bow blouse women",
-          "src": "amazon.com US$29.99"
+          "src": "amazon.com US$29.99",
+          "url": "https://www.amazon.com/dp/B0FQNXP81K?tag=kim09f4-20"
         },
         "note": "The soft peach blouse tied in a bow at the neck from her pastel street look. CUPSHE's pussy-bow blouse is the $2,040-cheaper version of the same romantic neckline.",
         "matchScore": "78% Silhouette Match",
@@ -21593,7 +21618,8 @@ const LOOKS = [
           "price": 72.99,
           "retailer": "amazon",
           "query": "balmain houndstooth tweed jacket",
-          "src": "amazon.com US$72.99"
+          "src": "amazon.com US$72.99",
+          "url": "https://www.amazon.com/dp/B0CPJK5YR3?tag=kim09f4-20"
         },
         "note": "The houndstooth tweed jacket that opens her executive look in episode 10. PJ PAUL JONES' tweed jacket is the $782-cheaper houndstooth layer.",
         "matchScore": "80% Silhouette Match",
@@ -21615,7 +21641,8 @@ const LOOKS = [
           "price": 24.97,
           "retailer": "amazon",
           "query": "tweed mini skirt women",
-          "src": "amazon.com US$24.97"
+          "src": "amazon.com US$24.97",
+          "url": "https://www.amazon.com/dp/B0GM6KWJPR?tag=kim09f4-20"
         },
         "note": "The matching high-waisted pleated tweed mini that finishes the houndstooth set. The $25 plaid wool mini skirt is the high-waisted stand-in.",
         "matchScore": "76% Silhouette Match",
@@ -21637,7 +21664,8 @@ const LOOKS = [
           "price": 12.98,
           "retailer": "amazon",
           "query": "shoulder bag women",
-          "src": "amazon.com US$12.98"
+          "src": "amazon.com US$12.98",
+          "url": "https://www.amazon.com/dp/B0DKN1LSLL?tag=kim09f4-20"
         },
         "note": "The small off-white nappa shoulder bag she carries through her pastel stroll look. The $13 hobo shoulder bag is the $2,187-cheaper everyday carry.",
         "matchScore": "72% Style Match",
@@ -21659,7 +21687,8 @@ const LOOKS = [
           "price": 29.96,
           "retailer": "amazon",
           "query": "pointed toe pumps women",
-          "src": "amazon.com US$29.96"
+          "src": "amazon.com US$29.96",
+          "url": "https://www.amazon.com/dp/B0FDKKT44X?tag=kim09f4-20"
         },
         "note": "The woven pastel Rockstud pumps that carry the head-to-toe Valentino look. The $30 pointed-toe pump is the $1,220-cheaper heel.",
         "matchScore": "76% Silhouette Match",
@@ -21742,7 +21771,8 @@ const LOOKS = [
           "price": 37.98,
           "retailer": "amazon",
           "query": "cropped bomber jacket women",
-          "src": "amazon.com US$37.98"
+          "src": "amazon.com US$37.98",
+          "url": "https://www.amazon.com/dp/B0D6766PT7?tag=kim09f4-20"
         },
         "note": "The cropped bomber she layers over the pink cardigan for the office-to-street scenes. The $38 cropped varsity bomber is the $557-cheaper layer.",
         "matchScore": "80% Silhouette Match",
@@ -21764,7 +21794,8 @@ const LOOKS = [
           "price": 34.99,
           "retailer": "amazon",
           "query": "striped cardigan women",
-          "src": "amazon.com US$34.99"
+          "src": "amazon.com US$34.99",
+          "url": "https://www.amazon.com/dp/B0FMDKP3FL?tag=kim09f4-20"
         },
         "note": "The pink zigzag knit cardigan that peeks out under the bomber. Trendy Queen's striped cardigan is the $57-cheaper striped knit.",
         "matchScore": "82% Silhouette Match",
@@ -21786,7 +21817,8 @@ const LOOKS = [
           "price": 26.01,
           "retailer": "amazon",
           "query": "hobo bag women",
-          "src": "amazon.com US$26.01"
+          "src": "amazon.com US$26.01",
+          "url": "https://www.amazon.com/dp/B0CNZDMHZ4?tag=kim09f4-20"
         },
         "note": "The slouchy olive Flamenco purse knotted at the strap — the one luxury bag in her work rotation. The $26 hobo is the $3,964-cheaper slouchy shoulder bag.",
         "matchScore": "74% Silhouette Match",
@@ -21808,7 +21840,8 @@ const LOOKS = [
           "price": 44.99,
           "retailer": "amazon",
           "query": "brown suede jacket women",
-          "src": "amazon.com US$44.99"
+          "src": "amazon.com US$44.99",
+          "url": "https://www.amazon.com/dp/B0FB8KLRC2?tag=kim09f4-20"
         },
         "note": "The camel suede jacket she wears for her effortlessly chic office look in episode 9. The $45 faux-suede jacket is the $725-cheaper suede layer.",
         "matchScore": "78% Silhouette Match",
@@ -21830,7 +21863,8 @@ const LOOKS = [
           "price": 24.64,
           "retailer": "amazon",
           "query": "yellow cardigan women",
-          "src": "amazon.com US$24.64"
+          "src": "amazon.com US$24.64",
+          "url": "https://www.amazon.com/dp/B0FZTDHGR4?tag=kim09f4-20"
         },
         "note": "The bright yellow embellished alpaca cardigan she closes the drama in at the team meeting. The $25 button-up knit cardigan is the $255-cheaper yellow layer.",
         "matchScore": "76% Silhouette Match",
@@ -21913,7 +21947,8 @@ const LOOKS = [
           "price": 47.49,
           "retailer": "amazon",
           "query": "tweed jacket women",
-          "src": "amazon.com US$47.49"
+          "src": "amazon.com US$47.49",
+          "url": "https://www.amazon.com/dp/B0DDXQ1V2C?tag=kim09f4-20"
         },
         "note": "The grid-pattern jacket beaded with crystal-like embellishments from her opening look. The $47 cropped tweed blazer is the $4,420-cheaper structured layer.",
         "matchScore": "76% Silhouette Match",
@@ -21935,7 +21970,8 @@ const LOOKS = [
           "price": 24.99,
           "retailer": "amazon",
           "query": "white ruffle blouse women",
-          "src": "amazon.com US$24.99"
+          "src": "amazon.com US$24.99",
+          "url": "https://www.amazon.com/dp/B0GFN2GVG5?tag=kim09f4-20"
         },
         "note": "The ruffled high-neck shirt she layers under the grid jacket for a romantic neckline. The $25 ruffle blouse is the $1,209-cheaper shirt.",
         "matchScore": "78% Silhouette Match",
@@ -21957,7 +21993,8 @@ const LOOKS = [
           "price": 29.99,
           "retailer": "amazon",
           "query": "tweed mini skirt women",
-          "src": "amazon.com US$29.99"
+          "src": "amazon.com US$29.99",
+          "url": "https://www.amazon.com/dp/B0H6B2N5X1?tag=kim09f4-20"
         },
         "note": "The matching grid-pattern mini skirt that makes the set. The $30 high-waisted plaid mini is the $977-cheaper skirt.",
         "matchScore": "78% Silhouette Match",
@@ -21979,7 +22016,8 @@ const LOOKS = [
           "price": 26.99,
           "retailer": "amazon",
           "query": "brown leather shoulder bag women",
-          "src": "amazon.com US$26.99"
+          "src": "amazon.com US$26.99",
+          "url": "https://www.amazon.com/dp/B0DRZRFR37?tag=kim09f4-20"
         },
         "note": "The small Vain shoulder bag that completes the eye-catching set. The $27 slouchy brown shoulder bag is the $4,183-cheaper everyday carry.",
         "matchScore": "72% Style Match",
@@ -22001,7 +22039,8 @@ const LOOKS = [
           "price": 42.99,
           "retailer": "amazon",
           "query": "brown faux leather jacket women",
-          "src": "amazon.com US$42.99"
+          "src": "amazon.com US$42.99",
+          "url": "https://www.amazon.com/dp/B0CT8KNZMT?tag=kim09f4-20"
         },
         "note": "The black lambskin leather jacket she wears for the edgier scene. The $43 oversized faux-leather jacket is the $316-cheaper leather layer.",
         "matchScore": "80% Silhouette Match",
@@ -22081,7 +22120,8 @@ const LOOKS = [
           "price": 38.99,
           "retailer": "amazon",
           "query": "black embellished mini dress women",
-          "src": "amazon.com US$38.99"
+          "src": "amazon.com US$38.99",
+          "url": "https://www.amazon.com/dp/B0GKNPR7R5?tag=kim09f4-20"
         },
         "note": "The black crepe mini dress with crystal-embellished cuffs that she wore for the press conference. The $39 sparkly bodycon mini is the $477-cheaper black dress.",
         "matchScore": "80% Silhouette Match",
@@ -22103,7 +22143,8 @@ const LOOKS = [
           "price": 12.99,
           "retailer": "amazon",
           "query": "gold crystal earrings women",
-          "src": "amazon.com US$12.99"
+          "src": "amazon.com US$12.99",
+          "url": "https://www.amazon.com/dp/B0GWDTMKNX?tag=kim09f4-20"
         },
         "note": "The pear-cut diamond drop earrings that added the sparkle to the all-black look. The $13 crystal drop earrings are the $9,337-cheaper sparkle.",
         "matchScore": "70% Style Match",
@@ -22125,7 +22166,8 @@ const LOOKS = [
           "price": 35.99,
           "retailer": "amazon",
           "query": "white platform sandals women",
-          "src": "amazon.com US$35.99"
+          "src": "amazon.com US$35.99",
+          "url": "https://www.amazon.com/dp/B0DLHY9WHW?tag=kim09f4-20"
         },
         "note": "The black platform sandals that finished the polished press-conference look. The $36 chunky platform sandal is the $1,075-cheaper black heel.",
         "matchScore": "78% Silhouette Match",
@@ -22206,7 +22248,8 @@ const LOOKS = [
           "price": 31.99,
           "retailer": "amazon",
           "query": "red knit top women",
-          "src": "amazon.com US$31.99"
+          "src": "amazon.com US$31.99",
+          "url": "https://www.amazon.com/dp/B0FNMPQW1K?tag=kim09f4-20"
         },
         "note": "The tied red knit layer Seoyeon wears over the sleeveless top. The $32 V-neck sweater is the $388-cheaper red knit.",
         "matchScore": "76% Style Match",
@@ -22228,7 +22271,8 @@ const LOOKS = [
           "price": 9.99,
           "retailer": "amazon",
           "query": "red sleeveless top women",
-          "src": "amazon.com US$9.99"
+          "src": "amazon.com US$9.99",
+          "url": "https://www.amazon.com/dp/B0FZKH4MFQ?tag=kim09f4-20"
         },
         "note": "The red sleeveless top with contrast buttons that anchors the whole look. The $10 ribbed sleeveless top is the $28-cheaper red tank.",
         "matchScore": "80% Silhouette Match",
@@ -22250,7 +22294,8 @@ const LOOKS = [
           "price": 26.99,
           "retailer": "amazon",
           "query": "ribbed track pants women",
-          "src": "amazon.com US$26.99"
+          "src": "amazon.com US$26.99",
+          "url": "https://www.amazon.com/dp/B0C3HVHVPL?tag=kim09f4-20"
         },
         "note": "The cherry-red ribbed track pants that give Seoyeon the sporty silhouette. The $27 ribbed lounge set is the $573-cheaper ribbed bottom.",
         "matchScore": "78% Silhouette Match",
@@ -22272,7 +22317,8 @@ const LOOKS = [
           "price": 45.99,
           "retailer": "amazon",
           "query": "suede loafers women",
-          "src": "amazon.com US$45.99"
+          "src": "amazon.com US$45.99",
+          "url": "https://www.amazon.com/dp/B0FF456MK9?tag=kim09f4-20"
         },
         "note": "The suede Oakley Factory Team shoes that ground the bright red outfit. The $46 suede penny loafers are the $23-cheaper casual shoe.",
         "matchScore": "80% Silhouette Match",
@@ -22353,7 +22399,8 @@ const LOOKS = [
           "price": 9.99,
           "retailer": "amazon",
           "query": "pink tank top women",
-          "src": "amazon.com US$9.99"
+          "src": "amazon.com US$9.99",
+          "url": "https://www.amazon.com/dp/B0DXP789L1?tag=kim09f4-20"
         },
         "note": "The pink double-layer tank top Asa layers for the café scene. The $10 double-lined square-neck tank is the $390-cheaper pink top.",
         "matchScore": "80% Silhouette Match",
@@ -22375,7 +22422,8 @@ const LOOKS = [
           "price": 9.99,
           "retailer": "amazon",
           "query": "pink shorts women",
-          "src": "amazon.com US$9.99"
+          "src": "amazon.com US$9.99",
+          "url": "https://www.amazon.com/dp/B0DQBCHX8P?tag=kim09f4-20"
         },
         "note": "The pink striped micro shorts that turn the tank top into a pastel-punk set. The $10 high-waisted cotton short is the $55-cheaper pink bottom.",
         "matchScore": "78% Silhouette Match",
@@ -22397,7 +22445,8 @@ const LOOKS = [
           "price": 17.99,
           "retailer": "amazon",
           "query": "faux fur belt",
-          "src": "amazon.com US$17.99"
+          "src": "amazon.com US$17.99",
+          "url": "https://www.amazon.com/dp/B0FVFSH8HR?tag=kim09f4-20"
         },
         "note": "The fluffy faux-fur pouch belt she clips over the shorts. The $18 faux-fur belt is the $28-cheaper fluffy accent.",
         "matchScore": "80% Style Match",
@@ -22419,7 +22468,8 @@ const LOOKS = [
           "price": 8.99,
           "retailer": "amazon",
           "query": "star ring women",
-          "src": "amazon.com US$8.99"
+          "src": "amazon.com US$8.99",
+          "url": "https://www.amazon.com/dp/B0F43VG86R?tag=kim09f4-20"
         },
         "note": "The purple star ring that finishes the pastel-punk look. The $9 star-and-moon spinner ring is the $44-cheaper statement ring.",
         "matchScore": "74% Style Match",
@@ -22500,7 +22550,8 @@ const LOOKS = [
           "price": 33.99,
           "retailer": "amazon",
           "query": "yellow jacket women",
-          "src": "amazon.com US$33.99"
+          "src": "amazon.com US$33.99",
+          "url": "https://www.amazon.com/dp/B0D78K41ZK?tag=kim09f4-20"
         },
         "note": "The vibrant yellow jacket that gives Winter her citrus pop against the surreal backdrop. The $34 cropped bomber is the $111-cheaper yellow layer.",
         "matchScore": "80% Silhouette Match",
@@ -22522,7 +22573,8 @@ const LOOKS = [
           "price": 33.99,
           "retailer": "amazon",
           "query": "satin midi skirt pink",
-          "src": "amazon.com US$33.99"
+          "src": "amazon.com US$33.99",
+          "url": "https://www.amazon.com/dp/B0DRV142M1?tag=kim09f4-20"
         },
         "note": "The pink satin midi skirt with lace trim that softens the yellow jacket. The $34 high-waisted satin midi skirt is the $33-cheaper slip skirt.",
         "matchScore": "76% Silhouette Match",
@@ -22544,7 +22596,8 @@ const LOOKS = [
           "price": 40.99,
           "retailer": "amazon",
           "query": "platform boots women",
-          "src": "amazon.com US$40.99"
+          "src": "amazon.com US$40.99",
+          "url": "https://www.amazon.com/dp/B0F4QBMLHT?tag=kim09f4-20"
         },
         "note": "The yellow ostrich lace-up boot heels that make the look's sharp, unconventional edge. The $41 lace-up platform boot is the $639-cheaper boot.",
         "matchScore": "76% Silhouette Match",
@@ -22566,7 +22619,8 @@ const LOOKS = [
           "price": 13.98,
           "retailer": "amazon",
           "query": "garter belt",
-          "src": "amazon.com US$13.98"
+          "src": "amazon.com US$13.98",
+          "url": "https://www.amazon.com/dp/B06WRQW2W5?tag=kim09f4-20"
         },
         "note": "The lace garter belt she wears over the tights for the fairy-grunge edge. The $14 lace garter belt set is the $94-cheaper accessory.",
         "matchScore": "80% Style Match",
@@ -22646,7 +22700,8 @@ const LOOKS = [
           "price": 29.58,
           "retailer": "amazon",
           "query": "floral mini dress women",
-          "src": "amazon.com US$29.58"
+          "src": "amazon.com US$29.58",
+          "url": "https://www.amazon.com/dp/B0FVMD37RM?tag=kim09f4-20"
         },
         "note": "The white floral mini dress that Chaeryeong's stylist reworked into a 3D floral top. The $30 eyelet floral mini dress is the $159-cheaper white floral dress.",
         "matchScore": "80% Silhouette Match",
@@ -22668,7 +22723,8 @@ const LOOKS = [
           "price": 9.99,
           "retailer": "amazon",
           "query": "white lace leggings women",
-          "src": "amazon.com US$9.99"
+          "src": "amazon.com US$9.99",
+          "url": "https://www.amazon.com/dp/B0FGDBZWQ2?tag=kim09f4-20"
         },
         "note": "The white lace bowknot short leggings that add the balletcore layer under the mini dress. The $10 lace tights are the $49-cheaper white lace layer.",
         "matchScore": "76% Silhouette Match",
@@ -22690,7 +22746,8 @@ const LOOKS = [
           "price": 35.99,
           "retailer": "amazon",
           "query": "white platform sandals women",
-          "src": "amazon.com US$35.99"
+          "src": "amazon.com US$35.99",
+          "url": "https://www.amazon.com/dp/B0G6YLPBMP?tag=kim09f4-20"
         },
         "note": "The chunky white platform fisherman sandals that ground the delicate dress. The $36 chunky platform sandal is the $93-cheaper white platform.",
         "matchScore": "78% Silhouette Match",
@@ -22712,7 +22769,8 @@ const LOOKS = [
           "price": 15.89,
           "retailer": "amazon",
           "query": "orb necklace",
-          "src": "amazon.com US$15.89"
+          "src": "amazon.com US$15.89",
+          "url": "https://www.amazon.com/dp/B01LZ9P3LN?tag=kim09f4-20"
         },
         "note": "The orb-charm necklace that adds the punk note to the fairy-grunge look. The $16 Saturn pendant necklace is the $577-cheaper orb-charm stand-in.",
         "matchScore": "76% Shape Match",
@@ -25144,7 +25202,8 @@ const LOOKS = [
           "price": 39.99,
           "retailer": "amazon",
           "query": "women black blazer",
-          "src": "amazon.com US$39.99"
+          "src": "amazon.com US$39.99",
+          "url": "https://www.amazon.com/dp/B0GH7HBNQ3?tag=kim09f4-20"
         },
         "note": "The sharply tailored jacket that turns Hui-ju's finale wardrobe into power dressing — single-breasted, waist-nipped and all black. The $40 work blazer is the same clean tailored silhouette at $2,455 less.",
         "matchScore": "78% Silhouette Match",
@@ -25166,7 +25225,8 @@ const LOOKS = [
           "price": 32.98,
           "retailer": "amazon",
           "query": "black wool midi skirt women",
-          "src": "amazon.com US$32.98"
+          "src": "amazon.com US$32.98",
+          "url": "https://www.amazon.com/dp/B0FXKPFK7Z?tag=kim09f4-20"
         },
         "note": "The matching wool midi skirt that keeps the black suit a column from waist to calf. The $33 high-waisted wool-blend midi is the $1,112-cheaper match.",
         "matchScore": "76% Silhouette Match",
@@ -25188,7 +25248,8 @@ const LOOKS = [
           "price": 22.5,
           "retailer": "amazon",
           "query": "black leather belt women",
-          "src": "amazon.com US$22.50"
+          "src": "amazon.com US$22.50",
+          "url": "https://www.amazon.com/dp/B0FDWQY6GN?tag=kim09f4-20"
         },
         "note": "The wide laser-cut leather belt Alaïa made the signature waist piece of the look. The $23 genuine leather belt is the $1,378-cheaper black waist belt.",
         "matchScore": "72% Style Match",
@@ -25210,7 +25271,8 @@ const LOOKS = [
           "price": 69.99,
           "retailer": "amazon",
           "query": "black leather tote bag women",
-          "src": "amazon.com US$69.99"
+          "src": "amazon.com US$69.99",
+          "url": "https://www.amazon.com/dp/B08K4PW2R8?tag=kim09f4-20"
         },
         "note": "The structured black Mini Marlene Day tote she carries on her arm through the finale. The $70 genuine leather tote is the $3,625-cheaper black work tote.",
         "matchScore": "76% Silhouette Match",
@@ -25292,7 +25354,8 @@ const LOOKS = [
           "price": 19.99,
           "retailer": "amazon",
           "query": "floral knit vest women",
-          "src": "amazon.com US$19.99"
+          "src": "amazon.com US$19.99",
+          "url": "https://www.amazon.com/dp/B0G4PK43KP?tag=kim09f4-20"
         },
         "note": "The floral jacquard vest Yu-mi layers over a plain white tee in the at-home scenes. The $20 floral knit sweater vest is the $284-cheaper cottagecore layer.",
         "matchScore": "78% Silhouette Match",
@@ -25314,7 +25377,8 @@ const LOOKS = [
           "price": 9.99,
           "retailer": "amazon",
           "query": "pleated blouse women",
-          "src": "amazon.com US$9.99"
+          "src": "amazon.com US$9.99",
+          "url": "https://www.amazon.com/dp/B0FXX8DYW5?tag=kim09f4-20"
         },
         "note": "The light green pleated blouse she wears belted for the finale travel. The $10 pleated chiffon blouse is the $117-cheaper soft blouse.",
         "matchScore": "74% Silhouette Match",
@@ -25336,7 +25400,8 @@ const LOOKS = [
           "price": 26.01,
           "retailer": "amazon",
           "query": "brown leather shoulder bag women",
-          "src": "amazon.com US$26.01"
+          "src": "amazon.com US$26.01",
+          "url": "https://www.amazon.com/dp/B0CNZDMHZ4?tag=kim09f4-20"
         },
         "note": "The brown belted leather top-handle bag that finishes Yu-mi's quiet-luxury looks. HOXIS's slouchy shoulder bag is the $2,369-cheaper everyday brown bag.",
         "matchScore": "76% Silhouette Match",
@@ -25358,7 +25423,8 @@ const LOOKS = [
           "price": 19.99,
           "retailer": "amazon",
           "query": "striped long sleeve tshirt women",
-          "src": "amazon.com US$19.99"
+          "src": "amazon.com US$19.99",
+          "url": "https://www.amazon.com/dp/B0FLLK7HBC?tag=kim09f4-20"
         },
         "note": "The burgundy-and-navy striped long-sleeve tee that is Yu-mi's everyday uniform. The $20 striped long-sleeve top is the $48-cheaper version.",
         "matchScore": "78% Shade Match",
@@ -25380,7 +25446,8 @@ const LOOKS = [
           "price": 28.99,
           "retailer": "amazon",
           "query": "wide leg jeans women",
-          "src": "amazon.com US$28.99"
+          "src": "amazon.com US$28.99",
+          "url": "https://www.amazon.com/dp/B0F59X8FVQ?tag=kim09f4-20"
         },
         "note": "The wide relaxed-fit jeans in stone navy she pairs with a crisp cream shirt in episode 5. The $29 wide-leg jean is the $34-cheaper relaxed denim.",
         "matchScore": "80% Silhouette Match",
@@ -25462,7 +25529,8 @@ const LOOKS = [
           "price": 55.96,
           "retailer": "amazon",
           "query": "women cashmere coat",
-          "src": "amazon.com US$55.96"
+          "src": "amazon.com US$55.96",
+          "url": "https://www.amazon.com/dp/B0CG6D4X7L?tag=kim09f4-20"
         },
         "note": "The soft, structured coat Geum-bo wears for the undercover office days — bought in both beige and chocolate. The $56 long wool-blend coat is the $28-cheaper tailored coat.",
         "matchScore": "76% Silhouette Match",
@@ -25484,7 +25552,8 @@ const LOOKS = [
           "price": 43.2,
           "retailer": "amazon",
           "query": "oversized wool half coat women",
-          "src": "amazon.com US$43.20"
+          "src": "amazon.com US$43.20",
+          "url": "https://www.amazon.com/dp/B09JSGGVTP?tag=kim09f4-20"
         },
         "note": "The dramatic boxy half coat with a tall collar that gives Geum-bo's silhouette its edge. The $43 oversized wool-blend coat is the $129-cheaper boxy coat.",
         "matchScore": "78% Silhouette Match",
@@ -25506,7 +25575,8 @@ const LOOKS = [
           "price": 55.99,
           "retailer": "amazon",
           "query": "alpaca coat women",
-          "src": "amazon.com US$55.99"
+          "src": "amazon.com US$55.99",
+          "url": "https://www.amazon.com/dp/B0DFXRJKCT?tag=kim09f4-20"
         },
         "note": "The fuzzy alpaca-blend coat she pulls on for the tense episode 15 stakeout. The $56 long wool-blend coat is the $221-cheaper cocooning coat.",
         "matchScore": "76% Silhouette Match",
@@ -25528,7 +25598,8 @@ const LOOKS = [
           "price": 62.99,
           "retailer": "amazon",
           "query": "grey long wool coat women",
-          "src": "amazon.com US$62.99"
+          "src": "amazon.com US$62.99",
+          "url": "https://www.amazon.com/dp/B0DJV9LJFD?tag=kim09f4-20"
         },
         "note": "The sharp, collarless grey coat Geum-bo wears into the final showdown in episode 16. The $63 grey wool-blend midi coat is the $548-cheaper clean-lined coat.",
         "matchScore": "78% Silhouette Match",
@@ -25550,7 +25621,8 @@ const LOOKS = [
           "price": 59.38,
           "retailer": "amazon",
           "query": "navy wool coat women",
-          "src": "amazon.com US$59.38"
+          "src": "amazon.com US$59.38",
+          "url": "https://www.amazon.com/dp/B0DJVBJ5BV?tag=kim09f4-20"
         },
         "note": "The structured navy coat that closes the series for Geum-bo. The $59 long wool-blend peacoat is the $707-cheaper navy tailored coat.",
         "matchScore": "76% Silhouette Match",
@@ -25632,7 +25704,8 @@ const LOOKS = [
           "price": 54.98,
           "retailer": "amazon",
           "query": "teddy bear coat women",
-          "src": "amazon.com US$54.98"
+          "src": "amazon.com US$54.98",
+          "url": "https://www.amazon.com/dp/B07X1HGQHZ?tag=kim09f4-20"
         },
         "note": "The plush oversized teddy coat that opens Sarah's off-duty elite look in episode 1. The $55 fuzzy fleece coat is the $1,027-cheaper teddy lookalike.",
         "matchScore": "80% Silhouette Match",
