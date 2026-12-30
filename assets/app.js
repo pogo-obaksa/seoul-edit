@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261230i";
+const ASSET_V = "20261230j";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -6703,7 +6703,7 @@ const LOOKS = [
       {
         role: "Cream shearling jacket",
         original: { brand: "Maje", name: "Short Shearling Coat — Beige", query: "maje short shearling coat", price: 2279, src: "maje.com US$2,279" },
-        dupe: { brand: "Amazon", name: "Faux Shearling Jacket", price: 65, retailer: "amazon", query: "faux shearling jacket", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Faux Shearling Jacket", price: 65, retailer: "amazon", query: "faux shearling jacket", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D9GJ69BV?tag=kim09f4-20" },
         note: "The cream teddy-shearling jacket is the softest piece in the lineup. A faux shearling jacket from Amazon gives the same fluffy volume for a fraction of the price.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: short cream shearling-effect jacket with a collar · Diff: dupe pile is shorter and sheds a little at first",
@@ -6712,7 +6712,7 @@ const LOOKS = [
       {
         role: "Suede mini boots",
         original: { brand: "UGG", name: "Classic Mini Heritage Boot", query: "ugg classic mini heritage boot", price: 256, src: "ugg.com US$256" },
-        dupe: { brand: "Amazon", name: "Suede Mini Boots", price: 55, retailer: "amazon", query: "suede mini boots", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Suede Mini Boots", price: 55, retailer: "amazon", query: "suede mini boots", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D9S3XNNK?tag=kim09f4-20" },
         note: "The tan suede mini boot that every member pairs with bare legs or tights. Amazon's suede mini boots share the shape but not the sheepskin lining.",
         matchScore: "86% Silhouette Match",
         compareNote: "Same: ankle-height suede boot with a rounded toe · Diff: dupe is unlined and has a thinner sole",
@@ -6721,7 +6721,7 @@ const LOOKS = [
       {
         role: "Fur-trimmed beanie",
         original: { brand: "Acne Studios", name: "Face Logo Beanie", query: "acne studios face logo beanie", price: 207, src: "acnestudios.com US$207" },
-        dupe: { brand: "Amazon", name: "Fur Beanie", price: 18, retailer: "amazon", query: "fur beanie", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Fur Beanie", price: 18, retailer: "amazon", query: "fur beanie", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B097YMJGR2?tag=kim09f4-20" },
         note: "The beanie, cap and fur-trimmed hat in the group shot are the streetwear finish. A plain fur-styled beanie from Amazon is a cheap way to try it.",
         matchScore: "78% Silhouette Match",
         compareNote: "Same: soft knit beanie with a fur or faux-fur edge · Diff: dupe knit is acrylic and loses shape faster",
@@ -6764,7 +6764,7 @@ const LOOKS = [
       {
         role: "Black zip hoodie",
         original: { brand: "Nike", name: "Solo Swoosh Full-Zip Hoodie", query: "nike solo swoosh zip hoodie", price: 110, src: "nike.com US$110" },
-        dupe: { brand: "Amazon", name: "Oversized Zip Up Hoodie", price: 35, retailer: "amazon", query: "oversized zip up hoodie", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Oversized Zip Up Hoodie", price: 35, retailer: "amazon", query: "oversized zip up hoodie", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0H7SZF5NY?tag=kim09f4-20" },
         note: "The black zip hoodie worn open over a white tank. Both are relaxed cotton fleece; the dupe is lighter and the zipper is flimsier.",
         matchScore: "86% Silhouette Match",
         compareNote: "Same: relaxed black zip-up hoodie with a raw hem finish · Diff: dupe fleece is thinner and less boxy",
@@ -6773,7 +6773,7 @@ const LOOKS = [
       {
         role: "White ribbed tank",
         original: { brand: "COS", name: "Slim Ribbed Cotton Tank Top", query: "cos ribbed tank top", price: 25, src: "cos.com US$25" },
-        dupe: { brand: "Amazon", name: "White Ribbed Tank Top", price: 12, retailer: "amazon", query: "white ribbed tank top women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "White Ribbed Tank Top", price: 12, retailer: "amazon", query: "white ribbed tank top women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0CPPFB8CB?tag=kim09f4-20" },
         note: "The white scoop-neck tank showing at the neckline is what keeps the hoodie from looking grey. Basic ribbed tanks are nearly identical across brands.",
         matchScore: "88% Silhouette Match",
         compareNote: "Same: fitted white ribbed scoop-neck tank · Diff: dupe cotton is thinner and stretches faster",
@@ -6782,7 +6782,7 @@ const LOOKS = [
       {
         role: "Black shoulder bag",
         original: { brand: "COACH", name: "Tabby Shoulder Bag 26", query: "coach tabby shoulder bag 26", price: 475, src: "coach.com US$475" },
-        dupe: { brand: "Amazon", name: "Structured Vegan Leather Shoulder Bag", price: 36, retailer: "amazon", query: "structured vegan leather shoulder bag black", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Structured Vegan Leather Shoulder Bag", price: 36, retailer: "amazon", query: "structured vegan leather shoulder bag black", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0DKWVCCFK?tag=kim09f4-20" },
         note: "The small structured black bag on the shoulder. The Amazon bag is the same shape and flap with lighter hardware.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: small structured black shoulder bag with a flap · Diff: dupe leather is stiffer and the hardware is lighter",
@@ -6791,7 +6791,7 @@ const LOOKS = [
       {
         role: "Chunky white trainers",
         original: { brand: "New Balance", name: "530", query: "new balance 530", price: 109.95, src: "zappos.com US$109.95" },
-        dupe: { brand: "Amazon", name: "White Chunky Sneakers", price: 38, retailer: "amazon", query: "white chunky sneakers", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "White Chunky Sneakers", price: 38, retailer: "amazon", query: "white chunky sneakers", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D5MWHSQD?tag=kim09f4-20" },
         note: "The white-and-silver chunky trainer that finishes the airport outfit. The dupe is a similar retro-runner shape with a heavier sole.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: white chunky retro running sneaker with mesh panels · Diff: dupe midsole is firmer and the mesh is coarser",
@@ -6904,7 +6904,7 @@ const LOOKS = [
       {
         role: "Camel tailored coat",
         original: { brand: "LOW CLASSIC", name: "Oversized Wool Tailored Coat", query: "low classic wool coat", price: 306, src: "lowclassic.com, KRW 429,000" },
-        dupe: { brand: "Amazon", name: "Wool Coat Women", price: 89, retailer: "amazon", query: "wool coat women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Wool Coat Women", price: 89, retailer: "amazon", query: "wool coat women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0FNVYP93X?tag=kim09f4-20" },
         note: "The camel wrap coat at the centre of the line. LOW CLASSIC's wool holds a clean shoulder; the Amazon coat is thinner but the colour matches.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: long camel wool-look wrap coat · Diff: dupe fabric is lighter and the shoulder drops softer",
@@ -6913,7 +6913,7 @@ const LOOKS = [
       {
         role: "Cream shearling jacket",
         original: { brand: "Maje", name: "Short Shearling Coat — Beige", query: "maje short shearling coat", price: 2279, src: "maje.com US$2,279" },
-        dupe: { brand: "Amazon", name: "Faux Shearling Jacket", price: 65, retailer: "amazon", query: "faux shearling jacket", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Faux Shearling Jacket", price: 65, retailer: "amazon", query: "faux shearling jacket", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D9GJ69BV?tag=kim09f4-20" },
         note: "The fluffy cream jacket on the right of the lineup. A faux shearling jacket gives the same soft volume for about $65.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: short cream shearling-effect jacket · Diff: dupe pile is shorter and the lining is thinner",
@@ -6922,7 +6922,7 @@ const LOOKS = [
       {
         role: "Tan mini boots",
         original: { brand: "UGG", name: "Classic Mini Heritage Boot", query: "ugg classic mini heritage boot", price: 256, src: "ugg.com US$256" },
-        dupe: { brand: "Amazon", name: "Suede Mini Boots", price: 55, retailer: "amazon", query: "suede mini boots", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Suede Mini Boots", price: 55, retailer: "amazon", query: "suede mini boots", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D9S3XNNK?tag=kim09f4-20" },
         note: "The tan UGG minis worn with black tights and a hood. The Amazon suede mini boot matches the silhouette without the sheepskin.",
         matchScore: "86% Silhouette Match",
         compareNote: "Same: ankle suede boot with a rounded toe and low shaft · Diff: dupe is unlined and has a thinner sole",
@@ -6931,7 +6931,7 @@ const LOOKS = [
       {
         role: "Quilted chain bag",
         original: { brand: "COACH", name: "Tabby Shoulder Bag 26", query: "coach tabby shoulder bag 26", price: 475, src: "coach.com US$475" },
-        dupe: { brand: "Amazon", name: "Quilted Shoulder Bag", price: 30, retailer: "amazon", query: "quilted shoulder bag", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Quilted Shoulder Bag", price: 30, retailer: "amazon", query: "quilted shoulder bag", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0GCTB274L?tag=kim09f4-20" },
         note: "The small quilted bag with a chain strap carried by several members. A quilted shoulder bag from Amazon is the cheap version of the same classic.",
         matchScore: "80% Silhouette Match",
         compareNote: "Same: small quilted flap bag with a chain shoulder strap · Diff: dupe quilting is flatter and the chain is lighter",
@@ -7937,7 +7937,7 @@ const LOOKS = [
       {
         role: "Matching trousers",
         original: { brand: "HANAVO", name: "No.13 Pants — Grey", query: "hanavo blazer", price: 301, src: "inkistyle.com / HANAVO, US$301" },
-        dupe: { brand: "NIMIN", name: "Grey Tailored Wide Pants", price: 35.09, retailer: "amazon", query: "grey tailored wide pants women", src: "amazon.com US$35.09" },
+        dupe: { brand: "NIMIN", name: "Grey Tailored Wide Pants", price: 35.09, retailer: "amazon", query: "grey tailored wide pants women", src: "amazon.com US$35.09", url: "https://www.amazon.com/dp/B0DHRGHLQZ?tag=kim09f4-20" },
         note: "The trousers match the cropped blazer in the same grey. The Amazon wide-leg pair needs a hem but keeps the long line.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: high-waisted grey tailored trouser · Diff: dupe fabric is thinner and the crease does not hold all day",
@@ -7946,7 +7946,7 @@ const LOOKS = [
       {
         role: "Silk neck scarf",
         original: { brand: "BB'DE SOLI'DE", name: "Wave Twilly Scarf", query: "silk neck scarf women", price: 69, src: "inkistyle.com / BB'DE SOLI'DE, US$69" },
-        dupe: { brand: "Aufeel", name: "Silk Neck Scarf", price: 13.99, retailer: "amazon", query: "silk neck scarf women", src: "amazon.com US$13.99" },
+        dupe: { brand: "Aufeel", name: "Silk Neck Scarf", price: 13.99, retailer: "amazon", query: "silk neck scarf women", src: "amazon.com US$13.99", url: "https://www.amazon.com/dp/B0C7QRP48J?tag=kim09f4-20" },
         note: "A patterned silk twilly knotted around the collar — the one detail that turns a plain suit into the drama's office look. The Amazon scarf has a similar hand.",
         matchScore: "88% Silhouette Match",
         compareNote: "Same: narrow silk scarf tied at the neck · Diff: dupe print is simpler and the silk is thinner",
@@ -7999,7 +7999,7 @@ const LOOKS = [
       {
         role: "Black tailored blazer",
         original: { brand: "HANAVO", name: "No.25 Blazer — Black", query: "hanavo blazer", price: 493, src: "inkistyle.com / HANAVO, US$493" },
-        dupe: { brand: "Amazon", name: "Black Single-Breasted Blazer Women", price: 43.68, retailer: "amazon", query: "black single breasted blazer women", src: "amazon.com US$43.68" },
+        dupe: { brand: "Amazon", name: "Black Single-Breasted Blazer Women", price: 43.68, retailer: "amazon", query: "black single breasted blazer women", src: "amazon.com US$43.68", url: "https://www.amazon.com/dp/B0D17B482Y?tag=kim09f4-20" },
         note: "A single-breasted black jacket worn buttoned to the neck for the undercover office scenes. The Amazon blazer reads the same in dim period lighting.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: single-breasted black blazer with a clean line · Diff: HANAVO has a sharper shoulder; dupe is softer",
@@ -8017,7 +8017,7 @@ const LOOKS = [
       {
         role: "Silk tie blouse",
         original: { brand: "Escalier", name: "Satin Blouse Bow Tie Neck Long Sleeve", query: "silk pussy bow blouse", price: 32.99, src: "amazon.com US$32.99" },
-        dupe: { brand: "siliteelon", name: "White Button-Down Shirt Women", price: 14.99, retailer: "amazon", query: "white button down shirt women", src: "amazon.com US$14.99" },
+        dupe: { brand: "siliteelon", name: "White Button-Down Shirt Women", price: 14.99, retailer: "amazon", query: "white button down shirt women", src: "amazon.com US$14.99", url: "https://www.amazon.com/dp/B0DKJX7FCV?tag=kim09f4-20" },
         note: "The tie blouse layered under the blazer — the collar that shows at the neck. Escalier's satin bow blouse is the tie-neck shape; a plain white shirt is the $15 base.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: white blouse with a bow at the neck · Diff: Escalier is satin; siliteelon is crisp cotton poplin",
@@ -8026,7 +8026,7 @@ const LOOKS = [
       {
         role: "Wool wide trousers",
         original: { brand: "COS", name: "Tailored Wool Straight-Leg Pants", query: "black wide leg trousers women", price: 249, src: "cos.com US$249" },
-        dupe: { brand: "PRETTYGARDEN", name: "Black Wide Leg Trousers Women", price: 36.89, retailer: "amazon", query: "black wide leg trousers women", src: "amazon.com US$36.89" },
+        dupe: { brand: "PRETTYGARDEN", name: "Black Wide Leg Trousers Women", price: 36.89, retailer: "amazon", query: "black wide leg trousers women", src: "amazon.com US$36.89", url: "https://www.amazon.com/dp/B0F8QHDY4V?tag=kim09f4-20" },
         note: "The wide trouser that pairs with the jacket in the darker scenes. The Amazon trouser is thinner but falls straight.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: high-waisted black wide-leg trouser · Diff: dupe has a lighter drape and a narrower waistband",
@@ -8079,7 +8079,7 @@ const LOOKS = [
       {
         role: "White pointelle cardigan",
         original: { brand: "leterie", name: "LR Basic Layered Cardigan", query: "white pointelle cardigan", price: 85, src: "inkistyle.com / leterie, US$85" },
-        dupe: { brand: "Amazon", name: "White Pointelle Cardigan", price: 16.99, retailer: "amazon", query: "white pointelle cardigan", src: "amazon.com US$16.99" },
+        dupe: { brand: "Amazon", name: "White Pointelle Cardigan", price: 16.99, retailer: "amazon", query: "white pointelle cardigan", src: "amazon.com US$16.99", url: "https://www.amazon.com/dp/B0DCVYXC4Y?tag=kim09f4-20" },
         note: "The buttoned white knit under the blazer, with a fine pointelle texture. The Amazon cardigan is the same button-front shape at $17.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: white button-front knit cardigan · Diff: leterie is a finer pointelle; the dupe is a plain rib",
@@ -8097,7 +8097,7 @@ const LOOKS = [
       {
         role: "Black wide-leg trousers",
         original: { brand: "COS", name: "Tailored Wool Straight-Leg Pants", query: "black wide leg trousers women", price: 249, src: "cos.com US$249" },
-        dupe: { brand: "PRETTYGARDEN", name: "Black Wide Leg Trousers Women", price: 36.89, retailer: "amazon", query: "black wide leg trousers women", src: "amazon.com US$36.89" },
+        dupe: { brand: "PRETTYGARDEN", name: "Black Wide Leg Trousers Women", price: 36.89, retailer: "amazon", query: "black wide leg trousers women", src: "amazon.com US$36.89", url: "https://www.amazon.com/dp/B0F8QHDY4V?tag=kim09f4-20" },
         note: "Relaxed black trousers that let the pinstripe blazer do the talking. The Amazon pair is lighter but the same straight cut.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: relaxed black straight-leg trouser · Diff: dupe fabric is thinner and the hem is unfinished",
@@ -8141,7 +8141,7 @@ const LOOKS = [
       {
         role: "White knit top",
         original: { brand: "Self-Portrait", name: "Cream Pointelle Peplum Knit Top", query: "white short sleeve blouse", price: 327, src: "theworne.com / Self-Portrait, KRW 447,000" },
-        dupe: { brand: "Amazon", name: "White Short Sleeve Blouse", price: 14.99, retailer: "amazon", query: "white short sleeve blouse", src: "amazon.com US$14.99" },
+        dupe: { brand: "Amazon", name: "White Short Sleeve Blouse", price: 14.99, retailer: "amazon", query: "white short sleeve blouse", src: "amazon.com US$14.99", url: "https://www.amazon.com/dp/B0FRRCZTB2?tag=kim09f4-20" },
         note: "A neat white short-sleeved blouse tucked into the skirt — the 1970s singer uniform. The Amazon blouse is a simple button-front in the same shape.",
         matchScore: "80% Silhouette Match",
         compareNote: "Same: white short-sleeved blouse with a clean collar · Diff: Self-Portrait is a knit peplum; the dupe is a plain cotton button-down",
@@ -8150,7 +8150,7 @@ const LOOKS = [
       {
         role: "Black mini skirt",
         original: { brand: "Self-Portrait", name: "Black Boucle Mini Skirt", query: "black mini skirt", price: 323, src: "theworne.com / Self-Portrait, KRW 446,000" },
-        dupe: { brand: "Amazon", name: "Black Mini Skirt", price: 19.99, retailer: "amazon", query: "black mini skirt", src: "amazon.com US$19.99" },
+        dupe: { brand: "Amazon", name: "Black Mini Skirt", price: 19.99, retailer: "amazon", query: "black mini skirt", src: "amazon.com US$19.99", url: "https://www.amazon.com/dp/B0DSLGDSM9?tag=kim09f4-20" },
         note: "A short black skirt that keeps the silhouette 1970s. The Amazon mini skirt is the plain version at $20.",
         matchScore: "80% Silhouette Match",
         compareNote: "Same: high-waisted short black skirt · Diff: Self-Portrait is a boucle knit; the dupe is a plain stretch mini",
@@ -8159,7 +8159,7 @@ const LOOKS = [
       {
         role: "Canvas sneakers",
         original: { brand: "Converse", name: "Chuck 70 Canvas Sneakers", query: "canvas sneakers women", price: 90, src: "converse.com US$90" },
-        dupe: { brand: "ZGR", name: "Women's Canvas Sneakers", price: 17.09, retailer: "amazon", query: "canvas sneakers women", src: "amazon.com US$17.09" },
+        dupe: { brand: "ZGR", name: "Women's Canvas Sneakers", price: 17.09, retailer: "amazon", query: "canvas sneakers women", src: "amazon.com US$17.09", url: "https://www.amazon.com/dp/B0756WGP9M?tag=kim09f4-20" },
         note: "Flat canvas shoes for the off-stage scenes. ZGR's canvas sneaker is the $17 version of the same white rubber-toe shape.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: low-top canvas sneaker with a rubber toe cap · Diff: dupe has a thinner sole and stiffer canvas",
@@ -8211,7 +8211,7 @@ const LOOKS = [
       {
         role: "Crystal drop earrings",
         original: { brand: "Alessandra Rich", name: "Crystal-Pendant Drop Earrings", query: "crystal drop earrings", price: 510, src: "inkistyle.com / Alessandra Rich, US$510" },
-        dupe: { brand: "Swarovski", name: "Crystal Drop Earrings", price: 55.0, retailer: "amazon", query: "crystal drop earrings", src: "amazon.com US$55.00" },
+        dupe: { brand: "Swarovski", name: "Crystal Drop Earrings", price: 55.0, retailer: "amazon", query: "crystal drop earrings", src: "amazon.com US$55.00", url: "https://www.amazon.com/dp/B073V2V9B3?tag=kim09f4-20" },
         note: "The oversized crystal drop that frames Wonyoung's face in the MV. Swarovski's crystal drop is $55 and reads the same on camera.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: large crystal drop earring in a gold-tone setting · Diff: dupe crystals are smaller; Alessandra Rich is hand-set",
@@ -8308,7 +8308,7 @@ const LOOKS = [
       {
         role: "Cream knee-high socks",
         original: { brand: "Amazon", name: "Cream Knee-High Socks", query: "cream knee high socks", price: 12.99, src: "amazon.com US$12.99" },
-        dupe: { brand: "HONGTEYA", name: "Cream Knee-High Socks", price: 9.99, retailer: "amazon", query: "cream knee high socks", src: "amazon.com US$9.99 (second listing)" },
+        dupe: { brand: "HONGTEYA", name: "Cream Knee-High Socks", price: 9.99, retailer: "amazon", query: "cream knee high socks", src: "amazon.com US$9.99 (second listing)", url: "https://www.amazon.com/dp/B0D86HFL98?tag=kim09f4-20" },
         note: "The cream socks worn with heels in the lawn scene — the last vintage detail. The cheaper HONGTEYA pair is the same cream rib.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: cream knee-high sock worn with a heel · Diff: the cheaper pair is slightly thinner and shorter",
@@ -8351,7 +8351,7 @@ const LOOKS = [
       {
         role: "Color-block track jacket",
         original: { brand: "Sandy Liang", name: "Lia Track Jacket — Navy", query: "blue track jacket women", price: 465, src: "inkistyle.com / Sandy Liang, US$465" },
-        dupe: { brand: "adidas", name: "Blue Track Jacket Women", price: 34.99, retailer: "amazon", query: "blue track jacket women", src: "amazon.com US$34.99 (second listing)" },
+        dupe: { brand: "adidas", name: "Blue Track Jacket Women", price: 34.99, retailer: "amazon", query: "blue track jacket women", src: "amazon.com US$34.99 (second listing)", url: "https://www.amazon.com/dp/B0DP2D9PPZ?tag=kim09f4-20" },
         note: "The bright blue zip jacket the center member wears in the diner scene. The adidas track jacket is the sporty $35 version.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: colour-block zip track jacket with a stand collar · Diff: dupe is adidas polyester; Sandy Liang is a tailored jacket",
@@ -8360,7 +8360,7 @@ const LOOKS = [
       {
         role: "White graphic tee",
         original: { brand: "Miu Miu", name: "Logo-Embroidered Piqué Polo Shirt", query: "white inner top women", price: 1350, src: "inkistyle.com / Miu Miu, US$1,350" },
-        dupe: { brand: "Amazon Essentials", name: "Women's White Top", price: 14.18, retailer: "amazon", query: "white inner top women", src: "amazon.com US$14.18 (second listing)" },
+        dupe: { brand: "Amazon Essentials", name: "Women's White Top", price: 14.18, retailer: "amazon", query: "white inner top women", src: "amazon.com US$14.18 (second listing)", url: "https://www.amazon.com/dp/B077572G6T?tag=kim09f4-20" },
         note: "The white top peeking out under the jacket. A plain white tee is the base; the Miu Miu polo is the designer reference from the MV.",
         matchScore: "76% Silhouette Match",
         compareNote: "Same: white inner layer under a track jacket · Diff: Miu Miu is a piqué polo; dupe is a cotton crew-neck tee",
@@ -8369,7 +8369,7 @@ const LOOKS = [
       {
         role: "Low-slung track pants",
         original: { brand: "Sandy Liang", name: "Broome Lounge Pants — Navy", query: "navy track pants", price: 395, src: "inkistyle.com / Sandy Liang, US$395" },
-        dupe: { brand: "XPONNI", name: "Navy Track Pants", price: 18.99, retailer: "amazon", query: "navy track pants", src: "amazon.com US$18.99" },
+        dupe: { brand: "XPONNI", name: "Navy Track Pants", price: 18.99, retailer: "amazon", query: "navy track pants", src: "amazon.com US$18.99", url: "https://www.amazon.com/dp/B0BJ2QVJRW?tag=kim09f4-20" },
         note: "Relaxed navy track pants that sit low on the hip. XPONNI's pair is $19 and matches the silhouette.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: relaxed navy track trouser · Diff: dupe is a lighter fleece and the leg is wider",
@@ -8378,7 +8378,7 @@ const LOOKS = [
       {
         role: "White sneakers",
         original: { brand: "Nike", name: "White Court Sneakers", query: "white sneakers women", price: 63.75, src: "amazon.com US$63.75" },
-        dupe: { brand: "adidas", name: "White Sneakers Women", price: 39.98, retailer: "amazon", query: "white sneakers women", src: "amazon.com US$39.98 (second listing)" },
+        dupe: { brand: "adidas", name: "White Sneakers Women", price: 39.98, retailer: "amazon", query: "white sneakers women", src: "amazon.com US$39.98 (second listing)", url: "https://www.amazon.com/dp/B0F719HZ41?tag=kim09f4-20" },
         note: "Clean white sneakers finish the sporty look. The adidas pair is $24 less and just as plain.",
         matchScore: "88% Silhouette Match",
         compareNote: "Same: low-top white leather sneaker · Diff: Nike has a thicker sole; adidas is a slimmer court shoe",
@@ -8421,7 +8421,7 @@ const LOOKS = [
       {
         role: "Blue track jacket",
         original: { brand: "adidas x Avavav", name: "Baselayer Double-Layered Neck Jacket", query: "blue track jacket women", price: 160, src: "inkistyle.com / adidas x Avavav, US$160" },
-        dupe: { brand: "adidas", name: "Blue Track Jacket Women", price: 34.99, retailer: "amazon", query: "blue track jacket women", src: "amazon.com US$34.99 (second listing)" },
+        dupe: { brand: "adidas", name: "Blue Track Jacket Women", price: 34.99, retailer: "amazon", query: "blue track jacket women", src: "amazon.com US$34.99 (second listing)", url: "https://www.amazon.com/dp/B0DP2DX6BB?tag=kim09f4-20" },
         note: "The cropped blue zip jacket with white stripes across the sleeves. The adidas track jacket is the $35 base that gives the same line.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: blue zip track jacket with contrast sleeve stripes · Diff: Avavav has a layered neck; dupe is a single-layer track top",
@@ -8430,7 +8430,7 @@ const LOOKS = [
       {
         role: "Black mini skirt",
         original: { brand: "R&M Leathers", name: "Kane Hot Pants", query: "black mini skirt", price: 606.89, src: "inkistyle.com / R&M Leathers, US$606.89" },
-        dupe: { brand: "Amazon", name: "Black Mini Skirt", price: 19.99, retailer: "amazon", query: "black mini skirt", src: "amazon.com US$19.99" },
+        dupe: { brand: "Amazon", name: "Black Mini Skirt", price: 19.99, retailer: "amazon", query: "black mini skirt", src: "amazon.com US$19.99", url: "https://www.amazon.com/dp/B0DSLGDSM9?tag=kim09f4-20" },
         note: "A short black bottom that keeps the sporty top in proportion. The Amazon mini skirt is $20 and reads the same on stage.",
         matchScore: "80% Silhouette Match",
         compareNote: "Same: short black mini bottom · Diff: original is leather hot pants; dupe is a stretch mini skirt",
@@ -11058,7 +11058,8 @@ const LOOKS = [
         "price": 54.99,
         "retailer": "amazon",
         "query": "black trench coat men",
-        "src": "amazon.com US$54.99"
+        "src": "amazon.com US$54.99",
+        "url": "https://www.amazon.com/dp/B07KWSNTQR?tag=kim09f4-20"
       },
       "note": "The moody late-night trench with white button accents he drapes over a white tee. The Amazon single-breasted trench is the $890-cheaper black overcoat.",
       "matchScore": "80% Silhouette Match",
@@ -11080,7 +11081,8 @@ const LOOKS = [
         "price": 39.98,
         "retailer": "amazon",
         "query": "western denim shirt men",
-        "src": "amazon.com US$39.98"
+        "src": "amazon.com US$39.98",
+        "url": "https://www.amazon.com/dp/B005DIIVM8?tag=kim09f4-20"
       },
       "note": "A retro Western denim shirt tucked into dark trousers with a brown leather belt for the date scene. Wrangler's Western shirt is the $11-cheaper original cowboy cut.",
       "matchScore": "86% Silhouette Match",
@@ -11124,7 +11126,8 @@ const LOOKS = [
         "price": 23.99,
         "retailer": "amazon",
         "query": "blue crewneck sweater men",
-        "src": "amazon.com US$23.99"
+        "src": "amazon.com US$23.99",
+        "url": "https://www.amazon.com/dp/B0DDXMTM21?tag=kim09f4-20"
       },
       "note": "The preppy blue pullover he wears at home — a collegiate letterman-style knit. COOFANDY's blue crewneck is the $196-cheaper plain sweater.",
       "matchScore": "82% Silhouette Match",
@@ -11204,7 +11207,8 @@ const LOOKS = [
         "price": 38.99,
         "retailer": "amazon",
         "query": "black tailored blazer women",
-        "src": "amazon.com US$38.99"
+        "src": "amazon.com US$38.99",
+        "url": "https://www.amazon.com/dp/B0FCFS6R3J?tag=kim09f4-20"
       },
       "note": "The all-black power suit jacket she uses for the authoritative corporate scenes. The Amazon tailored blazer is the $363-cheaper black office blazer.",
       "matchScore": "84% Silhouette Match",
@@ -11226,7 +11230,8 @@ const LOOKS = [
         "price": 16.99,
         "retailer": "amazon",
         "query": "black tailored pants women",
-        "src": "amazon.com US$16.99"
+        "src": "amazon.com US$16.99",
+        "url": "https://www.amazon.com/dp/B0DCW13H7P?tag=kim09f4-20"
       },
       "note": "The matching black trousers with a clean straight leg. JEKAOYI's tailored pair is the $239-cheaper office pant that needs a hem.",
       "matchScore": "82% Silhouette Match",
@@ -11270,7 +11275,8 @@ const LOOKS = [
         "price": 47.88,
         "retailer": "amazon",
         "query": "light brown blazer women",
-        "src": "amazon.com US$47.88"
+        "src": "amazon.com US$47.88",
+        "url": "https://www.amazon.com/dp/B0978HSC61?tag=kim09f4-20"
       },
       "note": "The warm-neutral double-breasted suit she wears over a plain white inner top. Allegra K's light-brown blazer is the $354-cheaper warm-neutral office jacket.",
       "matchScore": "84% Silhouette Match",
@@ -11292,7 +11298,8 @@ const LOOKS = [
         "price": 31.98,
         "retailer": "amazon",
         "query": "wide leg trousers women",
-        "src": "amazon.com US$31.98"
+        "src": "amazon.com US$31.98",
+        "url": "https://www.amazon.com/dp/B0FMJ7NKPF?tag=kim09f4-20"
       },
       "note": "The coordinating light-brown trousers that keep the suit tonal. PRETTYGARDEN's wide-leg trouser is the $178-cheaper neutral pant.",
       "matchScore": "80% Silhouette Match",
@@ -11564,7 +11571,8 @@ const LOOKS = [
         "price": 28.99,
         "retailer": "amazon",
         "query": "cardigan women ivory",
-        "src": "amazon.com US$28.99"
+        "src": "amazon.com US$28.99",
+        "url": "https://www.amazon.com/dp/B0D8475BJ9?tag=kim09f4-20"
       },
       "note": "The cozy ivory cardigan she wears for the soft, preppy scenes. GRACE KARIN's button cardigan is the $296-cheaper plain ivory knit.",
       "matchScore": "78% Silhouette Match",
@@ -11608,7 +11616,8 @@ const LOOKS = [
         "price": 26.99,
         "retailer": "amazon",
         "query": "hobo bag women",
-        "src": "amazon.com US$26.99"
+        "src": "amazon.com US$26.99",
+        "url": "https://www.amazon.com/dp/B0F3X9HW96?tag=kim09f4-20"
       },
       "note": "The indigo slouchy bag she pairs with a white logo tee for the off-duty scene. The Amazon hobo is the $74-cheaper everyday shoulder bag.",
       "matchScore": "80% Silhouette Match",
@@ -11690,7 +11699,8 @@ const LOOKS = [
         "price": 11.35,
         "retailer": "amazon",
         "query": "blue knit top women",
-        "src": "amazon.com US$11.35"
+        "src": "amazon.com US$11.35",
+        "url": "https://www.amazon.com/dp/B0G2BHCW4C?tag=kim09f4-20"
       },
       "note": "The fuzzy pastel-blue knit top with gold buttons that softens Mu-hee's superstar image. PRETTYGARDEN's blue knit is the $317-cheaper soft blue top.",
       "matchScore": "78% Silhouette Match",
@@ -11712,7 +11722,8 @@ const LOOKS = [
         "price": 23.99,
         "retailer": "amazon",
         "query": "knit midi skirt women",
-        "src": "amazon.com US$23.99"
+        "src": "amazon.com US$23.99",
+        "url": "https://www.amazon.com/dp/B0D5Y675F6?tag=kim09f4-20"
       },
       "note": "The matching pastel knit midi skirt that completes the co-ord. Zeagoo's knit midi skirt is the $181-cheaper light-blue skirt.",
       "matchScore": "78% Silhouette Match",
@@ -11734,7 +11745,8 @@ const LOOKS = [
         "price": 35.99,
         "retailer": "amazon",
         "query": "red mini dress women",
-        "src": "amazon.com US$35.99"
+        "src": "amazon.com US$35.99",
+        "url": "https://www.amazon.com/dp/B0914Y5FJP?tag=kim09f4-20"
       },
       "note": "The striking red knit mini dress she wears for the televised interview — bows on the front and a fitted knit body. The Amazon red mini dress is the $398-cheaper interview dress.",
       "matchScore": "80% Silhouette Match",
@@ -11756,7 +11768,8 @@ const LOOKS = [
         "price": 45.99,
         "retailer": "amazon",
         "query": "camel suede bomber jacket women",
-        "src": "amazon.com US$45.99"
+        "src": "amazon.com US$45.99",
+        "url": "https://www.amazon.com/dp/B0CKPZ82R5?tag=kim09f4-20"
       },
       "note": "The camel suede bomber she pairs with a Lemaire croissant bag for the polished casual scenes. AUTOMET's faux suede bomber is the $248-cheaper camel layer.",
       "matchScore": "82% Silhouette Match",
@@ -11880,7 +11893,8 @@ const LOOKS = [
         "price": 16.3,
         "retailer": "amazon",
         "query": "zip hoodie men",
-        "src": "amazon.com US$16.30"
+        "src": "amazon.com US$16.30",
+        "url": "https://www.amazon.com/dp/B075JWHPC7?tag=kim09f4-20"
       },
       "note": "Sakuya's pink leopard zip hoodie over an oversized jersey — maximalist pattern clash at its finest. The Amazon zip hoodie is the $159-cheaper plain base.",
       "matchScore": "80% Silhouette Match",
@@ -11902,7 +11916,8 @@ const LOOKS = [
         "price": 34.99,
         "retailer": "amazon",
         "query": "plaid trousers men",
-        "src": "amazon.com US$34.99"
+        "src": "amazon.com US$34.99",
+        "url": "https://www.amazon.com/dp/B0BVWCMNBX?tag=kim09f4-20"
       },
       "note": "The patchwork plaid trousers Sakuya wears to finish the pattern-clash look. The Amazon plaid trousers are the $412-cheaper straight plaid pant.",
       "matchScore": "78% Silhouette Match",
@@ -11947,7 +11962,8 @@ const LOOKS = [
         "price": 49.99,
         "retailer": "amazon",
         "query": "black leather jacket men",
-        "src": "amazon.com US$49.99"
+        "src": "amazon.com US$49.99",
+        "url": "https://www.amazon.com/dp/B0FJRJQ46Q?tag=kim09f4-20"
       },
       "note": "Jaehee's rock-inspired black cross-zip leather riders jacket. HOOD CREW's black faux-leather jacket is the $539-cheaper biker cut.",
       "matchScore": "82% Silhouette Match",
@@ -12028,7 +12044,8 @@ const LOOKS = [
         "price": 42.99,
         "retailer": "amazon",
         "query": "camel suede jacket women",
-        "src": "amazon.com US$42.99"
+        "src": "amazon.com US$42.99",
+        "url": "https://www.amazon.com/dp/B0C9GLJLTV?tag=kim09f4-20"
       },
       "note": "The structured camel suede trucker jacket she layers over a white tee and dark belted denim in episode 10. AUTOMET's faux suede jacket is the $91-cheaper camel jacket.",
       "matchScore": "82% Silhouette Match",
@@ -12072,7 +12089,8 @@ const LOOKS = [
         "price": 19.99,
         "retailer": "amazon",
         "query": "siyazu waffle raglan color block knit",
-        "src": "amazon.com US$19.99"
+        "src": "amazon.com US$19.99",
+        "url": "https://www.amazon.com/dp/B0HJHC7BH1?tag=kim09f4-20"
       },
       "note": "The cream-and-grey waffle raglan sweater with navy trim she wears for the park stroll. The Amazon waffle raglan sweatshirt is the $97-cheaper colour-block layer.",
       "matchScore": "86% Silhouette Match",
@@ -12094,7 +12112,8 @@ const LOOKS = [
         "price": 22.99,
         "retailer": "amazon",
         "query": "overdue flair classic argyle v neck knit",
-        "src": "amazon.com US$22.99"
+        "src": "amazon.com US$22.99",
+        "url": "https://www.amazon.com/dp/B0D7BHP6CF?tag=kim09f4-20"
       },
       "note": "The lemon-and-grey argyle V-neck she tucks into light jeans with a brown belt for the preppy-casual kitchen scene. The Amazon argyle sweater is the $109-cheaper varsity knit.",
       "matchScore": "84% Silhouette Match",
@@ -12116,7 +12135,8 @@ const LOOKS = [
         "price": 36.99,
         "retailer": "amazon",
         "query": "pajama set women",
-        "src": "amazon.com US$36.99"
+        "src": "amazon.com US$36.99",
+        "url": "https://www.amazon.com/dp/B0HGKPTRMC?tag=kim09f4-20"
       },
       "note": "The multi-striped pajama set she wears in the finale scene with Si-wan — the cozy bookend to the season. Trendy Queen's pajama set is the $121-cheaper striped sleepwear.",
       "matchScore": "84% Silhouette Match",
@@ -12219,7 +12239,8 @@ const LOOKS = [
         "price": 19.99,
         "retailer": "amazon",
         "query": "lace trim shirt",
-        "src": "amazon.com US$19.99"
+        "src": "amazon.com US$19.99",
+        "url": "https://www.amazon.com/dp/B09SG7W4X8?tag=kim09f4-20"
       },
       "note": "The relaxed wide-leg trouser look he pairs with EENK's lace-trim shirt — a quiet high-fashion detail on a simple palette. The Amazon lace-trim shirt is the $279-cheaper white blouse.",
       "matchScore": "78% Silhouette Match",
@@ -12241,7 +12262,8 @@ const LOOKS = [
         "price": 29.98,
         "retailer": "amazon",
         "query": "two tone knit cardigan",
-        "src": "amazon.com US$29.98"
+        "src": "amazon.com US$29.98",
+        "url": "https://www.amazon.com/dp/B0CDPRX3JW?tag=kim09f4-20"
       },
       "note": "The contrast-stitched open-knit cardigan he layers over a tee for the outdoor scenes. Sidefeel's two-tone cardigan is the $443-cheaper colour-block knit.",
       "matchScore": "82% Silhouette Match",
@@ -14556,7 +14578,8 @@ const LOOKS = [
         "price": 39.99,
         "retailer": "amazon",
         "query": "quilted reversible jacket",
-        "src": "amazon.com US$39.99"
+        "src": "amazon.com US$39.99",
+        "url": "https://www.amazon.com/dp/B0CM5RZY1Q?tag=kim09f4-20"
       },
       "note": "The olive floral-embroidered quilted jacket that opens her Episode 2 off-duty look. The $40 reversible quilted puffer is the $220-cheaper stand-in.",
       "matchScore": "78% Silhouette Match",
@@ -14578,7 +14601,8 @@ const LOOKS = [
         "price": 39.97,
         "retailer": "amazon",
         "query": "brown leather tote bag",
-        "src": "amazon.com US$39.97"
+        "src": "amazon.com US$39.97",
+        "url": "https://www.amazon.com/dp/B0FS18GR2Y?tag=kim09f4-20"
       },
       "note": "The slouchy brown leather tote with a subtle belt detail she carries in Episode 2. LOVEVOOK's leather tote is the $1,620-cheaper everyday bag.",
       "matchScore": "80% Silhouette Match",
@@ -14600,7 +14624,8 @@ const LOOKS = [
         "price": 42.99,
         "retailer": "amazon",
         "query": "leather trench coat women",
-        "src": "amazon.com US$42.99"
+        "src": "amazon.com US$42.99",
+        "url": "https://www.amazon.com/dp/B0BG21WS35?tag=kim09f4-20"
       },
       "note": "The floor-sweeping lambskin trench she throws over her scrubs for the Episode 4 power walk. The faux-leather trench is the $368-cheaper black long coat.",
       "matchScore": "82% Silhouette Match",
@@ -14726,7 +14751,8 @@ const LOOKS = [
         "price": 76.99,
         "retailer": "amazon",
         "query": "alexander mcqueen tweed jacket",
-        "src": "amazon.com US$76.99"
+        "src": "amazon.com US$76.99",
+        "url": "https://www.amazon.com/dp/B0CCVTF98N?tag=kim09f4-20"
       },
       "note": "The magenta frayed artisan tweed jacket she arrives in for the Episode 2 paparazzi scene. The $77 tweed jacket is the $2,568-cheaper magenta statement.",
       "matchScore": "76% Color & Silhouette Match",
@@ -14748,7 +14774,8 @@ const LOOKS = [
         "price": 47.49,
         "retailer": "amazon",
         "query": "sandro tweed jacket",
-        "src": "amazon.com US$47.49"
+        "src": "amazon.com US$47.49",
+        "url": "https://www.amazon.com/dp/B0G1S6G54T?tag=kim09f4-20"
       },
       "note": "The black-trimmed tweed jacket she returns to for her 'polished elegance' scenes. Xaspee's contrast-trim tweed is the $548-cheaper look-alike.",
       "matchScore": "78% Silhouette Match",
@@ -14770,7 +14797,8 @@ const LOOKS = [
         "price": 42.98,
         "retailer": "amazon",
         "query": "platform sandals women",
-        "src": "amazon.com US$42.98"
+        "src": "amazon.com US$42.98",
+        "url": "https://www.amazon.com/dp/B0DN4PYRLM?tag=kim09f4-20"
       },
       "note": "The satin platform sandals she pairs with a sequined mini and an oversized blazer in Episode 3. The $43 platform sandal is the $2,482-cheaper evening heel.",
       "matchScore": "78% Silhouette Match",
@@ -14872,7 +14900,8 @@ const LOOKS = [
         "price": 44.98,
         "retailer": "amazon",
         "query": "knit zip up jacket women",
-        "src": "amazon.com US$44.98"
+        "src": "amazon.com US$44.98",
+        "url": "https://www.amazon.com/dp/B0H4W8B3X9?tag=kim09f4-20"
       },
       "note": "The charcoal spray-dyed zip-up she wears for the late-night office shift. Cicy Bell's knit zip-up is the $78-cheaper charcoal layer.",
       "matchScore": "80% Silhouette Match",
@@ -14916,7 +14945,8 @@ const LOOKS = [
         "price": 28.99,
         "retailer": "amazon",
         "query": "navy track jacket",
-        "src": "amazon.com US$28.99"
+        "src": "amazon.com US$28.99",
+        "url": "https://www.amazon.com/dp/B07S8F7895?tag=kim09f4-20"
       },
       "note": "The navy track jacket with shoulder piping she wears for the retro-athletic look. The $29 navy full-zip is the $71-cheaper track jacket.",
       "matchScore": "80% Silhouette Match",
@@ -14938,7 +14968,8 @@ const LOOKS = [
         "price": 44.99,
         "retailer": "amazon",
         "query": "brown suede jacket women",
-        "src": "amazon.com US$44.99"
+        "src": "amazon.com US$44.99",
+        "url": "https://www.amazon.com/dp/B0FB8KLRC2?tag=kim09f4-20"
       },
       "note": "The brown vegan-suede single-collar jacket she pairs with wide denim in Episode 6. The $45 faux-suede bomber is the $76-cheaper brown suede look.",
       "matchScore": "82% Silhouette Match",
@@ -15019,7 +15050,8 @@ const LOOKS = [
         "price": 69.99,
         "retailer": "amazon",
         "query": "shearling jacket women",
-        "src": "amazon.com US$69.99"
+        "src": "amazon.com US$69.99",
+        "url": "https://www.amazon.com/dp/B0CJWLJMB5?tag=kim09f4-20"
       },
       "note": "The brown suede half-shearling jacket she wears in the late-night Episode 5 scenes. The $70 faux-shearling moto is the $115-cheaper cosy swap.",
       "matchScore": "82% Silhouette Match",
@@ -15041,7 +15073,8 @@ const LOOKS = [
         "price": 43.68,
         "retailer": "amazon",
         "query": "tailored blazer women black",
-        "src": "amazon.com US$43.68"
+        "src": "amazon.com US$43.68",
+        "url": "https://www.amazon.com/dp/B07WD9DSQ8?tag=kim09f4-20"
       },
       "note": "The black wool-cotton semi-double blazer she layers over a dark turtleneck. Cicy Bell's tailored blazer is the $97-cheaper sharp office jacket.",
       "matchScore": "80% Silhouette Match",
@@ -15063,7 +15096,8 @@ const LOOKS = [
         "price": 29.89,
         "retailer": "amazon",
         "query": "striped knit cardigan",
-        "src": "amazon.com US$29.89"
+        "src": "amazon.com US$29.89",
+        "url": "https://www.amazon.com/dp/B0FR95FBLF?tag=kim09f4-20"
       },
       "note": "The striped mohair cardigan she pairs with loose grey trousers for the lounging scenes. The $30 striped knit cardigan is the same-price cosy swap.",
       "matchScore": "84% Silhouette Match",
@@ -15107,7 +15141,8 @@ const LOOKS = [
         "price": 39.99,
         "retailer": "amazon",
         "query": "camel half coat women",
-        "src": "amazon.com US$39.99"
+        "src": "amazon.com US$39.99",
+        "url": "https://www.amazon.com/dp/B0FF4PRDZ5?tag=kim09f4-20"
       },
       "note": "The camel half coat with button detailing she wears over a dark turtleneck for the Episode 6 date. The $40 short trench coat is the $355-cheaper camel layer.",
       "matchScore": "80% Silhouette Match",
@@ -15209,7 +15244,8 @@ const LOOKS = [
         "price": 59.99,
         "retailer": "amazon",
         "query": "beige harrington jacket men",
-        "src": "amazon.com US$59.99"
+        "src": "amazon.com US$59.99",
+        "url": "https://www.amazon.com/dp/B0HKHQJ2NQ?tag=kim09f4-20"
       },
       "note": "The beige Harrington blouson he pairs with a white tee and mid-wash jeans. Lisskolo's beige Harrington is the $181-cheaper lightweight jacket.",
       "matchScore": "80% Silhouette Match",
@@ -15231,7 +15267,8 @@ const LOOKS = [
         "price": 29.99,
         "retailer": "amazon",
         "query": "black western shirt men",
-        "src": "amazon.com US$29.99"
+        "src": "amazon.com US$29.99",
+        "url": "https://www.amazon.com/dp/B007SWRA24?tag=kim09f4-20"
       },
       "note": "The all-black Western blouson he layers over a tonal button-down in Episode 8. Wrangler's black Western shirt is the $191-cheaper western yoke.",
       "matchScore": "78% Silhouette Match",
@@ -15253,7 +15290,8 @@ const LOOKS = [
         "price": 19.99,
         "retailer": "amazon",
         "query": "khaki button up shirt men",
-        "src": "amazon.com US$19.99"
+        "src": "amazon.com US$19.99",
+        "url": "https://www.amazon.com/dp/B0DSZQS443?tag=kim09f4-20"
       },
       "note": "The band-collar khaki-brown Tencel shirt he tucks into denim in Episode 9. The $20 khaki button-up is the $46-cheaper soft-collar shirt.",
       "matchScore": "82% Silhouette Match",
