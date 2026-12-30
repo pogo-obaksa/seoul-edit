@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261230h";
+const ASSET_V = "20261230i";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -484,7 +484,8 @@ const LOOKS = [
           price: 24,
           retailer: "amazon",
           query: "vegan leather baguette shoulder bag",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B0FMYGBP6Q?tag=kim09f4-20"
         },
         note: "The Chubby Bag is the K-street bag of the last two winters. Small enough to sit under the elbow, structured enough to hold its shape when the coat is open.",
         matchScore: "82% Style Match",
@@ -685,7 +686,8 @@ const LOOKS = [
           price: 58,
           retailer: "amazon",
           query: "faux suede cropped bomber jacket women",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B0F6MLT8GM?tag=kim09f4-20"
         },
         note: "The crop is what makes wide denim look deliberate. If it hits the hip, the whole proportion collapses.",
         matchScore: "84% Silhouette Match",
@@ -751,7 +753,8 @@ const LOOKS = [
           price: 26,
           retailer: "amazon",
           query: "square frame acetate sunglasses black",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B09HRKMN4B?tag=kim09f4-20"
         },
         note: "Gentle Monster is the one K-accessory people fly for. The softened square frame is what does the work; UV400 on the dupe is the only spec worth checking.",
         matchScore: "85% Style Match",
@@ -773,7 +776,8 @@ const LOOKS = [
           price: 45,
           retailer: "amazon",
           query: "retro chunky sneakers grey white",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B0CZ999KPF?tag=kim09f4-20"
         },
         note: "Grey and white reads closest to the original. Skip the all-white running shape.",
         matchScore: "82% Silhouette Match",
@@ -856,7 +860,8 @@ const LOOKS = [
           price: 32,
           retailer: "amazon",
           query: "satin cowl neck midi slip dress",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B0FK581JY6?tag=kim09f4-20"
         },
         note: "Bias cut, mid-calf, no visible hardware. It has to look like it was already hanging in the closet.",
         matchScore: "84% Silhouette Match",
@@ -1091,7 +1096,8 @@ const LOOKS = [
           price: 68,
           retailer: "amazon",
           query: "faux shearling cropped jacket cream",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B0C73VSHNL?tag=kim09f4-20"
         },
         note: "Cream or ecru. The cropped hem is what keeps the skirt from looking heavy.",
         matchScore: "82% Silhouette Match",
@@ -1135,7 +1141,8 @@ const LOOKS = [
           price: 29,
           retailer: "amazon",
           query: "pleated wool blend mini skirt charcoal",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B0FSRZ81KZ?tag=kim09f4-20"
         },
         note: "Charcoal, knife pleat, mid-thigh. Thermal tights are non-negotiable and nobody can tell.",
         matchScore: "88% Silhouette Match",
@@ -1157,7 +1164,8 @@ const LOOKS = [
           price: 49,
           retailer: "amazon",
           query: "knee high block heel boots black",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B07T84HFCP?tag=kim09f4-20"
         },
         note: "A low block heel grips ice better than a stiletto, and the shaft should clear the knee by two fingers.",
         matchScore: "80% Silhouette Match",
@@ -1346,7 +1354,8 @@ const LOOKS = [
           price: 24,
           retailer: "amazon",
           query: "oversized fleece crewneck sweatshirt heather grey",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B0FN7T4R6H?tag=kim09f4-20"
         },
         note: "Heather grey, dropped shoulder, no print. The plainness is the point.",
         matchScore: "84% Silhouette Match",
@@ -1390,7 +1399,8 @@ const LOOKS = [
           price: 45,
           retailer: "amazon",
           query: "retro court sneakers white",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B072Q52859?tag=kim09f4-20"
         },
         note: "Court shape, not running shape. Cushioning matters more than the logo if you are actually dancing.",
         matchScore: "83% Silhouette Match",
@@ -1517,7 +1527,8 @@ const LOOKS = [
           price: 21,
           retailer: "amazon",
           query: "lambswool plaid scarf camel",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B0B5R33HDX?tag=kim09f4-20"
         },
         note: "Camel-and-cream check, fringed ends. Drape it open rather than looping it — the coat needs to show.",
         matchScore: "80% Silhouette Match",
@@ -2787,7 +2798,8 @@ const LOOKS = [
           price: 29,
           retailer: "amazon",
           query: "vegan leather hobo shoulder bag women",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B0CNZDMHZ4?tag=kim09f4-20"
         },
         note: "Look for one that slouches under the arm and keeps a curved top. That silhouette is the only part that reads from far off.",
         matchScore: "84% Style Match",
@@ -2809,7 +2821,8 @@ const LOOKS = [
           price: 26,
           retailer: "amazon",
           query: "square frame acetate sunglasses black",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B09HRKMN4B?tag=kim09f4-20"
         },
         note: "Black frames, a slightly softened square shape. Check for UV400 before you buy — no spec, no buy.",
         matchScore: "86% Style Match",
@@ -3055,7 +3068,8 @@ const LOOKS = [
           price: 32,
           retailer: "amazon",
           query: "black patent ballet flats women",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B088KDYSDV?tag=kim09f4-20"
         },
         note: "Black patent, a rounded toe. Wear them with sheer black tights if the party is outdoors.",
         matchScore: "84% Silhouette Match",
@@ -3133,7 +3147,8 @@ const LOOKS = [
           price: 29,
           retailer: "amazon",
           query: "womens stainless steel analog watch silver",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B0F5H68PPC?tag=kim09f4-20"
         },
         note: "34 mm is the size that makes it read office, not sport. Steel bracelet, plain dial, no stones.",
         matchScore: "70% Style Match",
@@ -3199,7 +3214,8 @@ const LOOKS = [
           price: 36,
           retailer: "amazon",
           query: "structured vegan leather shoulder bag black",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B0DKG7BHCT?tag=kim09f4-20"
         },
         note: "Black, a flap, a turn-lock. It has to stand up on its own on the desk.",
         matchScore: "82% Style Match",
@@ -3322,7 +3338,8 @@ const LOOKS = [
           price: 42,
           retailer: "amazon",
           query: "strappy stiletto heeled sandals black",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B0DPG1QYL4?tag=kim09f4-20"
         },
         note: "Black patent, a slim ankle strap, a heel you can stand in for a two-hour dinner.",
         matchScore: "82% Silhouette Match",
@@ -3795,7 +3812,7 @@ const LOOKS = [
       {
         role: "Leather lace-up boots",
         original: { brand: "Dr. Martens", name: "1460 Smooth Leather Lace-Up Boots", query: "dr martens 1460 smooth leather lace up boots", price: 180, src: "drmartens.com US$180" },
-        dupe: { brand: "Amazon", name: "Black Combat Ankle Boots", price: 39, retailer: "amazon", query: "black combat boots women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Black Combat Ankle Boots", price: 39, retailer: "amazon", query: "black combat boots women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B07XQSMXL4?tag=kim09f4-20" },
         note: "The chunky welted sole is what gives the look its weight. Lace them snug over the trouser hem instead of tucking the trousers in.",
         matchScore: "86% Silhouette Match",
         compareNote: "Same: black 8-eye lace-up, chunky welted sole · Diff: bonded leather, heavier sole, needs breaking in",
@@ -4054,7 +4071,7 @@ const LOOKS = [
       {
         role: "White poplin shirt",
         original: { brand: "COS", name: "Classic Cotton-Poplin Shirt", query: "cos classic cotton poplin shirt", price: 89, src: "cos.com US$89" },
-        dupe: { brand: "Amazon", name: "White Button-Down Shirt", price: 22, retailer: "amazon", query: "white button down shirt women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "White Button-Down Shirt", price: 22, retailer: "amazon", query: "white button down shirt women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D95QF1J9?tag=kim09f4-20" },
         note: "Button it to the collar and leave the cuffs just showing under the blazer sleeve. Poplin holds a crease; anything softer collapses.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: crisp white button-down, buttoned collar · Diff: thinner poplin, wrinkles faster",
@@ -4072,7 +4089,7 @@ const LOOKS = [
       {
         role: "Structured shoulder bag",
         original: { brand: "COACH", name: "Tabby Shoulder Bag 26", query: "coach tabby shoulder bag 26", price: 475, src: "coach.com US$475" },
-        dupe: { brand: "Amazon", name: "Structured Vegan Leather Shoulder Bag", price: 36, retailer: "amazon", query: "structured vegan leather shoulder bag black", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Structured Vegan Leather Shoulder Bag", price: 36, retailer: "amazon", query: "structured vegan leather shoulder bag black", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0DKG7BHCT?tag=kim09f4-20" },
         note: "One clean leather shape, no logos loud enough to be read across a courtroom. Black works with every suit in the rotation.",
         matchScore: "82% Style Match",
         compareNote: "Same: black structured flap bag, no loud logo · Diff: vegan leather, boxier shape",
@@ -4146,7 +4163,7 @@ const LOOKS = [
       {
         role: "Lace-up boots",
         original: { brand: "Dr. Martens", name: "1460 Smooth Leather Lace-Up Boots", query: "dr martens 1460 smooth leather lace up boots", price: 180, src: "drmartens.com US$180" },
-        dupe: { brand: "Amazon", name: "Black Combat Ankle Boots", price: 39, retailer: "amazon", query: "black combat boots women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Black Combat Ankle Boots", price: 39, retailer: "amazon", query: "black combat boots women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B07XQSMXL4?tag=kim09f4-20" },
         note: "The boots should show under a midi hem. Lace them tight and let the dress hem fall just above the ankle.",
         matchScore: "86% Silhouette Match",
         compareNote: "Same: black lace-up, chunky sole · Diff: bonded leather, heavier sole",
@@ -4193,7 +4210,7 @@ const LOOKS = [
       {
         role: "Baseball cap",
         original: { brand: "New Era", name: "9FORTY Unstructured Cap", query: "new era 9forty cap", price: 31, src: "hats24.com US$30.99" },
-        dupe: { brand: "Amazon", name: "Plain Cotton Baseball Cap", price: 12, retailer: "amazon", query: "plain baseball cap", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Plain Cotton Baseball Cap", price: 12, retailer: "amazon", query: "plain baseball cap", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B06XJH762D?tag=kim09f4-20" },
         note: "Curved brim, no logo on the front. Pull it low and let the hair sit flat at the sides.",
         matchScore: "88% Style Match",
         compareNote: "Same: unstructured cotton cap, curved brim, plain front · Diff: lighter twill, no New Era structure",
@@ -4202,7 +4219,7 @@ const LOOKS = [
       {
         role: "Retro track jacket",
         original: { brand: "adidas Originals", name: "Firebird Loose Track Jacket", query: "adidas originals firebird track jacket", price: 85, src: "tillys.com US$84.99" },
-        dupe: { brand: "Amazon", name: "Retro Track Jacket", price: 28, retailer: "amazon", query: "track jacket men", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Retro Track Jacket", price: 28, retailer: "amazon", query: "track jacket men", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0DP2DTD7N?tag=kim09f4-20" },
         note: "Stand collar zipped to the chin, cuffs pushed up once. The shiny tricot is the whole point of a track jacket.",
         matchScore: "80% Silhouette Match",
         compareNote: "Same: shiny tricot track jacket, stand collar · Diff: lighter polyester, stripes can peel",
@@ -4211,7 +4228,7 @@ const LOOKS = [
       {
         role: "Grey crewneck",
         original: { brand: "Fear of God ESSENTIALS", name: "Classic Crewneck Sweatshirt", query: "fear of god essentials classic crewneck", price: 185, src: "ssense.com US$185" },
-        dupe: { brand: "Amazon", name: "Grey Crewneck Sweatshirt", price: 28, retailer: "amazon", query: "grey crewneck sweatshirt", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Grey Crewneck Sweatshirt", price: 28, retailer: "amazon", query: "grey crewneck sweatshirt", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B08YGXS9PZ?tag=kim09f4-20" },
         note: "A heavy grey crewneck under the jacket gives the collar something to sit on. Keep the neckline ribbed and plain.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: heavy grey crewneck, ribbed plain neckline · Diff: thinner fleece, looser hem",
@@ -4276,7 +4293,7 @@ const LOOKS = [
       {
         role: "Dark turtleneck",
         original: { brand: "COS", name: "Merino Wool Turtleneck", query: "cos merino turtleneck", price: 79, src: "cos.com US$79" },
-        dupe: { brand: "Amazon", name: "Men's Turtleneck Sweater", price: 25, retailer: "amazon", query: "mens turtleneck sweater", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Men's Turtleneck Sweater", price: 25, retailer: "amazon", query: "mens turtleneck sweater", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D4LPQ97Z?tag=kim09f4-20" },
         note: "Ribbed merino in black or graphite, tucked in. The collar is the one piece of skin-adjacent detail the coat leaves showing.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: black or graphite ribbed turtleneck, tucked · Diff: heavier knit, looser collar",
@@ -4294,7 +4311,7 @@ const LOOKS = [
       {
         role: "Lace-up boots",
         original: { brand: "Dr. Martens", name: "1460 Smooth Leather Lace-Up Boots", query: "dr martens 1460 smooth leather lace up boots", price: 180, src: "drmartens.com US$180" },
-        dupe: { brand: "Amazon", name: "Black Leather Boots", price: 42, retailer: "amazon", query: "black leather boots men", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Black Leather Boots", price: 42, retailer: "amazon", query: "black leather boots men", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0BNBX3K45?tag=kim09f4-20" },
         note: "Black smooth leather with the thick treaded sole. A detective walks in them for twelve hours; comfort matters more than shine.",
         matchScore: "86% Silhouette Match",
         compareNote: "Same: black smooth leather, thick treaded sole · Diff: synthetic upper, less breathable",
@@ -4538,7 +4555,7 @@ const LOOKS = [
       {
         role: "Knit beanie",
         original: { brand: "Acne Studios", name: "Face Logo Beanie", query: "acne studios face logo beanie", price: 207, src: "acnestudios.com, KRW 290,000" },
-        dupe: { brand: "Amazon", name: "Cable Knit Beanie", price: 14, retailer: "amazon", query: "cable knit beanie women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Cable Knit Beanie", price: 14, retailer: "amazon", query: "cable knit beanie women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B06ZZDLFWJ?tag=kim09f4-20" },
         note: "Pull the cuff to the eyebrow line and let the back of the hair stay loose. The version in the film adds a fur flower clip to a plain grey knit.",
         matchScore: "80% Style Match",
         compareNote: "Same: grey cable knit beanie, cuffed · Diff: no face logo, thinner acrylic knit",
@@ -4565,7 +4582,7 @@ const LOOKS = [
       {
         role: "Chunky sneakers",
         original: { brand: "New Balance", name: "530", query: "new balance 530", price: 109.95, src: "zappos.com US$109.95" },
-        dupe: { brand: "Amazon", name: "Chunky Retro Sneakers", price: 35, retailer: "amazon", query: "chunky sneakers women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Chunky Retro Sneakers", price: 35, retailer: "amazon", query: "chunky sneakers women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0CZ3Y16HV?tag=kim09f4-20" },
         note: "White and silver mesh, worn with a ruffle sock just tall enough to show between hem and shoe.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: white and silver chunky retro runner · Diff: generic midsole, heavier feel",
@@ -4611,7 +4628,7 @@ const LOOKS = [
       {
         role: "Zip-up hoodie",
         original: { brand: "Vans", name: "Premium Zip-Up Hoodie", query: "vans premium zip up hoodie", price: 114, src: "shop.vans.co.kr, KRW 159,000" },
-        dupe: { brand: "Amazon", name: "Retro Zip-Up Hoodie", price: 28, retailer: "amazon", query: "zip up hoodie men", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Retro Zip-Up Hoodie", price: 28, retailer: "amazon", query: "zip up hoodie men", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B07YP5KGKG?tag=kim09f4-20" },
         note: "White or cream with a red stripe, zipped half way and worn under the jacket. Heavyweight fleece holds the boxy shape.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: zip hoodie, boxy heavyweight cut · Diff: lighter fleece, stripe placement differs",
@@ -4620,7 +4637,7 @@ const LOOKS = [
       {
         role: "Baggy jeans",
         original: { brand: "AGOLDE", name: "Low Slung Baggy Jeans", query: "agolde low slung baggy jeans", price: 292, src: "wconcept.co.kr, KRW 409,500" },
-        dupe: { brand: "Amazon", name: "Baggy Jeans Men", price: 42, retailer: "amazon", query: "baggy jeans men", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Baggy Jeans Men", price: 42, retailer: "amazon", query: "baggy jeans men", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0F7RKCV25?tag=kim09f4-20" },
         note: "Buy them long enough to stack on the shoe. Light and mid wash both work; avoid anything skinny at the ankle.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: baggy leg that stacks on the shoe · Diff: less denim weight, shorter inseam",
@@ -4629,7 +4646,7 @@ const LOOKS = [
       {
         role: "Skate sneakers",
         original: { brand: "Vans", name: "Knu Skool Shoe", query: "vans knu skool shoe", price: 80, src: "vans.com US$80" },
-        dupe: { brand: "Amazon", name: "Puffy Skate Sneakers", price: 38, retailer: "amazon", query: "skate shoes men", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Puffy Skate Sneakers", price: 38, retailer: "amazon", query: "skate shoes men", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0DK7Y8JHC?tag=kim09f4-20" },
         note: "The fat tongue and puffy side stripe are the Knu Skool's signature. Black and white is the pair in the film.",
         matchScore: "86% Silhouette Match",
         compareNote: "Same: fat tongue, puffy side stripe, black and white · Diff: thinner sole, less durable ollie patch",
@@ -4638,7 +4655,7 @@ const LOOKS = [
       {
         role: "Cashmere beanie",
         original: { brand: "COS", name: "Pure Cashmere Beanie", query: "cos pure cashmere beanie", price: 110, src: "cos.com US$110" },
-        dupe: { brand: "Amazon", name: "Knit Beanie", price: 12, retailer: "amazon", query: "knit beanie men", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Knit Beanie", price: 12, retailer: "amazon", query: "knit beanie men", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B01C3LW5JC?tag=kim09f4-20" },
         note: "Worn back off the forehead so the fringe stays out. Grey or navy keeps it quiet next to the red jacket.",
         matchScore: "80% Style Match",
         compareNote: "Same: plain ribbed knit beanie, worn back · Diff: acrylic blend, less soft hand",
@@ -4693,7 +4710,7 @@ const LOOKS = [
       {
         role: "White collared shirt",
         original: { brand: "COS", name: "Classic Cotton-Poplin Shirt", query: "cos classic cotton poplin shirt", price: 89, src: "cos.com US$89" },
-        dupe: { brand: "Amazon", name: "White Button-Down Shirt", price: 22, retailer: "amazon", query: "white button down shirt women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "White Button-Down Shirt", price: 22, retailer: "amazon", query: "white button down shirt women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D95QF1J9?tag=kim09f4-20" },
         note: "Button it to the top and leave the collar turned out over the jacket. The crisp white is what keeps the beige from going flat.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: crisp white poplin shirt, collar out · Diff: thinner fabric, wrinkles faster",
@@ -4702,7 +4719,7 @@ const LOOKS = [
       {
         role: "UGG Classic Mini Heritage boot",
         original: { brand: "UGG", name: "Classic Mini Heritage Boot", query: "ugg classic mini heritage boot", price: 256, src: "wconcept.co.kr, KRW 358,000" },
-        dupe: { brand: "Amazon", name: "Shearling Mini Boots", price: 48, retailer: "amazon", query: "shearling mini boots women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Shearling Mini Boots", price: 48, retailer: "amazon", query: "shearling mini boots women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0092OQYBE?tag=kim09f4-20" },
         note: "The heritage version adds a corduroy mudguard and a fur trim to the Classic Mini. Wear it with a short skirt or a wide trouser that stops above the shaft.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: mini ankle boot silhouette · Diff: no corduroy mudguard or fur trim, thinner lining",
@@ -4711,7 +4728,7 @@ const LOOKS = [
       {
         role: "Fringe wool scarf",
         original: { brand: "Acne Studios", name: "Fringe Wool Scarf — Skinny", query: "acne studios wool scarf", price: 243, src: "acnestudios.com, KRW 340,000" },
-        dupe: { brand: "Amazon", name: "Chunky Knit Scarf", price: 18, retailer: "amazon", query: "chunky knit scarf", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Chunky Knit Scarf", price: 18, retailer: "amazon", query: "chunky knit scarf", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D8Y45JGT?tag=kim09f4-20" },
         note: "A long, narrow scarf looped once around the neck keeps the collar visible. Oatmeal sits best next to a beige shearling.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: long narrow scarf, looped once · Diff: chunky knit, wider, not wool",
@@ -4757,7 +4774,7 @@ const LOOKS = [
       {
         role: "Accolade hoodie",
         original: { brand: "Alo Yoga", name: "Accolade Hoodie", query: "alo yoga accolade hoodie", price: 145, src: "KREAM, US$145 release price" },
-        dupe: { brand: "Amazon", name: "Oversized Zip Hoodie", price: 32, retailer: "amazon", query: "oversized zip hoodie women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Oversized Zip Hoodie", price: 32, retailer: "amazon", query: "oversized zip hoodie women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D95W9S49?tag=kim09f4-20" },
         note: "Size up for the dropped shoulder the film shows. Black hides the logo, which is how Jisoo wears it open.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: oversized zip hoodie, dropped shoulder · Diff: lighter fleece, looser hem",
@@ -4766,7 +4783,7 @@ const LOOKS = [
       {
         role: "Bootcut legging",
         original: { brand: "Alo Yoga", name: "Airbrush High-Waist 7/8 Bootcut Legging", query: "alo airbrush bootcut legging", price: 128, src: "aloyoga.com US$128" },
-        dupe: { brand: "Amazon", name: "High Waist Bootcut Leggings", price: 25, retailer: "amazon", query: "bootcut leggings", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "High Waist Bootcut Leggings", price: 25, retailer: "amazon", query: "bootcut leggings", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0FGX51LKJ?tag=kim09f4-20" },
         note: "The bootcut hem is what makes it an outfit rather than gym kit. With a platform sneaker, the leg stacks at the ankle.",
         matchScore: "86% Silhouette Match",
         compareNote: "Same: high-waist bootcut legging, 7/8 hem · Diff: thinner fabric, less compression",
@@ -4775,7 +4792,7 @@ const LOOKS = [
       {
         role: "Off Duty cap",
         original: { brand: "Alo Yoga", name: "Off Duty Cap", query: "alo yoga off duty cap", price: 82, src: "wconcept.co.kr, KRW 115,000" },
-        dupe: { brand: "Amazon", name: "Cotton Baseball Cap", price: 14, retailer: "amazon", query: "cotton baseball cap", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Cotton Baseball Cap", price: 14, retailer: "amazon", query: "cotton baseball cap", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B00B354UUC?tag=kim09f4-20" },
         note: "Plain black cotton, curved brim. Worn low with the hair straight down — no ponytail bump under it.",
         matchScore: "88% Style Match",
         compareNote: "Same: plain black cotton cap, curved brim · Diff: shallower crown, lighter twill",
@@ -4848,7 +4865,7 @@ const LOOKS = [
       {
         role: "Triomphe sunglasses",
         original: { brand: "Celine", name: "Triomphe 01 Sunglasses", query: "celine triomphe sunglasses", price: 809, src: "wconcept.co.kr, KRW 1,133,160" },
-        dupe: { brand: "Amazon", name: "Oval Metal Sunglasses", price: 26, retailer: "amazon", query: "oval sunglasses gold", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Oval Metal Sunglasses", price: 26, retailer: "amazon", query: "oval sunglasses gold", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D4673D3F?tag=kim09f4-20" },
         note: "Gold metal frame, oval lens, black glass. The small oval is what separates this from a regular square pair.",
         matchScore: "78% Style Match",
         compareNote: "Same: small gold oval metal frame, black lens · Diff: no Triomphe motif, thinner frame",
@@ -4857,7 +4874,7 @@ const LOOKS = [
       {
         role: "White dress shirt",
         original: { brand: "COS", name: "Classic Cotton-Poplin Shirt", query: "cos classic cotton poplin shirt", price: 89, src: "cos.com US$89" },
-        dupe: { brand: "Amazon", name: "White Dress Shirt Men", price: 24, retailer: "amazon", query: "white dress shirt men", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "White Dress Shirt Men", price: 24, retailer: "amazon", query: "white dress shirt men", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0DYTCM1LR?tag=kim09f4-20" },
         note: "Wear it under the zip cardigan with the collar left out. The white collar is the only light thing the outfit needs.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: white poplin dress shirt, collar out · Diff: thinner cotton, looser fit",
@@ -4903,7 +4920,7 @@ const LOOKS = [
       {
         role: "Ray-Ban Meta Wayfarer",
         original: { brand: "Ray-Ban", name: "Ray-Ban Meta Wayfarer (Gen 3)", query: "ray-ban meta wayfarer gen 3", price: 449, src: "meta.com US$449" },
-        dupe: { brand: "Amazon", name: "Retro Square Sunglasses", price: 22, retailer: "amazon", query: "retro square sunglasses", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Retro Square Sunglasses", price: 22, retailer: "amazon", query: "retro square sunglasses", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B09GN2R5SF?tag=kim09f4-20" },
         note: "The Gen 3 adds a sharper camera and longer battery in the same Wayfarer frame. If you only want the shape, the plain Wayfarer is a third of the price.",
         matchScore: "88% Style Match",
         compareNote: "Same: Wayfarer square shape, dark lens · Diff: no camera or audio, basic UV400 only",
@@ -4912,7 +4929,7 @@ const LOOKS = [
       {
         role: "Black leather moto jacket",
         original: { brand: "Acne Studios", name: "Leather Biker Jacket", query: "acne studios leather biker jacket", price: 3643, src: "acnestudios.com, KRW 5,100,000" },
-        dupe: { brand: "Amazon", name: "Faux Leather Moto Jacket", price: 45, retailer: "amazon", query: "faux leather moto jacket women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Faux Leather Moto Jacket", price: 45, retailer: "amazon", query: "faux leather moto jacket women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B08GWXJ1WQ?tag=kim09f4-20" },
         note: "Boxy shoulders, zipped sleeves, worn open. The leather is the body of the look; keep the top underneath plain.",
         matchScore: "80% Silhouette Match",
         compareNote: "Same: boxy shoulders, zipped sleeves, worn open · Diff: faux leather, stiffer drape",
@@ -4921,7 +4938,7 @@ const LOOKS = [
       {
         role: "Silver hoop earrings",
         original: { brand: "Mejuri", name: "Bold Huggie Hoops", query: "mejuri bold huggie hoops", price: 270, src: "mejuri.com, KRW 377,800" },
-        dupe: { brand: "Amazon", name: "Sterling Silver Hoop Earrings", price: 16, retailer: "amazon", query: "sterling silver hoop earrings", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Sterling Silver Hoop Earrings", price: 16, retailer: "amazon", query: "sterling silver hoop earrings", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B07QWXX1BB?tag=kim09f4-20" },
         note: "One pair, medium thickness, both ears. A huggie sits close enough to keep the sunglasses frame line uninterrupted.",
         matchScore: "86% Style Match",
         compareNote: "Same: medium-thick huggie hoop, silver · Diff: plated sterling, lighter weight",
@@ -6394,7 +6411,7 @@ const LOOKS = [
       {
         role: "Black tailored blazer",
         original: { brand: "COS", name: "Structured Wool-Blend Blazer", query: "cos structured wool blend blazer", price: 249, src: "cos.com US$249" },
-        dupe: { brand: "Amazon", name: "Oversized Blazer Women", price: 39, retailer: "amazon", query: "oversized blazer women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Oversized Blazer Women", price: 39, retailer: "amazon", query: "oversized blazer women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D9LMFS3H?tag=kim09f4-20" },
         note: "The sharp shoulder line that carries the whole outfit. A black oversized blazer from Amazon reads the same in photos but uses a thinner polyester lining.",
         matchScore: "86% Silhouette Match",
         compareNote: "Same: structured, oversized black blazer with a long lapel · Diff: dupe is lighter and less structured at the shoulder",
@@ -6403,7 +6420,7 @@ const LOOKS = [
       {
         role: "Sheer birdcage veil",
         original: { brand: "ASOS", name: "Birdcage Veil Fascinator", query: "birdcage veil fascinator headband", price: 28, src: "asos.com US$28" },
-        dupe: { brand: "Amazon", name: "Black Birdcage Veil Hair Clip", price: 9, retailer: "amazon", query: "birdcage veil", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Black Birdcage Veil Hair Clip", price: 9, retailer: "amazon", query: "birdcage veil", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B07X51V5ML?tag=kim09f4-20" },
         note: "The net veil dipped over one eye is the single detail that makes Mi-rae look unlike every other office blazer. It clips on and out in a second.",
         matchScore: "90% Silhouette Match",
         compareNote: "Same: sheer black net veil worn low over the eyes · Diff: dupe has a simpler clip base and less stiff netting",
@@ -6412,7 +6429,7 @@ const LOOKS = [
       {
         role: "Black wide-leg trousers",
         original: { brand: "COS", name: "Tailored Wool Straight-Leg Pants", query: "cos tailored wool straight leg pants", price: 249, src: "cos.com US$249" },
-        dupe: { brand: "Amazon", name: "Wide Leg Trousers Women", price: 32, retailer: "amazon", query: "wide leg trousers women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Wide Leg Trousers Women", price: 32, retailer: "amazon", query: "wide leg trousers women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0FBFFQZ3R?tag=kim09f4-20" },
         note: "The trousers are high-waisted and cut straight to the floor, matching the blazer. Amazon's wide-leg trousers are thinner and need a hem.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: high-waisted black straight-leg trouser · Diff: dupe fabric is thinner and has a narrower waistband",
@@ -6421,7 +6438,7 @@ const LOOKS = [
       {
         role: "Pearl drop earrings",
         original: { brand: "Mejuri", name: "Freshwater Pearl Drop Earrings", query: "pearl drop earrings", price: 95, src: "mejuri.com US$95" },
-        dupe: { brand: "Amazon", name: "Pearl Drop Earrings", price: 12, retailer: "amazon", query: "pearl drop earrings", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Pearl Drop Earrings", price: 12, retailer: "amazon", query: "pearl drop earrings", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B07DS3LDL3?tag=kim09f4-20" },
         note: "The small pearl that stays visible past the veil. Both are gold-tone hooks with a single freshwater-style pearl.",
         matchScore: "88% Silhouette Match",
         compareNote: "Same: single pearl drop earring on a gold-tone hook · Diff: dupe pearls are shell-based and slightly smaller",
@@ -6465,7 +6482,7 @@ const LOOKS = [
       {
         role: "Black suit jacket",
         original: { brand: "Theory", name: "Cropped Slim Blazer", query: "theory cropped blazer", price: 495, src: "theory.com US$495" },
-        dupe: { brand: "Amazon", name: "Oversized Blazer Women", price: 39, retailer: "amazon", query: "oversized blazer women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Oversized Blazer Women", price: 39, retailer: "amazon", query: "oversized blazer women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D9LMFS3H?tag=kim09f4-20" },
         note: "Slightly boxy through the shoulder so it reads as a borrowed men's suit. The Amazon blazer is thinner and shorter, but the straight cut is close.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: black single-breasted suit jacket with a straight shoulder · Diff: Theory's wool drapes structured, dupe is softer and lighter",
@@ -6474,7 +6491,7 @@ const LOOKS = [
       {
         role: "White poplin shirt",
         original: { brand: "COS", name: "Classic Cotton-Poplin Shirt", query: "cos classic cotton poplin shirt", price: 89, src: "cos.com US$89" },
-        dupe: { brand: "Amazon", name: "White Button-Down Shirt", price: 22, retailer: "amazon", query: "white button down shirt women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "White Button-Down Shirt", price: 22, retailer: "amazon", query: "white button down shirt women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D95QF1J9?tag=kim09f4-20" },
         note: "Buttoned to the collar and tucked flat under the suit. A plain white button-down from Amazon does the job; iron it crisp.",
         matchScore: "86% Silhouette Match",
         compareNote: "Same: crisp white cotton poplin shirt with a classic collar · Diff: dupe fabric is thinner and less structured at the cuff",
@@ -6483,7 +6500,7 @@ const LOOKS = [
       {
         role: "Black straight trousers",
         original: { brand: "COS", name: "Tailored Wool Straight-Leg Pants", query: "cos tailored wool straight leg pants", price: 249, src: "cos.com US$249" },
-        dupe: { brand: "Amazon", name: "Wide Leg Trousers Women", price: 32, retailer: "amazon", query: "wide leg trousers women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Wide Leg Trousers Women", price: 32, retailer: "amazon", query: "wide leg trousers women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0FBFFQZ3R?tag=kim09f4-20" },
         note: "The trousers break cleanly on the shoe and keep the line of the suit. The dupe sits a little looser, so size down.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: high-waisted black tailored trouser · Diff: dupe cut is wider at the hem and the fabric flags less",
@@ -6492,7 +6509,7 @@ const LOOKS = [
       {
         role: "Black leather oxfords",
         original: { brand: "Dr. Martens", name: "1461 3-Eye Leather Shoes", query: "dr martens 1461", price: 180, src: "drmartens.com US$180" },
-        dupe: { brand: "Amazon", name: "Black Oxford Shoes Women", price: 35, retailer: "amazon", query: "black oxford shoes women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Black Oxford Shoes Women", price: 35, retailer: "amazon", query: "black oxford shoes women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0BNWF76NQ?tag=kim09f4-20" },
         note: "The flat, lace-up shoe under the wide trouser leg. Both are black leather derby-style oxfords; the Dr. Martens sole is heavier and grips better.",
         matchScore: "85% Silhouette Match",
         compareNote: "Same: black leather lace-up oxford for a tailored trouser · Diff: dupe has a thinner sole and stiffer leather",
@@ -6536,7 +6553,7 @@ const LOOKS = [
       {
         role: "Black sequin dress",
         original: { brand: "Self-Portrait", name: "Sequin Knit Midi Dress", query: "self portrait sequin dress", price: 595, src: "self-portrait.com US$595" },
-        dupe: { brand: "Amazon", name: "Sequin Dress Women", price: 48, retailer: "amazon", query: "sequin dress women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Sequin Dress Women", price: 48, retailer: "amazon", query: "sequin dress women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D5HTGYL9?tag=kim09f4-20" },
         note: "The all-over black sequin sheath that catches the banquet light. The Amazon dupe is a shorter, stretchier version, but from a camera it reads the same.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: black sequin body-skimming dress with a round neck · Diff: dupe is shorter and the sequins are larger",
@@ -6545,7 +6562,7 @@ const LOOKS = [
       {
         role: "Charcoal suit jacket",
         original: { brand: "Theory", name: "Wool-Blend Suit Blazer", query: "theory wool blazer", price: 695, src: "theory.com US$695" },
-        dupe: { brand: "Amazon", name: "Oversized Blazer Women", price: 39, retailer: "amazon", query: "oversized blazer women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Oversized Blazer Women", price: 39, retailer: "amazon", query: "oversized blazer women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D9LMFS3H?tag=kim09f4-20" },
         note: "Baek Hyun-woo's charcoal jacket is the quiet half of the couple look. A plain dark blazer from Amazon is a cheap stand-in for a suit.",
         matchScore: "80% Silhouette Match",
         compareNote: "Same: dark tailored suit jacket worn open · Diff: dupe is unlined and cut for women, with a softer shoulder",
@@ -6554,7 +6571,7 @@ const LOOKS = [
       {
         role: "Pearl earrings",
         original: { brand: "Mikimoto", name: "Akoya Pearl Stud Earrings, 18K", query: "mikimoto akoya pearl stud earrings", price: 820, src: "mikimoto.com US$820" },
-        dupe: { brand: "Amazon", name: "Pearl Drop Earrings", price: 12, retailer: "amazon", query: "pearl drop earrings", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Pearl Drop Earrings", price: 12, retailer: "amazon", query: "pearl drop earrings", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B07DS3LDL3?tag=kim09f4-20" },
         note: "The pearls are the one bright spot in an all-black look. Swapping a single pearl drop for the Akoya studs keeps the same glow for $800 less.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: single white pearl earring with a polished metal setting · Diff: dupe is a drop, Mikimoto is a stud with real Akoya nacre",
@@ -6563,7 +6580,7 @@ const LOOKS = [
       {
         role: "Black leather handbag",
         original: { brand: "COACH", name: "Tabby Shoulder Bag 26", query: "coach tabby shoulder bag 26", price: 475, src: "coach.com US$475" },
-        dupe: { brand: "Amazon", name: "Structured Vegan Leather Shoulder Bag", price: 36, retailer: "amazon", query: "structured vegan leather shoulder bag black", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Structured Vegan Leather Shoulder Bag", price: 36, retailer: "amazon", query: "structured vegan leather shoulder bag black", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0DKG7BHCT?tag=kim09f4-20" },
         note: "A small, structured black bag carried by the short strap. The Amazon bag is vegan leather with a plainer turn-lock.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: small structured black shoulder bag with a flap and gold-tone lock · Diff: dupe leather is stiffer and the hardware is lighter",
@@ -6607,7 +6624,7 @@ const LOOKS = [
       {
         role: "Camel wool overcoat",
         original: { brand: "COS", name: "Wool-Blend Overcoat", query: "cos wool blend overcoat", price: 359.2, src: "cos.com US$359.20" },
-        dupe: { brand: "Amazon", name: "Wool Coat Women", price: 89, retailer: "amazon", query: "wool coat women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Wool Coat Women", price: 89, retailer: "amazon", query: "wool coat women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0CG6BS5V6?tag=kim09f4-20" },
         note: "The long camel coat is the piece that makes the look. COS blends wool at a mid price; the Amazon coat is mostly polyester and thinner, but the colour is right.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: long camel single-breasted overcoat · Diff: dupe fabric is thinner and pilling sooner",
@@ -6616,7 +6633,7 @@ const LOOKS = [
       {
         role: "Brown turtleneck",
         original: { brand: "COS", name: "Merino Wool Turtleneck", query: "cos merino turtleneck", price: 79, src: "cos.com US$79" },
-        dupe: { brand: "Amazon", name: "Merino Turtleneck Women", price: 28, retailer: "amazon", query: "merino turtleneck women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Merino Turtleneck Women", price: 28, retailer: "amazon", query: "merino turtleneck women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D69MS3QX?tag=kim09f4-20" },
         note: "The dark brown roll-neck in the close-up. Both are fine-knit merino-blend turtlenecks; the dupe is a little thinner through the neck.",
         matchScore: "86% Silhouette Match",
         compareNote: "Same: fine merino-blend roll-neck sweater · Diff: dupe knit is thinner and the rib is looser",
@@ -6625,7 +6642,7 @@ const LOOKS = [
       {
         role: "Dark tailored trousers",
         original: { brand: "COS", name: "Tailored Wool Straight-Leg Pants", query: "cos tailored wool straight leg pants", price: 249, src: "cos.com US$249" },
-        dupe: { brand: "Amazon", name: "Wide Leg Trousers Women", price: 32, retailer: "amazon", query: "wide leg trousers women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Wide Leg Trousers Women", price: 32, retailer: "amazon", query: "wide leg trousers women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0FBFFQZ3R?tag=kim09f4-20" },
         note: "The trousers are cut straight and dark to let the camel coat carry the colour. Same high-waisted straight cut, thinner fabric.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: dark straight-leg tailored trouser · Diff: dupe cut is wider and the fabric hangs lighter",
@@ -6634,7 +6651,7 @@ const LOOKS = [
       {
         role: "Leather derby shoes",
         original: { brand: "Dr. Martens", name: "1461 3-Eye Leather Shoes", query: "dr martens 1461", price: 180, src: "drmartens.com US$180" },
-        dupe: { brand: "Amazon", name: "Leather Derby Shoes", price: 45, retailer: "amazon", query: "leather derby shoes", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Leather Derby Shoes", price: 45, retailer: "amazon", query: "leather derby shoes", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0BYJLQWYH?tag=kim09f4-20" },
         note: "Polished black derbies under the trouser hem. The Dr. Martens 1461 is the same shape with a thicker, air-cushioned sole.",
         matchScore: "85% Silhouette Match",
         compareNote: "Same: black leather three-eye derby shoe · Diff: dupe sole is thinner and the leather stiffer",
@@ -6677,7 +6694,7 @@ const LOOKS = [
       {
         role: "Long wool coat",
         original: { brand: "COS", name: "Wool-Blend Overcoat", query: "cos wool blend overcoat", price: 359.2, src: "cos.com US$359.20" },
-        dupe: { brand: "Amazon", name: "Wool Coat Women", price: 89, retailer: "amazon", query: "wool coat women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Wool Coat Women", price: 89, retailer: "amazon", query: "wool coat women", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0CG6BS5V6?tag=kim09f4-20" },
         note: "The floor-length coat that covers the whole outfit between the car and the terminal. The Amazon version is thinner and needs a lint roller.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: long single-breasted wool-look coat in a neutral tone · Diff: dupe fabric is lighter and less structured",
@@ -32957,7 +32974,8 @@ const LOOKS = [
           "price": 6.99,
           "retailer": "amazon",
           "query": "korean liquid blush",
-          "src": "amazon.com US$6.99"
+          "src": "amazon.com US$6.99",
+          "url": "https://www.amazon.com/dp/B0BHFBBH25?tag=kim09f4-20"
         },
         "note": "NARS's Amuse de shade from the Petal Play collection is the one blush she would buy in December. SHEGLAM's Color Bloom Liquid Blush — Love Cake is the $29.97-cheaper liquid blush in this edit.",
         "matchScore": "74% Colour Match",
@@ -33108,7 +33126,8 @@ const LOOKS = [
           "price": 16.95,
           "retailer": "amazon",
           "query": "purito centella unscented serum",
-          "src": "amazon.com US$16.95"
+          "src": "amazon.com US$16.95",
+          "url": "https://www.amazon.com/dp/B0CST174J1?tag=kim09f4-20"
         },
         "note": "Great Barrier Relief is the barrier-repair serum Krave is known for, built around tamanu and ceramides. Purito's Centella Unscented Serum — 2 fl oz is the $12.05-cheaper barrier repair serum in this edit.",
         "matchScore": "78% Formula Match",
@@ -33130,7 +33149,8 @@ const LOOKS = [
           "price": 9.0,
           "retailer": "amazon",
           "query": "aha toner",
-          "src": "amazon.com US$9.00"
+          "src": "amazon.com US$9.00",
+          "url": "https://www.amazon.com/dp/B0DMTDN158?tag=kim09f4-20"
         },
         "note": "The weekly exfoliating step in the routine is Kale-Lalu-yAHA. The Ordinary's Glycolic Acid 7% Exfoliating Toner is the $16.00-cheaper AHA exfoliating toner in this edit.",
         "matchScore": "80% Formula Match",
@@ -33232,7 +33252,8 @@ const LOOKS = [
           "price": 5.97,
           "retailer": "amazon",
           "query": "niacinamide serum",
-          "src": "amazon.com US$5.97"
+          "src": "amazon.com US$5.97",
+          "url": "https://www.amazon.com/dp/B08R994Q1L?tag=kim09f4-20"
         },
         "note": "Dew Drops is the watermelon niacinamide serum that gives the wet glass glow. Good Molecules's Niacinamide Serum 10% is the $30.03-cheaper niacinamide glow serum in this edit.",
         "matchScore": "78% Formula Match",
@@ -33382,7 +33403,8 @@ const LOOKS = [
           "price": 9.9,
           "retailer": "amazon",
           "query": "hyaluronic acid serum",
-          "src": "amazon.com US$9.90"
+          "src": "amazon.com US$9.90",
+          "url": "https://www.amazon.com/dp/B01MYEZPC8?tag=kim09f4-20"
         },
         "note": "The Glass Skin Refining Serum is Peach & Lily's signature niacinamide and hyaluronic serum. The Ordinary's Hyaluronic Acid 2% + B5 is the $29.10-cheaper glass skin serum in this edit.",
         "matchScore": "78% Formula Match",
@@ -33404,7 +33426,8 @@ const LOOKS = [
           "price": 8.1,
           "retailer": "amazon",
           "query": "lactic acid serum",
-          "src": "amazon.com US$8.10"
+          "src": "amazon.com US$8.10",
+          "url": "https://www.amazon.com/dp/B01NA0F3FB?tag=kim09f4-20"
         },
         "note": "The Power Cocktail Lactic Acid serum is the overnight resurfacing step. The Ordinary's Lactic Acid 5% + Hyaluronic Acid 2% is the $42.90-cheaper lactic acid repair serum in this edit.",
         "matchScore": "80% Formula Match",
@@ -33426,7 +33449,8 @@ const LOOKS = [
           "price": 14.45,
           "retailer": "amazon",
           "query": "iunik centella calming gel cream",
-          "src": "amazon.com US$14.45"
+          "src": "amazon.com US$14.45",
+          "url": "https://www.amazon.com/dp/B09C1LW874?tag=kim09f4-20"
         },
         "note": "The Matcha Pudding Cream is the bouncy, antioxidant gel-cream step. iUNIK's Oat Calming Gel Cream — 3.38 fl oz is the $28.55-cheaper antioxidant gel cream in this edit.",
         "matchScore": "76% Texture Match",
@@ -33699,7 +33723,8 @@ const LOOKS = [
           "price": 16.99,
           "retailer": "amazon",
           "query": "haruharu wonder black rice probiotics essence",
-          "src": "amazon.com US$16.99"
+          "src": "amazon.com US$16.99",
+          "url": "https://www.amazon.com/dp/B0D95M72BF?tag=kim09f4-20"
         },
         "note": "The XMD Stem III toner is the first ferment essence step of the IOPE routine. Haruharu Wonder's Black Rice Probiotics Barrier Essence — 4.05 fl oz is the $32.01-cheaper ferment essence toner in this edit.",
         "matchScore": "76% Formula Match",
@@ -33721,7 +33746,8 @@ const LOOKS = [
           "price": 24.0,
           "retailer": "amazon",
           "query": "aestura atobarrier 365 cream",
-          "src": "amazon.com US$24.00"
+          "src": "amazon.com US$24.00",
+          "url": "https://www.amazon.com/dp/B09YDCCJBJ?tag=kim09f4-20"
         },
         "note": "The Stem III Clinical Recovery Cream is the rich ceramide barrier cream that closes the routine. AESTURA's Atobarrier 365 Cream is the $45.00-cheaper barrier recovery cream in this edit.",
         "matchScore": "80% Formula Match",
@@ -33743,7 +33769,8 @@ const LOOKS = [
           "price": 9.9,
           "retailer": "amazon",
           "query": "retinol serum",
-          "src": "amazon.com US$9.90"
+          "src": "amazon.com US$9.90",
+          "url": "https://www.amazon.com/dp/B0779YGB2G?tag=kim09f4-20"
         },
         "note": "The Expert Retinol RX 1% serum is the nighttime firming step in the IOPE line. The Ordinary's Retinol 1% in Squalane is the $39.10-cheaper retinol anti-aging serum in this edit.",
         "matchScore": "76% Formula Match",
@@ -33894,7 +33921,8 @@ const LOOKS = [
           "price": 10.39,
           "retailer": "amazon",
           "query": "korean eye cream",
-          "src": "amazon.com US$10.39"
+          "src": "amazon.com US$10.39",
+          "url": "https://www.amazon.com/dp/B09ZB7GDJL?tag=kim09f4-20"
         },
         "note": "The Cheongidan eye cream is the firming step that finishes the routine. haruharu wonder's Black Rice Bakuchiol Eye Cream — 0.67 fl oz is the $199.61-cheaper firming eye cream in this edit.",
         "matchScore": "70% Formula Match",
@@ -34019,7 +34047,8 @@ const LOOKS = [
           "price": 16.99,
           "retailer": "amazon",
           "query": "haruharu wonder black rice probiotics essence",
-          "src": "amazon.com US$16.99"
+          "src": "amazon.com US$16.99",
+          "url": "https://www.amazon.com/dp/B0D95M72BF?tag=kim09f4-20"
         },
         "note": "The Miracle Moisture Ceramide Emulsion is the light lotion that locks in the toner. Haruharu Wonder's Black Rice Probiotics Barrier Essence — 4.05 fl oz is the $33.01-cheaper moisture emulsion in this edit.",
         "matchScore": "74% Texture Match",
@@ -34143,7 +34172,8 @@ const LOOKS = [
           "price": 24.0,
           "retailer": "amazon",
           "query": "aestura atobarrier 365 cream",
-          "src": "amazon.com US$24.00"
+          "src": "amazon.com US$24.00",
+          "url": "https://www.amazon.com/dp/B09YDCCJBJ?tag=kim09f4-20"
         },
         "note": "The two-pack gift set is the holiday value buy of the Madeca line. AESTURA's Atobarrier 365 Cream is the $28.00-cheaper ceramide barrier cream in this edit.",
         "matchScore": "76% Formula Match",
@@ -34500,7 +34530,8 @@ const LOOKS = [
           "price": 18.99,
           "retailer": "amazon",
           "query": "korean firming cream",
-          "src": "amazon.com US$18.99"
+          "src": "amazon.com US$18.99",
+          "url": "https://www.amazon.com/dp/B0FQBL8S3K?tag=kim09f4-20"
         },
         "note": "Dr.Melaxin's Calcium Bonding Facial Cream is the density-boosting cream of the line. EQQUALBERRY's NAD+ Peptide Boosting Firming Cream is the $5.01-cheaper calcium firming cream in this edit.",
         "matchScore": "76% Formula Match",
@@ -34522,7 +34553,8 @@ const LOOKS = [
           "price": 7.97,
           "retailer": "amazon",
           "query": "korean retinol cream",
-          "src": "amazon.com US$7.97"
+          "src": "amazon.com US$7.97",
+          "url": "https://www.amazon.com/dp/B09BST7MMP?tag=kim09f4-20"
         },
         "note": "The Calcium Intense Firming Cream is the targeted version for smile lines and jawline. Good Molecules's Gentle Retinol Cream is the $7.43-cheaper firming cream in this edit.",
         "matchScore": "72% Formula Match",
@@ -34544,7 +34576,8 @@ const LOOKS = [
           "price": 12.99,
           "retailer": "amazon",
           "query": "korean dark spot serum",
-          "src": "amazon.com US$12.99"
+          "src": "amazon.com US$12.99",
+          "url": "https://www.amazon.com/dp/B091238V7N?tag=kim09f4-20"
         },
         "note": "The TXA cream is the dark-spot and freckle step of the Dr.Melaxin routine. AXIS-Y's Dark Spot Correcting Glow Serum — 5% Niacinamide is the $4.41-cheaper tranexamic acid brightening cream in this edit.",
         "matchScore": "78% Formula Match",
