@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261230b";
+const ASSET_V = "20261230c";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -1754,7 +1754,8 @@ const LOOKS = [
           price: 15,
           retailer: "amazon",
           query: "pdrn collagen cream",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B0DTKCN3Z4?tag=kim09f4-20"
         },
         note: "Press the capsules into the cream and pat it on damp skin after the mask. The Medicube jar is a salmon-DNA cream with a light pink tint; the Amazon dupe is plainer and thicker, so use it at night.",
         matchScore: "80% Formula Match",
@@ -1776,7 +1777,8 @@ const LOOKS = [
           price: 8.9,
           retailer: "amazon",
           query: "the ordinary hyaluronic acid 2 b5",
-          src: "theordinary.com US$8.90"
+          src: "theordinary.com US$8.90",
+          "url": "https://www.amazon.com/dp/B01MYEZPC8?tag=kim09f4-20"
         },
         note: "A watery layer under the cream is what keeps the glass look from going tight. Anua adds PDRN to hyaluronic acid; the Ordinary serum is the plain hydration step if PDRN is not in the budget.",
         matchScore: "74% Formula Match",
@@ -1798,7 +1800,8 @@ const LOOKS = [
           price: 21.99,
           retailer: "amazon",
           query: "cerave resurfacing retinol serum",
-          src: "Amazon list price, Dec 2026"
+          src: "Amazon list price, Dec 2026",
+          "url": "https://www.amazon.com/dp/B07VWSN95S?tag=kim09f4-20"
         },
         note: "Retinol is the night step that firms texture, and the green-tea PDRN ampoule is the gentle Korean version. Start every other night; the CeraVe is a stronger retinol and not a PDRN product.",
         matchScore: "72% Formula Match",
@@ -1855,7 +1858,8 @@ const LOOKS = [
           price: 59,
           retailer: "amazon",
           query: "microcurrent face device",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B0HHLXJBNH?tag=kim09f4-20"
         },
         note: "Use it on clean, damp skin with the booster gel, three minutes a side. The Booster Pro runs six modes — electroporation, microcurrent, EMS, nano needles, LED and sonic — while the dupe is microcurrent only.",
         matchScore: "60% Formula Match",
@@ -1922,7 +1926,8 @@ const LOOKS = [
           price: 15,
           retailer: "amazon",
           query: "pdrn collagen cream",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon search, Dec 2026 range",
+          "url": "https://www.amazon.com/dp/B0DTKCN3Z4?tag=kim09f4-20"
         },
         note: "The device step comes first, then this cream seals the routine. Medicube's capsule cream is the one in the campaign; the Amazon dupe is thicker and plainer, so use it at night.",
         matchScore: "80% Formula Match",
@@ -2415,7 +2420,7 @@ const LOOKS = [
       {
         role: "Barrier moisturiser",
         original: { brand: "Torriden", name: "Dive-In Low Molecular Cream 80 ml", query: "torriden dive in low molecular cream", price: 25, src: "yesstyle.com US$25.00 (list)" },
-        dupe: { brand: "CeraVe", name: "Moisturizing Cream 16 oz", price: 17.99, retailer: "amazon", query: "cerave moisturizing cream", src: "amazon.com US$17.99" },
+        dupe: { brand: "CeraVe", name: "Moisturizing Cream 16 oz", price: 17.99, retailer: "amazon", query: "cerave moisturizing cream", src: "amazon.com US$17.99", url: "https://www.amazon.com/dp/B07XPB3958?tag=kim09f4-20" },
         note: "Press it on while skin is damp so the cushion grips. On cold days, this one step decides whether the base looks dewy or flaky.",
         matchScore: "82% Formula Match",
         compareNote: "Same: ceramide-style barrier layer that makes base grip · Diff: richer occlusive cream, heavier under makeup",
@@ -2475,7 +2480,8 @@ const LOOKS = [
           price: 8.9,
           retailer: "amazon",
           query: "the ordinary hyaluronic acid 2% b5",
-          src: "theordinary.com US$8.90"
+          src: "theordinary.com US$8.90",
+          "url": "https://www.amazon.com/dp/B01MYEZPC8?tag=kim09f4-20"
         },
         note: "Press two layers in with your palms while skin is still damp. That is the whole glass-skin trick, not the bottle.",
         matchScore: "68% Formula Match",
@@ -2519,7 +2525,8 @@ const LOOKS = [
           price: 9,
           retailer: "amazon",
           query: "elf glow reviver lip oil",
-          src: "elfcosmetics.com US$9"
+          src: "elfcosmetics.com US$9",
+          "url": "https://www.amazon.com/dp/B0CMJZ8G6Y?tag=kim09f4-20"
         },
         note: "Apply to the centre of the lip and blur outward with a fingertip for the gradient. Both are oils; the serum has the stronger tint.",
         matchScore: "80% Shade Match",
@@ -4325,7 +4332,7 @@ const LOOKS = [
       {
         role: "AGE-R Booster Pro X2",
         original: { brand: "Medicube", name: "AGE-R Booster Pro X2", query: "medicube age r booster pro x2", price: 299, src: "kmarket365.com US$299" },
-        dupe: { brand: "Amazon", name: "At-Home Microcurrent Beauty Device", price: 59, retailer: "amazon", query: "microcurrent face device", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "At-Home Microcurrent Beauty Device", price: 59, retailer: "amazon", query: "microcurrent face device", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0HHLXJBNH?tag=kim09f4-20" },
         note: "Use it on clean, damp skin with the booster gel, three minutes a side. The X2 is six modes; the glow mode alone is what the campaign shows.",
         matchScore: "60% Formula Match",
         compareNote: "Same: at-home glow device on clean, damp skin · Diff: one mode vs six, no booster gel pairing — return policy is the test",
@@ -4334,7 +4341,7 @@ const LOOKS = [
       {
         role: "PDRN Pink Collagen Capsule Cream",
         original: { brand: "Medicube", name: "PDRN Pink Collagen Capsule Cream 55 g", query: "medicube pdrn pink collagen capsule cream", price: 26, src: "medicube.us US$26" },
-        dupe: { brand: "Amazon", name: "PDRN Collagen Cream", price: 15, retailer: "amazon", query: "pdrn collagen cream", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "PDRN Collagen Cream", price: 15, retailer: "amazon", query: "pdrn collagen cream", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0DTKCN3Z4?tag=kim09f4-20" },
         note: "Mix the capsule into the gel in your palm and press it on after the device. Pink, bouncy and the step that gives the glass finish.",
         matchScore: "80% Formula Match",
         compareNote: "Same: pink bouncy collagen cream after the device · Diff: no capsules, thinner texture, less glow",
@@ -4343,7 +4350,7 @@ const LOOKS = [
       {
         role: "Zero Pore Pad 2.0",
         original: { brand: "Medicube", name: "Zero Pore Pad 2.0, 70 pads", query: "medicube zero pore pad 2.0", price: 31, src: "yesstyle.com US$31.00 (list)" },
-        dupe: { brand: "Amazon", name: "AHA BHA Pore Toner Pad", price: 14, retailer: "amazon", query: "aha bha toner pad", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "AHA BHA Pore Toner Pad", price: 14, retailer: "amazon", query: "aha bha toner pad", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B09V7Z4TJG?tag=kim09f4-20" },
         note: "Swipe the embossed side over the T-zone first, then the smooth side. Keep it to three nights a week if your skin is dry.",
         matchScore: "82% Formula Match",
         compareNote: "Same: AHA/BHA pore pad for the T-zone · Diff: single-sided pad, gentler exfoliation",
@@ -4352,7 +4359,7 @@ const LOOKS = [
       {
         role: "Collagen Night Wrapping Mask",
         original: { brand: "Medicube", name: "Collagen Night Wrapping Mask 75 ml", query: "medicube collagen night wrapping mask", price: 38, src: "shoporielbeauty.com US$38.50" },
-        dupe: { brand: "Amazon", name: "Overnight Collagen Mask", price: 18, retailer: "amazon", query: "overnight collagen mask", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Overnight Collagen Mask", price: 18, retailer: "amazon", query: "overnight collagen mask", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0B2RM68G2?tag=kim09f4-20" },
         note: "A peel-off film you sleep in — the next morning is when the bounce shows. Use it the night before the device, not the same night.",
         matchScore: "78% Formula Match",
         compareNote: "Same: overnight collagen film for morning bounce · Diff: not peel-off, thinner gel, less occlusion",
@@ -4451,7 +4458,8 @@ const LOOKS = [
           price: 17,
           retailer: "amazon",
           query: "beauty of joseon revive serum ginseng snail mucin",
-          src: "beautyofjoseon.com US$17.00"
+          src: "beautyofjoseon.com US$17.00",
+          "url": "https://www.amazon.com/dp/B0B3R1R2DG?tag=kim09f4-20"
         },
         note: "Both lean on ginseng for bounce. The Korean serum is the plainer formula — no retinol, no fragrance — so it layers under anything.",
         matchScore: "76% Formula Match",
@@ -4473,7 +4481,8 @@ const LOOKS = [
           price: 15,
           retailer: "amazon",
           query: "beauty of joseon dynasty cream",
-          src: "beautyofjoseon.com US$15.00"
+          src: "beautyofjoseon.com US$15.00",
+          "url": "https://www.amazon.com/dp/B08WJQ3XJD?tag=kim09f4-20"
         },
         note: "The thickest layer goes last, warmed between the palms and pressed on — never rubbed.",
         matchScore: "78% Formula Match",
@@ -5180,7 +5189,8 @@ const LOOKS = [
           price: 10.95,
           retailer: "amazon",
           query: "thayers witch hazel facial toner",
-          src: "Amazon list price, Dec 2026"
+          src: "Amazon list price, Dec 2026",
+          "url": "https://www.amazon.com/dp/B007HD570Q?tag=kim09f4-20"
         },
         note: "Same job: calm redness and prep skin. If your skin is very dry, layer it twice instead of switching products.",
         matchScore: "80% Formula Match",
@@ -5202,7 +5212,8 @@ const LOOKS = [
           price: 6,
           retailer: "amazon",
           query: "the ordinary niacinamide 10% zinc 1%",
-          src: "theordinary.com US$6.00"
+          src: "theordinary.com US$6.00",
+          "url": "https://www.amazon.com/dp/B01MDTVZTZ?tag=kim09f4-20"
         },
         note: "Arbutin and niacinamide both go at uneven tone. Start the niacinamide every other night; it can sting on a broken barrier.",
         matchScore: "82% Formula Match",
@@ -5224,7 +5235,8 @@ const LOOKS = [
           price: 17.99,
           retailer: "amazon",
           query: "cerave moisturizing cream 16 oz",
-          src: "amazon.com US$17.99"
+          src: "amazon.com US$17.99",
+          "url": "https://www.amazon.com/dp/B07XPB3958?tag=kim09f4-20"
         },
         note: "The Korean cream is lighter for daytime and comes in 80 ml. The dupe is a 16 oz tub — use less than you think.",
         matchScore: "80% Formula Match",
@@ -5247,7 +5259,8 @@ const LOOKS = [
           price: 13,
           retailer: "amazon",
           query: "neutrogena ultra sheer face serum spf 60",
-          src: "Amazon list price, Dec 2026"
+          src: "Amazon list price, Dec 2026",
+          "url": "https://www.amazon.com/dp/B09MV3MHJD?tag=kim09f4-20"
         },
         note: "No white cast is the requirement here, not the brand. Two fingers, every morning.",
         matchScore: "80% Formula Match",
@@ -5532,7 +5545,7 @@ const LOOKS = [
       {
         role: "Melting cleansing balm",
         original: { brand: "Dr.Althea", name: "Pure Grinding Cleansing Balm 50 ml", query: "dr althea pure grinding cleansing balm", price: 19, src: "dr-althea.com US$19" },
-        dupe: { brand: "Banila Co", name: "Clean It Zero Cleansing Balm Original 100 ml", price: 18, retailer: "amazon", query: "banila co clean it zero cleansing balm", src: "Amazon list price, Dec 2026" },
+        dupe: { brand: "Banila Co", name: "Clean It Zero Cleansing Balm Original 100 ml", price: 18, retailer: "amazon", query: "banila co clean it zero cleansing balm", src: "Amazon list price, Dec 2026", url: "https://www.amazon.com/dp/B0CW7LGBB6?tag=kim09f4-20" },
         note: "The first step of the night: a balm you grind down to oil to lift sunscreen. Banila Co is the drugstore-size version that does the same melt.",
         matchScore: "88% Formula Match",
         compareNote: "Same: sorbet balm that melts to oil and rinses clean · Diff: Banila Co is larger and a little more slippery, Dr.Althea grinds finer",
@@ -5575,7 +5588,7 @@ const LOOKS = [
       {
         role: "Hyaluronic acid serum",
         original: { brand: "Torriden", name: "DIVE IN Low Molecular Hyaluronic Acid Serum 50 ml", query: "torriden dive in serum", price: 21, src: "torriden.com US$21" },
-        dupe: { brand: "The Ordinary", name: "Hyaluronic Acid 2% + B5 30 ml", price: 8.9, retailer: "amazon", query: "the ordinary hyaluronic acid 2 b5", src: "theordinary.com US$8.90" },
+        dupe: { brand: "The Ordinary", name: "Hyaluronic Acid 2% + B5 30 ml", price: 8.9, retailer: "amazon", query: "the ordinary hyaluronic acid 2 b5", src: "theordinary.com US$8.90", url: "https://www.amazon.com/dp/B01MYEZPC8?tag=kim09f4-20" },
         note: "A watery layer on damp skin before anything else. Torriden uses five molecular weights of hyaluronic acid; the Ordinary pairs two with vitamin B5 for less than half the price.",
         matchScore: "86% Formula Match",
         compareNote: "Same: light, watery hyaluronic acid serum that plumps damp skin · Diff: Torriden has five HA weights, the Ordinary is a little tackier",
@@ -5584,7 +5597,7 @@ const LOOKS = [
       {
         role: "Hydrating cream",
         original: { brand: "Torriden", name: "DIVE IN Low Molecular Cream 80 ml", query: "torriden dive in low molecular cream", price: 25, src: "yesstyle.com US$25.00 (list)" },
-        dupe: { brand: "CeraVe", name: "Moisturizing Cream 16 oz", price: 17.99, retailer: "amazon", query: "cerave moisturizing cream", src: "amazon.com US$17.99" },
+        dupe: { brand: "CeraVe", name: "Moisturizing Cream 16 oz", price: 17.99, retailer: "amazon", query: "cerave moisturizing cream", src: "amazon.com US$17.99", url: "https://www.amazon.com/dp/B07XPB3958?tag=kim09f4-20" },
         note: "The cream seals the serum in. Both are ceramide and hyaluronic acid creams with no fragrance; CeraVe is far larger for the money but sits heavier on oily skin.",
         matchScore: "82% Formula Match",
         compareNote: "Same: fragrance-free ceramide cream that locks in hydration · Diff: CeraVe is richer and larger, Torriden is a bouncy gel-cream",
@@ -5593,7 +5606,7 @@ const LOOKS = [
       {
         role: "Overnight gel mask",
         original: { brand: "Torriden", name: "DIVE IN Low Molecular Hyaluronic Acid Mask, 10 sheets", query: "torriden dive in mask", price: 22, src: "yesstyle.com US$22.00 (list)" },
-        dupe: { brand: "Amazon", name: "Korean Hydrating Sheet Mask, 10 pack", price: 12, retailer: "amazon", query: "korean hydrating sheet mask", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Korean Hydrating Sheet Mask, 10 pack", price: 12, retailer: "amazon", query: "korean hydrating sheet mask", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0DYDQS6RC?tag=kim09f4-20" },
         note: "The once-a-week step for the glass finish. Torriden's mask is soaked in the same serum; a plain Korean hyaluronic sheet mask from Amazon gets close for half the price.",
         matchScore: "80% Formula Match",
         compareNote: "Same: hyaluronic acid sheet mask for a plumped morning · Diff: dupe sheets are thinner and hold less essence",
@@ -5602,7 +5615,7 @@ const LOOKS = [
       {
         role: "Toner pad step",
         original: { brand: "Torriden", name: "DIVE IN Low Molecular Hyaluronic Acid Multi Pad 80 pads", query: "torriden dive in multi pad", price: 24, src: "torriden.com US$24" },
-        dupe: { brand: "Amazon", name: "Hydrating Toner Pad, 60 pads", price: 14, retailer: "amazon", query: "hydrating toner pad", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Hydrating Toner Pad, 60 pads", price: 14, retailer: "amazon", query: "hydrating toner pad", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0DLFJ2PKT?tag=kim09f4-20" },
         note: "Swap the serum step on lazy nights for a soaked pad pressed on the cheeks. Any hyaluronic toner pad does the same prep; the Torriden jar comes with tweezers and a refill-friendly lid.",
         matchScore: "78% Formula Match",
         compareNote: "Same: hyaluronic toner pad pressed on damp skin · Diff: dupe pads are smaller and drier, Torriden holds more essence",
@@ -5645,7 +5658,7 @@ const LOOKS = [
       {
         role: "Tinted lip serum",
         original: { brand: "Laneige", name: "Glaze Craze Tinted Lip Serum 4.6 g", query: "laneige glaze craze lip serum", price: 24, src: "us.laneige.com US$24" },
-        dupe: { brand: "e.l.f.", name: "Glow Reviver Lip Oil 6 ml", price: 8, retailer: "amazon", query: "elf glow reviver lip oil", src: "amazon.com US$8.00 (list)" },
+        dupe: { brand: "e.l.f.", name: "Glow Reviver Lip Oil 6 ml", price: 8, retailer: "amazon", query: "elf glow reviver lip oil", src: "amazon.com US$8.00 (list)", url: "https://www.amazon.com/dp/B0CMJZ8G6Y?tag=kim09f4-20" },
         note: "The product in the film: a balm-serum that tints while it glosses. The e.l.f. lip oil gives the same wet shine with a peach-rose tint for a third of the price, but it wears off faster.",
         matchScore: "88% Shade Match",
         compareNote: "Same: glossy, cushiony tinted finish with a juicy shine · Diff: e.l.f. is an oil with less pigment and no ceramic-core hydration",
@@ -5667,7 +5680,7 @@ const LOOKS = [
       {
         role: "Overnight gel sleeping mask",
         original: { brand: "Laneige", name: "Water Sleeping Mask 70 ml", query: "laneige water sleeping mask", retailer: "stylevana", price: 25, src: "us.laneige.com US$25" },
-        dupe: { brand: "COSRX", name: "Overnight Rice Mask 60 ml", price: 15, retailer: "amazon", query: "cosrx overnight rice mask", src: "Amazon list price, Dec 2026" },
+        dupe: { brand: "COSRX", name: "Overnight Rice Mask 60 ml", price: 15, retailer: "amazon", query: "cosrx overnight rice mask", src: "Amazon list price, Dec 2026", url: "https://www.amazon.com/dp/B01N13W31F?tag=kim09f4-20" },
         note: "The night step that keeps lips and cheeks soft for the next day. Both are gel sleeping masks; the COSRX rice mask is cheaper and a little less bouncy.",
         matchScore: "82% Formula Match",
         compareNote: "Same: overnight gel mask for soft, hydrated skin · Diff: COSRX has rice extract instead of squalane, lighter texture",
@@ -5676,7 +5689,7 @@ const LOOKS = [
       {
         role: "Milky skin refiner",
         original: { brand: "Laneige", name: "Cream Skin Refiner 170 ml", query: "laneige cream skin refiner", price: 33.6, src: "stylekorean.com US$33.60" },
-        dupe: { brand: "I'm From", name: "Rice Toner 150 ml", price: 22, retailer: "amazon", query: "i'm from rice toner", src: "Amazon list price, Dec 2026" },
+        dupe: { brand: "I'm From", name: "Rice Toner 150 ml", price: 22, retailer: "amazon", query: "i'm from rice toner", src: "Amazon list price, Dec 2026", url: "https://www.amazon.com/dp/B07K23HV61?tag=kim09f4-20" },
         note: "The toner-moisturiser hybrid that preps the lip glow. I'm From Rice Toner is the milky dupe people pair with Laneige on Reddit — same two-layer toner step, lighter finish.",
         matchScore: "85% Formula Match",
         compareNote: "Same: milky toner you press in to prep dry skin · Diff: I'm From has rice extract and a lighter milk, Laneige is creamier",
@@ -5746,7 +5759,7 @@ const LOOKS = [
       {
         role: "Low pH gel cleanser",
         original: { brand: "COSRX", name: "Low pH Good Morning Gel Cleanser 150 ml", query: "cosrx low ph good morning gel cleanser", price: 11, src: "cosrx.com US$11" },
-        dupe: { brand: "Vanicream", name: "Gentle Facial Cleanser 8 fl oz", price: 9.99, retailer: "amazon", query: "vanicream gentle facial cleanser", src: "amazon.com US$9.99 (Dec 23, 2026)" },
+        dupe: { brand: "Vanicream", name: "Gentle Facial Cleanser 8 fl oz", price: 9.99, retailer: "amazon", query: "vanicream gentle facial cleanser", src: "amazon.com US$9.99 (Dec 23, 2026)", url: "https://www.amazon.com/dp/B00QY1XZ4W?tag=kim09f4-20" },
         note: "The morning cleanse that does not strip the glow. Vanicream Gentle Facial Cleanser is the $1-cheaper pharmacy equivalent — fragrance-free and a little less foaming.",
         matchScore: "80% Formula Match",
         compareNote: "Same: gentle low-pH facial cleanser for daily use · Diff: COSRX foams with tea tree and BHA, Vanicream is a soap-free lotion cleanser for sensitive skin",
@@ -5861,7 +5874,7 @@ const LOOKS = [
       {
         role: "Red cushion foundation",
         original: { brand: "TIRTIR", name: "Mask Fit Red Cushion 18 g", query: "tirtir mask fit red cushion", price: 25, src: "amazon.com US$25.00 (list)" },
-        dupe: { brand: "Amazon", name: "Korean Cushion Foundation", price: 18, retailer: "amazon", query: "korean cushion foundation", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Korean Cushion Foundation", price: 18, retailer: "amazon", query: "korean cushion foundation", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0D44VDL1J?tag=kim09f4-20" },
         note: "The viral red compact — high coverage, satin-matte, 40+ shades. A generic Amazon Korean cushion covers less and runs warmer, but the finish reads similar in photos.",
         matchScore: "80% Shade Match",
         compareNote: "Same: buildable Korean cushion with a satin finish · Diff: dupe has fewer shades and weaker oil control",
@@ -5870,7 +5883,7 @@ const LOOKS = [
       {
         role: "Glow cushion (new)",
         original: { brand: "TIRTIR", name: "Tinted Skin Glow Cushion 18 g", query: "tirtir tinted skin glow cushion", price: 28, src: "tirtir.com US$28" },
-        dupe: { brand: "Amazon", name: "Glow Cushion Foundation", price: 16, retailer: "amazon", query: "glow cushion foundation", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Glow Cushion Foundation", price: 16, retailer: "amazon", query: "glow cushion foundation", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0FX8C7H38?tag=kim09f4-20" },
         note: "The product in the film: a sheerer, dewy cushion for the clean-girl base. Any glow-finish cushion from Amazon gives the same wet highlight on the cheekbones.",
         matchScore: "78% Shade Match",
         compareNote: "Same: dewy, low-coverage cushion for a glassy base · Diff: dupe wears shorter and has fewer cool-toned shades",
@@ -5879,7 +5892,7 @@ const LOOKS = [
       {
         role: "Makeup fixer mist",
         original: { brand: "TIRTIR", name: "Mask Fit Make Up Fixer 180 ml", query: "tirtir mask fit make up fixer", price: 17, src: "tirtir.com US$17" },
-        dupe: { brand: "e.l.f.", name: "Stay All Night Setting Mist 2.7 oz", price: 9, retailer: "amazon", query: "elf stay all night setting mist", src: "amazon.com US$9.00 (list)" },
+        dupe: { brand: "e.l.f.", name: "Stay All Night Setting Mist 2.7 oz", price: 9, retailer: "amazon", query: "elf stay all night setting mist", src: "amazon.com US$9.00 (list)", url: "https://www.amazon.com/dp/B08JC4ZJSP?tag=kim09f4-20" },
         note: "The last step that locks the cushion on the T-zone. Both are fine mists; e.l.f. has a lighter hold but doubles as a dewy-setting spray, and a smaller size: 2.7 fl oz (80 ml) at $0.11/ml against $0.09/ml for TIRTIR's 180 ml.",
         matchScore: "82% Formula Match",
         compareNote: "Same: setting mist that holds base and melts powder lines · Diff: e.l.f. has a lighter hold and a finer spray — smaller size ($0.11/ml vs $0.09/ml), lower upfront price",
@@ -6012,7 +6025,7 @@ const LOOKS = [
       {
         role: "Long-wear cushion",
         original: { brand: "JUNGSAEMMOOL", name: "Essential Skin Nuder Long Wear Cushion 14 g + Refill", query: "jungsaemmool essential skin nuder long wear cushion", price: 42, src: "jungsaemmool.com US$42" },
-        dupe: { brand: "TIRTIR", name: "Mask Fit Red Cushion 18 g", query: "tirtir mask fit red cushion", price: 25, retailer: "amazon", query: "tirtir mask fit red cushion", src: "amazon.com US$25.00 (list)" },
+        dupe: { brand: "TIRTIR", name: "Mask Fit Red Cushion 18 g", query: "tirtir mask fit red cushion", price: 25, retailer: "amazon", query: "tirtir mask fit red cushion", src: "amazon.com US$25.00 (list)", url: "https://www.amazon.com/dp/B0CS6BFDM7?tag=kim09f4-20" },
         note: "The longer-wearing version for full days. TIRTIR's red cushion is the budget alternative with more coverage and a more matte set.",
         matchScore: "80% Shade Match",
         compareNote: "Same: long-wear Korean cushion that stays put · Diff: TIRTIR is higher coverage and more matte, JSM is more natural",
@@ -6105,7 +6118,7 @@ const LOOKS = [
       {
         role: "Satin cushion base",
         original: { brand: "Amuse", name: "Dew Jelly Vegan Cushion 15 g", query: "amuse dew jelly cushion", price: 24, src: "amuseseoulmakeup.com US$24" },
-        dupe: { brand: "Amazon", name: "Korean Cushion Foundation", price: 18, retailer: "amazon", query: "korean cushion foundation", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Korean Cushion Foundation", price: 18, retailer: "amazon", query: "korean cushion foundation", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0CS6BFDM7?tag=kim09f4-20" },
         note: "The dewy, skin-first base that lets the blush show through. Any Korean glow cushion from Amazon gets the same satin finish at a lower price.",
         matchScore: "78% Shade Match",
         compareNote: "Same: dewy Korean cushion with light coverage · Diff: dupe has fewer shades and a less bouncy wear",
@@ -6223,7 +6236,7 @@ const LOOKS = [
       {
         role: "PDRN capsule serum",
         original: { brand: "Anua", name: "PDRN Hyaluronic Acid Capsule 100 Serum 30 ml", query: "anua pdrn capsule 100 serum", price: 23.28, src: "amazon.com US$23.28" },
-        dupe: { brand: "Amazon", name: "PDRN Serum 30 ml", price: 15, retailer: "amazon", query: "pdrn serum", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "PDRN Serum 30 ml", price: 15, retailer: "amazon", query: "pdrn serum", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0DBF65JYY?tag=kim09f4-20" },
         note: "The milky-sheer serum with tiny salmon-pink capsules that burst on the face. Generic PDRN serums on Amazon are thinner and carry fewer peptides.",
         matchScore: "80% Formula Match",
         compareNote: "Same: PDRN and hyaluronic serum for a plumped, glassy finish · Diff: dupe has no capsules and a thinner texture",
@@ -6232,7 +6245,7 @@ const LOOKS = [
       {
         role: "PDRN cream",
         original: { brand: "Anua", name: "PDRN Hyaluronic Acid Capsule 100 Cream 50 ml", query: "anua pdrn cream", price: 24, src: "anua.com US$24" },
-        dupe: { brand: "Amazon", name: "PDRN Collagen Cream", price: 15, retailer: "amazon", query: "pdrn collagen cream", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "PDRN Collagen Cream", price: 15, retailer: "amazon", query: "pdrn collagen cream", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0DWFLY18Y?tag=kim09f4-20" },
         note: "The cream that seals in the serum and leaves the bouncy, dewy film. The Amazon PDRN cream is thicker and plainer, best used as a night step.",
         matchScore: "80% Formula Match",
         compareNote: "Same: PDRN and collagen cream for plump, bouncy skin · Diff: dupe is heavier and has no capsule pearls",
@@ -7036,7 +7049,7 @@ const LOOKS = [
       {
         role: "Barrier glow cream",
         original: { brand: "d'Alba", name: "Vita Capsule Cream — Niacinamide 5%", query: "dalba vita capsule cream", price: 22.79, src: "amazon.com US$22.79 (KRW 58,000 at Olive Young)" },
-        dupe: { brand: "Medicube", name: "PDRN Pink Collagen Capsule Cream", price: 16.1, retailer: "amazon", query: "pdrn collagen capsule cream", src: "amazon.com US$16.10" },
+        dupe: { brand: "Medicube", name: "PDRN Pink Collagen Capsule Cream", price: 16.1, retailer: "amazon", query: "pdrn collagen capsule cream", src: "amazon.com US$16.10", url: "https://www.amazon.com/dp/B0DTKCN3Z4?tag=kim09f4-20" },
         note: "The d'Alba manager's own night cream — yellow capsules of vitamin that burst into a rich pink base. medicube's salmon-DNA capsule cream has the same slip for $6 less.",
         matchScore: "82% Formula Match",
         compareNote: "Same: capsule-loaded glow cream for dry, dull skin · Diff: d'Alba leans vitamin C and niacinamide, medicube leans PDRN and collagen",
@@ -7045,7 +7058,7 @@ const LOOKS = [
       {
         role: "Tone-up sunscreen",
         original: { brand: "d'Alba", name: "Waterfull Tone-Up Sun Cream — Blue", query: "dalba waterfull tone up sun cream", price: 16.99, src: "amazon.com US$16.99 (KRW 36,000 at Olive Young)" },
-        dupe: { brand: "SKIN1004", name: "Hyalu-Cica Water-Fit Sun Serum SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen spf50", src: "amazon.com US$14.00" },
+        dupe: { brand: "SKIN1004", name: "Hyalu-Cica Water-Fit Sun Serum SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen spf50", src: "amazon.com US$14.00", url: "https://www.amazon.com/dp/B0FXH5LHN8?tag=kim09f4-20" },
         note: "The blue tone-up cream ANDA reaches for on no-makeup days — it cools redness and leaves a soft pink cast. SKIN1004 is the cheaper daily SPF that does not tint.",
         matchScore: "80% Formula Match",
         compareNote: "Same: light SPF50+ Korean sunscreen with a hydrating finish · Diff: d'Alba has the blue tone-up pigment, SKIN1004 is clear",
@@ -7054,7 +7067,7 @@ const LOOKS = [
       {
         role: "Trouble serum",
         original: { brand: "Bringgreen", name: "Zincteca Trouble Serum", query: "bringgreen zincteca trouble serum", price: 21.32, src: "amazon.com US$21.32 (KRW 39,600 at Olive Young)" },
-        dupe: { brand: "Medicube", name: "TXA Niacinamide Serum", price: 14.6, retailer: "amazon", query: "medicube txa niacinamide serum", src: "amazon.com US$14.60" },
+        dupe: { brand: "Medicube", name: "TXA Niacinamide Serum", price: 14.6, retailer: "amazon", query: "medicube txa niacinamide serum", src: "amazon.com US$14.60", url: "https://www.amazon.com/dp/B0DVSNQ37F?tag=kim09f4-20" },
         note: "The zinc-and-tea-tree serum Bringgreen's manager keeps for flare-ups. medicube's TXA serum is the brightening swap that also calms redness.",
         matchScore: "80% Formula Match",
         compareNote: "Same: lightweight serum for oily, blemish-prone skin · Diff: Bringgreen targets acne bacteria, medicube targets dark spots",
@@ -7072,7 +7085,7 @@ const LOOKS = [
       {
         role: "Skin-tint foundation",
         original: { brand: "ABOUT TONE", name: "Skin Layer Fit Foundation", query: "about tone skin layer fit foundation", retailer: "stylevana", price: 13.9, src: "amazon.com US$13.90 (KRW 8,900 at Olive Young)" },
-        dupe: { brand: "MISSHA", name: "Magic Cushion Foundation — No.21 Light Beige", price: 12.1, retailer: "amazon", query: "korean cushion foundation", src: "amazon.com US$12.10" },
+        dupe: { brand: "MISSHA", name: "Magic Cushion Foundation — No.21 Light Beige", price: 12.1, retailer: "amazon", query: "korean cushion foundation", src: "amazon.com US$12.10", url: "https://www.amazon.com/dp/B00U3TE9ZU?tag=kim09f4-20" },
         note: "The manager's pick for a thin second-skin base that does not cake. MISSHA's cushion is the $12 dewy swap for the same natural finish.",
         matchScore: "78% Formula Match",
         compareNote: "Same: lightweight Korean base with a natural finish · Diff: ABOUT TONE is a skin-tint foundation; MISSHA is a dewy cushion",
@@ -7124,7 +7137,7 @@ const LOOKS = [
       {
         role: "PDRN bubble serum",
         original: { brand: "Medicube", name: "PDRN Pink Collagen Bubble Serum", query: "medicube pdrn bubble serum", price: 24, src: "medicube.us US$24.00 (Amazon US$14.60)" },
-        dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 14.7, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "amazon.com US$14.70" },
+        dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 14.7, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "amazon.com US$14.70", url: "https://www.amazon.com/dp/B0CCJ3SRB9?tag=kim09f4-20" },
         note: "A foaming bubble texture that goes on after the jelly serum. COSRX's six-peptide booster is the sober alternative if bubbles feel gimmicky.",
         matchScore: "82% Formula Match",
         compareNote: "Same: peptide-rich booster serum for firmness · Diff: Medicube self-foams and is collagen-led; COSRX is a clear watery peptide serum",
@@ -7151,7 +7164,7 @@ const LOOKS = [
       {
         role: "TXA niacinamide serum",
         original: { brand: "Medicube", name: "TXA Niacinamide Serum", query: "medicube txa niacinamide serum", price: 24, src: "medicube.us US$24.00 (Amazon US$14.60)" },
-        dupe: { brand: "The Ordinary", name: "Niacinamide 10% + Zinc 1%", price: 6.0, retailer: "amazon", query: "niacinamide serum", src: "amazon.com US$6.00" },
+        dupe: { brand: "The Ordinary", name: "Niacinamide 10% + Zinc 1%", price: 6.0, retailer: "amazon", query: "niacinamide serum", src: "amazon.com US$6.00", url: "https://www.amazon.com/dp/B01MDTVZTZ?tag=kim09f4-20" },
         note: "The brightening partner for the PDRN steps — tranexamic acid plus niacinamide for the dark spots PDRN does not touch. The Ordinary's classic is $18 cheaper.",
         matchScore: "80% Formula Match",
         compareNote: "Same: niacinamide-led serum for uneven tone and pores · Diff: medicube adds TXA for melasma; The Ordinary adds zinc for oil control",
@@ -7194,7 +7207,7 @@ const LOOKS = [
       {
         role: "Collagen peptide gua sha cream",
         original: { brand: "Biodance", name: "Collagen Peptide Gua Sha Cream", query: "biodance collagen peptide gua sha cream", price: 26.99, src: "biodance.com US$26.99 (list US$32.00)" },
-        dupe: { brand: "Medicube", name: "PDRN Collagen Gua Sha Neck Wrinkle Cream", price: 23.1, retailer: "amazon", query: "gua sha cream", src: "amazon.com US$23.10" },
+        dupe: { brand: "Medicube", name: "PDRN Collagen Gua Sha Neck Wrinkle Cream", price: 23.1, retailer: "amazon", query: "gua sha cream", src: "amazon.com US$23.10", url: "https://www.amazon.com/dp/B0GVQ6NYR3?tag=kim09f4-20" },
         note: "The pink jar WONI keeps on her desk — a thick cream built to be dragged with a gua sha stone. medicube's PDRN version is the closest formula at $4 less.",
         matchScore: "86% Formula Match",
         compareNote: "Same: firming gua sha cream with collagen peptides · Diff: Biodance is peptide-led and slightly pinker; medicube adds PDRN",
@@ -7203,7 +7216,7 @@ const LOOKS = [
       {
         role: "Caviar PDRN gua sha cream",
         original: { brand: "Biodance", name: "Caviar PDRN Gua Sha Cream", query: "biodance caviar pdrn gua sha cream", price: 26.99, src: "biodance.com US$26.99 (list US$32.00)" },
-        dupe: { brand: "Anua", name: "Collagen Retinol Refining Gua Sha Cream", price: 25.5, retailer: "amazon", query: "gua sha cream", src: "amazon.com US$25.50" },
+        dupe: { brand: "Anua", name: "Collagen Retinol Refining Gua Sha Cream", price: 25.5, retailer: "amazon", query: "gua sha cream", src: "amazon.com US$25.50", url: "https://www.amazon.com/dp/B0GKFD9ZQW?tag=kim09f4-20" },
         note: "The richer night version with caviar extract and PDRN for the jawline. Anua's refiner is the retinol alternative if you want smoothing too.",
         matchScore: "82% Formula Match",
         compareNote: "Same: rich gua sha massage cream for firmness · Diff: Biodance adds caviar and PDRN; Anua adds retinol",
@@ -7212,7 +7225,7 @@ const LOOKS = [
       {
         role: "Caviar PDRN eye cream",
         original: { brand: "Biodance", name: "PDRN Caviar Eye Cream", query: "biodance caviar pdrn eye cream", price: 16.99, src: "amazon.com US$16.99" },
-        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30" },
+        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30", url: "https://www.amazon.com/dp/B0DLKCCPYZ?tag=kim09f4-20" },
         note: "The cream WONI taps under the eye before the gua sha stroke. COSRX's hydrogel patches are the quicker fix for morning puffiness.",
         matchScore: "80% Formula Match",
         compareNote: "Same: under-eye firming care for fine lines and puffiness · Diff: Biodance is a leave-on cream, COSRX is a 20-minute patch",
@@ -7221,7 +7234,7 @@ const LOOKS = [
       {
         role: "Collagen hydrogel eye patches",
         original: { brand: "Biodance", name: "Collagen Eye Patches (60 count)", query: "biodance eye patches", price: 19.0, src: "amazon.com US$19.00" },
-        dupe: { brand: "Medicube", name: "Hydrogel Eye Patches with PDRN, Caffeine & Collagen (60 count)", price: 16.9, retailer: "amazon", query: "collagen eye patches", src: "amazon.com US$16.90" },
+        dupe: { brand: "Medicube", name: "Hydrogel Eye Patches with PDRN, Caffeine & Collagen (60 count)", price: 16.9, retailer: "amazon", query: "collagen eye patches", src: "amazon.com US$16.90", url: "https://www.amazon.com/dp/B0G38FGSKL?tag=kim09f4-20" },
         note: "The hydrogel eye patches that made Biodance famous in the US, now in a 60-count jar. medicube's PDRN patches are $2 cheaper and more cooling.",
         matchScore: "86% Formula Match",
         compareNote: "Same: 60-count collagen hydrogel under-eye patches · Diff: Biodance gel is thicker; medicube has caffeine and PDRN",
@@ -7264,7 +7277,7 @@ const LOOKS = [
       {
         role: "Niacinamide + TXA serum",
         original: { brand: "Anua", name: "Niacinamide 10 + TXA 4 Serum", query: "anua niacinamide 10 txa 4 serum", price: 28, src: "anua.com US$28.00" },
-        dupe: { brand: "The Ordinary", name: "Niacinamide 10% + Zinc 1%", price: 6.0, retailer: "amazon", query: "niacinamide serum", src: "amazon.com US$6.00" },
+        dupe: { brand: "The Ordinary", name: "Niacinamide 10% + Zinc 1%", price: 6.0, retailer: "amazon", query: "niacinamide serum", src: "amazon.com US$6.00", url: "https://www.amazon.com/dp/B01MDTVZTZ?tag=kim09f4-20" },
         note: "Anua's hero: 10% niacinamide plus 4% tranexamic acid for melasma and old acne marks. The Ordinary's is $22 cheaper if TXA is not a must; Amazon's Anua listing is $18.60.",
         matchScore: "84% Formula Match",
         compareNote: "Same: 10% niacinamide brightening serum · Diff: Anua adds TXA for stubborn dark spots; The Ordinary adds zinc for oily skin",
@@ -7273,7 +7286,7 @@ const LOOKS = [
       {
         role: "Peach niacin serum",
         original: { brand: "Anua", name: "Peach 70% Niacinamide Serum", query: "anua peach 70 niacin serum", price: 22, src: "anua.com US$22.00 (Amazon US$17.00)" },
-        dupe: { brand: "Good Molecules", name: "Niacinamide Serum 10%", price: 5.97, retailer: "amazon", query: "niacinamide serum", src: "amazon.com US$5.97" },
+        dupe: { brand: "Good Molecules", name: "Niacinamide Serum 10%", price: 5.97, retailer: "amazon", query: "niacinamide serum", src: "amazon.com US$5.97", url: "https://www.amazon.com/dp/B08R994Q1L?tag=kim09f4-20" },
         note: "A peach-toned niacinamide serum for a softer, dewy first layer. Good Molecules' straight 10% is the cheapest step-in.",
         matchScore: "80% Formula Match",
         compareNote: "Same: niacinamide serum for tone and glow · Diff: Anua is peach-extract and thicker; Good Molecules is a clear water serum",
@@ -7291,7 +7304,7 @@ const LOOKS = [
       {
         role: "TXA brightening pad",
         original: { brand: "Anua", name: "Niacinamide 5 TXA Brightening Pad", query: "anua niacinamide txa pad", price: 23, src: "anua.com US$23.00 (Amazon US$17.60)" },
-        dupe: { brand: "Medicube", name: "PDRN Toner Salmon DNA Milky Toner", price: 14.9, retailer: "amazon", query: "hydrating toner korean", src: "amazon.com US$14.90" },
+        dupe: { brand: "Medicube", name: "PDRN Toner Salmon DNA Milky Toner", price: 14.9, retailer: "amazon", query: "hydrating toner korean", src: "amazon.com US$14.90", url: "https://www.amazon.com/dp/B0DY7GDRV7?tag=kim09f4-20" },
         note: "A gentle morning pad to wipe the T-zone before the serum. medicube's milky toner is the bottle swap if you prefer to pat.",
         matchScore: "78% Formula Match",
         compareNote: "Same: first-step brightening toner · Diff: Anua is a soaked pad with TXA; medicube is a creamy PDRN toner",
@@ -7334,7 +7347,7 @@ const LOOKS = [
       {
         role: "Peptide face mist",
         original: { brand: "COSRX", name: "The Blue Peptide Bakuchiol Hydra Plump Boosting Mist", query: "cosrx blue peptide mist", price: 24, src: "cosrx.com US$24.00 (Amazon US$16.80)" },
-        dupe: { brand: "Biodance", name: "Collagen Peptides Jelly Serum Mist", price: 16.99, retailer: "amazon", query: "peptide mist face", src: "amazon.com US$16.99" },
+        dupe: { brand: "Biodance", name: "Collagen Peptides Jelly Serum Mist", price: 16.99, retailer: "amazon", query: "peptide mist face", src: "amazon.com US$16.99", url: "https://www.amazon.com/dp/B0GF86QJK7?tag=kim09f4-20" },
         note: "The blue mist from the film — copper peptide and bakuchiol in a fine spray that goes over makeup at 3pm. Biodance's jelly mist is the $17 glow swap.",
         matchScore: "84% Formula Match",
         compareNote: "Same: peptide mist that plumps and hydrates on the go · Diff: COSRX is a watery spray with bakuchiol; Biodance is a thicker jelly-serum mist",
@@ -7343,7 +7356,7 @@ const LOOKS = [
       {
         role: "Peptide booster serum",
         original: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", query: "cosrx 6 peptide skin booster serum", retailer: "stylevana", price: 25, src: "cosrx.com US$25.00 (Amazon US$14.70)" },
-        dupe: { brand: "Medicube", name: "PDRN Pink Peptide Serum with Salmon DNA", price: 14.6, retailer: "amazon", query: "korean pdrn serum", src: "amazon.com US$14.60" },
+        dupe: { brand: "Medicube", name: "PDRN Pink Peptide Serum with Salmon DNA", price: 14.6, retailer: "amazon", query: "korean pdrn serum", src: "amazon.com US$14.60", url: "https://www.amazon.com/dp/B0DBF65JYY?tag=kim09f4-20" },
         note: "The first-step peptide serum COSRX pairs with the mist. medicube's PDRN peptide serum is the same first-step idea for $10 less.",
         matchScore: "84% Formula Match",
         compareNote: "Same: first-step peptide booster before moisturiser · Diff: COSRX is a clear 6-peptide serum; medicube is pink salmon-DNA PDRN",
@@ -7352,7 +7365,7 @@ const LOOKS = [
       {
         role: "PDRN repair cream",
         original: { brand: "COSRX", name: "5 PDRN NAD+ Multi Repair Cream", query: "cosrx pdrn nad cream", retailer: "stylevana", price: 25, src: "cosrx.com US$25.00 (Amazon US$17.50)" },
-        dupe: { brand: "Medicube", name: "PDRN Pink Collagen Capsule Cream", price: 16.1, retailer: "amazon", query: "pdrn collagen capsule cream", src: "amazon.com US$16.10" },
+        dupe: { brand: "Medicube", name: "PDRN Pink Collagen Capsule Cream", price: 16.1, retailer: "amazon", query: "pdrn collagen capsule cream", src: "amazon.com US$16.10", url: "https://www.amazon.com/dp/B0DTKCN3Z4?tag=kim09f4-20" },
         note: "A barrier cream that seals the peptides in. medicube's capsule cream is the cheaper PDRN moisturiser with a similar finish.",
         matchScore: "80% Formula Match",
         compareNote: "Same: PDRN repair moisturiser for a plumped barrier · Diff: COSRX adds NAD+; medicube uses collagen capsules for glow",
@@ -7361,7 +7374,7 @@ const LOOKS = [
       {
         role: "Peptide eye patches",
         original: { brand: "Biodance", name: "Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 count)", query: "biodance collagen eye patches", retailer: "stylevana", price: 19.0, src: "amazon.com US$19.00" },
-        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30" },
+        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30", url: "https://www.amazon.com/dp/B0DLKCCPYZ?tag=kim09f4-20" },
         note: "The under-eye step COSRX pairs with the peptides. COSRX's own peptide eye patch is $3.70 cheaper than Biodance's jar.",
         matchScore: "84% Formula Match",
         compareNote: "Same: 60-count hydrogel under-eye patch for fine lines · Diff: Biodance is thicker and scented; COSRX is thinner and wetter",
@@ -7404,7 +7417,7 @@ const LOOKS = [
       {
         role: "Hydrogel eye patches",
         original: { brand: "Laneige", name: "Bouncy & Firm Hydrogel Eye Patches", query: "laneige bouncy firm eye patches", price: 27, src: "us.laneige.com US$27.00" },
-        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30" },
+        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30", url: "https://www.amazon.com/dp/B0DLKCCPYZ?tag=kim09f4-20" },
         note: "The patch from Jin's film — a thick pink hydrogel that stays put for 15 minutes. COSRX's peptide patch is $11.70 cheaper with a similar snap.",
         matchScore: "84% Formula Match",
         compareNote: "Same: peptide-collagen hydrogel eye patch for fine lines · Diff: Laneige opal patch clings tighter; COSRX is thinner and wetter",
@@ -7413,7 +7426,7 @@ const LOOKS = [
       {
         role: "Bouncy firm serum",
         original: { brand: "Laneige", name: "Bouncy & Firm Serum", query: "laneige bouncy firm serum", price: 45, src: "us.laneige.com US$45.00" },
-        dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 14.7, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "amazon.com US$14.70" },
+        dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 14.7, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "amazon.com US$14.70", url: "https://www.amazon.com/dp/B0CCJ3SRB9?tag=kim09f4-20" },
         note: "The serum that turns the patch results into a routine — a bouncy, slightly tacky layer. COSRX's peptide booster is the $30-cheaper step-in.",
         matchScore: "82% Formula Match",
         compareNote: "Same: everyday peptide serum for bounce and firmness · Diff: Laneige has a heavier gel texture; COSRX is watery",
@@ -7431,7 +7444,7 @@ const LOOKS = [
       {
         role: "Water bank cream",
         original: { brand: "Laneige", name: "Water Bank Blue Hyaluronic Moisturizer", query: "laneige water bank blue hyaluronic cream", price: 38, src: "us.laneige.com US$38.00" },
-        dupe: { brand: "Medicube", name: "PDRN Pink Collagen Capsule Cream", price: 16.1, retailer: "amazon", query: "pdrn collagen capsule cream", src: "amazon.com US$16.10" },
+        dupe: { brand: "Medicube", name: "PDRN Pink Collagen Capsule Cream", price: 16.1, retailer: "amazon", query: "pdrn collagen capsule cream", src: "amazon.com US$16.10", url: "https://www.amazon.com/dp/B0DTKCN3Z4?tag=kim09f4-20" },
         note: "The blue hyaluronic moisturiser that closes the routine. medicube's capsule cream is the $22-cheaper barrier alternative.",
         matchScore: "80% Formula Match",
         compareNote: "Same: lightweight moisture that locks in hydration · Diff: Laneige is a hyaluronic gel-cream; medicube is a denser PDRN capsule cream",
@@ -7474,7 +7487,7 @@ const LOOKS = [
       {
         role: "Relief Sun SPF50+",
         original: { brand: "Beauty of Joseon", name: "Relief Sun : Rice + Probiotics SPF50+ PA++++", query: "beauty of joseon relief sun", retailer: "stylevana", price: 18, src: "beautyofjoseon.com US$18.00 (Amazon US$17.98)" },
-        dupe: { brand: "SKIN1004", name: "Hyalu-Cica Water-Fit Sun Serum SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen spf50", src: "amazon.com US$14.00" },
+        dupe: { brand: "SKIN1004", name: "Hyalu-Cica Water-Fit Sun Serum SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen spf50", src: "amazon.com US$14.00", url: "https://www.amazon.com/dp/B0FXH5LHN8?tag=kim09f4-20" },
         note: "A creamy, non-white-cast SPF50+ that sits like a moisturiser. SKIN1004's water-fit sun serum is the lighter, $4-cheaper daily swap.",
         matchScore: "88% Formula Match",
         compareNote: "Same: Korean SPF50+ cream with no white cast · Diff: BoJ is creamier with rice extract; SKIN1004 is a watery serum",
@@ -7492,7 +7505,7 @@ const LOOKS = [
       {
         role: "Matte sun stick",
         original: { brand: "Beauty of Joseon", name: "Matte Sun Stick : Mugwort + Camelia SPF50+ PA++++", query: "beauty of joseon matte sun stick", retailer: "stylevana", price: 18, src: "beautyofjoseon.com US$18.00 (Amazon US$9.99)" },
-        dupe: { brand: "Abib", name: "Quick Sunstick Protection Bar SPF50+", price: 13.72, retailer: "amazon", query: "korean sunscreen stick", src: "amazon.com US$13.72" },
+        dupe: { brand: "Abib", name: "Quick Sunstick Protection Bar SPF50+", price: 13.72, retailer: "amazon", query: "korean sunscreen stick", src: "amazon.com US$13.72", url: "https://www.amazon.com/dp/B0DSMTDVCH?tag=kim09f4-20" },
         note: "The stick for reapplying over makeup without turning shiny. Abib's Quick Sunstick is the glossy Korean alternative at $4 less.",
         matchScore: "84% Formula Match",
         compareNote: "Same: SPF50+ stick for on-the-go reapplication · Diff: BoJ is matte and powdery; Abib is dewy and leaves a glass finish",
@@ -7571,7 +7584,7 @@ const LOOKS = [
       {
         role: "Intensive vegan ampoule",
         original: { brand: "d'Alba", name: "White Truffle Intensive Vegan Ampoule — 50 ml", query: "dalba white truffle intensive ampoule", price: 26, src: "dalba.com US$26.00" },
-        dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 14.7, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "amazon.com US$14.70" },
+        dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 14.7, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "amazon.com US$14.70", url: "https://www.amazon.com/dp/B0CCJ3SRB9?tag=kim09f4-20" },
         note: "The fragrance-free vegan ampoule for sensitive skin that wants the d'Alba glow. COSRX's peptide booster is the budget first step.",
         matchScore: "78% Formula Match",
         compareNote: "Same: fragrance-free glow ampoule for sensitive skin · Diff: d'Alba is white-truffle vegan; COSRX is a 6-peptide booster",
@@ -7614,7 +7627,7 @@ const LOOKS = [
       {
         role: "1025 Dokdo toner",
         original: { brand: "ROUND LAB", name: "1025 Dokdo Toner — 200 ml", query: "round lab 1025 dokdo toner", price: 13.6, src: "roundlab.com US$13.60 (200 ml; Amazon US$11.19)" },
-        dupe: { brand: "BYOMA", name: "Milky Toner", price: 13.5, retailer: "amazon", query: "milky toner", src: "amazon.com US$13.50" },
+        dupe: { brand: "BYOMA", name: "Milky Toner", price: 13.5, retailer: "amazon", query: "milky toner", src: "amazon.com US$13.50", url: "https://www.amazon.com/dp/B0CSDWS3HJ?tag=kim09f4-20" },
         note: "A watery, mildly exfoliating toner to wipe on after cleansing. BYOMA's milky toner is the ceramide-rich alternative if your skin is drier.",
         matchScore: "82% Formula Match",
         compareNote: "Same: gentle daily toner that preps the skin · Diff: Round Lab is clear and mineral-water based; BYOMA is a milky ceramide toner",
@@ -7623,7 +7636,7 @@ const LOOKS = [
       {
         role: "Dokdo ampoule",
         original: { brand: "ROUND LAB", name: "1025 Dokdo Ampoule", query: "round lab dokdo ampoule", price: 24.8, src: "roundlab.com US$24.80 (Amazon US$19.68)" },
-        dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 14.7, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "amazon.com US$14.70" },
+        dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 14.7, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "amazon.com US$14.70", url: "https://www.amazon.com/dp/B0CCJ3SRB9?tag=kim09f4-20" },
         note: "The thicker serum step built on the same deep-sea water. COSRX's peptide booster is the $10-cheaper alternative for a first serum.",
         matchScore: "80% Formula Match",
         compareNote: "Same: hydrating first serum that plumps the skin · Diff: Dokdo is mineral water and hyaluronic; COSRX is peptides",
@@ -7632,7 +7645,7 @@ const LOOKS = [
       {
         role: "Birch Juice sunscreen",
         original: { brand: "ROUND LAB", name: "Birch Juice Moisturizing Sunscreen SPF50+", query: "round lab birch juice moisturizing sun cream", retailer: "stylevana", price: 17.45, src: "amazon.com US$17.45" },
-        dupe: { brand: "SKIN1004", name: "Hyalu-Cica Water-Fit Sun Serum SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen spf50", src: "amazon.com US$14.00" },
+        dupe: { brand: "SKIN1004", name: "Hyalu-Cica Water-Fit Sun Serum SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen spf50", src: "amazon.com US$14.00", url: "https://www.amazon.com/dp/B0FXH5LHN8?tag=kim09f4-20" },
         note: "The milky birch sunscreen that sold out through 2025. SKIN1004's water-fit serum is the lighter $14 swap for oily skin.",
         matchScore: "86% Formula Match",
         compareNote: "Same: Korean SPF50+ with a moisturising finish · Diff: Round Lab is creamier birch-milk; SKIN1004 is a watery serum",
@@ -7641,7 +7654,7 @@ const LOOKS = [
       {
         role: "Birch sun serum",
         original: { brand: "ROUND LAB", name: "Birch Juice Moisturizing Sun Serum SPF50", query: "round lab birch juice sun serum", price: 19.99, src: "roundlab.com US$19.99" },
-        dupe: { brand: "SKIN1004", name: "Hyalu-Cica Water-Fit Sun Serum SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen spf50", src: "amazon.com US$14.00" },
+        dupe: { brand: "SKIN1004", name: "Hyalu-Cica Water-Fit Sun Serum SPF50+", price: 14.0, retailer: "amazon", query: "korean sunscreen spf50", src: "amazon.com US$14.00", url: "https://www.amazon.com/dp/B0FXH5LHN8?tag=kim09f4-20" },
         note: "The serum-textured version for a glass-skin finish under makeup. SKIN1004 is the $14 dupe with the same watery texture.",
         matchScore: "84% Formula Match",
         compareNote: "Same: serum SPF50+ that leaves a dewy finish · Diff: Round Lab has birch sap; SKIN1004 has cica and hyaluronic acid",
@@ -7684,7 +7697,7 @@ const LOOKS = [
       {
         role: "PDRN retinal eye patch",
         original: { brand: "Abib", name: "PDRN Retinal Eye Patch (60 count)", query: "abib pdrn eye patch", price: 16.1, src: "amazon.com US$16.10" },
-        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30" },
+        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30", url: "https://www.amazon.com/dp/B0DLKCCPYZ?tag=kim09f4-20" },
         note: "The new patch in the test — a glossy gel that stays on the cheekbone for 20 minutes. COSRX's peptide patch is the closest price match.",
         matchScore: "82% Formula Match",
         compareNote: "Same: 60-count hydrogel under-eye patch for fine lines · Diff: Abib adds PDRN and retinal; COSRX is peptide-collagen only",
@@ -7693,7 +7706,7 @@ const LOOKS = [
       {
         role: "Collagen eye patch",
         original: { brand: "Abib", name: "Collagen Eye Patch Jericho Rose Jelly (60 count)", query: "abib collagen eye patch", price: 16.1, src: "amazon.com US$16.10" },
-        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30" },
+        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 15.3, retailer: "amazon", query: "eye patch hydrogel", src: "amazon.com US$15.30", url: "https://www.amazon.com/dp/B0DLKCCPYZ?tag=kim09f4-20" },
         note: "The original Jericho Rose jelly patch that made Abib a name. COSRX's 60-count peptide collagen hydrogel patches are the $0.80-cheaper jar.",
         matchScore: "84% Formula Match",
         compareNote: "Same: collagen hydrogel eye patch with a cooling gel · Diff: Abib is rose-jelly scented; COSRX adds peptides and collagen in a 60-count jar",
@@ -7711,7 +7724,7 @@ const LOOKS = [
       {
         role: "Heartleaf spot pad",
         original: { brand: "Abib", name: "Heartleaf Spot Pad Calming Touch", query: "abib heartleaf spot pad", price: 26.4, src: "amazon.com US$26.40 (70 pads)" },
-        dupe: { brand: "Anua", name: "Niacinamide 5 TXA Brightening Pad", price: 17.6, retailer: "amazon", query: "anua niacinamide txa pad", src: "amazon.com US$17.60" },
+        dupe: { brand: "Anua", name: "Niacinamide 5 TXA Brightening Pad", price: 17.6, retailer: "amazon", query: "anua niacinamide txa pad", src: "amazon.com US$17.60", url: "https://www.amazon.com/dp/B0DQKLVC7L?tag=kim09f4-20" },
         note: "A pad to press onto angry spots before the patches. Anua's brightening pad is the $8-less swap if you want tone correction too.",
         matchScore: "78% Formula Match",
         compareNote: "Same: toner pad for localised trouble care · Diff: Abib is heartleaf calming; Anua is niacinamide and TXA brightening",
@@ -7754,7 +7767,7 @@ const LOOKS = [
       {
         role: "Glasting color gloss",
         original: { brand: "rom&nd", name: "Glasting Color Gloss — Cream Nude 4 g", query: "romand glasting color gloss", price: 11.2, src: "amazon.com US$11.20" },
-        dupe: { brand: "NOONI", name: "Korean Lip Oil — Applepeony", price: 9.99, retailer: "amazon", query: "lip gloss korean", src: "amazon.com US$9.99" },
+        dupe: { brand: "NOONI", name: "Korean Lip Oil — Applepeony", price: 9.99, retailer: "amazon", query: "lip gloss korean", src: "amazon.com US$9.99", url: "https://www.amazon.com/dp/B0BWX6NZLT?tag=kim09f4-20" },
         note: "The creamy pink gloss from the film — it sits on top of a matte tint without moving it. NOONI's lip oil is the $1.20-cheaper wet-oil version.",
         matchScore: "84% Formula Match",
         compareNote: "Same: high-shine Korean lip gloss with a plumping feel · Diff: rom&nd is creamier; NOONI is an oil that turns pink with pH",
@@ -7763,7 +7776,7 @@ const LOOKS = [
       {
         role: "Blur fudge tint",
         original: { brand: "rom&nd", name: "Blur Fudge Tint 5.5 g", query: "romand blur fudge tint", price: 11.2, src: "amazon.com US$11.20" },
-        dupe: { brand: "Amazon", name: "Velvet Lip Tint", price: 9, retailer: "amazon", query: "velvet lip tint", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Velvet Lip Tint", price: 9, retailer: "amazon", query: "velvet lip tint", src: "Amazon search, Dec 2026 range", url: "https://www.amazon.com/dp/B0C4X2TNWF?tag=kim09f4-20" },
         note: "A soft-focus matte tint that blurs the lip line. The Amazon Velvet Lip Tint is the $2.20-cheaper matte swap if you want a creamier mousse finish.",
         matchScore: "80% Formula Match",
         compareNote: "Same: matte Korean lip tint that stains the inner lip · Diff: rom&nd is a weightless blur fudge; the Amazon velvet tint is a creamier mousse",
@@ -7772,7 +7785,7 @@ const LOOKS = [
       {
         role: "Better than cheek blush",
         original: { brand: "rom&nd", name: "Better Than Cheek — 9 shades", query: "romand better than cheek", price: 10.0, src: "amazon.com US$10.00" },
-        dupe: { brand: "e.l.f.", name: "Monochromatic Multi Stick", price: 6.0, retailer: "amazon", query: "cream blush", src: "amazon.com US$6.00" },
+        dupe: { brand: "e.l.f.", name: "Monochromatic Multi Stick", price: 6.0, retailer: "amazon", query: "cream blush", src: "amazon.com US$6.00", url: "https://www.amazon.com/dp/B088WHRL2L?tag=kim09f4-20" },
         note: "The soft, powdery blush that rom&nd is known for. e.l.f.'s cream stick is the $4-cheaper flush if you prefer a dewy cheek.",
         matchScore: "80% Formula Match",
         compareNote: "Same: soft daily blush in a nude-pink shade · Diff: rom&nd is a pressed powder; e.l.f. is a cream-to-powder stick",
@@ -7781,7 +7794,7 @@ const LOOKS = [
       {
         role: "Glasting melting balm",
         original: { brand: "rom&nd", name: "Glasting Melting Balm — 02 Lovey Pink 3.5 g", query: "romand glasting melting balm", price: 14.0, src: "amazon.com US$14.00" },
-        dupe: { brand: "NOONI", name: "Korean Lip Oil — Applepeony", price: 9.99, retailer: "amazon", query: "lip gloss korean", src: "amazon.com US$9.99" },
+        dupe: { brand: "NOONI", name: "Korean Lip Oil — Applepeony", price: 9.99, retailer: "amazon", query: "lip gloss korean", src: "amazon.com US$9.99", url: "https://www.amazon.com/dp/B0BWX6NZLT?tag=kim09f4-20" },
         note: "The balm that melts to an oil on the lips — a softer, everyday version of the gloss. NOONI's lip oil is the cheaper glassy layer.",
         matchScore: "82% Formula Match",
         compareNote: "Same: glossy, moisturising Korean lip layer · Diff: rom&nd is a solid balm; NOONI is a lip oil with a pH tint",
@@ -7824,7 +7837,7 @@ const LOOKS = [
       {
         role: "Jel-fit gloss",
         original: { brand: "Amuse", name: "Jel-Fit Gloss", query: "amuse jel fit gloss", price: 16.99, src: "amazon.com US$16.99" },
-        dupe: { brand: "NOONI", name: "Korean Lip Oil — Applepeony", price: 9.99, retailer: "amazon", query: "lip gloss korean", src: "amazon.com US$9.99" },
+        dupe: { brand: "NOONI", name: "Korean Lip Oil — Applepeony", price: 9.99, retailer: "amazon", query: "lip gloss korean", src: "amazon.com US$9.99", url: "https://www.amazon.com/dp/B0BWX6NZLT?tag=kim09f4-20" },
         note: "The jelly gloss Wonyoung wears in the film — thick, glassy and slightly plumping. NOONI's lip oil is the $7-cheaper shine.",
         matchScore: "84% Formula Match",
         compareNote: "Same: jelly-textured Korean gloss with a wet shine · Diff: Amuse is clear-jelly with a plum tint; NOONI is an oil that changes pink",
@@ -7833,7 +7846,7 @@ const LOOKS = [
       {
         role: "Jel-fit tint",
         original: { brand: "Amuse", name: "Jel-Fit Tint", query: "amuse jel fit tint", price: 18.99, src: "amazon.com US$18.99" },
-        dupe: { brand: "rom&nd", name: "Glasting Color Gloss — Cream Nude", price: 11.2, retailer: "amazon", query: "romand glasting color gloss", src: "amazon.com US$11.20" },
+        dupe: { brand: "rom&nd", name: "Glasting Color Gloss — Cream Nude", price: 11.2, retailer: "amazon", query: "romand glasting color gloss", src: "amazon.com US$11.20", url: "https://www.amazon.com/dp/B0CP7SY6MC?tag=kim09f4-20" },
         note: "The tint version for the colour under the gloss. rom&nd's Cream Nude gloss is the $7.80-cheaper alternative for the same wet finish.",
         matchScore: "82% Formula Match",
         compareNote: "Same: glossy Korean lip tint with a juicy stain · Diff: Amuse is a jelly tint; rom&nd is a clear gloss topper",
@@ -7842,7 +7855,7 @@ const LOOKS = [
       {
         role: "Chouchou lip oil",
         original: { brand: "Amuse", name: "Chouchou Lip Oil", query: "amuse chouchou lip oil", price: 14.99, src: "amazon.com US$14.99" },
-        dupe: { brand: "NOONI", name: "Korean Lip Oil — Applepeony", price: 9.99, retailer: "amazon", query: "lip gloss korean", src: "amazon.com US$9.99" },
+        dupe: { brand: "NOONI", name: "Korean Lip Oil — Applepeony", price: 9.99, retailer: "amazon", query: "lip gloss korean", src: "amazon.com US$9.99", url: "https://www.amazon.com/dp/B0BWX6NZLT?tag=kim09f4-20" },
         note: "A lighter lip oil for daytime. NOONI's pH-tint oil is the $5-cheaper lip oil to keep in your bag.",
         matchScore: "82% Formula Match",
         compareNote: "Same: hydrating Korean lip oil with a glassy shine · Diff: Amuse is a pure oil; NOONI shifts colour with pH",
@@ -8487,7 +8500,8 @@ const LOOKS = [
         "price": 12.1,
         "retailer": "amazon",
         "query": "korean cushion foundation",
-        "src": "amazon.com US$12.10"
+        "src": "amazon.com US$12.10",
+        "url": "https://www.amazon.com/dp/B00U3TE9ZU?tag=kim09f4-20"
       },
       "note": "The matte-satin cushion Minsco opens the base with. MISSHA's Magic Cushion is the $3-cheaper dewy swap for the same midday coverage.",
       "matchScore": "82% Formula Match",
@@ -8553,7 +8567,8 @@ const LOOKS = [
         "price": 9.39,
         "retailer": "amazon",
         "query": "korean mascara",
-        "src": "amazon.com US$9.39"
+        "src": "amazon.com US$9.39",
+        "url": "https://www.amazon.com/dp/B0D34BYX7J?tag=kim09f4-20"
       },
       "note": "A Korean mascara built to hold a curl straight lashes drop — Minsco uses the 04 volume shade. CLIO's Kill Lash holds the same curl for $6 less.",
       "matchScore": "84% Formula Match",
@@ -8575,7 +8590,8 @@ const LOOKS = [
         "price": 11.99,
         "retailer": "amazon",
         "query": "korean powder blush",
-        "src": "amazon.com US$11.99"
+        "src": "amazon.com US$11.99",
+        "url": "https://www.amazon.com/dp/B0CFXN7LZG?tag=kim09f4-20"
       },
       "note": "The tiny pastel cheek chip that gives a blurred flush with one tap. ETUDE's cookie blush is the softer, cheaper daily pink.",
       "matchScore": "82% Finish Match",
@@ -8669,7 +8685,8 @@ const LOOKS = [
         "price": 12.0,
         "retailer": "amazon",
         "query": "korean lip tint",
-        "src": "amazon.com US$12.00"
+        "src": "amazon.com US$12.00",
+        "url": "https://www.amazon.com/dp/B0G4KJG6WH?tag=kim09f4-20"
       },
       "note": "A fuzzy, soft-edge mocha tint that blurs the lip line. rom&nd's Juicy Lasting Tint is the glossier, fruitier version at a similar price.",
       "matchScore": "80% Formula Match",
@@ -8715,7 +8732,8 @@ const LOOKS = [
         "price": 8.98,
         "retailer": "amazon",
         "query": "maybelline fit me loose powder",
-        "src": "amazon.com US$8.98"
+        "src": "amazon.com US$8.98",
+        "url": "https://www.amazon.com/dp/B06XDX6YGD?tag=kim09f4-20"
       },
       "note": "The pressed blur pact that sets the T-zone without looking powdery. Maybelline's Fit Me loose powder is the $4.01-cheaper mattifying classic.",
       "matchScore": "80% Finish Match",
@@ -8826,7 +8844,8 @@ const LOOKS = [
         "price": 9.9,
         "retailer": "amazon",
         "query": "the ordinary hyaluronic acid 2% b5",
-        "src": "amazon.com US$9.90"
+        "src": "amazon.com US$9.90",
+        "url": "https://www.amazon.com/dp/B01MYEZPC8?tag=kim09f4-20"
       },
       "note": "The spa step the video is sponsored by: a watery five-weight hyaluronic serum that keeps the base from caking. The Ordinary is the $8-cheaper standard.",
       "matchScore": "82% Formula Match",
@@ -9048,7 +9067,8 @@ const LOOKS = [
         "price": 12,
         "retailer": "amazon",
         "query": "korean lip mask",
-        "src": "amazon.com US$12.00"
+        "src": "amazon.com US$12.00",
+        "url": "https://www.amazon.com/dp/B0DSP88HJ7?tag=kim09f4-20"
       },
       "note": "The lip-care step she pats on before the gloss — a ceramide balm that keeps lips smooth under colour. Abib's PDRN Vegan Collagen Lip Mask is the $3-cheaper overnight prep.",
       "matchScore": "80% Formula Match",
@@ -9156,7 +9176,8 @@ const LOOKS = [
         "price": 9.9,
         "retailer": "amazon",
         "query": "the ordinary hyaluronic acid 2% b5",
-        "src": "amazon.com US$9.90"
+        "src": "amazon.com US$9.90",
+        "url": "https://www.amazon.com/dp/B01MYEZPC8?tag=kim09f4-20"
       },
       "note": "The #1 serum in Korea two years running: a watery hyaluronic layer that sinks in without stickiness. The Ordinary is the $8-cheaper classic.",
       "matchScore": "82% Formula Match",
@@ -9178,7 +9199,8 @@ const LOOKS = [
         "price": 9.9,
         "retailer": "amazon",
         "query": "korean mist serum",
-        "src": "amazon.com US$9.90"
+        "src": "amazon.com US$9.90",
+        "url": "https://www.amazon.com/dp/B0FPPKK2Z5?tag=kim09f4-20"
       },
       "note": "The #1 toner/mist: a bi-phase spray with white truffle that turns a tired face dewy before anything else. medicube's PDRN jelly mist is the $8-cheaper glow spray.",
       "matchScore": "80% Formula Match",
@@ -9222,7 +9244,8 @@ const LOOKS = [
         "price": 14.6,
         "retailer": "amazon",
         "query": "medicube zero pore pad",
-        "src": "amazon.com US$14.60"
+        "src": "amazon.com US$14.60",
+        "url": "https://www.amazon.com/dp/B09V7Z4TJG?tag=kim09f4-20"
       },
       "note": "The #1 pad: a double-sided toner pad with madecassoside for post-blemish marks. medicube's Zero Pore Pad is the $3-cheaper pore-clearing pad.",
       "matchScore": "80% Formula Match",
@@ -9266,7 +9289,8 @@ const LOOKS = [
         "price": 9.8,
         "retailer": "amazon",
         "query": "cosrx low ph good morning gel cleanser",
-        "src": "amazon.com US$9.80"
+        "src": "amazon.com US$9.80",
+        "url": "https://www.amazon.com/dp/B016NRXO06?tag=kim09f4-20"
       },
       "note": "The #1 cleanser: a mung-bean foam that cleans without stripping the barrier. COSRX's Low pH gel is the $6-cheaper gentle acid-balanced alternative.",
       "matchScore": "82% Formula Match",
@@ -9332,7 +9356,8 @@ const LOOKS = [
         "price": 12.1,
         "retailer": "amazon",
         "query": "korean cushion foundation",
-        "src": "amazon.com US$12.10"
+        "src": "amazon.com US$12.10",
+        "url": "https://www.amazon.com/dp/B00U3TE9ZU?tag=kim09f4-20"
       },
       "note": "The #1 cushion of the year — the dewy, skin-like base Korean makeup artists swear by. MISSHA's Magic Cushion is the $20-cheaper dewy alternative.",
       "matchScore": "82% Formula Match",
@@ -9378,7 +9403,8 @@ const LOOKS = [
         "price": 8.88,
         "retailer": "amazon",
         "query": "peripera ink mood glowy tint",
-        "src": "amazon.com US$8.88"
+        "src": "amazon.com US$8.88",
+        "url": "https://www.amazon.com/dp/B0DK6ZY8WQ?tag=kim09f4-20"
       },
       "note": "The #1 lip product: a glossy water tint that stains like fruit. Peripera's Ink Mood Glowy Tint is the $3.12-cheaper glass glaze with the same juicy finish.",
       "matchScore": "84% Formula Match",
@@ -9462,7 +9488,8 @@ const LOOKS = [
         "price": 15.65,
         "retailer": "amazon",
         "query": "goodal green tangerine vita c dark spot serum",
-        "src": "amazon.com US$15.65"
+        "src": "amazon.com US$15.65",
+        "url": "https://www.amazon.com/dp/B0DDPBV9JK?tag=kim09f4-20"
       },
       "note": "The hero of the line: a watery centella ampoule with visible capsules of niacinamide that brightens uneven tone. Goodal's Vita-C serum is the $14-cheaper citrus brightener.",
       "matchScore": "84% Formula Match",
