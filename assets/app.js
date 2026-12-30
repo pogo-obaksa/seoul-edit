@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261229c";
+const ASSET_V = "20261230a";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -42425,6 +42425,1425 @@ const LOOKS = [
         "note": "Wonyoung wore LANGNLU's NINA Faux Fur Collar Two-Way Cardigan in light blue to her December 27 fan signing — a ribbed zip cardigan with a plush fur collar that can be worn two ways. JURIS Faux Fur Collar Short Cardigan Jacket — Plush Jacket is the $101.82-cheaper faux-fur collar cardigan in this edit.",
         "matchScore": "80% Style Match",
         "compareNote": "Same: a zip cardigan with a plush faux-fur collar that can be worn open or zipped · Diff: LANGNLU is a light-blue ribbed zip cardigan with a detachable faux-fur collar, the dupe is JURIS's faux-fur collar short cardigan jacket",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "Heizle (헤이즐)",
+    "show": "Creator Video",
+    "episode": "Heizle 헤이즐 Heizle — 2026 Year-End Beauty Favorites (YouTube, Dec 26 2026)",
+    "shopQuery": {
+      "amazon": "korean beauty favorites",
+      "yesstyle": "korean beauty",
+      "stylevana": "korean beauty"
+    },
+    "eyebrow": "Creator Picks",
+    "cat": "creator",
+    "tags": [
+      "creator",
+      "kbeauty",
+      "makeup",
+      "skincare",
+      "serum",
+      "pimple-patch",
+      "eyelash-curler",
+      "korean-makeup"
+    ],
+    "styles": [
+      "clean-girl",
+      "glass-skin"
+    ],
+    "mood": [
+      "fresh"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "dark-spots",
+      "blemishes",
+      "dullness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "creator",
+    "cardLabel": "Heizle",
+    "slug": "creator-heizle-2026-year-end-beauty-favorites",
+    "title": "Heizle's 2026 Year-End Beauty Favorites: JUMISO Niacinamide, ACROPASS Patches & PHYSIOGEL Ampoule",
+    "image": "assets/img/look-creator-heizle-2026-year-end-beauty-favorites.jpg",
+    "alt": "Heizle's 2026 year-end beauty favorites: JUMISO 20% Niacinamide Dark Spot Correcting Serum, ACROPASS Trouble Care Microcone Pimple Patches, PHYSIOGEL Dailimune Ampoule, THE TOOL LAB Lash Guard Pro-Fit Comb Eyelash Curler, Piccasso 207A Eyeshadow Brush and THE SAEM Cover Perfection Ideal Concealer Pencil",
+    "credit": "Heizle 헤이즐 — 2026 Year-End Beauty Favorites (YouTube) · product imagery via Amazon listings",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@HeizleMakeup",
+      "caption": "Heizle's 2026 year-end beauty favorites rundown names her skincare (PHYSIOGEL Dailimune Ampoule, JUMISO Niacinamide 20% Serum), blemish care (ACROPASS Trouble Cure), haircare (ANAZE, ELASTINE, GLAMPALM), and makeup picks (ETINNA cushion, THE SAEM Cover Perfection Concealer Pencil, Piccasso 207A brush, SO NATURAL setting fixer, Alternative Stereo Souffle Layer Eye Palette, THE TOOL LAB Lash Guard curler, too cool for school Detailing Metal Mascara, YSL Make Me Blush #23, CHANEL Le Rouge Duo, Alternative Stereo Lip Potion Caramel Glaze #04 Pink Nougat).",
+      "embedUrl": "https://www.youtube.com/embed/o5RvOdcJRi0",
+      "postUrl": "https://www.youtube.com/watch?v=o5RvOdcJRi0"
+    },
+    "blurb": "In her 2026 year-end beauty favorites (Dec 26, 2026), Heizle walks through the products she actually kept using all year. Six of them are on Amazon US: JUMISO 20% Niacinamide Dark Spot Correcting Serum ($22.35), ACROPASS Trouble Care Microcone Pimple Patches 24 count ($24.43), PHYSIOGEL Dailimune Ampoule 8% Vitamin C serum ($32.92), THE TOOL LAB Lash Guard Pro-Fit Comb Eyelash Curler ($38.99), Piccasso 207A Eyeshadow Brush ($31.46) and THE SAEM Cover Perfection Ideal Concealer Pencil No 1.5 Natural Beige ($10.50). The six come to about $161 at list and $58 with the dupes below.",
+    "items": [
+      {
+        "role": "Niacinamide serum",
+        "original": {
+          "brand": "JUMISO",
+          "name": "20% Niacinamide Dark Spot Correcting Serum — 1.35 fl oz",
+          "query": "jumiso 20 niacinamide serum",
+          "price": 22.35,
+          "src": "amazon.com US$22.35 (Dec 30, 2026); 4.4 stars, 1,860 ratings",
+          "url": "https://www.amazon.com/dp/B0FM23ZR4H?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Niacinamide Serum 10% — 1 fl oz",
+          "price": 5.97,
+          "retailer": "amazon",
+          "query": "good molecules niacinamide serum",
+          "src": "amazon.com US$5.97 (Dec 30, 2026); 4.7 stars, 14,643 ratings",
+          "url": "https://www.amazon.com/dp/B08R994Q1L?tag=kim09f4-20"
+        },
+        "note": "The JUMISO 20% Niacinamide Dark Spot Correcting Serum is the first skincare favorite Heizle names in her 2026 year-end roundup — a 20% niacinamide serum for dark spots and uneven tone. Good Molecules Niacinamide Serum 10% — 1 fl oz is the $16.38-cheaper niacinamide dark-spot serum in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a niacinamide serum that fades dark spots and evens out tone · Diff: JUMISO is a 20% niacinamide serum in 1.35 fl oz, the dupe is Good Molecules' 10% niacinamide serum in 1 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Microcone pimple patches",
+        "original": {
+          "brand": "ACROPASS",
+          "name": "Trouble Care Microcone Pimple Patches — Regular Size, 24 Count",
+          "query": "acropass trouble care microcone patches",
+          "price": 24.43,
+          "src": "amazon.com US$24.43 (Dec 30, 2026); 4.1 stars, 401 ratings",
+          "url": "https://www.amazon.com/dp/B0FC22JLX5?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "COSRX",
+          "name": "Acne Pimple Master Patch — Hydrocolloid Spot Patches, 72 Count",
+          "price": 12.19,
+          "retailer": "amazon",
+          "query": "cosrx pimple patches 72 count",
+          "src": "amazon.com US$12.19 (Dec 30, 2026); 4.5 stars, 63,370 ratings",
+          "url": "https://www.amazon.com/dp/B01N8XCGIO?tag=kim09f4-20"
+        },
+        "note": "Her blemish pick is ACROPASS Trouble Care Microcone Pimple Patches, the microcone dots she sticks on to shrink a spot overnight. COSRX Acne Pimple Master Patch — Hydrocolloid Spot Patches, 72 Count is the $12.24-cheaper hydrocolloid pimple patch in this edit.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: a spot patch that covers and draws out a blemish overnight · Diff: ACROPASS is a 24-count box of microcone patches, the dupe is COSRX's 72-count hydrocolloid Acne Pimple Master Patch set",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Vitamin C ampoule",
+        "original": {
+          "brand": "PHYSIOGEL",
+          "name": "Dailimune Ampoule — 8% Vitamin C Serum, 1.01 fl oz",
+          "query": "physiogel dailimune ampoule",
+          "price": 32.92,
+          "src": "amazon.com US$32.92 (Dec 30, 2026); 4.6 stars, 107 ratings",
+          "url": "https://www.amazon.com/dp/B0C3HPGRHB?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SeoulCeuticals",
+          "name": "Korean 20% Vitamin C Serum with Vitamin E & Ferulic Acid — 1 fl oz",
+          "price": 19.98,
+          "retailer": "amazon",
+          "query": "seoulceuticals 20 vitamin c serum",
+          "src": "amazon.com US$19.98 (Dec 30, 2026); 4.4 stars, 28,324 ratings",
+          "url": "https://www.amazon.com/dp/B072K1LNNY?tag=kim09f4-20"
+        },
+        "note": "The skincare favorite she reaches for every morning is PHYSIOGEL's Dailimune Ampoule, an 8% vitamin C serum for a brighter, firmer face. SeoulCeuticals Korean 20% Vitamin C Serum with Vitamin E & Ferulic Acid — 1 fl oz is the $12.94-cheaper vitamin C ampoule in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a vitamin C brightening serum for dull, uneven skin · Diff: PHYSIOGEL is an 8% vitamin C ampoule in 1.01 fl oz, the dupe is SeoulCeuticals' 20% vitamin C serum in 1 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Comb eyelash curler",
+        "original": {
+          "brand": "THE TOOL LAB",
+          "name": "Lash Guard Pro-Fit Comb Eyelash Curler 18R",
+          "query": "the tool lab lash guard eyelash curler",
+          "price": 38.99,
+          "src": "amazon.com US$38.99 (Dec 30, 2026)",
+          "url": "https://www.amazon.com/dp/B0HQN2BT29?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Shiseido",
+          "name": "Eyelash Curler — Pinch-Free Lash Curler",
+          "price": 11.0,
+          "retailer": "amazon",
+          "query": "shiseido eyelash curler",
+          "src": "amazon.com US$11.00 (Dec 30, 2026); 4.6 stars, 1,617 ratings",
+          "url": "https://www.amazon.com/dp/B002RCZ7R0?tag=kim09f4-20"
+        },
+        "note": "The makeup tool she tips as her year-end favorite is THE TOOL LAB's Lash Guard Pro-Fit Comb Eyelash Curler, a comb-tooth curler that lifts lashes without crimping them. Shiseido Eyelash Curler — Pinch-Free Lash Curler is the $27.99-cheaper eyelash curler in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a metal lash curler that lifts lashes and holds the curl all day · Diff: THE TOOL LAB is a comb-type curler with a lash separator, the dupe is Shiseido's pinch-free clamp curler",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Eyeshadow brush",
+        "original": {
+          "brand": "Piccasso",
+          "name": "207A Eyeshadow Brush — Flat Rounded Eye Brush",
+          "query": "piccasso 207a eyeshadow brush",
+          "price": 31.46,
+          "src": "amazon.com US$31.46 (Dec 30, 2026); 4.9 stars, 18 ratings",
+          "url": "https://www.amazon.com/dp/B06XXVWW9F?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Small Eyeshadow Brush — Eye Contouring & Blending",
+          "price": 3.0,
+          "retailer": "amazon",
+          "query": "elf small eyeshadow brush",
+          "src": "amazon.com US$3.00 (Dec 30, 2026); 4.7 stars, 4,742 ratings",
+          "url": "https://www.amazon.com/dp/B004J2R4IG?tag=kim09f4-20"
+        },
+        "note": "Her choice for eyeshadow is Piccasso's 207A, the flat rounded brush Korean makeup artists use for blending and shading. e.l.f. Small Eyeshadow Brush — Eye Contouring & Blending is the $28.46-cheaper flat eyeshadow brush in this edit.",
+        "matchScore": "82% Style Match",
+        "compareNote": "Same: a small flat rounded brush for packing and blending eyeshadow · Diff: Piccasso is a professional Korean brush with soft bristles, the dupe is e.l.f.'s small eyeshadow brush",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Concealer pencil",
+        "original": {
+          "brand": "THE SAEM",
+          "name": "Cover Perfection Ideal Concealer Pencil — No 1.5 Natural Beige, 1.1g",
+          "query": "the saem cover perfection concealer pencil",
+          "price": 10.5,
+          "src": "amazon.com US$10.50 (Dec 30, 2026); 4.1 stars, 533 ratings",
+          "url": "https://www.amazon.com/dp/B0BLGZXJSH?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "L.A. Girl",
+          "name": "HD Pro Conceal — Fawn GC983",
+          "price": 5.49,
+          "retailer": "amazon",
+          "query": "la girl hd pro conceal",
+          "src": "amazon.com US$5.49 (Dec 30, 2026); 4.4 stars, 40,697 ratings",
+          "url": "https://www.amazon.com/dp/B009WI05BU?tag=kim09f4-20"
+        },
+        "note": "She covers spots with THE SAEM's Cover Perfection Ideal Concealer Pencil in No 1.5 Natural Beige, a slim twist pencil she also uses on the lower lash line. L.A. Girl HD Pro Conceal — Fawn GC983 is the $5.01-cheaper spot concealer in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: a high-coverage beige concealer that hides blemishes and dark circles · Diff: THE SAEM is a 1.1g twist-up concealer pencil, the dupe is L.A. Girl's HD Pro Conceal liquid in a squeeze tube",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "SOME BY MI — AHA BHA PHA 30 Days Miracle line (December 2026)",
+    "shopQuery": {
+      "amazon": "some by mi 30 days miracle",
+      "yesstyle": "some by mi",
+      "stylevana": "some by mi"
+    },
+    "eyebrow": "K-Beauty Clarifying Routine",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "some-by-mi",
+      "aha-bha-pha",
+      "toner",
+      "retinol",
+      "snail-mucin",
+      "acne-prone"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "fresh"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "blemishes",
+      "texture",
+      "redness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "some-by-mi-aha-bha-pha-30-days-miracle-edit",
+    "title": "SOME BY MI 30 Days Miracle Edit: AHA BHA PHA Toner, Cream, Serum & Snail Truecica Repair",
+    "image": "assets/img/look-some-by-mi-aha-bha-pha-30-days-miracle-edit.jpg",
+    "alt": "SOME BY MI AHA BHA PHA 30 Days Miracle routine: Miracle Toner 150ml, Miracle Cream 60ml, Miracle Serum 50ml, Snail Truecica Miracle Repair Serum and Retinol Intense Reactivating Serum",
+    "credit": "SOME BY MI — AHA BHA PHA 30 Days Miracle Toner, Cream, Serum, Snail Truecica Repair Serum & Retinol Intense Serum (product imagery via Amazon listings)",
+    "blurb": "SOME BY MI's 30 Days Miracle line is the budget clarifying routine for clogged pores and old blemish marks: AHA BHA PHA 30 Days Miracle Toner 150ml ($16.80), Miracle Cream 60ml ($15.12), Miracle Serum 50ml ($19.70), Snail Truecica Miracle Repair Serum 50ml ($23.00) and Retinol Intense Reactivating Serum 30ml ($20.60). The five come to about $95 at list and $73 with the dupes below.",
+    "items": [
+      {
+        "role": "Exfoliating toner",
+        "original": {
+          "brand": "SOME BY MI",
+          "name": "AHA BHA PHA 30 Days Miracle Toner — 5.07 oz, 150ml",
+          "query": "some by mi 30 days miracle toner",
+          "price": 16.8,
+          "src": "amazon.com US$16.80 (Dec 30, 2026); 4.6 stars, 9,835 ratings",
+          "url": "https://www.amazon.com/dp/B07BYJF7L7?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "COSRX",
+          "name": "AHA/BHA Treatment Toner — 5.07 fl oz",
+          "price": 14.97,
+          "retailer": "amazon",
+          "query": "cosrx aha bha treatment toner",
+          "src": "amazon.com US$14.97 (Dec 30, 2026); 4.6 stars, 8,502 ratings",
+          "url": "https://www.amazon.com/dp/B073P6BPF5?tag=kim09f4-20"
+        },
+        "note": "SOME BY MI's AHA BHA PHA 30 Days Miracle Toner is the gentle exfoliating step that clears whiteheads and calms redness. COSRX AHA/BHA Treatment Toner — 5.07 fl oz is the $1.83-cheaper exfoliating toner in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a low-pH AHA/BHA toner that sweeps dead skin and clears clogged pores · Diff: SOME BY MI is a 150ml AHA·BHA·PHA toner with centella, the dupe is COSRX's 5.07 fl oz AHA/BHA Treatment Toner",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Refining cream",
+        "original": {
+          "brand": "SOME BY MI",
+          "name": "AHA BHA PHA 30 Days Miracle Cream — 2.02oz, 60ml",
+          "query": "some by mi 30 days miracle cream",
+          "price": 15.12,
+          "src": "amazon.com US$15.12 (Dec 30, 2026); 4.5 stars, 3,096 ratings",
+          "url": "https://www.amazon.com/dp/B07KNP5CG3?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Centella Soothing Cream — 2.53 fl oz",
+          "price": 13.99,
+          "retailer": "amazon",
+          "query": "skin1004 centella soothing cream",
+          "src": "amazon.com US$13.99 (Dec 30, 2026); 4.6 stars, 12,639 ratings",
+          "url": "https://www.amazon.com/dp/B09B221Q7K?tag=kim09f4-20"
+        },
+        "note": "The Miracle Cream is the centella moisturizer that seals in the toner's work without stinging. SKIN1004 Centella Soothing Cream — 2.53 fl oz is the $1.13-cheaper centella moisturizer in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a lightweight centella cream that calms redness and hydrates · Diff: SOME BY MI is a 60ml AHA·BHA·PHA cream with centella, the dupe is SKIN1004's 2.53 fl oz Centella Soothing Cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Centella serum",
+        "original": {
+          "brand": "SOME BY MI",
+          "name": "AHA BHA PHA 30 Days Miracle Serum — 1.69oz, 50ml",
+          "query": "some by mi 30 days miracle serum",
+          "price": 19.7,
+          "src": "amazon.com US$19.70 (Dec 30, 2026); 4.6 stars, 2,231 ratings",
+          "url": "https://www.amazon.com/dp/B07K371NJ4?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "PURITO",
+          "name": "Centella Unscented Serum — 2.00 fl oz",
+          "price": 16.95,
+          "retailer": "amazon",
+          "query": "purito centella unscented serum",
+          "src": "amazon.com US$16.95 (Dec 30, 2026); 4.5 stars, 3,304 ratings",
+          "url": "https://www.amazon.com/dp/B0CST174J1?tag=kim09f4-20"
+        },
+        "note": "The Miracle Serum brings centella and tea tree into the middle of the routine for a calmer, clearer face. PURITO Centella Unscented Serum — 2.00 fl oz is the $2.75-cheaper centella serum in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a fragrance-free centella serum for redness and a stressed barrier · Diff: SOME BY MI is a 50ml AHA·BHA·PHA centella serum, the dupe is PURITO's 2.00 fl oz Centella Unscented Serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Snail repair serum",
+        "original": {
+          "brand": "SOME BY MI",
+          "name": "Snail Truecica Miracle Repair Serum — 1.69oz, 50ml",
+          "query": "some by mi snail truecica serum",
+          "price": 23.0,
+          "src": "amazon.com US$23.00 (Dec 30, 2026); 4.4 stars, 746 ratings",
+          "url": "https://www.amazon.com/dp/B07RT4JZQG?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Cos De BAHA",
+          "name": "Snail Repair Intensive Facial Serum with Niacinamide — 4 fl oz",
+          "price": 17.97,
+          "retailer": "amazon",
+          "query": "cos de baha snail serum",
+          "src": "amazon.com US$17.97 (Dec 30, 2026); 4.6 stars, 993 ratings",
+          "url": "https://www.amazon.com/dp/B07QDB8VLR?tag=kim09f4-20"
+        },
+        "note": "For post-blemish marks she layers SOME BY MI's Snail Truecica Miracle Repair Serum, the snail mucin serum for sensitive skin. Cos De BAHA Snail Repair Intensive Facial Serum with Niacinamide — 4 fl oz is the $5.03-cheaper snail mucin serum in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a snail mucin serum that repairs and smooths post-blemish skin · Diff: SOME BY MI is a 50ml snail truecica serum with niacinamide, the dupe is Cos De BAHA's 4 fl oz snail repair serum",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Retinol serum",
+        "original": {
+          "brand": "SOME BY MI",
+          "name": "Retinol Intense Reactivating Serum — 1.01oz, 30ml",
+          "query": "some by mi retinol intense serum",
+          "price": 20.6,
+          "src": "amazon.com US$20.60 (Dec 30, 2026); 4.4 stars, 3,241 ratings",
+          "url": "https://www.amazon.com/dp/B0BXGW8DRP?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Retinol 0.5% in Squalane — 30ml",
+          "price": 9.3,
+          "retailer": "amazon",
+          "query": "the ordinary retinol 0.5 squalane",
+          "src": "amazon.com US$9.30 (Dec 30, 2026); 4.6 stars, 12,195 ratings",
+          "url": "https://www.amazon.com/dp/B0789NX2ZV?tag=kim09f4-20"
+        },
+        "note": "The newest step in the line is SOME BY MI's Retinol Intense Reactivating Serum, a bakuchiol-and-retinol night serum for firmness. The Ordinary Retinol 0.5% in Squalane — 30ml is the $11.30-cheaper retinol night serum in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a gentle retinol serum for fine lines and texture · Diff: SOME BY MI pairs retinol with bakuchiol and peptides, the dupe is The Ordinary's 0.5% retinol in squalane",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "ISOI — Rose PDRN Serum & Bulgarian Rose line (December 2026)",
+    "shopQuery": {
+      "amazon": "isoi rose",
+      "yesstyle": "isoi",
+      "stylevana": "isoi"
+    },
+    "eyebrow": "K-Beauty Rose Glass",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "isoi",
+      "rose",
+      "pdrn",
+      "arbutin",
+      "brightening",
+      "korean-skincare"
+    ],
+    "styles": [
+      "glass-skin"
+    ],
+    "mood": [
+      "dewy",
+      "elegant"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "dark-spots",
+      "dullness",
+      "fine-lines"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "isoi-rose-pdrn-bulgarian-rose-edit",
+    "title": "ISOI Rose Edit: PDRN Serum, Rose Cream with Arbutin, Lifting Serum & Pore Refining Pad",
+    "image": "assets/img/look-isoi-rose-pdrn-bulgarian-rose-edit.jpg",
+    "alt": "ISOI rose line: Rose PDRN Serum with Bulgarian Rose Oil, Rose Cream with Arbutin Glutathione and Ceramide, Intensive Lifting Serum, AHA PHA Pore Refining Pad and Rose Eye Concentrate",
+    "credit": "ISOI — Rose PDRN Serum, Rose Cream with Arbutin, Intensive Lifting Serum, AHA PHA Pore Refining Pad & Rose Eye Concentrate (product imagery via Amazon listings)",
+    "blurb": "ISOI's Bulgarian rose line is the dewy, brightening routine for dull winter skin: Rose PDRN Serum with Bulgarian Rose Oil 1.01 fl oz ($31.99), Rose Cream with Arbutin, Glutathione & Ceramide 1.86 fl oz ($36.38), Intensive Lifting Serum 1.18 fl oz ($30.99), AHA PHA Pore Refining Pad 60 count ($18.44) and Rose Eye Concentrate 0.57 fl oz ($19.99). The five come to about $138 at list and $74 with the dupes below.",
+    "items": [
+      {
+        "role": "Rose PDRN serum",
+        "original": {
+          "brand": "ISOI",
+          "name": "Rose PDRN Serum with Bulgarian Rose Oil — 1.01 fl oz",
+          "query": "isoi rose pdrn serum",
+          "price": 31.99,
+          "src": "amazon.com US$31.99 (Dec 30, 2026); 4.5 stars, 54 ratings",
+          "url": "https://www.amazon.com/dp/B0F5PNPZC1?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "medicube",
+          "name": "PDRN Pink Peptide Serum with Salmon DNA — 1.01 fl oz",
+          "price": 18.9,
+          "retailer": "amazon",
+          "query": "medicube pdrn pink peptide serum",
+          "src": "amazon.com US$18.90 (Dec 30, 2026); 4.7 stars, 31,099 ratings",
+          "url": "https://www.amazon.com/dp/B0DBF65JYY?tag=kim09f4-20"
+        },
+        "note": "ISOI's Rose PDRN Serum pairs salmon DNA with Bulgarian rose oil for firmer, dewier skin. medicube PDRN Pink Peptide Serum with Salmon DNA — 1.01 fl oz is the $13.09-cheaper rose PDRN serum in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a PDRN peptide serum for firmness and an even, glowing tone · Diff: ISOI is a rose-oil PDRN serum in 1.01 fl oz, the dupe is medicube's PDRN Pink Peptide Serum in 1.01 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Arbutin brightening cream",
+        "original": {
+          "brand": "ISOI",
+          "name": "Rose Cream with Arbutin, Glutathione & Ceramide — 1.86 fl oz",
+          "query": "isoi rose cream arbutin",
+          "price": 36.38,
+          "src": "amazon.com US$36.38 (Dec 30, 2026); 4.5 stars, 64 ratings",
+          "url": "https://www.amazon.com/dp/B0G3X19T37?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "TOSOWOONG",
+          "name": "Arbutin 7% Glutathione Cream — 1.69 fl oz",
+          "price": 25.0,
+          "retailer": "amazon",
+          "query": "tosowoong arbutin glutathione cream",
+          "src": "amazon.com US$25.00 (Dec 30, 2026); 4.1 stars, 781 ratings",
+          "url": "https://www.amazon.com/dp/B0FJX6CTVX?tag=kim09f4-20"
+        },
+        "note": "The Rose Cream is ISOI's arbutin-brightening cream that fades dark spots while keeping the barrier soft. TOSOWOONG Arbutin 7% Glutathione Cream — 1.69 fl oz is the $11.38-cheaper arbutin brightening cream in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: an arbutin brightening cream for dark spots and uneven tone · Diff: ISOI is a rose arbutin·glutathione cream in 1.86 fl oz, the dupe is TOSOWOONG's 7% arbutin glutathione cream in 1.69 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Peptide lifting serum",
+        "original": {
+          "brand": "ISOI",
+          "name": "Intensive Lifting Serum with Bulgarian Rose Oil & Arbutin — 1.18 fl oz",
+          "query": "isoi intensive lifting serum",
+          "price": 30.99,
+          "src": "amazon.com US$30.99 (Dec 30, 2026); 4.3 stars, 56 ratings",
+          "url": "https://www.amazon.com/dp/B0B5RSZ1W7?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Super Peptide Serum — 1 fl oz",
+          "price": 12.0,
+          "retailer": "amazon",
+          "query": "good molecules super peptide serum",
+          "src": "amazon.com US$12.00 (Dec 30, 2026); 4.6 stars, 4,620 ratings",
+          "url": "https://www.amazon.com/dp/B091MTKS35?tag=kim09f4-20"
+        },
+        "note": "She presses in ISOI's Intensive Lifting Serum around the jaw and eyes for a lifted, firmer look. Good Molecules Super Peptide Serum — 1 fl oz is the $18.99-cheaper peptide lifting serum in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a peptide serum that firms and supports elasticity · Diff: ISOI is a rose·arbutin lifting serum in 1.18 fl oz, the dupe is Good Molecules' Super Peptide Serum in 1 fl oz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Exfoliating toner pad",
+        "original": {
+          "brand": "ISOI",
+          "name": "AHA PHA Pore Refining Pad — Dual-Sided, 60 Count",
+          "query": "isoi aha pha pore refining pad",
+          "price": 18.44,
+          "src": "amazon.com US$18.44 (Dec 30, 2026); 4.7 stars, 25 ratings",
+          "url": "https://www.amazon.com/dp/B0HJQCVB8N?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "THAYERS",
+          "name": "Exfoliating 2% AHA Toner Pads — 60 Ct",
+          "price": 9.12,
+          "retailer": "amazon",
+          "query": "thayers aha toner pads",
+          "src": "amazon.com US$9.12 (Dec 30, 2026); 4.7 stars, 948 ratings",
+          "url": "https://www.amazon.com/dp/B0G26M3ZCK?tag=kim09f4-20"
+        },
+        "note": "The AHA PHA Pore Refining Pad is the quick swipe ISOI adds before serum to smooth rough texture. THAYERS Exfoliating 2% AHA Toner Pads — 60 Ct is the $9.32-cheaper exfoliating toner pad in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a dual-sided AHA toner pad that refines pores and smooths texture · Diff: ISOI is a 60-count AHA·PHA pad jar, the dupe is THAYERS' 60-count 2% AHA toner pads",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Eye concentrate",
+        "original": {
+          "brand": "ISOI",
+          "name": "Rose Eye Concentrate with Arbutin & Adenosine — 0.57 fl oz",
+          "query": "isoi rose eye concentrate",
+          "price": 19.99,
+          "src": "amazon.com US$19.99 (Dec 30, 2026); 4.8 stars, 62 ratings",
+          "url": "https://www.amazon.com/dp/B0GCG179LX?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Caffeine Solution 5% + EGCG Eye Serum — 30ml",
+          "price": 9.2,
+          "retailer": "amazon",
+          "query": "the ordinary caffeine solution eye serum",
+          "src": "amazon.com US$9.20 (Dec 30, 2026); 4.4 stars, 20,880 ratings",
+          "url": "https://www.amazon.com/dp/B01MUZVE1C?tag=kim09f4-20"
+        },
+        "note": "The Rose Eye Concentrate is the arbutin eye serum ISOI sells for dark circles and puffiness. The Ordinary Caffeine Solution 5% + EGCG Eye Serum — 30ml is the $10.79-cheaper eye serum in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a depuffing eye serum for dark circles and tired under-eyes · Diff: ISOI is a 0.57 fl oz rose·arbutin eye concentrate, the dupe is The Ordinary's caffeine solution in 30ml",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Cell Fusion C — Airy Stick Sunscreen & Post Alpha Cica line (December 2026)",
+    "shopQuery": {
+      "amazon": "cell fusion c sunscreen",
+      "yesstyle": "cell fusion c",
+      "stylevana": "cell fusion c"
+    },
+    "eyebrow": "K-Beauty Clinic Sun Care",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "cell-fusion-c",
+      "sunscreen",
+      "cica",
+      "ceramide",
+      "bb-cream",
+      "sensitive-skin"
+    ],
+    "styles": [
+      "clean-girl",
+      "glass-skin"
+    ],
+    "mood": [
+      "fresh",
+      "calm"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "travel"
+    ],
+    "concern": [
+      "redness",
+      "dryness",
+      "sensitivity"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "cell-fusion-c-airy-sun-cica-edit",
+    "title": "Cell Fusion C Sun & Cica Edit: Airy Stick SPF 50, Cooling Toner Pad, Sheet Mask & Barriederm Cream",
+    "image": "assets/img/look-cell-fusion-c-airy-sun-cica-edit.jpg",
+    "alt": "Cell Fusion C routine: Airy Stick Sunscreen SPF 50, Post Alpha Cica Cooling Toner Pad, Post Alpha Cica Cooling Sheet Mask, Barriederm Intensive M Cream and Skin Blemish Balm BB No.21 Natural Light",
+    "credit": "Cell Fusion C — Airy Stick Sunscreen, Post Alpha Cica Cooling Toner Pad, Post Alpha Cica Cooling Sheet Mask, Barriederm Intensive M Cream & Skin Blemish Balm BB (product imagery via Amazon listings)",
+    "blurb": "Cell Fusion C is the Korean clinic brand behind the Airy Stick Sunscreen: Airy Stick Sunscreen SPF 50 50ml ($23.00), Post Alpha Cica Cooling Toner Pad 70 count ($19.00), Post Alpha Cica Cooling Sheet Mask 5 sheets ($12.99), Barriederm Intensive M Cream 100ml ($28.00) and Skin Blemish Balm BB No.21 Natural Light ($15.00). The five come to about $98 at list and $68 with the dupes below.",
+    "items": [
+      {
+        "role": "Sun stick SPF 50",
+        "original": {
+          "brand": "Cell Fusion C",
+          "name": "Airy Stick Sunscreen SPF 50 + Phyto PDRN — 50ml",
+          "query": "cell fusion c airy stick sunscreen",
+          "price": 23.0,
+          "src": "amazon.com US$23.00 (Dec 30, 2026); 4.3 stars, 65 ratings",
+          "url": "https://www.amazon.com/dp/B0F1FBKQF4?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "TOCOBO",
+          "name": "Cotton Airy Sun Stick SPF 50 — 0.67 oz",
+          "price": 11.99,
+          "retailer": "amazon",
+          "query": "tocobo cotton airy sun stick",
+          "src": "amazon.com US$11.99 (Dec 30, 2026); 4.7 stars, 1,236 ratings",
+          "url": "https://www.amazon.com/dp/B0GMWMMMDL?tag=kim09f4-20"
+        },
+        "note": "Cell Fusion C's Airy Stick Sunscreen is the semi-matte SPF 50 stick that glides over makeup without a white cast. TOCOBO Cotton Airy Sun Stick SPF 50 — 0.67 oz is the $11.01-cheaper sun stick in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: an airy, no-white-cast SPF 50 sunscreen stick · Diff: Cell Fusion C is a 50ml sunscreen stick with phyto PDRN, the dupe is TOCOBO's 0.67 oz Cotton Airy Sun Stick; smaller size ($0.605/ml vs $0.460/ml)",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Cooling cica toner pad",
+        "original": {
+          "brand": "Cell Fusion C",
+          "name": "Post Alpha Cica Cooling Toner Pad — 70 Count",
+          "query": "cell fusion c post alpha toner pad",
+          "price": 19.0,
+          "src": "amazon.com US$19.00 (Dec 30, 2026); 4.5 stars, 315 ratings",
+          "url": "https://www.amazon.com/dp/B0DBZ5TJVV?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Madagascar Centella Quick Calming Pad — 70 Count",
+          "price": 16.61,
+          "retailer": "amazon",
+          "query": "skin1004 centella quick calming pad",
+          "src": "amazon.com US$16.61 (Dec 30, 2026); 4.5 stars, 1,278 ratings",
+          "url": "https://www.amazon.com/dp/B09NNBKF15?tag=kim09f4-20"
+        },
+        "note": "The Post Alpha Cica Cooling Toner Pad is the redness-relieving pad the brand makes for flushed, post-treatment skin. SKIN1004 Madagascar Centella Quick Calming Pad — 70 Count is the $2.39-cheaper cica toner pad in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a centella cooling pad that calms redness before makeup · Diff: Cell Fusion C is a 70-count madecassoside pad jar, the dupe is SKIN1004's 70-count Centella Quick Calming Pad",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Cooling cica sheet mask",
+        "original": {
+          "brand": "Cell Fusion C",
+          "name": "Post Alpha Cica Cooling Sheet Mask — 5 Sheets",
+          "query": "cell fusion c post alpha sheet mask",
+          "price": 12.99,
+          "src": "amazon.com US$12.99 (Dec 30, 2026); 4.8 stars, 118 ratings",
+          "url": "https://www.amazon.com/dp/B0B5HH5ZMY?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "MEDIHEAL",
+          "name": "Tea Tree Essential Face Mask — 4 Sheets",
+          "price": 6.5,
+          "retailer": "amazon",
+          "query": "mediheal tea tree essential mask 4 sheets",
+          "src": "amazon.com US$6.50 (Dec 30, 2026); 4.7 stars, 3,643 ratings",
+          "url": "https://www.amazon.com/dp/B0BLGYF23V?tag=kim09f4-20"
+        },
+        "note": "The Post Alpha Cica Cooling Sheet Mask is the 15-minute de-puffing mask that follows a long night. MEDIHEAL Tea Tree Essential Face Mask — 4 Sheets is the $6.49-cheaper soothing sheet mask in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a cool centella-and-tea-tree sheet mask for red, hot skin · Diff: Cell Fusion C is a 5-sheet cica box, the dupe is MEDIHEAL's 4-sheet Tea Tree Essential pack",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Ceramide barrier cream",
+        "original": {
+          "brand": "Cell Fusion C",
+          "name": "Barriederm Intensive M Cream with Ceramide — 3.38 fl oz / 100ml",
+          "query": "cell fusion c barriederm cream",
+          "price": 28.0,
+          "src": "amazon.com US$28.00 (Dec 30, 2026); 4.8 stars, 53 ratings",
+          "url": "https://www.amazon.com/dp/B0H29BDGR4?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Illiyoon",
+          "name": "Ceramide Ato Concentrate Cream — 2.5 fl oz",
+          "price": 17.99,
+          "retailer": "amazon",
+          "query": "illiyoon ceramide ato cream",
+          "src": "amazon.com US$17.99 (Dec 30, 2026); 4.7 stars, 12,758 ratings",
+          "url": "https://www.amazon.com/dp/B0CLD1T6MB?tag=kim09f4-20"
+        },
+        "note": "The Barriederm Intensive M Cream is the ceramide cream the brand recommends for extremely dry, flaky skin. Illiyoon Ceramide Ato Concentrate Cream — 2.5 fl oz is the $10.01-cheaper ceramide barrier cream in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a ceramide-rich barrier cream for dry, sensitive skin · Diff: Cell Fusion C is a 100ml ceramide complex cream, the dupe is Illiyoon's 2.5 fl oz Ceramide Ato Concentrate Cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Tone-up BB cream",
+        "original": {
+          "brand": "Cell Fusion C",
+          "name": "Skin Blemish Balm BB Cream SPF 42 — No.21 Natural Light, 1.01 fl oz",
+          "query": "cell fusion c skin blemish balm",
+          "price": 15.0,
+          "src": "amazon.com US$15.00 (Dec 30, 2026); 4.0 stars, 841 ratings",
+          "url": "https://www.amazon.com/dp/B0FQBXFBHF?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "MISSHA",
+          "name": "M Perfect Cover BB Cream SPF 42 — No.21 Light Beige, 1.69 oz",
+          "price": 14.9,
+          "retailer": "amazon",
+          "query": "missha m perfect cover bb cream 21",
+          "src": "amazon.com US$14.90 (Dec 30, 2026); 4.4 stars, 32,766 ratings",
+          "url": "https://www.amazon.com/dp/B002B9DWBC?tag=kim09f4-20"
+        },
+        "note": "Their Skin Blemish Balm BB is the SPF 42 base Korean dermatology clinics hand out for a natural, even finish. MISSHA M Perfect Cover BB Cream SPF 42 — No.21 Light Beige, 1.69 oz is the $0.10-cheaper BB cream in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: an SPF 42 Korean BB cream in a light beige 21 shade · Diff: Cell Fusion C is a 1.01 fl oz BB in No.21 Natural Light, the dupe is MISSHA's 1.69 oz M Perfect Cover in No.21 Light Beige",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "DEAR DAHLIA — Paradise vegan makeup line (December 2026)",
+    "shopQuery": {
+      "amazon": "dear dahlia makeup",
+      "yesstyle": "dear dahlia",
+      "stylevana": "dear dahlia"
+    },
+    "eyebrow": "K-Beauty Vegan Makeup",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "makeup",
+      "dear-dahlia",
+      "vegan",
+      "blush",
+      "lip",
+      "bb-cream",
+      "palette"
+    ],
+    "styles": [
+      "clean-girl",
+      "elegant"
+    ],
+    "mood": [
+      "dewy",
+      "elegant"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "event"
+    ],
+    "concern": [
+      "dullness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "dear-dahlia-paradise-vegan-makeup-edit",
+    "title": "DEAR DAHLIA Paradise Edit: Dual Palette, Lip Glow, Petal Drop Blush & Daily PDRN BB Cream",
+    "image": "assets/img/look-dear-dahlia-paradise-vegan-makeup-edit.jpg",
+    "alt": "DEAR DAHLIA Paradise vegan makeup: Paradise Dual Palette Caramel Slice, Lip Paradise Sensual Lip Glow Isabelle, Petal Drop Liquid Blush Barely, Daily PDRN BB Cream Rosy Light and Lip Paradise Effortless Matte Lipstick Taylor",
+    "credit": "DEAR DAHLIA — Paradise Dual Palette, Lip Paradise Sensual Lip Glow, Petal Drop Liquid Blush, Daily PDRN BB Cream & Lip Paradise Effortless Matte Lipstick (product imagery via Amazon listings)",
+    "blurb": "DEAR DAHLIA's paradise line is the vegan, rose-gold packaged makeup for a dewy everyday face: Paradise Dual Palette in Caramel Slice ($34.00), Lip Paradise Sensual Lip Glow in Isabelle ($32.00), Petal Drop Liquid Blush in Barely ($18.90), Daily PDRN BB Cream in Rosy Light ($27.00) and Lip Paradise Effortless Matte Lipstick in Taylor ($15.89). The five come to about $128 at list and $49 with the dupes below.",
+    "items": [
+      {
+        "role": "Cheek & eye dual palette",
+        "original": {
+          "brand": "DEAR DAHLIA",
+          "name": "Paradise Dual Palette — Caramel Slice",
+          "query": "dear dahlia paradise dual palette",
+          "price": 34.0,
+          "src": "amazon.com US$34.00 (Dec 30, 2026); 2.6 stars, 78 ratings",
+          "url": "https://www.amazon.com/dp/B07L4GZV57?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "LAURA GELLER NEW YORK",
+          "name": "True to Form Cheek & Eye Palette — Blush & Eyeshadow",
+          "price": 15.99,
+          "retailer": "amazon",
+          "query": "laura geller true to form cheek eye palette",
+          "src": "amazon.com US$15.99 (Dec 30, 2026); 4.5 stars, 48 ratings",
+          "url": "https://www.amazon.com/dp/B0H8431918?tag=kim09f4-20"
+        },
+        "note": "DEAR DAHLIA's Paradise Dual Palette in Caramel Slice pairs a marbled blush with two neutral shadows in one vegan compact. LAURA GELLER NEW YORK True to Form Cheek & Eye Palette — Blush & Eyeshadow is the $18.01-cheaper cheek & eye palette in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: one compact that holds a blush and matching eyeshadows · Diff: DEAR DAHLIA is a vegan marbled dual palette, the dupe is LAURA GELLER's True to Form Cheek & Eye Palette",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Lip glow balm",
+        "original": {
+          "brand": "DEAR DAHLIA",
+          "name": "Lip Paradise Sensual Lip Glow — Isabelle",
+          "query": "dear dahlia lip paradise sensual lip glow",
+          "price": 32.0,
+          "src": "amazon.com US$32.00 (Dec 30, 2026); 4.0 stars, 54 ratings",
+          "url": "https://www.amazon.com/dp/B0CW5V7QNQ?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Glow Reviver Lip Oil — Pink Quartz",
+          "price": 9.0,
+          "retailer": "amazon",
+          "query": "elf glow reviver lip oil",
+          "src": "amazon.com US$9.00 (Dec 30, 2026); 4.6 stars, 38,825 ratings",
+          "url": "https://www.amazon.com/dp/B0CL8W1HZQ?tag=kim09f4-20"
+        },
+        "note": "The Lip Paradise Sensual Lip Glow in Isabelle is the sheer rose balm-gloss she taps on over lipstick. e.l.f. Glow Reviver Lip Oil — Pink Quartz is the $23.00-cheaper tinted lip glow in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a sheer pink tinted lip oil that leaves a glossy, hydrated finish · Diff: DEAR DAHLIA is a rose lip glow balm, the dupe is e.l.f.'s Glow Reviver Lip Oil in Pink Quartz",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Liquid blush",
+        "original": {
+          "brand": "DEAR DAHLIA",
+          "name": "Petal Drop Liquid Blush — Barely",
+          "query": "dear dahlia petal drop liquid blush",
+          "price": 18.9,
+          "src": "amazon.com US$18.90 (Dec 30, 2026); 4.0 stars, 139 ratings",
+          "url": "https://www.amazon.com/dp/B0CT2L2V97?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Camo Liquid Blush — Dusty Rosé",
+          "price": 8.0,
+          "retailer": "amazon",
+          "query": "elf camo liquid blush",
+          "src": "amazon.com US$8.00 (Dec 30, 2026); 4.6 stars, 17,166 ratings",
+          "url": "https://www.amazon.com/dp/B0CPFYGNR7?tag=kim09f4-20"
+        },
+        "note": "Petal Drop Liquid Blush in Barely is a drop of sheer, buildable colour that melts into the base. e.l.f. Camo Liquid Blush — Dusty Rosé is the $10.90-cheaper liquid blush in this edit.",
+        "matchScore": "84% Finish Match",
+        "compareNote": "Same: a buildable liquid blush that blends to a soft flush · Diff: DEAR DAHLIA is a sheer petal liquid blush, the dupe is e.l.f.'s Camo Liquid Blush in Dusty Rosé",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "PDRN BB cream",
+        "original": {
+          "brand": "DEAR DAHLIA",
+          "name": "Daily PDRN BB Cream — Rosy Light",
+          "query": "dear dahlia daily pdrn bb cream",
+          "price": 27.0,
+          "src": "amazon.com US$27.00 (Dec 30, 2026); 4.2 stars, 141 ratings",
+          "url": "https://www.amazon.com/dp/B0GZN97DGC?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Maybelline",
+          "name": "Dream Fresh Skin Hydrating BB Cream — Light/Medium",
+          "price": 8.47,
+          "retailer": "amazon",
+          "query": "maybelline dream fresh bb cream",
+          "src": "amazon.com US$8.47 (Dec 30, 2026); 4.5 stars, 45,786 ratings",
+          "url": "https://www.amazon.com/dp/B008C13146?tag=kim09f4-20"
+        },
+        "note": "The Daily PDRN BB Cream in Rosy Light is the dewy, glass-skin base their line launched for. Maybelline Dream Fresh Skin Hydrating BB Cream — Light/Medium is the $18.53-cheaper dewy BB cream in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: a hydrating BB cream that gives a dewy, even base with SPF · Diff: DEAR DAHLIA is a PDRN BB cream in Rosy Light for a glass finish, the dupe is Maybelline's Dream Fresh BB Cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Matte lipstick",
+        "original": {
+          "brand": "DEAR DAHLIA",
+          "name": "Lip Paradise Effortless Matte Lipstick — Taylor",
+          "query": "dear dahlia lip paradise matte lipstick",
+          "price": 15.89,
+          "src": "amazon.com US$15.89 (Dec 30, 2026); 4.2 stars, 192 ratings",
+          "url": "https://www.amazon.com/dp/B0CVGZBRWN?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Maybelline",
+          "name": "Color Sensational Ultimatte Matte Lipstick — More Truffle",
+          "price": 7.93,
+          "retailer": "amazon",
+          "query": "maybelline ultimatte matte lipstick",
+          "src": "amazon.com US$7.93 (Dec 30, 2026); 4.4 stars, 11,720 ratings",
+          "url": "https://www.amazon.com/dp/B08H3TSP2X?tag=kim09f4-20"
+        },
+        "note": "The Lip Paradise Effortless Matte Lipstick in Taylor is the weightless, blurred nude-rose bullet. Maybelline Color Sensational Ultimatte Matte Lipstick — More Truffle is the $7.96-cheaper matte lipstick in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: a lightweight matte lipstick that gives a soft blurred finish · Diff: DEAR DAHLIA is a vegan matte lipstick in Taylor, the dupe is Maybelline's Color Sensational Ultimatte in More Truffle",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "TONYMOLY — Wonder Ceramide Mochi line (December 2026)",
+    "shopQuery": {
+      "amazon": "tonymoly wonder ceramide mochi",
+      "yesstyle": "tonymoly",
+      "stylevana": "tonymoly"
+    },
+    "eyebrow": "K-Beauty Mochi Skin",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "tonymoly",
+      "ceramide",
+      "rice",
+      "cleanser",
+      "balm",
+      "korean-skincare"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "calm"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "dryness",
+      "dullness",
+      "fine-lines"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "tonymoly-wonder-ceramide-mochi-edit",
+    "title": "TONYMOLY Wonder Ceramide Mochi Edit: Milky Toner 300ml, Rice Enzyme Cleanser & 24K Snail Stick",
+    "image": "assets/img/look-tonymoly-wonder-ceramide-mochi-edit.jpg",
+    "alt": "TONYMOLY Wonder Ceramide Mochi routine: Wonder Ceramide Mochi Milky Toner 300ml, I'm Rice Enzyme Cleanser 50g, Wonder Ceramide Mochi Foam Cleanser and 24K Snail Stick 20g",
+    "credit": "TONYMOLY — Wonder Ceramide Mochi Milky Toner, I'm Rice Enzyme Cleanser, Wonder Ceramide Mochi Foam Cleanser & 24K Snail Stick (product imagery via Amazon listings)",
+    "blurb": "TONYMOLY's Wonder Ceramide Mochi line is the budget barrier-care routine with a cult milky toner: Wonder Ceramide Mochi Milky Toner 300ml ($18.00), I'm Rice Enzyme Cleanser 50g ($15.00), Wonder Ceramide Mochi Foam Cleanser ($15.00) and the 24K Snail Stick 20g ($20.00). The four come to about $68 at list and $45 with the dupes below.",
+    "items": [
+      {
+        "role": "Ceramide milky toner",
+        "original": {
+          "brand": "TONYMOLY",
+          "name": "Wonder Ceramide Mochi Milky Toner — 300ml",
+          "query": "tonymoly wonder ceramide mochi toner",
+          "price": 18.0,
+          "src": "amazon.com US$18.00 (Dec 30, 2026); 4.6 stars, 152 ratings",
+          "url": "https://www.amazon.com/dp/B0C7HCX4TL?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "haruharu wonder",
+          "name": "Black Rice Hyaluronic Toner — 5.07 fl oz",
+          "price": 10.99,
+          "retailer": "amazon",
+          "query": "haruharu wonder black rice toner",
+          "src": "amazon.com US$10.99 (Dec 30, 2026); 4.7 stars, 5,024 ratings",
+          "url": "https://www.amazon.com/dp/B0971YC8W1?tag=kim09f4-20"
+        },
+        "note": "TONYMOLY's Wonder Ceramide Mochi Milky Toner is the bouncy, ceramide-rich first step that gives skin a mochi-like softness. haruharu wonder Black Rice Hyaluronic Toner — 5.07 fl oz is the $7.01-cheaper ceramide toner in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a milky hydrating toner that preps damp skin after cleansing · Diff: TONYMOLY is a 300ml ceramide milky toner, the dupe is haruharu wonder's 5.07 fl oz Black Rice Hyaluronic Toner; smaller size ($0.073/ml vs $0.060/ml)",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Rice enzyme powder cleanser",
+        "original": {
+          "brand": "TONYMOLY",
+          "name": "I'm Rice Enzyme Cleanser — Rice Powder Exfoliating Face Wash, 50g",
+          "query": "tonymoly im rice enzyme cleanser",
+          "price": 15.0,
+          "src": "amazon.com US$15.00 (Dec 30, 2026); 4.5 stars, 1,911 ratings",
+          "url": "https://www.amazon.com/dp/B08N335GXN?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "The Face Shop",
+          "name": "Rice Water Bright Foaming Cleanser — 5.0 fl oz",
+          "price": 12.0,
+          "retailer": "amazon",
+          "query": "the face shop rice water bright cleanser",
+          "src": "amazon.com US$12.00 (Dec 30, 2026); 4.5 stars, 25,200 ratings",
+          "url": "https://www.amazon.com/dp/B00FJ2LU2Q?tag=kim09f4-20"
+        },
+        "note": "The I'm Rice Enzyme Cleanser is the rice-powder wash that gently exfoliates as it lathers. The Face Shop Rice Water Bright Foaming Cleanser — 5.0 fl oz is the $3.00-cheaper rice cleanser in this edit.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: a rice-based cleanser that brightens and smooths dull skin · Diff: TONYMOLY is a 50g enzyme powder, the dupe is The Face Shop's 5.0 fl oz Rice Water Bright foaming cleanser",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Ceramide gel cleanser",
+        "original": {
+          "brand": "TONYMOLY",
+          "name": "Wonder Ceramide Mochi Foam Cleanser",
+          "query": "tonymoly wonder ceramide mochi cleanser",
+          "price": 15.0,
+          "src": "amazon.com US$15.00 (Dec 30, 2026); 4.6 stars, 92 ratings",
+          "url": "https://www.amazon.com/dp/B0CX6P9P7M?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "COSRX",
+          "name": "Low pH Good Morning Gel Cleanser — 5.07 fl oz",
+          "price": 12.0,
+          "retailer": "amazon",
+          "query": "cosrx low ph good morning cleanser",
+          "src": "amazon.com US$12.00 (Dec 30, 2026); 4.5 stars, 23,433 ratings",
+          "url": "https://www.amazon.com/dp/B016NRXO06?tag=kim09f4-20"
+        },
+        "note": "The Wonder Ceramide Mochi Foam Cleanser is the same line's gentle morning wash with ceramides and cica. COSRX Low pH Good Morning Gel Cleanser — 5.07 fl oz is the $3.00-cheaper gentle gel cleanser in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a low-pH gentle cleanser that leaves the barrier intact · Diff: TONYMOLY is a ceramide-and-cica foaming cleanser, the dupe is COSRX's 5.07 fl oz Low pH Good Morning Gel Cleanser",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "24K snail balm stick",
+        "original": {
+          "brand": "TONYMOLY",
+          "name": "24K Snail Stick — Eye & Facial Mucin Balm, 20g",
+          "query": "tonymoly 24k snail stick",
+          "price": 20.0,
+          "src": "amazon.com US$20.00 (Dec 30, 2026); 4.4 stars, 165 ratings",
+          "url": "https://www.amazon.com/dp/B0CG82ZGCD?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "EUNYUL",
+          "name": "Moisture Glow Multi Balm Stick — 0.35 oz (10 g)",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "eunyul moisture glow multi balm",
+          "src": "amazon.com US$9.99 (Dec 30, 2026); 4.4 stars, 1,236 ratings",
+          "url": "https://www.amazon.com/dp/B09KRHJP15?tag=kim09f4-20"
+        },
+        "note": "TONYMOLY's 24K Snail Stick is the twist-up balm the line sells for dry patches around the eyes and smile lines. EUNYUL Moisture Glow Multi Balm Stick — 0.35 oz (10 g) is the $10.01-cheaper multi balm stick in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a twist-up multi balm for dry patches and fine lines · Diff: TONYMOLY is a 20g snail mucin balm stick, the dupe is EUNYUL's 10 g Moisture Glow Multi Balm Stick; smaller size (10 g vs 20 g)",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Momo (TWICE)",
+    "show": "Instagram Post",
+    "episode": "Momo (TWICE) Instagram post — December 27, 2026 · GUIZIO Pontia Top Embroidered White",
+    "shopQuery": {
+      "amazon": "white embroidered square neck top",
+      "yesstyle": "white lace embroidered blouse"
+    },
+    "eyebrow": "K-Idol Lace Top Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "twice",
+      "momo",
+      "lace",
+      "embroidered",
+      "white-top",
+      "winter",
+      "cozy"
+    ],
+    "styles": [
+      "cozy",
+      "elegant"
+    ],
+    "mood": [
+      "elegant",
+      "casual"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "date"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Momo",
+    "section": "fashion",
+    "slug": "momo-twice-guizio-pontia-lace-embroidered-top",
+    "title": "Momo's GUIZIO Pontia Top: The White Lace-Trim Embroidered Blouse for Less",
+    "image": "assets/img/look-momo-twice-guizio-pontia-lace-embroidered-top.jpg",
+    "alt": "Momo of TWICE in a white GUIZIO Pontia Top with lace trim and floral embroidery in her December 27, 2026 Instagram post",
+    "credit": "READY TO FASHION — Momo's GUIZIO Pontia Top Embroidered White (readytofashion.com)",
+    "blurb": "In her December 27 Instagram post Momo wears GUIZIO's Pontia Top in white (₩380,900, ≈$276.01), a square-neck blouse with lace-trimmed edges, small shoulder frills and scattered blue-and-yellow floral embroidery. The top comes to about $276 at list and $15 with the dupe below.",
+    "items": [
+      {
+        "role": "White lace-trim embroidered top",
+        "original": {
+          "brand": "GUIZIO",
+          "name": "Pontia Top Embroidered — White",
+          "query": "guizio pontia top white",
+          "price": 276.01,
+          "src": "readytofashion.com / GUIZIO, ₩380,900 (≈US$276.01 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "CIDER",
+          "name": "Eyelet Embroidered Floral Ruffle Square Neck Blouse",
+          "query": "white embroidered square neck top",
+          "price": 14.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$14.99 (Dec 30, 2026); 3.8 stars, 66 ratings",
+          "url": "https://www.amazon.com/dp/B0G6D8GKDX?tag=kim09f4-20"
+        },
+        "note": "The white top Momo wore in her December 27 Instagram post is GUIZIO's Pontia Top, a square-neck blouse with lace-trimmed edges and scattered blue-and-yellow floral embroidery. CIDER Eyelet Embroidered Floral Ruffle Square Neck Blouse is the $261.02-cheaper lace-trim embroidered top in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a white square-neck top with floral embroidery and ruffle sleeves · Diff: GUIZIO is a polyester square-neck top with lace trim and pearl buttons, the dupe is CIDER's eyelet embroidered floral square-neck blouse",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Rei (IVE)",
+    "show": "Fan Signing",
+    "episode": "Rei (IVE) fan signing exit — December 27, 2026 · CURETTY C Faux Fur Jacket Light Beige",
+    "shopQuery": {
+      "amazon": "faux fur jacket women beige",
+      "yesstyle": "faux fur jacket"
+    },
+    "eyebrow": "K-Idol Faux Fur Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "ive",
+      "rei",
+      "faux-fur",
+      "jacket",
+      "beige",
+      "winter",
+      "cozy"
+    ],
+    "styles": [
+      "cozy",
+      "elegant"
+    ],
+    "mood": [
+      "cozy",
+      "elegant"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday",
+      "event"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Rei",
+    "section": "fashion",
+    "slug": "rei-ive-curetty-c-faux-fur-jacket-light-beige",
+    "title": "Rei's CURETTY C Faux Fur Jacket: The Light-Beige High-Neck Fluffy Jacket for Less",
+    "image": "assets/img/look-rei-ive-curetty-c-faux-fur-jacket-light-beige.jpg",
+    "alt": "Rei of IVE in a light-beige CURETTY C Faux Fur Jacket leaving her December 27, 2026 fan signing",
+    "credit": "READY TO FASHION — Rei's CURETTY C Faux Fur Jacket Light Beige (readytofashion.com)",
+    "blurb": "Rei left her December 27 fan signing in CURETTY's C Faux Fur Jacket in light beige (₩299,000, ≈$216.67), a hip-length fluffy jacket with a collar that snaps up into a high neck. The jacket comes to about $217 at list and $69 with the dupe below.",
+    "items": [
+      {
+        "role": "Faux fur high-neck jacket",
+        "original": {
+          "brand": "CURETTY",
+          "name": "C Faux Fur Jacket — Light Beige",
+          "query": "curetty c faux fur jacket light beige",
+          "price": 216.67,
+          "src": "readytofashion.com / CURETTY, ₩299,000 (≈US$216.67 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "Flygo",
+          "name": "Fluffy Faux Fur Cropped Jacket — Beige",
+          "query": "faux fur jacket women beige",
+          "price": 68.98,
+          "retailer": "amazon",
+          "src": "amazon.com US$68.98 (Dec 30, 2026); 4.4 stars, 854 ratings",
+          "url": "https://www.amazon.com/dp/B0DGD4162C?tag=kim09f4-20"
+        },
+        "note": "Rei wore CURETTY's C Faux Fur Jacket in light beige leaving her December 27 fan signing — a hip-length, voluminous faux fur jacket with a high collar that snaps up to the chin. Flygo Fluffy Faux Fur Cropped Jacket — Beige is the $147.69-cheaper faux fur jacket in this edit.",
+        "matchScore": "82% Style Match",
+        "compareNote": "Same: a fluffy light-beige cropped faux fur jacket with a high collar · Diff: CURETTY is a light-beige polyester faux fur jacket, the dupe is Flygo's cropped fluffy faux fur coat",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Jiheon (fromis_9)",
+    "show": "Instagram Post",
+    "episode": "Jiheon (fromis_9) Instagram post (Christmas) — December 26, 2026 · MICHIKO LONDON KOSHINO Soft Velvet Pajama Set Navy",
+    "shopQuery": {
+      "amazon": "velvet pajama set women",
+      "yesstyle": "velvet pajama set"
+    },
+    "eyebrow": "K-Idol Holiday Loungewear",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "fromis9",
+      "jiheon",
+      "pajama",
+      "velvet",
+      "loungewear",
+      "navy",
+      "winter"
+    ],
+    "styles": [
+      "cozy"
+    ],
+    "mood": [
+      "cozy",
+      "calm"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "home",
+      "everyday"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Jiheon",
+    "section": "fashion",
+    "slug": "jiheon-fromis9-michiko-london-velvet-pajama-set-navy",
+    "title": "Jiheon's MICHIKO LONDON KOSHINO Velvet Pajama Set: The Navy Holiday Loungewear for Less",
+    "image": "assets/img/look-jiheon-fromis9-michiko-london-velvet-pajama-set-navy.jpg",
+    "alt": "Jiheon of fromis_9 in a navy MICHIKO LONDON KOSHINO Soft Velvet Pajama Set with white piping in her December 26, 2026 Instagram post",
+    "credit": "READY TO FASHION — Jiheon's MICHIKO LONDON KOSHINO Soft Velvet Pajama Set Navy (readytofashion.com)",
+    "blurb": "For her December 26 Christmas Instagram post Jiheon wears MICHIKO LONDON KOSHINO's Soft Velvet Pajama Set in navy (₩79,000, ≈$57.25), a button-front velvet top with white piping and matching pants. The set comes to about $57 at list and $27 with the dupe below.",
+    "items": [
+      {
+        "role": "Velvet pajama set",
+        "original": {
+          "brand": "MICHIKO LONDON KOSHINO",
+          "name": "Soft Velvet Pajama Set — Navy",
+          "query": "michiko london koshino velvet pajama set navy",
+          "price": 57.25,
+          "src": "readytofashion.com / MICHIKO LONDON KOSHINO, ₩79,000 (≈US$57.25 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "Ekouaer",
+          "name": "2-Piece Velvet Pajama Set with Pockets",
+          "query": "velvet pajama set women",
+          "price": 27.42,
+          "retailer": "amazon",
+          "src": "amazon.com US$27.42 (Dec 30, 2026); 4.5 stars, 871 ratings",
+          "url": "https://www.amazon.com/dp/B0B3JKBQVH?tag=kim09f4-20"
+        },
+        "note": "The navy set Jiheon wore in her Christmas Instagram post is MICHIKO LONDON KOSHINO's Soft Velvet Pajama Set, button-front with white piping and a chest pocket. Ekouaer 2-Piece Velvet Pajama Set with Pockets is the $29.83-cheaper velvet pajama set in this edit.",
+        "matchScore": "82% Style Match",
+        "compareNote": "Same: a soft two-piece velvet pajama set with a long-sleeve top and pants · Diff: MICHIKO LONDON KOSHINO is a navy velvet set with white piping, the dupe is Ekouaer's two-piece velvet pajama lounge set with pockets",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Moka (ILLIT)",
+    "show": "Instagram Post",
+    "episode": "Moka (ILLIT) mirror selfie — December 26, 2026 · UNIQLO x Cecilie Bahnsen Fleece Jacket Pink",
+    "shopQuery": {
+      "amazon": "pink fleece jacket women",
+      "yesstyle": "pink fleece jacket"
+    },
+    "eyebrow": "K-Idol Pink Fleece Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "illit",
+      "moka",
+      "fleece",
+      "jacket",
+      "pink",
+      "winter",
+      "cozy"
+    ],
+    "styles": [
+      "cozy",
+      "casual"
+    ],
+    "mood": [
+      "cozy",
+      "fresh"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "school"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Moka",
+    "section": "fashion",
+    "slug": "moka-illit-uniqlo-cecilie-bahnsen-fleece-jacket-pink",
+    "title": "Moka's UNIQLO x Cecilie Bahnsen Fleece Jacket: The Pink Zip Fleece for Less",
+    "image": "assets/img/look-moka-illit-uniqlo-cecilie-bahnsen-fleece-jacket-pink.jpg",
+    "alt": "Moka of ILLIT in a pink UNIQLO x Cecilie Bahnsen fleece jacket in her December 26, 2026 mirror selfie",
+    "credit": "READY TO FASHION — Moka's UNIQLO x Cecilie Bahnsen Fleece Jacket Pink (readytofashion.com)",
+    "blurb": "Moka's December 26 mirror selfie is a pink-on-pink winter look: the UNIQLO x Cecilie Bahnsen fleece jacket in pink (₩59,900, ≈$43.41), a cropped zip fleece with small embroidered flowers. The jacket comes to about $43 at list and $20 with the dupe below.",
+    "items": [
+      {
+        "role": "Pink fleece jacket",
+        "original": {
+          "brand": "UNIQLO",
+          "name": "x Cecilie Bahnsen Fleece Jacket — Pink",
+          "query": "uniqlo cecilie bahnsen fleece jacket pink",
+          "price": 43.41,
+          "src": "readytofashion.com / UNIQLO, ₩59,900 (≈US$43.41 @ ₩1,380/$)"
+        },
+        "dupe": {
+          "brand": "Amazon Essentials",
+          "name": "Women's Regular Fit Full-Zip Polar Soft Fleece Jacket — Pink",
+          "query": "pink fleece jacket women full zip",
+          "price": 19.74,
+          "retailer": "amazon",
+          "src": "amazon.com US$19.74 (Dec 30, 2026); 4.1 stars, 114 ratings",
+          "url": "https://www.amazon.com/dp/B0972THQNY?tag=kim09f4-20"
+        },
+        "note": "Moka's December 26 mirror selfie shows her in the UNIQLO x Cecilie Bahnsen fleece jacket in pink, a cropped zip fleece with small flower embroidery. Amazon Essentials Women's Regular Fit Full-Zip Polar Soft Fleece Jacket — Pink is the $23.67-cheaper pink fleece jacket in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a pink full-zip fleece jacket with a regular fit and cuffed sleeves · Diff: UNIQLO x Cecilie Bahnsen is a cropped floral-embroidered fleece, the dupe is Amazon Essentials' full-zip polar fleece jacket in pink",
         "checkedAt": "Checked Dec 2026"
       }
     ]
