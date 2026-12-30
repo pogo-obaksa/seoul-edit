@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261231a";
+const ASSET_V = "20261231b";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -25749,7 +25749,8 @@ const LOOKS = [
           "price": 46.88,
           "retailer": "amazon",
           "query": "blue tweed cropped jacket women",
-          "src": "amazon.com US$46.88"
+          "src": "amazon.com US$46.88",
+          "url": "https://www.amazon.com/dp/B0D83QHDW3?tag=kim09f4-20"
         },
         "note": "The vibrant blue cropped tweed jacket that opens Sarah's high-society set in episode 1. The $47 cropped tweed blazer is the $544-cheaper tweed jacket.",
         "matchScore": "82% Silhouette Match",
@@ -25771,7 +25772,8 @@ const LOOKS = [
           "price": 34.98,
           "retailer": "amazon",
           "query": "tweed midi skirt women",
-          "src": "amazon.com US$34.98"
+          "src": "amazon.com US$34.98",
+          "url": "https://www.amazon.com/dp/B08F3G2J46?tag=kim09f4-20"
         },
         "note": "The matching blue tweed midi skirt that completes the coordinated set. The $35 high-waisted wool plaid midi skirt is the $420-cheaper tweed-style skirt.",
         "matchScore": "76% Silhouette Match",
@@ -25793,7 +25795,8 @@ const LOOKS = [
           "price": 42.99,
           "retailer": "amazon",
           "query": "boucle jacket women",
-          "src": "amazon.com US$42.99"
+          "src": "amazon.com US$42.99",
+          "url": "https://www.amazon.com/dp/B0F93YJ9BM?tag=kim09f4-20"
         },
         "note": "The old-money Balmain bouclé jacket from episode 2, its gold buttons echoing the Parisian house. The $43 collarless tweed jacket is the $2,564-cheaper bouclé blazer.",
         "matchScore": "78% Silhouette Match",
@@ -25815,7 +25818,8 @@ const LOOKS = [
           "price": 67.99,
           "retailer": "amazon",
           "query": "leather tote bag women",
-          "src": "amazon.com US$67.99"
+          "src": "amazon.com US$67.99",
+          "url": "https://www.amazon.com/dp/B0HD7NKRR6?tag=kim09f4-20"
         },
         "note": "The classic Saint Laurent Sac De Jour she carries to the pivotal meeting in episode 3. The $68 genuine leather tote is the $2,632-cheaper structured work bag.",
         "matchScore": "74% Silhouette Match",
@@ -25918,7 +25922,8 @@ const LOOKS = [
           "price": 34.18,
           "retailer": "amazon",
           "query": "floral midi dress women",
-          "src": "amazon.com US$34.18"
+          "src": "amazon.com US$34.18",
+          "url": "https://www.amazon.com/dp/B0G3NWHCKB?tag=kim09f4-20"
         },
         "note": "The sweet ivory midi dress with cherry embroidery that anchors the romantic finale look. The $34 A-line midi dress is the $345-cheaper light midi.",
         "matchScore": "74% Silhouette Match",
@@ -25940,7 +25945,8 @@ const LOOKS = [
           "price": 44.99,
           "retailer": "amazon",
           "query": "suede bomber jacket women",
-          "src": "amazon.com US$44.99"
+          "src": "amazon.com US$44.99",
+          "url": "https://www.amazon.com/dp/B0FP2JMVL6?tag=kim09f4-20"
         },
         "note": "The tan suede bomber Seo-ri throws over the floral dress to toughen it up for the finale. The $45 faux suede bomber is the $1,201-cheaper suede layer.",
         "matchScore": "78% Silhouette Match",
@@ -25962,7 +25968,8 @@ const LOOKS = [
           "price": 18.98,
           "retailer": "amazon",
           "query": "pink shoulder bag women",
-          "src": "amazon.com US$18.98"
+          "src": "amazon.com US$18.98",
+          "url": "https://www.amazon.com/dp/B0BW8WTT1T?tag=kim09f4-20"
         },
         "note": "The blush-pink shoulder bag that pulls the pastel palette together. The $19 small classic shoulder bag is the $84-cheaper soft-pink bag.",
         "matchScore": "76% Shape Match",
@@ -26167,7 +26174,8 @@ const LOOKS = [
           "price": 32.5,
           "retailer": "amazon",
           "query": "fleece jacket women",
-          "src": "amazon.com US$32.50"
+          "src": "amazon.com US$32.50",
+          "url": "https://www.amazon.com/dp/B003NX8C7E?tag=kim09f4-20"
         },
         "note": "The white fleece jacket with a blue monogram lining that Yujin zips up for the winter departure. Columbia's Benton Springs fleece is the $3,917-cheaper everyday zip fleece.",
         "matchScore": "78% Silhouette Match",
@@ -26233,7 +26241,8 @@ const LOOKS = [
           "price": 59.97,
           "retailer": "amazon",
           "query": "sneakers women",
-          "src": "amazon.com US$59.97"
+          "src": "amazon.com US$59.97",
+          "url": "https://www.amazon.com/dp/B0CKMQ5625?tag=kim09f4-20"
         },
         "note": "The brown low-profile sneakers that finish the LV airport look. adidas's VL Court 3.0 is the $970-cheaper brown low-top sneaker.",
         "matchScore": "78% Silhouette Match",
@@ -26335,7 +26344,8 @@ const LOOKS = [
           "price": 31.98,
           "retailer": "amazon",
           "query": "distressed jeans men",
-          "src": "amazon.com US$31.98"
+          "src": "amazon.com US$31.98",
+          "url": "https://www.amazon.com/dp/B07MFK5291?tag=kim09f4-20"
         },
         "note": "The heavily distressed dark jeans that complete the KAMIYA denim-on-denim look. The $32 ripped regular-fit jean is the $1,670-cheaper distressed denim.",
         "matchScore": "78% Silhouette Match",
@@ -26357,7 +26367,8 @@ const LOOKS = [
           "price": 60.0,
           "retailer": "amazon",
           "query": "canvas sneakers men",
-          "src": "amazon.com US$60.00"
+          "src": "amazon.com US$60.00",
+          "url": "https://www.amazon.com/dp/B00IA2BU18?tag=kim09f4-20"
         },
         "note": "The off-white vulcanized cotton sneaker that breaks the dark denim look. The Converse Chuck Taylor low-top is the $249-cheaper canvas sneaker.",
         "matchScore": "80% Shape Match",
@@ -28648,7 +28659,8 @@ const LOOKS = [
           "price": 42.99,
           "retailer": "amazon",
           "query": "boucle jacket women",
-          "src": "amazon.com US$42.99"
+          "src": "amazon.com US$42.99",
+          "url": "https://www.amazon.com/dp/B0F93YJ9BM?tag=kim09f4-20"
         },
         "note": "The charcoal episode-2 tweed jacket that opens A-jeong's corporate look. The $43 collarless tweed work blazer is the same cropped, clean silhouette at $194 less.",
         "matchScore": "78% Silhouette Match",
@@ -28692,7 +28704,8 @@ const LOOKS = [
           "price": 46.88,
           "retailer": "amazon",
           "query": "tweed crop jacket women",
-          "src": "amazon.com US$46.88"
+          "src": "amazon.com US$46.88",
+          "url": "https://www.amazon.com/dp/B0D83QHDW3?tag=kim09f4-20"
         },
         "note": "The pastel pink cropped jacket from the ep. 5 elevator scene. The $47 vintage-style cropped tweed blazer is the $111-cheaper way into the same soft romantic office look.",
         "matchScore": "76% Silhouette Match",
@@ -28736,7 +28749,8 @@ const LOOKS = [
           "price": 47.99,
           "retailer": "amazon",
           "query": "black knit mini dress",
-          "src": "amazon.com US$47.99"
+          "src": "amazon.com US$47.99",
+          "url": "https://www.amazon.com/dp/B0FW4T76TL?tag=kim09f4-20"
         },
         "note": "The teal-and-gold plaid tweed dress she layers over the cream blouse in episode 5. The $48 long-sleeve A-line knit mini is the $100-cheaper structured mini dress.",
         "matchScore": "74% Silhouette Match",
@@ -28758,7 +28772,8 @@ const LOOKS = [
           "price": 19.99,
           "retailer": "amazon",
           "query": "white blouse women bow",
-          "src": "amazon.com US$19.99"
+          "src": "amazon.com US$19.99",
+          "url": "https://www.amazon.com/dp/B0H2KYR4QZ?tag=kim09f4-20"
         },
         "note": "The white asymmetrical scarf blouse she ties off the office look with in episode 6. The $20 bow-tie neck blouse is the $28-cheaper white work blouse.",
         "matchScore": "74% Style Match",
@@ -29029,7 +29044,8 @@ const LOOKS = [
           "price": 35.99,
           "retailer": "amazon",
           "query": "brown maxi skirt women",
-          "src": "amazon.com US$35.99"
+          "src": "amazon.com US$35.99",
+          "url": "https://www.amazon.com/dp/B0FG7PGCRP?tag=kim09f4-20"
         },
         "note": "The floor-length majolica-print skirt that carries the finale look. The $36 high-waisted satin maxi is the $1,970-cheaper long skirt in the same A-line shape.",
         "matchScore": "76% Silhouette Match",
@@ -29175,7 +29191,8 @@ const LOOKS = [
           "price": 20.0,
           "retailer": "amazon",
           "query": "charcoal zip hoodie men",
-          "src": "amazon.com US$20.00"
+          "src": "amazon.com US$20.00",
+          "url": "https://www.amazon.com/dp/B00JUMFCDY?tag=kim09f4-20"
         },
         "note": "The brown leopard hoodie Ahyeon layers over the teased top in the dance scene. The $20 zip hoodie is the $75-cheaper brown-toned hoodie to wear it as a layer.",
         "matchScore": "74% Silhouette Match",
@@ -29197,7 +29214,8 @@ const LOOKS = [
           "price": 8.99,
           "retailer": "amazon",
           "query": "white cropped tank top women",
-          "src": "amazon.com US$8.99"
+          "src": "amazon.com US$8.99",
+          "url": "https://www.amazon.com/dp/B0G13X5K6S?tag=kim09f4-20"
         },
         "note": "The fitted top underneath the open hoodie that keeps the waist line. The $9 square-neck double-lined tank is the $91-cheaper base layer.",
         "matchScore": "74% Silhouette Match",
@@ -29241,7 +29259,8 @@ const LOOKS = [
           "price": 47.38,
           "retailer": "amazon",
           "query": "platform boots women",
-          "src": "amazon.com US$47.38"
+          "src": "amazon.com US$47.38",
+          "url": "https://www.amazon.com/dp/B0GSR3C2S5?tag=kim09f4-20"
         },
         "note": "The purple tall boots that finish the Y2K club look. The $47 platform knee-high boot is the $243-cheaper tall boot in the same chunky silhouette.",
         "matchScore": "74% Silhouette Match",
@@ -29321,7 +29340,8 @@ const LOOKS = [
           "price": 54.98,
           "retailer": "amazon",
           "query": "teddy bear coat women",
-          "src": "amazon.com US$54.98"
+          "src": "amazon.com US$54.98",
+          "url": "https://www.amazon.com/dp/B08KD9D43Q?tag=kim09f4-20"
         },
         "note": "The yellow faux-fur shrug Wonyoung throws over the bra top for the video's brightest moment. The $55 fuzzy fleece cardigan coat is the $225-cheaper way to add the same fluffy layer.",
         "matchScore": "74% Silhouette Match",
@@ -29343,7 +29363,8 @@ const LOOKS = [
           "price": 9.99,
           "retailer": "amazon",
           "query": "pink tank top women",
-          "src": "amazon.com US$9.99"
+          "src": "amazon.com US$9.99",
+          "url": "https://www.amazon.com/dp/B0G13X5K6S?tag=kim09f4-20"
         },
         "note": "The pink racer-back bra Wonyoung wears under the open shrug. The $10 double-lined tank is the $73-cheaper fitted base with the same cropped, racer-back line.",
         "matchScore": "74% Silhouette Match",
@@ -29490,7 +29511,8 @@ const LOOKS = [
           "price": 44.99,
           "retailer": "amazon",
           "query": "camel half coat women",
-          "src": "amazon.com US$44.99"
+          "src": "amazon.com US$44.99",
+          "url": "https://www.amazon.com/dp/B0BF97Q5GQ?tag=kim09f4-20"
         },
         "note": "The rounded-collar short coat with oversized buttons that gives Leeseo's airport look its neat, ladylike shape. The $45 camel wool-blend mid-long coat is the $576-cheaper short coat.",
         "matchScore": "74% Silhouette Match",
@@ -29512,7 +29534,8 @@ const LOOKS = [
           "price": 17.99,
           "retailer": "amazon",
           "query": "striped knit top women",
-          "src": "amazon.com US$17.99"
+          "src": "amazon.com US$17.99",
+          "url": "https://www.amazon.com/dp/B0FHF41S5G?tag=kim09f4-20"
         },
         "note": "The ivory open-knit top Leeseo layers under the coat so a little texture shows at the collar and cuffs. The $18 lightweight striped knit sweater is the $127-cheaper cream knit layer.",
         "matchScore": "74% Style Match",
@@ -29534,7 +29557,8 @@ const LOOKS = [
           "price": 26.01,
           "retailer": "amazon",
           "query": "hobo bag women",
-          "src": "amazon.com US$26.01"
+          "src": "amazon.com US$26.01",
+          "url": "https://www.amazon.com/dp/B0CNZDMHZ4?tag=kim09f4-20"
         },
         "note": "The crystal-embellished mesh bucket bag that turns Leeseo's coat-and-knit into a statement. The $26 slouchy hobo bag is the $2,594-cheaper soft shoulder bag.",
         "matchScore": "72% Silhouette Match",
@@ -29789,7 +29813,8 @@ const LOOKS = [
           "price": 39.99,
           "retailer": "amazon",
           "query": "women black blazer",
-          "src": "amazon.com US$39.99"
+          "src": "amazon.com US$39.99",
+          "url": "https://www.amazon.com/dp/B09H39GGCM?tag=kim09f4-20"
         },
         "note": "The pastel blue single-breasted blazer Im Ji-yeon wore over a white cropped top. The $40 tailored work blazer is the $4,153-cheaper sharp-shouldered suit jacket.",
         "matchScore": "74% Silhouette Match",
@@ -29833,7 +29858,8 @@ const LOOKS = [
           "price": 43.68,
           "retailer": "amazon",
           "query": "black tailored blazer women",
-          "src": "amazon.com US$43.68"
+          "src": "amazon.com US$43.68",
+          "url": "https://www.amazon.com/dp/B0D17B482Y?tag=kim09f4-20"
         },
         "note": "The monochrome GG-canvas blazer Heo Nam-jun wore with a crisp white shirt. The $44 black work blazer is the $3,956-cheaper structured jacket.",
         "matchScore": "72% Silhouette Match",
@@ -29855,7 +29881,8 @@ const LOOKS = [
           "price": 38.99,
           "retailer": "amazon",
           "query": "white wide leg trousers women",
-          "src": "amazon.com US$38.99"
+          "src": "amazon.com US$38.99",
+          "url": "https://www.amazon.com/dp/B0D8Y3LVGJ?tag=kim09f4-20"
         },
         "note": "The matching GG-canvas straight pants that keep Heo Nam-jun's look monochrome. The $39 wide-leg dress trouser is the $1,811-cheaper tailored bottom.",
         "matchScore": "74% Silhouette Match",
@@ -32076,7 +32103,8 @@ const LOOKS = [
           "price": 54.99,
           "retailer": "amazon",
           "query": "black canvas long coat men",
-          "src": "amazon.com US$54.99"
+          "src": "amazon.com US$54.99",
+          "url": "https://www.amazon.com/dp/B0D727VD4F?tag=kim09f4-20"
         },
         "note": "The below-the-knee black canvas work coat J-Hope wore for the Bangkok tour departure is the Junya Watanabe MAN x Carhartt coat. Amazon's Mens Full Length Long Trench Coat Double Breasted Classic Overcoat is the $631.24-cheaper long black coat.",
         "matchScore": "74% Silhouette Match",
@@ -32098,7 +32126,8 @@ const LOOKS = [
           "price": 99.99,
           "retailer": "amazon",
           "query": "dr martens 1490 boots",
-          "src": "amazon.com US$99.99"
+          "src": "amazon.com US$99.99",
+          "url": "https://www.amazon.com/dp/B00IJNKXLG?tag=kim09f4-20"
         },
         "note": "The chunky black Dr. Martens shoes that anchored the all-black look are the Wasted Youth Penton loafers. Dr. Martens's 1490 10-Eye Leather Boots — Black is the $117.40-cheaper black Dr. Martens shoes.",
         "matchScore": "72% Style Match",
@@ -32120,7 +32149,8 @@ const LOOKS = [
           "price": 8.99,
           "retailer": "amazon",
           "query": "black wool beanie",
-          "src": "amazon.com US$8.99"
+          "src": "amazon.com US$8.99",
+          "url": "https://www.amazon.com/dp/B07L5H1H98?tag=kim09f4-20"
         },
         "note": "The black earflap-style knit cap he pulled over his ears completes the all-black silhouette (a close look-alike for the warm watch cap). Amazon's Classic Double Layer Knit Beanie Hat — Black is the $11.00-cheaper black cuffed beanie.",
         "matchScore": "80% Style Match",
@@ -32142,7 +32172,8 @@ const LOOKS = [
           "price": 23.96,
           "retailer": "amazon",
           "query": "black wide leg pants men",
-          "src": "amazon.com US$23.96"
+          "src": "amazon.com US$23.96",
+          "url": "https://www.amazon.com/dp/B0FY5TPNSD?tag=kim09f4-20"
         },
         "note": "The wide black trousers that run in one line under the long coat are a look-alike Dickies loose work pant. Amazon's Men's Baggy Sweatpants Wide Leg Lounge Cotton Casual Jogging Pants is the $11.03-cheaper black wide-leg pants.",
         "matchScore": "74% Silhouette Match",
@@ -32227,7 +32258,8 @@ const LOOKS = [
           "price": 32.99,
           "retailer": "amazon",
           "query": "grey v neck sweater women",
-          "src": "amazon.com US$32.99"
+          "src": "amazon.com US$32.99",
+          "url": "https://www.amazon.com/dp/B0H6FXXXHZ?tag=kim09f4-20"
         },
         "note": "The grey V-neck knit whose red inner layer peeks out at the neckline and hem is MARDI MERCREDI's Cashmere Blend V-Neck Layered. Amazon's Womens Oversized V Neck Sweater Long Sleeve Knit Pullover is the $101.07-cheaper grey V-neck knit.",
         "matchScore": "78% Silhouette Match",
@@ -32249,7 +32281,8 @@ const LOOKS = [
           "price": 14.05,
           "retailer": "amazon",
           "query": "red sweatpants men",
-          "src": "amazon.com US$14.05"
+          "src": "amazon.com US$14.05",
+          "url": "https://www.amazon.com/dp/B08YGSMSHC?tag=kim09f4-20"
         },
         "note": "The red logo jogger pants that match the knit's red layer are MARDI MERCREDI's La Fleur pigment-wash joggers. Amazon's Men's Fleece Elastic Bottom Sweatpants with Pockets — Red is the $78.70-cheaper red sweatpants.",
         "matchScore": "76% Silhouette Match",
@@ -32271,7 +32304,8 @@ const LOOKS = [
           "price": 19.99,
           "retailer": "amazon",
           "query": "black crossbody bag women",
-          "src": "amazon.com US$19.99"
+          "src": "amazon.com US$19.99",
+          "url": "https://www.amazon.com/dp/B0F4XLFZP8?tag=kim09f4-20"
         },
         "note": "The soft black shoulder bag slung across the grey knit is a look-alike leather crossbody in the same compact shape. Amazon's Quilted Crossbody Purse for Women Trendy Shoulder Bags is the $255.01-cheaper black crossbody bag.",
         "matchScore": "70% Style Match",
@@ -32349,7 +32383,8 @@ const LOOKS = [
           "price": 38.99,
           "retailer": "amazon",
           "query": "quilted khaki jacket women",
-          "src": "amazon.com US$38.99"
+          "src": "amazon.com US$38.99",
+          "url": "https://www.amazon.com/dp/B0BGSFVX7M?tag=kim09f4-20"
         },
         "note": "The khaki padded jumper with the fluffy patterned vest layered over its front is STUDIO TOMBOY's Tumble Vest Detachable Jumper. Amazon's Women's Oversized Splice Quilted Lightweight Puffer Jacket is the $244.56-cheaper khaki quilted jacket.",
         "matchScore": "74% Silhouette Match",
@@ -32371,7 +32406,8 @@ const LOOKS = [
           "price": 27.99,
           "retailer": "amazon",
           "query": "grey zip up hoodie women",
-          "src": "amazon.com US$27.99"
+          "src": "amazon.com US$27.99",
+          "url": "https://www.amazon.com/dp/B0DHPDGMPS?tag=kim09f4-20"
         },
         "note": "The grey hood she layered under the khaki jumper (a look-alike grey hoodie in the same relaxed weight). Amazon's Womens Oversized Zip Up Hoodies Y2K Fall Sweatshirts is the $27.15-cheaper grey hoodie.",
         "matchScore": "74% Style Match",
@@ -32470,7 +32506,8 @@ const LOOKS = [
           "price": 49.99,
           "retailer": "amazon",
           "query": "cream fur hooded jacket women",
-          "src": "amazon.com US$49.99"
+          "src": "amazon.com US$49.99",
+          "url": "https://www.amazon.com/dp/B0D9679QR4?tag=kim09f4-20"
         },
         "note": "The fluffy white hooded jacket with drawstring pom-poms that Leeseo waved in is ILLIGO's Pom Pom Hoodie Fur Jacket. Amazon's Jolene Hooded Faux Fur Jacket — White is the $111.77-cheaper white fur hoodie jacket.",
         "matchScore": "76% Silhouette Match",
@@ -32492,7 +32529,8 @@ const LOOKS = [
           "price": 29.99,
           "retailer": "amazon",
           "query": "brown check mini skirt",
-          "src": "amazon.com US$29.99"
+          "src": "amazon.com US$29.99",
+          "url": "https://www.amazon.com/dp/B0BJCSXW83?tag=kim09f4-20"
         },
         "note": "The black-and-white check mini with pleats below the waist that Leeseo wore under the fur jacket is dimanche's Check Pleats Skirt. Amazon's Women's Plaid Print Pleated Skirt Tartan School Uniform Mini Skirt is the $39.58-cheaper check pleated skirt.",
         "matchScore": "78% Silhouette Match",
@@ -32514,7 +32552,8 @@ const LOOKS = [
           "price": 49.99,
           "retailer": "amazon",
           "query": "black long boots women",
-          "src": "amazon.com US$49.99"
+          "src": "amazon.com US$49.99",
+          "url": "https://www.amazon.com/dp/B0G13BHC17?tag=kim09f4-20"
         },
         "note": "The black tall boots that meet the check skirt are a look-alike pair in the same clean black silhouette. Amazon's Womens Knee High Boots Chunky Heel Round Toe Tall Long Boots is the $75.57-cheaper black tall boots.",
         "matchScore": "70% Style Match",
@@ -32637,7 +32676,8 @@ const LOOKS = [
           "price": 8.94,
           "retailer": "amazon",
           "query": "navy cap women",
-          "src": "amazon.com US$8.94"
+          "src": "amazon.com US$8.94",
+          "url": "https://www.amazon.com/dp/B00IELAW28?tag=kim09f4-20"
         },
         "note": "The faded charcoal baseball cap with the embroidered script that shaded her eyes is PLEASENOFOLLOW's Bella Washed Damage Cap. Amazon's Classic Unisex Cotton Adjustable Low Crown Baseball Cap — Navy is the $40.61-cheaper washed cotton cap.",
         "matchScore": "76% Style Match",
@@ -32716,7 +32756,8 @@ const LOOKS = [
           "price": 44.82,
           "retailer": "amazon",
           "query": "blue tailored blazer women",
-          "src": "amazon.com US$44.82"
+          "src": "amazon.com US$44.82",
+          "url": "https://www.amazon.com/dp/B0B9JWNKKY?tag=kim09f4-20"
         },
         "note": "The cropped single-breasted blazer Kang Yi-ji wears at the Chronic Motors event is BAU by Bride And You's LEVI Tailored Short Blazer in light blue. Amazon's Womens Casual Blazers Long Sleeve Work Office Suit Jackets is the $149.38-cheaper light blue cropped blazer.",
         "matchScore": "78% Silhouette Match",
@@ -32738,7 +32779,8 @@ const LOOKS = [
           "price": 44.49,
           "retailer": "amazon",
           "query": "light blue bootcut trousers women",
-          "src": "amazon.com US$44.49"
+          "src": "amazon.com US$44.49",
+          "url": "https://www.amazon.com/dp/B0B5YLKN4F?tag=kim09f4-20"
         },
         "note": "The light-blue bootcut trousers that complete the matching BAU suit are the VASHTI trousers. Amazon's Women's Dress Pants Bootcut Work Slacks Stretch Office — Light Blue is the $98.99-cheaper light blue bootcut trousers.",
         "matchScore": "78% Silhouette Match",
@@ -32760,7 +32802,8 @@ const LOOKS = [
           "price": 7.99,
           "retailer": "amazon",
           "query": "white ribbed tank top women",
-          "src": "amazon.com US$7.99"
+          "src": "amazon.com US$7.99",
+          "url": "https://www.amazon.com/dp/B0DZ2F3CYM?tag=kim09f4-20"
         },
         "note": "The clean white layer she wears under the open blazer neckline is a simple ribbed inner top (look-alike). Amazon's Womens Square Neck Ribbed Tank Tops is the $17.01-cheaper white ribbed inner top.",
         "matchScore": "80% Style Match",
@@ -32839,7 +32882,8 @@ const LOOKS = [
           "price": 39.99,
           "retailer": "amazon",
           "query": "camel blazer women",
-          "src": "amazon.com US$39.99"
+          "src": "amazon.com US$39.99",
+          "url": "https://www.amazon.com/dp/B0F9SWRPG9?tag=kim09f4-20"
         },
         "note": "The cream-beige cropped tailored jacket Kang Yi-ji wears in the Ep. 2 office scene is HANAVO's NO.22 Jacket. Amazon's Womens Blazers Business Casual Faux Suede Jackets — Camel is the $175.95-cheaper cream beige cropped blazer.",
         "matchScore": "78% Silhouette Match",
@@ -32861,7 +32905,8 @@ const LOOKS = [
           "price": 31.99,
           "retailer": "amazon",
           "query": "camel trousers women",
-          "src": "amazon.com US$31.99"
+          "src": "amazon.com US$31.99",
+          "url": "https://www.amazon.com/dp/B0FBFF676R?tag=kim09f4-20"
         },
         "note": "The matching beige HANAVO trousers that keep the cream jacket a full monochrome suit. Amazon's Womens Wide Leg Dress Pants High Waisted Business Casual Slacks — Beige is the $251.01-cheaper beige tailored trousers.",
         "matchScore": "78% Silhouette Match",
@@ -32883,7 +32928,8 @@ const LOOKS = [
           "price": 11.99,
           "retailer": "amazon",
           "query": "silk scarf women",
-          "src": "amazon.com US$11.99"
+          "src": "amazon.com US$11.99",
+          "url": "https://www.amazon.com/dp/B0BY31STPD?tag=kim09f4-20"
         },
         "note": "The small sky-blue patterned scarf knotted at the collar adds the one cool accent to the cream suit. Amazon's 4Pcs Silk Head Scarves for Women Satin Hair Scarf 35 inch is the $45.26-cheaper small silk neck scarf.",
         "matchScore": "74% Style Match",
@@ -34787,7 +34833,8 @@ const LOOKS = [
           "price": 40.99,
           "retailer": "amazon",
           "query": "striped fleece jacket women",
-          "src": "amazon.com US$40.99"
+          "src": "amazon.com US$40.99",
+          "url": "https://www.amazon.com/dp/B0FX57Q9V6?tag=kim09f4-20"
         },
         "note": "The camel fleece with brown and sky-blue stripes that Song Hye-kyo wore on her Gyeongju walk is CLOVE's Striped Fleece High-Neck Jacket. Amazon's Women Striped Fleece Sherpa Jacket Color Block Quarter Zip is the $21.05-cheaper striped fleece jacket in this edit.",
         "matchScore": "82% Silhouette Match",
@@ -34810,7 +34857,8 @@ const LOOKS = [
           "price": 18.99,
           "retailer": "amazon",
           "query": "washed baseball cap women",
-          "src": "amazon.com US$18.99"
+          "src": "amazon.com US$18.99",
+          "url": "https://www.amazon.com/dp/B0D48XKT6H?tag=kim09f4-20"
         },
         "note": "The blue-green ball cap she pulled on to match the jacket's sky-blue stripes is LLEGE's JUBANGWOL Outline Cap. Amazon's 5/6 Packs Vintage Washed Plain Baseball Cap Distressed is the $28.11-cheaper washed ball cap in this edit.",
         "matchScore": "84% Colour Match",
@@ -34833,7 +34881,8 @@ const LOOKS = [
           "price": 14.99,
           "retailer": "amazon",
           "query": "vintage corduroy baseball cap",
-          "src": "amazon.com US$14.99"
+          "src": "amazon.com US$14.99",
+          "url": "https://www.amazon.com/dp/B0D45MSP8F?tag=kim09f4-20"
         },
         "note": "The second cap from the same vlog — a grey vintage-washed cap with a small applique — is AVIE MUAH's Abie cap. Amazon's Solid Corduroy 100% Cotton Vintage Unisex Baseball Cap — Brown is the $35.01-cheaper vintage applique cap in this edit.",
         "matchScore": "78% Style Match",
@@ -34856,7 +34905,8 @@ const LOOKS = [
           "price": 9.99,
           "retailer": "amazon",
           "query": "acetate glasses frames women",
-          "src": "amazon.com US$9.99"
+          "src": "amazon.com US$9.99",
+          "url": "https://www.amazon.com/dp/B09S9Z4DQ9?tag=kim09f4-20"
         },
         "note": "The clear-frame acetate glasses she wears in the vlog are WEATHER HAUS's SIENNE. Amazon's Classic Clear Lens Glasses for Women Men Thick Square Frame — 2 Pack is the $61.75-cheaper clear acetate glasses in this edit.",
         "matchScore": "80% Silhouette Match",
@@ -34932,7 +34982,8 @@ const LOOKS = [
           "price": 99.99,
           "retailer": "amazon",
           "query": "reversible down jacket women",
-          "src": "amazon.com US$99.99"
+          "src": "amazon.com US$99.99",
+          "url": "https://www.amazon.com/dp/B091TKQCTM?tag=kim09f4-20"
         },
         "note": "The navy-and-brown reversible down jacket Karina wore leaving for Atlanta is Prada's Reversible Re-Nylon Down Jacket. Amazon's Polar Women's Packable Down Jacket is the $3921.75-cheaper reversible down jacket in this edit.",
         "matchScore": "76% Silhouette Match",
@@ -34954,7 +35005,8 @@ const LOOKS = [
           "price": 69.99,
           "retailer": "amazon",
           "query": "black leather tote bag women",
-          "src": "amazon.com US$69.99"
+          "src": "amazon.com US$69.99",
+          "url": "https://www.amazon.com/dp/B0DZPGLG31?tag=kim09f4-20"
         },
         "note": "The black leather tote she carried with the down jacket is Prada's Route Large Leather Tote. Amazon's Genuine Leather Work Tote Bag for Women Leather Purse Handbags is the $5074.94-cheaper black leather tote in this edit.",
         "matchScore": "78% Silhouette Match",
@@ -34976,7 +35028,8 @@ const LOOKS = [
           "price": 38.83,
           "retailer": "amazon",
           "query": "black wide leg jeans women",
-          "src": "amazon.com US$38.83"
+          "src": "amazon.com US$38.83",
+          "url": "https://www.amazon.com/dp/B0F1LKTMRD?tag=kim09f4-20"
         },
         "note": "The black wide jeans that balance the puffy jacket are a close look-alike pair. Amazon's Women's Casual High Waisted Jeans Stretch Wide Leg Loose Denim Pants is the $6.14-cheaper black wide-leg denim in this edit.",
         "matchScore": "78% Silhouette Match",
@@ -35054,7 +35107,8 @@ const LOOKS = [
           "price": 14.99,
           "retailer": "amazon",
           "query": "black ribbed knit top white collar",
-          "src": "amazon.com US$14.99"
+          "src": "amazon.com US$14.99",
+          "url": "https://www.amazon.com/dp/B0D7S9MH7Y?tag=kim09f4-20"
         },
         "note": "The black rib knit with a white satin shirt collar and cuffs that Wonyoung wore to the Dr. Althea pop-up is NANA JACQUELINE's Claudette top. Amazon's Women's Knitted Collared Sweaters Long Sleeve V-Neck Polo Shirts is the $254.58-cheaper contrast-collar rib knit in this edit.",
         "matchScore": "84% Style Match",
@@ -35098,7 +35152,8 @@ const LOOKS = [
           "price": 32.99,
           "retailer": "amazon",
           "query": "black loafers women",
-          "src": "amazon.com US$32.99"
+          "src": "amazon.com US$32.99",
+          "url": "https://www.amazon.com/dp/B0DS2MLHBD?tag=kim09f4-20"
         },
         "note": "The black loafers that finish the preppy line are a close look-alike pair. Amazon's Loafers for Women Comfortable Wide Width Business Work Flats Shoes is the $18.54-cheaper black loafers in this edit.",
         "matchScore": "74% Style Match",
@@ -35176,7 +35231,8 @@ const LOOKS = [
           "price": 65.99,
           "retailer": "amazon",
           "query": "reversible fur trim blouson jacket",
-          "src": "amazon.com US$65.99"
+          "src": "amazon.com US$65.99",
+          "url": "https://www.amazon.com/dp/B07WP4FC27?tag=kim09f4-20"
         },
         "note": "The light grey reversible blouson Winter zipped up for the KISS N TELL challenge is ATELIER NAIN's JP-626. Amazon's Women Reversible Puffer Faux Fur Winter Jacket is the $116.11-cheaper reversible fur-trim blouson in this edit.",
         "matchScore": "80% Silhouette Match",
@@ -35221,7 +35277,8 @@ const LOOKS = [
           "price": 5.59,
           "retailer": "amazon",
           "query": "white fitted t shirt women",
-          "src": "amazon.com US$5.59"
+          "src": "amazon.com US$5.59",
+          "url": "https://www.amazon.com/dp/B0FFMSMGXF?tag=kim09f4-20"
         },
         "note": "The plain white tee that shows at the stand collar is a simple cotton look-alike. Amazon's Womens Short Sleeve T Shirt Basic Summer Top is the $3.74-cheaper white crew-neck tee in this edit.",
         "matchScore": "80% Style Match",
@@ -35300,7 +35357,8 @@ const LOOKS = [
           "price": 35.99,
           "retailer": "amazon",
           "query": "oatmeal deep v neck knit sweater",
-          "src": "amazon.com US$35.99"
+          "src": "amazon.com US$35.99",
+          "url": "https://www.amazon.com/dp/B0CR1H3X49?tag=kim09f4-20"
         },
         "note": "The oatmeal knit with a deep V layered over a white tee that Wonhee wore in the BABY ANGEL challenge is GLOWNY's G Loose Deep V-Neck Knit. Amazon's Women's Deep V Neck Sweaters Loose Bishop Sleeve Knit Pullovers is the $67.05-cheaper deep V-neck knit in this edit.",
         "matchScore": "82% Silhouette Match",
@@ -35322,7 +35380,8 @@ const LOOKS = [
           "price": 31.49,
           "retailer": "amazon",
           "query": "white wide leg pants women",
-          "src": "amazon.com US$31.49"
+          "src": "amazon.com US$31.49",
+          "url": "https://www.amazon.com/dp/B0F59Y9XVG?tag=kim09f4-20"
         },
         "note": "The white wide pants that keep the outfit tone-on-tone are a clean look-alike pair. Amazon's Women's Wide Leg Jeans High Waisted Stretchy Denim Pants is the $8.50-cheaper white wide-leg pants in this edit.",
         "matchScore": "76% Silhouette Match",
@@ -35344,7 +35403,8 @@ const LOOKS = [
           "price": 8.99,
           "retailer": "amazon",
           "query": "black leather belt women",
-          "src": "amazon.com US$8.99"
+          "src": "amazon.com US$8.99",
+          "url": "https://www.amazon.com/dp/B0FCS9JLTT?tag=kim09f4-20"
         },
         "note": "The thin black belt that marks the waist over the white pants is a simple leather look-alike. Amazon's Women Leather Belt for Jeans Dresses Pants — Gold Buckle is the $13.51-cheaper black leather belt in this edit.",
         "matchScore": "80% Style Match",
@@ -35444,7 +35504,8 @@ const LOOKS = [
           "price": 18.99,
           "retailer": "amazon",
           "query": "red faux fur muffler",
-          "src": "amazon.com US$18.99"
+          "src": "amazon.com US$18.99",
+          "url": "https://www.amazon.com/dp/B0CXLX8HNW?tag=kim09f4-20"
         },
         "note": "The red muffler she wrapped around her neck matches the red motifs on the zip-up — MARIE CLAIRE's Fuzzy Solid Muffler. Amazon's Long Women's Faux Fur Collar Scarf Wrap for Winter is the $23.76-cheaper fuzzy muffler in this edit.",
         "matchScore": "82% Colour Match",
@@ -35466,7 +35527,8 @@ const LOOKS = [
           "price": 13.99,
           "retailer": "amazon",
           "query": "black mini skirt",
-          "src": "amazon.com US$13.99"
+          "src": "amazon.com US$13.99",
+          "url": "https://www.amazon.com/dp/B0GFLZJGW7?tag=kim09f4-20"
         },
         "note": "The black mini skirt that keeps the ivory knit as the hero is a plain look-alike. Amazon's Mini Skirt for Women with Shorts Underneath Stretchy Low Rise Y2k Skorts is the $4.00-cheaper black mini skirt in this edit.",
         "matchScore": "78% Style Match",
@@ -35488,7 +35550,8 @@ const LOOKS = [
           "price": 5.99,
           "retailer": "amazon",
           "query": "white leg warmers",
-          "src": "amazon.com US$5.99"
+          "src": "amazon.com US$5.99",
+          "url": "https://www.amazon.com/dp/B0DT3CC482?tag=kim09f4-20"
         },
         "note": "The white leg warmers over black tights are the balletcore touch Seulgi added below the knee. Amazon's 2 Pcs Leg Warmers Y2k — Cute Kawaii Cream Legwarmers is the $7.00-cheaper white leg warmers in this edit.",
         "matchScore": "80% Style Match",
@@ -35510,7 +35573,8 @@ const LOOKS = [
           "price": 40.99,
           "retailer": "amazon",
           "query": "platform boots women",
-          "src": "amazon.com US$40.99"
+          "src": "amazon.com US$40.99",
+          "url": "https://www.amazon.com/dp/B0F7RCQRRP?tag=kim09f4-20"
         },
         "note": "The black lug-sole boots that finish the look are a close look-alike pair. Amazon's Women Platform Combat Goth Lace Up Ankle Boots is the $17.42-cheaper black platform boots in this edit.",
         "matchScore": "80% Silhouette Match",
@@ -35587,7 +35651,8 @@ const LOOKS = [
           "price": 42.99,
           "retailer": "amazon",
           "query": "beige faux fur half coat women",
-          "src": "amazon.com US$42.99"
+          "src": "amazon.com US$42.99",
+          "url": "https://www.amazon.com/dp/B0FHKB7F88?tag=kim09f4-20"
         },
         "note": "The beige-and-ivory half fur coat Gawon posed in for her December 21 Instagram photo is FRANTICSERVICE's Mellow Half Fur Coat. Amazon's Womens Faux Fur Coat Long Sleeve Fluffy Lapel Shaggy Jacket — Short Outerwear is the $245.42-cheaper half fur coat in this edit.",
         "matchScore": "78% Silhouette Match",
@@ -35610,7 +35675,8 @@ const LOOKS = [
           "price": 39.99,
           "retailer": "amazon",
           "query": "white cable knit sweater",
-          "src": "amazon.com US$39.99"
+          "src": "amazon.com US$39.99",
+          "url": "https://www.amazon.com/dp/B0FQB78224?tag=kim09f4-20"
         },
         "note": "The cable knit peeking through the coat's open V neck is ETMON's Boat-Neck Cable Knit Pullover. Amazon's Women's Oversized Cable Knit Sweaters 2026 Fall Outfits is the $25.23-cheaper cable knit pullover in this edit.",
         "matchScore": "80% Style Match",
@@ -35632,7 +35698,8 @@ const LOOKS = [
           "price": 35.99,
           "retailer": "amazon",
           "query": "light blue wide leg jeans women",
-          "src": "amazon.com US$35.99"
+          "src": "amazon.com US$35.99",
+          "url": "https://www.amazon.com/dp/B0CJ145R3F?tag=kim09f4-20"
         },
         "note": "The light-wash wide jeans she paired with the beige coat are a relaxed look-alike pair. Amazon's Womens High Waisted Wide Leg Jeans Stretchy Distressed Denim Pants is the $3.00-cheaper light-wash wide jeans in this edit.",
         "matchScore": "80% Style Match",
