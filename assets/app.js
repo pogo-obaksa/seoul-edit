@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261230d";
+const ASSET_V = "20261230e";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -19820,7 +19820,8 @@ const LOOKS = [
           "price": 11.98,
           "retailer": "amazon",
           "query": "korean serum",
-          "src": "amazon.com US$11.98"
+          "src": "amazon.com US$11.98",
+          "url": "https://www.amazon.com/dp/B09DLFCB69?tag=kim09f4-20"
         },
         "note": "A watery fermented essence that strengthens the barrier after the bean exfoliation. Beauty of Joseon's Glow Deep Serum is the $2-cheaper brightening rice serum for the same step.",
         "matchScore": "78% Formula Match",
@@ -19886,7 +19887,8 @@ const LOOKS = [
           "price": 11.19,
           "retailer": "amazon",
           "query": "round lab dokdo toner",
-          "src": "amazon.com US$11.19"
+          "src": "amazon.com US$11.19",
+          "url": "https://www.amazon.com/dp/B08FM5BTF6?tag=kim09f4-20"
         },
         "note": "The cica toner mixsoon pairs with the bean line to calm skin after exfoliation. Round Lab's 1025 Dokdo Toner is the $6-cheaper Korean sea-water toner for the same calm step.",
         "matchScore": "80% Formula Match",
@@ -19993,7 +19995,8 @@ const LOOKS = [
           "price": 11.98,
           "retailer": "amazon",
           "query": "korean serum",
-          "src": "amazon.com US$11.98"
+          "src": "amazon.com US$11.98",
+          "url": "https://www.amazon.com/dp/B09DLFCB69?tag=kim09f4-20"
         },
         "note": "The centella-and-niacinamide serum that takes the sting out of the acids and fades marks. Beauty of Joseon's Glow Deep Serum is the $2-cheaper brightening Korean serum.",
         "matchScore": "78% Formula Match",
@@ -20037,7 +20040,8 @@ const LOOKS = [
           "price": 6.67,
           "retailer": "amazon",
           "query": "salicylic acid cleanser",
-          "src": "amazon.com US$6.67"
+          "src": "amazon.com US$6.67",
+          "url": "https://www.amazon.com/dp/B00UOL8CC8?tag=kim09f4-20"
         },
         "note": "The salicylic-acid tea tree soap bar for face and back — the cheapest way into the 30 Days Miracle line. Neutrogena's oil-free acne wash is the $2-cheaper salicylic cleanser.",
         "matchScore": "78% Formula Match",
@@ -20122,7 +20126,8 @@ const LOOKS = [
           "price": 11.19,
           "retailer": "amazon",
           "query": "skin1004 poremizing fresh ampoule",
-          "src": "amazon.com US$11.19"
+          "src": "amazon.com US$11.19",
+          "url": "https://www.amazon.com/dp/B0CTCLYSY9?tag=kim09f4-20"
         },
         "note": "The Green Tomato hero: an NMN ampoule that tightens enlarged pores and smooths texture. SKIN1004's Poremizing Fresh Ampoule is the $15-cheaper Korean pore serum.",
         "matchScore": "82% Formula Match",
@@ -20144,7 +20149,8 @@ const LOOKS = [
           "price": 11.19,
           "retailer": "amazon",
           "query": "round lab dokdo toner",
-          "src": "amazon.com US$11.19"
+          "src": "amazon.com US$11.19",
+          "url": "https://www.amazon.com/dp/B08FM5BTF6?tag=kim09f4-20"
         },
         "note": "A big 350 ml toner that preps the pore with green tomato extract and niacinamide. Round Lab's 1025 Dokdo Toner is the $14-cheaper gentle exfoliating Korean toner.",
         "matchScore": "80% Formula Match",
@@ -20211,7 +20217,8 @@ const LOOKS = [
           "price": 14.6,
           "retailer": "amazon",
           "query": "korean serum",
-          "src": "amazon.com US$14.60"
+          "src": "amazon.com US$14.60",
+          "url": "https://www.amazon.com/dp/B0DBF65JYY?tag=kim09f4-20"
         },
         "note": "The pink B12 PDRN ampoule that adds the glow after the pore steps. medicube's PDRN Pink Peptide Serum is the $9-cheaper Korean salmon-DNA glow serum.",
         "matchScore": "80% Formula Match",
@@ -20319,7 +20326,8 @@ const LOOKS = [
           "price": 13.0,
           "retailer": "amazon",
           "query": "korean peeling gel",
-          "src": "amazon.com US$13.00"
+          "src": "amazon.com US$13.00",
+          "url": "https://www.amazon.com/dp/B09KH1NN7B?tag=kim09f4-20"
         },
         "note": "The gentle gel that balls up dead skin in the shower without any grit. Beauty of Joseon's apricot peeling gel is the $1-cheaper Korean peeling gel.",
         "matchScore": "84% Formula Match",
@@ -20471,7 +20479,8 @@ const LOOKS = [
           "price": 11.98,
           "retailer": "amazon",
           "query": "korean serum",
-          "src": "amazon.com US$11.98"
+          "src": "amazon.com US$11.98",
+          "url": "https://www.amazon.com/dp/B09DLFCB69?tag=kim09f4-20"
         },
         "note": "The milky rice serum that gives the line its dewy, lit-from-within finish. Beauty of Joseon's Glow Deep Serum is the $15-cheaper Korean rice serum with alpha-arbutin.",
         "matchScore": "82% Formula Match",
@@ -20622,7 +20631,8 @@ const LOOKS = [
           "price": 17.99,
           "retailer": "amazon",
           "query": "illiyoon ceramide ato cream",
-          "src": "amazon.com US$17.99"
+          "src": "amazon.com US$17.99",
+          "url": "https://www.amazon.com/dp/B0CLD1T6MB?tag=kim09f4-20"
         },
         "note": "The panthenol-and-madecassoside cream that calms irritated skin and repairs the barrier in days. Illiyoon's Ceramide Ato cream is the $2-cheaper Korean ceramide standby.",
         "matchScore": "82% Formula Match",
@@ -20644,7 +20654,8 @@ const LOOKS = [
           "price": 10.97,
           "retailer": "amazon",
           "query": "cerave hydrating facial cleanser",
-          "src": "amazon.com US$10.97"
+          "src": "amazon.com US$10.97",
+          "url": "https://www.amazon.com/dp/B00D7BZJ3C?tag=kim09f4-20"
         },
         "note": "The low-pH foam cleanser that washes without squeaking sensitive skin. CeraVe's Hydrating Cleanser is the $3-cheaper non-foaming cleanser for the same barrier-safe wash.",
         "matchScore": "80% Formula Match",
@@ -20666,7 +20677,8 @@ const LOOKS = [
           "price": 11.19,
           "retailer": "amazon",
           "query": "round lab dokdo toner",
-          "src": "amazon.com US$11.19"
+          "src": "amazon.com US$11.19",
+          "url": "https://www.amazon.com/dp/B08FM5BTF6?tag=kim09f4-20"
         },
         "note": "A milky, low-irritation toner that preps the skin and calms redness. Round Lab's 1025 Dokdo Toner is the $9-cheaper gentle Korean toner.",
         "matchScore": "80% Formula Match",
@@ -20688,7 +20700,8 @@ const LOOKS = [
           "price": 14.1,
           "retailer": "amazon",
           "query": "korean gel cream",
-          "src": "amazon.com US$14.10"
+          "src": "amazon.com US$14.10",
+          "url": "https://www.amazon.com/dp/B073JBWN86?tag=kim09f4-20"
         },
         "note": "The water-gel moisturizer for when the 2x cream is too rich — same barrier care in a lighter finish. IsNtree's hyaluronic aqua gel cream is the $5-cheaper Korean gel.",
         "matchScore": "82% Formula Match",
@@ -20774,7 +20787,8 @@ const LOOKS = [
           "price": 11.97,
           "retailer": "amazon",
           "query": "good molecules hyaluronic acid serum",
-          "src": "amazon.com US$11.97"
+          "src": "amazon.com US$11.97",
+          "url": "https://www.amazon.com/dp/B08RD9ZZT7?tag=kim09f4-20"
         },
         "note": "The single-ingredient centella ampoule that calms redness and repairs the barrier on its own. Good Molecules' hyaluronic serum is the $3-cheaper hydrating serum for the same simple step.",
         "matchScore": "76% Formula Match",
@@ -20818,7 +20832,8 @@ const LOOKS = [
           "price": 12.79,
           "retailer": "amazon",
           "query": "pyunkang yul calming moisture cream",
-          "src": "amazon.com US$12.79"
+          "src": "amazon.com US$12.79",
+          "url": "https://www.amazon.com/dp/B08Q7LYHSZ?tag=kim09f4-20"
         },
         "note": "The overnight gel-cream that seals in hyaluronic acid and centella while you sleep. Pyunkang Yul's calming moisture barrier cream is the $6.21-cheaper Korean night cream, but a smaller size: 1.69 fl oz (50 ml) at $0.26/ml against $0.19/ml for SKIN1004's 100 ml.",
         "matchScore": "80% Routine Match",
@@ -20840,7 +20855,8 @@ const LOOKS = [
           "price": 5.97,
           "retailer": "amazon",
           "query": "good molecules niacinamide serum",
-          "src": "amazon.com US$5.97"
+          "src": "amazon.com US$5.97",
+          "url": "https://www.amazon.com/dp/B08R994Q1L?tag=kim09f4-20"
         },
         "note": "A salt-and-centella pore serum that tightens the look of enlarged pores. Good Molecules' 10% niacinamide serum is the $5-cheaper pore-and-texture serum.",
         "matchScore": "80% Formula Match",
@@ -20862,7 +20878,8 @@ const LOOKS = [
           "price": 11.97,
           "retailer": "amazon",
           "query": "good molecules hyaluronic acid serum",
-          "src": "amazon.com US$11.97"
+          "src": "amazon.com US$11.97",
+          "url": "https://www.amazon.com/dp/B08RD9ZZT7?tag=kim09f4-20"
         },
         "note": "The first-step boosting ampoule that preps a plump, hydrated base before everything else. Good Molecules' hyaluronic serum is the $5-cheaper first-step hydrator.",
         "matchScore": "80% Formula Match",
@@ -20884,7 +20901,8 @@ const LOOKS = [
           "price": 13.59,
           "retailer": "amazon",
           "query": "round lab dokdo cleanser",
-          "src": "amazon.com US$13.59"
+          "src": "amazon.com US$13.59",
+          "url": "https://www.amazon.com/dp/B08FMCMGN6?tag=kim09f4-20"
         },
         "note": "The pore-focused gel-to-foam cleanser that lifts oil without stripping the barrier. Round Lab's 1025 Dokdo Cleanser is the $0.41-cheaper Korean gentle cleanser.",
         "matchScore": "80% Formula Match",
@@ -20970,7 +20988,8 @@ const LOOKS = [
           "price": 11.98,
           "retailer": "amazon",
           "query": "korean serum",
-          "src": "amazon.com US$11.98"
+          "src": "amazon.com US$11.98",
+          "url": "https://www.amazon.com/dp/B09DLFCB69?tag=kim09f4-20"
         },
         "note": "The milky fermented-rice essence that strengthens the barrier and leaves a dewy finish. Beauty of Joseon's Glow Deep Serum is the $5-cheaper Korean rice serum.",
         "matchScore": "80% Formula Match",
@@ -21014,7 +21033,8 @@ const LOOKS = [
           "price": 14.6,
           "retailer": "amazon",
           "query": "korean serum",
-          "src": "amazon.com US$14.60"
+          "src": "amazon.com US$14.60",
+          "url": "https://www.amazon.com/dp/B0DBF65JYY?tag=kim09f4-20"
         },
         "note": "An EGF peptide ampoule for firming and wrinkle care built on black rice. medicube's PDRN Pink Peptide Serum is the $3-cheaper firming peptide serum.",
         "matchScore": "78% Formula Match",
@@ -21210,7 +21230,8 @@ const LOOKS = [
           "price": 17.0,
           "retailer": "amazon",
           "query": "beauty of joseon calming serum",
-          "src": "amazon.com US$17.00"
+          "src": "amazon.com US$17.00",
+          "url": "https://www.amazon.com/dp/B0GSZPM83S?tag=kim09f4-20"
         },
         "note": "The heartleaf-and-centella capsule serum that calms redness on the days you skip retinal. Beauty of Joseon's green tea calming serum is the $0.60-cheaper soothing serum.",
         "matchScore": "82% Formula Match",
@@ -21296,7 +21317,8 @@ const LOOKS = [
           "price": 13.7,
           "retailer": "amazon",
           "query": "cica serum",
-          "src": "amazon.com US$13.70"
+          "src": "amazon.com US$13.70",
+          "url": "https://www.amazon.com/dp/B093JZCD7M?tag=kim09f4-20"
         },
         "note": "The unscented centella serum that soothes redness and strengthens the barrier without a single drop of fragrance. SKIN1004's Hyalu-Cica Blue Serum is the $3-cheaper centella serum.",
         "matchScore": "82% Formula Match",
@@ -21318,7 +21340,8 @@ const LOOKS = [
           "price": 16.0,
           "retailer": "amazon",
           "query": "skin1004 centella soothing cream",
-          "src": "amazon.com US$16.00"
+          "src": "amazon.com US$16.00",
+          "url": "https://www.amazon.com/dp/B09B221Q7K?tag=kim09f4-20"
         },
         "note": "The cica cream that finishes the routine and calms irritated skin overnight. SKIN1004's Centella Soothing Cream is the $0.80-cheaper Korean centella moisturizer.",
         "matchScore": "82% Formula Match",
@@ -22671,7 +22694,8 @@ const LOOKS = [
           "price": 9.9,
           "retailer": "amazon",
           "query": "the ordinary hyaluronic acid 2% b5",
-          "src": "amazon.com US$9.90"
+          "src": "amazon.com US$9.90",
+          "url": "https://www.amazon.com/dp/B01MYEZPC8?tag=kim09f4-20"
         },
         "note": "The watery hyaluronic serum she presses in while the skin is still damp, the step that keeps the base from clinging to dry patches. The Ordinary's 2% + B5 is the $8-cheaper hydrating serum.",
         "matchScore": "82% Formula Match",
@@ -22693,7 +22717,8 @@ const LOOKS = [
           "price": 12.1,
           "retailer": "amazon",
           "query": "korean cushion foundation",
-          "src": "amazon.com US$12.10"
+          "src": "amazon.com US$12.10",
+          "url": "https://www.amazon.com/dp/B00U3TE9ZU?tag=kim09f4-20"
         },
         "note": "The thin, second-skin cushion Byeolmii taps on in a warm medium beige so the finish stays like bare skin. MISSHA's Magic Cushion is the $17-cheaper Korean cushion with the same dewy coverage.",
         "matchScore": "80% Finish Match",
@@ -22715,7 +22740,8 @@ const LOOKS = [
           "price": 14.0,
           "retailer": "amazon",
           "query": "korean setting powder",
-          "src": "amazon.com US$14.00"
+          "src": "amazon.com US$14.00",
+          "url": "https://www.amazon.com/dp/B0CWN955CQ?tag=kim09f4-20"
         },
         "note": "The silky translucent veil she dusts over the T-zone to blur without flattening the glow. innisfree's No Sebum is the $38-cheaper loose powder Koreans use for the same oil control.",
         "matchScore": "80% Finish Match",
@@ -23064,7 +23090,8 @@ const LOOKS = [
           "price": 9.39,
           "retailer": "amazon",
           "query": "korean mascara",
-          "src": "amazon.com US$9.39"
+          "src": "amazon.com US$9.39",
+          "url": "https://www.amazon.com/dp/B0D34BYX7J?tag=kim09f4-20"
         },
         "note": "The curl-holding mascara she builds in two coats so the lashes stay fanned through the shoot. CLIO's Kill Lash is the $2-cheaper Korean fibre mascara.",
         "matchScore": "84% Formula Match",
@@ -23215,7 +23242,8 @@ const LOOKS = [
           "price": 11.19,
           "retailer": "amazon",
           "query": "round lab dokdo toner",
-          "src": "amazon.com US$11.19"
+          "src": "amazon.com US$11.19",
+          "url": "https://www.amazon.com/dp/B08FM5BTF6?tag=kim09f4-20"
         },
         "note": "The watery green-tea toner for skin that gets shiny by lunch, the first thing Isntree sells for oil control. Round Lab's Dokdo Toner is the $3-cheaper gentle everyday toner in the same 200ml size.",
         "matchScore": "80% Routine Match",
@@ -23237,7 +23265,8 @@ const LOOKS = [
           "price": 15.3,
           "retailer": "amazon",
           "query": "beauty of joseon red bean water gel",
-          "src": "amazon.com US$15.30"
+          "src": "amazon.com US$15.30",
+          "url": "https://www.amazon.com/dp/B0BJPJGG13?tag=kim09f4-20"
         },
         "note": "The milky green-tea emulsion that lightly seals the toner without a sticky film. Beauty of Joseon's Red Bean Water Gel is the $5.70-cheaper cooling moisturiser for oily skin.",
         "matchScore": "78% Routine Match",
@@ -23259,7 +23288,8 @@ const LOOKS = [
           "price": 9.29,
           "retailer": "amazon",
           "query": "skin1004 tone brightening capsule ampoule",
-          "src": "amazon.com US$9.29"
+          "src": "amazon.com US$9.29",
+          "url": "https://www.amazon.com/dp/B0DBR61WV9?tag=kim09f4-20"
         },
         "note": "The onion-extract ampoule Isntree sells for uneven tone and post-blemish marks. SKIN1004's Tone Balancing Capsule Ampoule is the $11-cheaper niacinamide ampoule for the same job.",
         "matchScore": "80% Formula Match",
@@ -23388,7 +23418,8 @@ const LOOKS = [
           "price": 11.19,
           "retailer": "amazon",
           "query": "round lab dokdo toner",
-          "src": "amazon.com US$11.19"
+          "src": "amazon.com US$11.19",
+          "url": "https://www.amazon.com/dp/B08FM5BTF6?tag=kim09f4-20"
         },
         "note": "The thick, slippery essence toner that is the whole Pyunkang Yul pitch — few ingredients, a lot of hydration. Round Lab's Dokdo Toner is the $5.80-cheaper watery toner in the same 200ml size.",
         "matchScore": "80% Routine Match",
@@ -23454,7 +23485,8 @@ const LOOKS = [
           "price": 11.98,
           "retailer": "amazon",
           "query": "beauty of joseon glow deep serum",
-          "src": "amazon.com US$11.98"
+          "src": "amazon.com US$11.98",
+          "url": "https://www.amazon.com/dp/B09DLFCB69?tag=kim09f4-20"
         },
         "note": "The light moisture serum that balances oil and water before the cream. Beauty of Joseon's Glow Deep Serum is the $8-cheaper rice-and-alpha-arbutin serum.",
         "matchScore": "78% Routine Match",
@@ -23562,7 +23594,8 @@ const LOOKS = [
           "price": 11.19,
           "retailer": "amazon",
           "query": "round lab dokdo toner",
-          "src": "amazon.com US$11.19"
+          "src": "amazon.com US$11.19",
+          "url": "https://www.amazon.com/dp/B08FM5BTF6?tag=kim09f4-20"
         },
         "note": "The fragrance-free, essential-oil-free version of Klairs' gel-like hydrating toner for reactive skin. Round Lab's Dokdo Toner is the $4.20-cheaper watery toner in the same size.",
         "matchScore": "78% Routine Match",
@@ -23606,7 +23639,8 @@ const LOOKS = [
           "price": 16.0,
           "retailer": "amazon",
           "query": "skin1004 centella soothing cream",
-          "src": "amazon.com US$16.00"
+          "src": "amazon.com US$16.00",
+          "url": "https://www.amazon.com/dp/B09B221Q7K?tag=kim09f4-20"
         },
         "note": "The blue-tinted cream with guaiazulene-adjacent centella that calms overheated, red skin overnight. SKIN1004's Centella Soothing Cream is the $1.25-cheaper cica cream in a slightly larger tube.",
         "matchScore": "82% Formula Match",
@@ -23650,7 +23684,8 @@ const LOOKS = [
           "price": 17.0,
           "retailer": "amazon",
           "query": "anua heartleaf pore control cleansing oil",
-          "src": "amazon.com US$17.00"
+          "src": "amazon.com US$17.00",
+          "url": "https://www.amazon.com/dp/B0BN2PX8V3?tag=kim09f4-20"
         },
         "note": "The black-bean cleansing oil Klairs sells for a gentle first cleanse that melts sunscreen and makeup. Anua's Heartleaf Cleansing Oil is the $8-cheaper pore-control oil in a bigger 6.76 oz bottle.",
         "matchScore": "82% Formula Match",
@@ -23735,7 +23770,8 @@ const LOOKS = [
           "price": 16.0,
           "retailer": "amazon",
           "query": "skin1004 centella soothing cream",
-          "src": "amazon.com US$16.00"
+          "src": "amazon.com US$16.00",
+          "url": "https://www.amazon.com/dp/B09B221Q7K?tag=kim09f4-20"
         },
         "note": "The green-tinted cica cream that made Dr.G famous for calming red, irritated skin fast. SKIN1004's Centella Soothing Cream is the $6-cheaper cica moisturiser in a slightly larger tube.",
         "matchScore": "82% Formula Match",
@@ -23757,7 +23793,8 @@ const LOOKS = [
           "price": 13.0,
           "retailer": "amazon",
           "query": "korean peeling gel",
-          "src": "amazon.com US$13.00"
+          "src": "amazon.com US$13.00",
+          "url": "https://www.amazon.com/dp/B09KH1NN7B?tag=kim09f4-20"
         },
         "note": "The gentle cellulose peeling gel that rolls off dead surface skin without scrubbing. Beauty of Joseon's Apricot Blossom Peeling Gel is the $5-cheaper Korean gel exfoliant of the same size.",
         "matchScore": "84% Formula Match",
@@ -23779,7 +23816,8 @@ const LOOKS = [
           "price": 13.7,
           "retailer": "amazon",
           "query": "skin1004 hyalu cica sleeping pack",
-          "src": "amazon.com US$13.70"
+          "src": "amazon.com US$13.70",
+          "url": "https://www.amazon.com/dp/B093JZCD7M?tag=kim09f4-20"
         },
         "note": "The watery hyaluronic-plus-cica serum Dr.G layers under the cream to calm and hydrate at once. SKIN1004's Hyalu-Cica Blue Serum is the $8-cheaper serum in the same 50ml size.",
         "matchScore": "84% Formula Match",
@@ -23801,7 +23839,8 @@ const LOOKS = [
           "price": 17.35,
           "retailer": "amazon",
           "query": "skin1004 hyalu cica water fit sun serum",
-          "src": "amazon.com US$17.35"
+          "src": "amazon.com US$17.35",
+          "url": "https://www.amazon.com/dp/B0FXH5LHN8?tag=kim09f4-20"
         },
         "note": "The moisture-milky SPF 50+ sunscreen Dr.G makes for sensitive, redness-prone skin. SKIN1004's Hyalu-Cica Sun Serum is the $22-cheaper Korean SPF 50 for the same daily use.",
         "matchScore": "80% Finish Match",
@@ -23823,7 +23862,8 @@ const LOOKS = [
           "price": 13.59,
           "retailer": "amazon",
           "query": "round lab dokdo cleanser",
-          "src": "amazon.com US$13.59"
+          "src": "amazon.com US$13.59",
+          "url": "https://www.amazon.com/dp/B08FMCMGN6?tag=kim09f4-20"
         },
         "note": "The low-pH foam cleanser Dr.G pairs with the R.E.D. line for a calm, non-stripping wash. Round Lab's Dokdo Cleanser is the $4-cheaper gentle Korean foam in the same 5.07 fl oz size.",
         "matchScore": "80% Formula Match",
@@ -23953,7 +23993,8 @@ const LOOKS = [
           "price": 13.7,
           "retailer": "amazon",
           "query": "skin1004 hyalu cica sleeping pack",
-          "src": "amazon.com US$13.70"
+          "src": "amazon.com US$13.70",
+          "url": "https://www.amazon.com/dp/B093JZCD7M?tag=kim09f4-20"
         },
         "note": "The centella intensive serum Dr.Jart+ sells for redness and a compromised barrier. SKIN1004's Hyalu-Cica Blue Serum is the $24-cheaper cica serum in a larger 50ml bottle.",
         "matchScore": "82% Formula Match",
@@ -23975,7 +24016,8 @@ const LOOKS = [
           "price": 11.19,
           "retailer": "amazon",
           "query": "round lab dokdo toner",
-          "src": "amazon.com US$11.19"
+          "src": "amazon.com US$11.19",
+          "url": "https://www.amazon.com/dp/B08FM5BTF6?tag=kim09f4-20"
         },
         "note": "The milky ceramide toner that preps the barrier before the cream goes on. Round Lab's Dokdo Toner is the $31-cheaper watery toner in a slightly bigger 200ml bottle.",
         "matchScore": "76% Routine Match",
@@ -24105,7 +24147,8 @@ const LOOKS = [
           "price": 14.6,
           "retailer": "amazon",
           "query": "korean serum",
-          "src": "amazon.com US$14.60"
+          "src": "amazon.com US$14.60",
+          "url": "https://www.amazon.com/dp/B0DBF65JYY?tag=kim09f4-20"
         },
         "note": "The tenth-anniversary ferment serum Missha sells as a night repair ampoule with bifida and probiotics. Medicube's PDRN Pink Peptide Serum is the $16-cheaper Korean peptide serum for firming overnight.",
         "matchScore": "80% Formula Match",
@@ -24127,7 +24170,8 @@ const LOOKS = [
           "price": 10.1,
           "retailer": "amazon",
           "query": "manyo bifida biome ampoule",
-          "src": "amazon.com US$10.10"
+          "src": "amazon.com US$10.10",
+          "url": "https://www.amazon.com/dp/B09DP3J3RB?tag=kim09f4-20"
         },
         "note": "The watery first-step ferment essence Missha builds the routine on, meant to be patted in right after cleansing. ma:nyo's Bifida Biome Ampoule Toner is the $21-cheaper ferment toner in a larger 7.1 oz bottle.",
         "matchScore": "82% Routine Match",
@@ -24149,7 +24193,8 @@ const LOOKS = [
           "price": 15.3,
           "retailer": "amazon",
           "query": "korean propolis toner",
-          "src": "amazon.com US$15.30"
+          "src": "amazon.com US$15.30",
+          "url": "https://www.amazon.com/dp/B08RLZ28QK?tag=kim09f4-20"
         },
         "note": "The mugwort essence Missha makes for red, easily irritated skin between night-repair steps. Beauty of Joseon's Ginseng Essence Water is the $10-cheaper herbal essence in the same 150ml size.",
         "matchScore": "78% Routine Match",
@@ -24171,7 +24216,8 @@ const LOOKS = [
           "price": 13.7,
           "retailer": "amazon",
           "query": "skin1004 hyalu cica sleeping pack",
-          "src": "amazon.com US$13.70"
+          "src": "amazon.com US$13.70",
+          "url": "https://www.amazon.com/dp/B093JZCD7M?tag=kim09f4-20"
         },
         "note": "The concentrated mugwort ampoule that follows the essence for redness and barrier calm. SKIN1004's Hyalu-Cica Blue Serum is the $12-cheaper centella serum in the same 50ml size.",
         "matchScore": "80% Formula Match",
@@ -24193,7 +24239,8 @@ const LOOKS = [
           "price": 12.79,
           "retailer": "amazon",
           "query": "pyunkang yul calming moisture barrier cream",
-          "src": "amazon.com US$12.79"
+          "src": "amazon.com US$12.79",
+          "url": "https://www.amazon.com/dp/B08Q7LYHSZ?tag=kim09f4-20"
         },
         "note": "The rich ferment cream that seals the night-repair routine in. Pyunkang Yul's Calming Moisture Barrier Cream is the $18-cheaper ceramide cream in the same 50ml jar.",
         "matchScore": "76% Routine Match",
@@ -24278,7 +24325,8 @@ const LOOKS = [
           "price": 11.97,
           "retailer": "amazon",
           "query": "good molecules hyaluronic acid serum",
-          "src": "amazon.com US$11.97"
+          "src": "amazon.com US$11.97",
+          "url": "https://www.amazon.com/dp/B08RD9ZZT7?tag=kim09f4-20"
         },
         "note": "The beads-in-a-bottle green tea seed serum that is innisfree's bestseller for dewy hydration. Good Molecules' Hyaluronic Acid Serum is the $18-cheaper hydrating serum in a larger 2.5 oz bottle.",
         "matchScore": "80% Formula Match",
@@ -24300,7 +24348,8 @@ const LOOKS = [
           "price": 14.1,
           "retailer": "amazon",
           "query": "isntree hyaluronic acid moist cream",
-          "src": "amazon.com US$14.10"
+          "src": "amazon.com US$14.10",
+          "url": "https://www.amazon.com/dp/B073JBWN86?tag=kim09f4-20"
         },
         "note": "The gel-cream with green tea seed and hyaluronic acid that seals the serum in. IsNtree's hyaluronic Aqua Gel Cream is the $25-cheaper gel cream for the same dewy finish.",
         "matchScore": "80% Formula Match",
@@ -24322,7 +24371,8 @@ const LOOKS = [
           "price": 13.59,
           "retailer": "amazon",
           "query": "round lab dokdo cleanser",
-          "src": "amazon.com US$13.59"
+          "src": "amazon.com US$13.59",
+          "url": "https://www.amazon.com/dp/B08FMCMGN6?tag=kim09f4-20"
         },
         "note": "The sulfate-free green-tea amino foil cleanser that keeps the skin happy before the serum. Round Lab's Dokdo Cleanser is the $0.40-cheaper gentle low-pH Korean foam of the same size.",
         "matchScore": "80% Formula Match",
@@ -24344,7 +24394,8 @@ const LOOKS = [
           "price": 14.39,
           "retailer": "amazon",
           "query": "korean oil cleanser",
-          "src": "amazon.com US$14.39"
+          "src": "amazon.com US$14.39",
+          "url": "https://www.amazon.com/dp/B08W1ZHTL3?tag=kim09f4-20"
         },
         "note": "The green-tea cleansing oil that melts sunscreen and makeup without a tight after-feel. HARUHARU wonder's Black Rice Cleansing Oil is the $10-cheaper Korean oil cleanser in the same 5.07 oz size.",
         "matchScore": "84% Formula Match",
@@ -24388,7 +24439,8 @@ const LOOKS = [
           "price": 17.0,
           "retailer": "amazon",
           "query": "korean eye cream",
-          "src": "amazon.com US$17.00"
+          "src": "amazon.com US$17.00",
+          "url": "https://www.amazon.com/dp/B0B45LL4DD?tag=kim09f4-20"
         },
         "note": "The cooling caffeine eye serum innisfree sells for morning puffiness. Beauty of Joseon's Revive Eye Serum is the $5-cheaper retinal eye serum for puffy under-eyes.",
         "matchScore": "76% Routine Match",
@@ -24822,7 +24874,8 @@ const LOOKS = [
           "price": 11.19,
           "retailer": "amazon",
           "query": "round lab dokdo toner",
-          "src": "amazon.com US$11.19"
+          "src": "amazon.com US$11.19",
+          "url": "https://www.amazon.com/dp/B08FM5BTF6?tag=kim09f4-20"
         },
         "note": "The niacinamide toner Axis-Y added to the Glow line for the first hydrating step after cleansing. Round Lab's Dokdo Toner is the $8-cheaper watery toner in a 200ml bottle.",
         "matchScore": "78% Routine Match",
@@ -26172,7 +26225,8 @@ const LOOKS = [
           "price": 11.19,
           "retailer": "amazon",
           "query": "round lab dokdo toner",
-          "src": "amazon.com US$11.19"
+          "src": "amazon.com US$11.19",
+          "url": "https://www.amazon.com/dp/B08FM5BTF6?tag=kim09f4-20"
         },
         "note": "The hydrating marine-collagen toner PONY pats in before the sun step so the base grips. Round Lab's Dokdo Toner is the $7.81-cheaper watery Korean toner in the same 200ml size.",
         "matchScore": "80% Routine Match",
@@ -26194,7 +26248,8 @@ const LOOKS = [
           "price": 9.99,
           "retailer": "amazon",
           "query": "korean tone up sunscreen",
-          "src": "amazon.com US$9.99"
+          "src": "amazon.com US$9.99",
+          "url": "https://www.amazon.com/dp/B0DK4MXPMD?tag=kim09f4-20"
         },
         "note": "The pink tone-up sunscreen serum PONY uses as her glow base before foundation. Round Lab's Birch Juice Mild-up UV LOCK is the $9-cheaper tone-up SPF 50 in the same 50ml size.",
         "matchScore": "82% Finish Match",
@@ -26456,7 +26511,8 @@ const LOOKS = [
           "price": 9.99,
           "retailer": "amazon",
           "query": "korean tone up sunscreen",
-          "src": "amazon.com US$9.99"
+          "src": "amazon.com US$9.99",
+          "url": "https://www.amazon.com/dp/B0DK4MXPMD?tag=kim09f4-20"
         },
         "note": "The tone-up sun ANDA uses as her first brightening layer instead of a heavy base. Round Lab's Birch Juice Mild-up UV LOCK is the $2.87-cheaper tone-up SPF 50 in the same 50ml size.",
         "matchScore": "80% Finish Match",
@@ -26827,7 +26883,8 @@ const LOOKS = [
           "price": 14.6,
           "retailer": "amazon",
           "query": "korean toner pad",
-          "src": "amazon.com US$14.60"
+          "src": "amazon.com US$14.60",
+          "url": "https://www.amazon.com/dp/B09V7Z4TJG?tag=kim09f4-20"
         },
         "note": "The exfoliating toner pads Goodal made for dark-spot care before the serum. Medicube's Zero Pore Pad 2.0 is the $1.96-cheaper Korean toner pad for daily resurfacing.",
         "matchScore": "78% Routine Match",
@@ -26934,7 +26991,8 @@ const LOOKS = [
           "price": 11.19,
           "retailer": "amazon",
           "query": "round lab dokdo toner",
-          "src": "amazon.com US$11.19"
+          "src": "amazon.com US$11.19",
+          "url": "https://www.amazon.com/dp/B08FM5BTF6?tag=kim09f4-20"
         },
         "note": "The ceramide-capsule toner that starts the Atobarrier routine. Round Lab's Dokdo Toner is the $8.01-cheaper watery Korean toner in the same 200ml size.",
         "matchScore": "78% Routine Match",
@@ -27235,7 +27293,8 @@ const LOOKS = [
           "price": 9.9,
           "retailer": "amazon",
           "query": "the ordinary hyaluronic acid 2% b5",
-          "src": "amazon.com US$9.90"
+          "src": "amazon.com US$9.90",
+          "url": "https://www.amazon.com/dp/B01MYEZPC8?tag=kim09f4-20"
         },
         "note": "The five-weight hyaluronic serum Torriden made its name on. The Ordinary's Hyaluronic Acid 2% + B5 is the $8.10-cheaper hydrating serum, though it comes in a smaller 30ml bottle.",
         "matchScore": "80% Formula Match",
@@ -27257,7 +27316,8 @@ const LOOKS = [
           "price": 14.45,
           "retailer": "amazon",
           "query": "korean moisturizer",
-          "src": "amazon.com US$14.45"
+          "src": "amazon.com US$14.45",
+          "url": "https://www.amazon.com/dp/B09C1LW874?tag=kim09f4-20"
         },
         "note": "The light blue gel-cream that seals the serum without stickiness. PURITO's Oat-in Calming Gel Cream is the $7.15-cheaper gel moisturiser in a similar 100ml jar.",
         "matchScore": "80% Routine Match",
@@ -27279,7 +27339,8 @@ const LOOKS = [
           "price": 13.13,
           "retailer": "amazon",
           "query": "mediheal madecassoside essential mask",
-          "src": "amazon.com US$13.13"
+          "src": "amazon.com US$13.13",
+          "url": "https://www.amazon.com/dp/B0DJ1D917P?tag=kim09f4-20"
         },
         "note": "The sheet mask Torriden sells as a once-a-week hydration hit for a desert-dry face. Mediheal's Madecassoside Essential Mask is the $9.97-cheaper Korean sheet mask for the same soak.",
         "matchScore": "80% Routine Match",
@@ -27301,7 +27362,8 @@ const LOOKS = [
           "price": 8.0,
           "retailer": "amazon",
           "query": "lip mask",
-          "src": "amazon.com US$8.00"
+          "src": "amazon.com US$8.00",
+          "url": "https://www.amazon.com/dp/B0B5MGPXPN?tag=kim09f4-20"
         },
         "note": "The ceramide lip essence Torriden made to repair chapped lips overnight. e.l.f.'s Holy Hydration Lip Mask is the $7-cheaper hyaluronic lip mask for the same overnight fix.",
         "matchScore": "78% Formula Match",
@@ -27430,7 +27492,8 @@ const LOOKS = [
           "price": 16.0,
           "retailer": "amazon",
           "query": "korean clay mask",
-          "src": "amazon.com US$16.00"
+          "src": "amazon.com US$16.00",
+          "url": "https://www.amazon.com/dp/B0CQZ3W88P?tag=kim09f4-20"
         },
         "note": "The wash-off mung-bean clay mask beplain sells for blackheads and excess sebum. Innisfree's Super Volcanic Pore Clay Mask is the $3.90-cheaper Korean clay mask for the same pore-clearing wash-off.",
         "matchScore": "80% Routine Match",
@@ -29882,7 +29945,8 @@ const LOOKS = [
           "price": 9.99,
           "retailer": "amazon",
           "query": "korean lip tint under 10",
-          "src": "amazon.com US$9.99"
+          "src": "amazon.com US$9.99",
+          "url": "https://www.amazon.com/dp/B099RVK69C?tag=kim09f4-20"
         },
         "note": "Peripera's Mood Blur Tint is the soft matte lip layer that keeps colour sheer and diffused. ETUDE's Dear Darling Water Tint — Strawberry Ade is the $4.00-cheaper blur lip tint in this edit.",
         "matchScore": "76% Shade Match",
@@ -29985,7 +30049,8 @@ const LOOKS = [
           "price": 14.99,
           "retailer": "amazon",
           "query": "korean cleansing balm",
-          "src": "amazon.com US$14.99"
+          "src": "amazon.com US$14.99",
+          "url": "https://www.amazon.com/dp/B08Q3CQM7X?tag=kim09f4-20"
         },
         "note": "The pink sherbet cleansing balm that melts makeup and sunscreen in one step is Banila Co Clean It Zero Original. JUNO & Co.'s Clean 10 Cleansing Balm — 85g is the $6.00-cheaper sorbet cleansing balm in this edit.",
         "matchScore": "84% Formula Match",
@@ -30007,7 +30072,8 @@ const LOOKS = [
           "price": 19.0,
           "retailer": "amazon",
           "query": "korean cleansing balm",
-          "src": "amazon.com US$19.00"
+          "src": "amazon.com US$19.00",
+          "url": "https://www.amazon.com/dp/B0B3R661JP?tag=kim09f4-20"
         },
         "note": "The sensitive-skin version of the Clean It Zero balm swaps in calming ingredients for a gentler first cleanse. Beauty of Joseon's Radiance Cleansing Balm is the $2.99-cheaper gentle cleansing balm in this edit.",
         "matchScore": "80% Formula Match",
@@ -30051,7 +30117,8 @@ const LOOKS = [
           "price": 13.93,
           "retailer": "amazon",
           "query": "korean serum mist",
-          "src": "amazon.com US$13.93"
+          "src": "amazon.com US$13.93",
+          "url": "https://www.amazon.com/dp/B0FMWPNKJR?tag=kim09f4-20"
         },
         "note": "The fine cooling mist Banila Co makes to calm skin and set the base between layers. Dr.Althea's 345 Relief Cream Mist — 3.38 fl oz is the $2.06-cheaper hydrating face mist in this edit.",
         "matchScore": "78% Routine Match",
@@ -30073,7 +30140,8 @@ const LOOKS = [
           "price": 14.0,
           "retailer": "amazon",
           "query": "banila co prime primer finish powder",
-          "src": "amazon.com US$14.00"
+          "src": "amazon.com US$14.00",
+          "url": "https://www.amazon.com/dp/B0CWN955CQ?tag=kim09f4-20"
         },
         "note": "The pore-blurring loose powder Banila Co makes to keep shine off the T-zone. innisfree's No Sebum Matte Mineral Powder is the $5.99-cheaper setting powder in this edit.",
         "matchScore": "80% Finish Match",
@@ -30157,7 +30225,8 @@ const LOOKS = [
           "price": 31.1,
           "retailer": "amazon",
           "query": "korean ferment essence",
-          "src": "amazon.com US$31.10"
+          "src": "amazon.com US$31.10",
+          "url": "https://www.amazon.com/dp/B09646RFWJ?tag=kim09f4-20"
         },
         "note": "The herbal first-step serum Sulwhasoo built its name on, used right after cleansing to wake up dull skin. MISSHA's Time Revolution The First Essence 5X — 5.07 oz is the $31.20-cheaper first-step essence in this edit.",
         "matchScore": "80% Routine Match",
@@ -30223,7 +30292,8 @@ const LOOKS = [
           "price": 36.98,
           "retailer": "amazon",
           "query": "dalba white truffle first spray serum",
-          "src": "amazon.com US$36.98"
+          "src": "amazon.com US$36.98",
+          "url": "https://www.amazon.com/dp/B0C5T25JJP?tag=kim09f4-20"
         },
         "note": "The mist version of the First Care serum, made for a glow top-up over makeup. d'Alba's White Truffle First Spray Serum is the $13.02-cheaper first-step glow mist in this edit.",
         "matchScore": "78% Finish Match",
@@ -30351,7 +30421,8 @@ const LOOKS = [
           "price": 16.79,
           "retailer": "amazon",
           "query": "korean propolis ampoule",
-          "src": "amazon.com US$16.79"
+          "src": "amazon.com US$16.79",
+          "url": "https://www.amazon.com/dp/B0F8LBX37X?tag=kim09f4-20"
         },
         "note": "The Time Response serum is the concentrated anti-aging step in Amorepacific's most expensive line. Beauty of Joseon's Glow Serum: Propolis + Niacinamide is the $508.21-cheaper glow serum in this edit.",
         "matchScore": "68% Routine Match",
@@ -30500,7 +30571,8 @@ const LOOKS = [
           "price": 31.1,
           "retailer": "amazon",
           "query": "korean ferment essence",
-          "src": "amazon.com US$31.10"
+          "src": "amazon.com US$31.10",
+          "url": "https://www.amazon.com/dp/B09646RFWJ?tag=kim09f4-20"
         },
         "note": "The five-piece Secret Essence treatment set su:m37 sells as the full anti-aging essence routine. MISSHA's Time Revolution The First Essence 5X — 5.07 oz is the $25.89-cheaper anti-aging essence set in this edit.",
         "matchScore": "76% Routine Match",
@@ -30628,7 +30700,8 @@ const LOOKS = [
           "price": 16.1,
           "retailer": "amazon",
           "query": "korean b5 toner",
-          "src": "amazon.com US$16.10"
+          "src": "amazon.com US$16.10",
+          "url": "https://www.amazon.com/dp/B0FT7YD8GT?tag=kim09f4-20"
         },
         "note": "The hyaluronic toner from belif's Aqua Bomb line that calms and waters skin before the gel cream. COSRX's 5 PDRN B5 Soothing Toner — 9.46 fl oz is the $13.90-cheaper hydrating toner in this edit.",
         "matchScore": "82% Formula Match",
@@ -30694,7 +30767,8 @@ const LOOKS = [
           "price": 33.0,
           "retailer": "amazon",
           "query": "belif aqua bomb sleeping mask",
-          "src": "amazon.com US$33.00"
+          "src": "amazon.com US$33.00",
+          "url": "https://www.amazon.com/dp/B0F7ZJQP4K?tag=kim09f4-20"
         },
         "note": "The leave-on overnight gel mask from the Aqua Bomb line, for a plumped morning face. Laneige's Water Sleeping Mask is the $5.00-cheaper overnight mask in this edit.",
         "matchScore": "78% Routine Match",
@@ -30821,7 +30895,8 @@ const LOOKS = [
           "price": 21.82,
           "retailer": "amazon",
           "query": "korean propolis ampoule",
-          "src": "amazon.com US$21.82"
+          "src": "amazon.com US$21.82",
+          "url": "https://www.amazon.com/dp/B07ZGJQZ8G?tag=kim09f4-20"
         },
         "note": "The oil-in-cream moisturizer from CNP's honey line, sealing in the glow with ceramides. COSRX's 73% Propolis Light Ampoule — 1.01 fl oz is the $8.18-cheaper propolis swap, but a smaller size: 30 ml at $0.73/ml against $0.58/ml for CNP's 1.76 fl oz.",
         "matchScore": "78% Formula Match",
@@ -30865,7 +30940,8 @@ const LOOKS = [
           "price": 17.0,
           "retailer": "amazon",
           "query": "korean propolis ampoule",
-          "src": "amazon.com US$17.00"
+          "src": "amazon.com US$17.00",
+          "url": "https://www.amazon.com/dp/B089SCWPJR?tag=kim09f4-20"
         },
         "note": "The propolis treatment toner from CNP that prepares the skin for the Honey Glow serum. COSRX's 72% Propolis Honey Toner — 5.07 fl oz is the $7.90-cheaper propolis toner in this edit.",
         "matchScore": "82% Formula Match",
@@ -30887,7 +30963,8 @@ const LOOKS = [
           "price": 18.99,
           "retailer": "amazon",
           "query": "dalba waterfull tone up sunscreen",
-          "src": "amazon.com US$18.99"
+          "src": "amazon.com US$18.99",
+          "url": "https://www.amazon.com/dp/B0DKJ3BX2F?tag=kim09f4-20"
         },
         "note": "The milky tone-up day sunscreen CNP makes to finish the honey routine with a soft pink glow. d'Alba's Waterfull Tone-Up Sunscreen Serum SPF 50+ — 1.69 fl oz is the $9.75-cheaper tone-up sunscreen in this edit.",
         "matchScore": "82% Finish Match",
@@ -30972,7 +31049,8 @@ const LOOKS = [
           "price": 17.0,
           "retailer": "amazon",
           "query": "pcalm under pore deep cleansing oil",
-          "src": "amazon.com US$17.00"
+          "src": "amazon.com US$17.00",
+          "url": "https://www.amazon.com/dp/B0BN2PX8V3?tag=kim09f4-20"
         },
         "note": "The mugwort cleansing oil Hanyul makes to calm red, heated skin while it melts makeup. Anua's Heartleaf Pore Control Cleansing Oil — 6.76 oz is the $11.00-cheaper cleansing oil in this edit.",
         "matchScore": "78% Formula Match",
@@ -31038,7 +31116,8 @@ const LOOKS = [
           "price": 18.0,
           "retailer": "amazon",
           "query": "korean water gel cream",
-          "src": "amazon.com US$18.00"
+          "src": "amazon.com US$18.00",
+          "url": "https://www.amazon.com/dp/B0BJPJGG13?tag=kim09f4-20"
         },
         "note": "The red rice moisturizer Hanyul makes for a firmer, hydrated glow. Beauty of Joseon's Red Bean Water Gel is the $22.00-cheaper hydrating face cream in this edit.",
         "matchScore": "76% Formula Match",
@@ -31187,7 +31266,8 @@ const LOOKS = [
           "price": 17.49,
           "retailer": "amazon",
           "query": "round lab birch juice sunscreen",
-          "src": "amazon.com US$17.49"
+          "src": "amazon.com US$17.49",
+          "url": "https://www.amazon.com/dp/B0DJGWH3TC?tag=kim09f4-20"
         },
         "note": "The vegan calming sun cream from Make P:rem's UV Defense Me line for sensitive skin. Round Lab's Birch Juice Mild-up UV LOCK SPF 50+ — 1.69 fl oz is the $7.50-cheaper daily sunscreen in this edit.",
         "matchScore": "82% Finish Match",
@@ -32767,7 +32847,8 @@ const LOOKS = [
           "price": 6.0,
           "retailer": "amazon",
           "query": "cream blush",
-          "src": "amazon.com US$6.00"
+          "src": "amazon.com US$6.00",
+          "url": "https://www.amazon.com/dp/B088W7L534?tag=kim09f4-20"
         },
         "note": "The Sheer Blur Pot from Banila Co's Baby Glam holiday edition is the blush she keeps using all through the video. e.l.f.'s Monochromatic Multi Stick — Dazzling Peony is the $7.04-cheaper cream-to-powder blush pot in this edit.",
         "matchScore": "76% Finish Match",
@@ -32848,7 +32929,8 @@ const LOOKS = [
           "price": 9.8,
           "retailer": "amazon",
           "query": "cosrx low ph good morning gel cleanser",
-          "src": "amazon.com US$9.80"
+          "src": "amazon.com US$9.80",
+          "url": "https://www.amazon.com/dp/B016NRXO06?tag=kim09f4-20"
         },
         "note": "The gentle gel cleanser that starts Krave's barrier routine is Matcha Hemp. COSRX's Low pH Good Morning Gel Cleanser is the $6.20-cheaper low-pH gel cleanser in this edit.",
         "matchScore": "82% Formula Match",
@@ -33016,7 +33098,8 @@ const LOOKS = [
           "price": 30.0,
           "retailer": "amazon",
           "query": "innisfree green tea seed cream",
-          "src": "amazon.com US$30.00"
+          "src": "amazon.com US$30.00",
+          "url": "https://www.amazon.com/dp/B0CW7M2VBN?tag=kim09f4-20"
         },
         "note": "Plum Plump is the whipped gel cream that holds the glow overnight. innisfree's Green Tea Seed Hyaluronic Cream is the $10.00-cheaper hyaluronic gel cream in this edit.",
         "matchScore": "76% Texture Match",
@@ -33060,7 +33143,8 @@ const LOOKS = [
           "price": 11.07,
           "retailer": "amazon",
           "query": "aha toner",
-          "src": "amazon.com US$11.07"
+          "src": "amazon.com US$11.07",
+          "url": "https://www.amazon.com/dp/B07BYJF7L7?tag=kim09f4-20"
         },
         "note": "The PHA+BHA pore-tight toner is the weekly smoothing step of the watermelon line. SOME BY MI's AHA BHA PHA 30 Days Miracle Toner — 150 ml is the $23.77-cheaper PHA+BHA exfoliating toner in this edit.",
         "matchScore": "80% Formula Match",
@@ -33289,7 +33373,8 @@ const LOOKS = [
           "price": 17.99,
           "retailer": "amazon",
           "query": "korean oil cleanser",
-          "src": "amazon.com US$17.99"
+          "src": "amazon.com US$17.99",
+          "url": "https://www.amazon.com/dp/B0CW7LGBB6?tag=kim09f4-20"
         },
         "note": "All Clean Balm Mandarin is the sherbet cleansing balm that melts makeup and sunscreen. Banila Co's Clean it Zero Original Cleansing Balm — 100 ml is the $2.01-cheaper cleansing balm, but a smaller size: $0.18/ml against $0.17/ml for Heimish's 120 ml.",
         "matchScore": "82% Formula Match",
@@ -33584,7 +33669,8 @@ const LOOKS = [
           "price": 14.7,
           "retailer": "amazon",
           "query": "korean peptide serum",
-          "src": "amazon.com US$14.70"
+          "src": "amazon.com US$14.70",
+          "url": "https://www.amazon.com/dp/B0CCJ3SRB9?tag=kim09f4-20"
         },
         "note": "The Bichup Ultimate Recovery Youth Serum is the first-step anti-aging serum of the gifting set. COSRX's Peptide Collagen Serum Toner — 5.07 fl oz is the $150.30-cheaper first-step youth serum in this edit.",
         "matchScore": "70% Formula Match",
