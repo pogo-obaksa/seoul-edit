@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261230f";
+const ASSET_V = "20261230g";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -12729,7 +12729,8 @@ const LOOKS = [
         "price": 8.98,
         "retailer": "amazon",
         "query": "maybelline fit me loose powder",
-        "src": "amazon.com US$8.98"
+        "src": "amazon.com US$8.98",
+        "url": "https://www.amazon.com/dp/B06XDZ93P5?tag=kim09f4-20"
       },
       "note": "The blur-finish pact she presses into the T-zone to set the base. Maybelline's loose powder is the $6-cheaper setting powder.",
       "matchScore": "80% Finish Match",
@@ -12751,7 +12752,8 @@ const LOOKS = [
         "price": 7,
         "retailer": "amazon",
         "query": "elf camo liquid blush",
-        "src": "Amazon search, Dec 2026 range"
+        "src": "Amazon search, Dec 2026 range",
+        "url": "https://www.amazon.com/dp/B0CPFVVRSY?tag=kim09f4-20"
       },
       "note": "The soft, milky powder blush she presses high on the cheeks for the festive flush. e.l.f.'s Camo Liquid Blush is the $0.59-cheaper rosy flush.",
       "matchScore": "82% Shade Match",
@@ -12795,7 +12797,8 @@ const LOOKS = [
         "price": 9.86,
         "retailer": "amazon",
         "query": "nyx micro brow pencil",
-        "src": "amazon.com US$9.86"
+        "src": "amazon.com US$9.86",
+        "url": "https://www.amazon.com/dp/B00WZRJSPY?tag=kim09f4-20"
       },
       "note": "A flat-edged pencil she uses to draw the brow front and lift the arch. NYX Micro Brow is the $6-cheaper fine-tip swap.",
       "matchScore": "84% Shade Match",
@@ -12817,7 +12820,8 @@ const LOOKS = [
         "price": 9.39,
         "retailer": "amazon",
         "query": "korean mascara",
-        "src": "amazon.com US$9.39"
+        "src": "amazon.com US$9.39",
+        "url": "https://www.amazon.com/dp/B0D34BYX7J?tag=kim09f4-20"
       },
       "note": "The slim curling mascara that separates her holiday lashes without clumping. CLIO's Kill Lash is the $10-cheaper waterproof lash coat.",
       "matchScore": "82% Wand Match",
@@ -12862,7 +12866,8 @@ const LOOKS = [
         "price": 10.0,
         "retailer": "amazon",
         "query": "elf halo glow beauty wand",
-        "src": "amazon.com US$10.00"
+        "src": "amazon.com US$10.00",
+        "url": "https://www.amazon.com/dp/B0C6V67KJW?tag=kim09f4-20"
       },
       "note": "The pale rose-gold highlighter Haeni taps on the cheekbone and nose tip. e.l.f.'s Halo Glow wand is the $35-cheaper liquid alternative.",
       "matchScore": "78% Finish Match",
@@ -12906,7 +12911,8 @@ const LOOKS = [
         "price": 16.99,
         "retailer": "amazon",
         "query": "korean contour shading",
-        "src": "amazon.com US$16.99"
+        "src": "amazon.com US$16.99",
+        "url": "https://www.amazon.com/dp/B01M345Z4K?tag=kim09f4-20"
       },
       "note": "The cool, soft-focus shading she brushes along the nose bridge and jaw. Too Cool For School's Rodin shading is the $2-cheaper cult powder.",
       "matchScore": "84% Shade Match",
@@ -12928,7 +12934,8 @@ const LOOKS = [
         "price": 8.0,
         "retailer": "amazon",
         "query": "eyeshadow primer",
-        "src": "amazon.com US$8.00"
+        "src": "amazon.com US$8.00",
+        "url": "https://www.amazon.com/dp/B0D3FGFBGQ?tag=kim09f4-20"
       },
       "note": "The nude eye primer that keeps the shimmer crease-free through the party. e.l.f.'s Lock It Down is the $8-cheaper eyeshadow base.",
       "matchScore": "82% Formula Match",
@@ -13009,7 +13016,8 @@ const LOOKS = [
         "price": 6.97,
         "retailer": "amazon",
         "query": "dry shampoo",
-        "src": "amazon.com US$6.97"
+        "src": "amazon.com US$6.97",
+        "url": "https://www.amazon.com/dp/B0CWNJ75X1?tag=kim09f4-20"
       },
       "note": "The aerosol-free root refresher Minsco shakes through the scalp on busy mornings. MONDAY's keratin dry shampoo is the $13-cheaper oil-absorber.",
       "matchScore": "82% Formula Match",
@@ -13031,7 +13039,8 @@ const LOOKS = [
         "price": 9.92,
         "retailer": "amazon",
         "query": "leave in hair treatment",
-        "src": "amazon.com US$9.92"
+        "src": "amazon.com US$9.92",
+        "url": "https://www.amazon.com/dp/B0DVBJFLCV?tag=kim09f4-20"
       },
       "note": "The leave-in ampoule she works into the ends to kill dry frizz in one step. As I Am's bond leave-in is the $6-cheaper smoothing cream.",
       "matchScore": "80% Formula Match",
@@ -13075,7 +13084,8 @@ const LOOKS = [
         "price": 8.99,
         "retailer": "amazon",
         "query": "hair brush",
-        "src": "amazon.com US$8.99"
+        "src": "amazon.com US$8.99",
+        "url": "https://www.amazon.com/dp/B0DMZT3JT2?tag=kim09f4-20"
       },
       "note": "The light detangling brush she uses to pull the ampoule evenly through the ends. Wet Brush's Original Detangler is the $5-cheaper flexible-bristle brush.",
       "matchScore": "86% Tool Match",
@@ -13922,7 +13932,8 @@ const LOOKS = [
         "price": 14.1,
         "retailer": "amazon",
         "query": "korean gel cream",
-        "src": "amazon.com US$14.10"
+        "src": "amazon.com US$14.10",
+        "url": "https://www.amazon.com/dp/B073JBWN86?tag=kim09f4-20"
       },
       "note": "The light stonecrop-hyaluron gel cream that calms and plumps. IsNtree's Hyaluronic Acid Aqua Gel Cream is the $0.30-cheaper hydrating swap.",
       "matchScore": "80% Texture Match",
@@ -13944,7 +13955,8 @@ const LOOKS = [
         "price": 9.12,
         "retailer": "amazon",
         "query": "exfoliating toner pads",
-        "src": "amazon.com US$9.12"
+        "src": "amazon.com US$9.12",
+        "url": "https://www.amazon.com/dp/B0G26M3ZCK?tag=kim09f4-20"
       },
       "note": "The soothing toner pad she leaves on red cheeks for three minutes. Thayers' 2% AHA pad is the $17-cheaper toner-pad swap.",
       "matchScore": "76% Formula Match",
@@ -13966,7 +13978,8 @@ const LOOKS = [
         "price": 13.96,
         "retailer": "amazon",
         "query": "korean peeling pad",
-        "src": "amazon.com US$13.96"
+        "src": "amazon.com US$13.96",
+        "url": "https://www.amazon.com/dp/B0B8YRG9ZT?tag=kim09f4-20"
       },
       "note": "The little heartleaf pads she sticks on blemishes overnight. celimax's Ji.Woo.Gae Heartleaf BHA Peeling Pad is the $0.44-cheaper calming pad.",
       "matchScore": "78% Formula Match",
@@ -14269,7 +14282,8 @@ const LOOKS = [
         "price": 7,
         "retailer": "amazon",
         "query": "elf lash n roll mascara",
-        "src": "amazon.com US$7.00"
+        "src": "amazon.com US$7.00",
+        "url": "https://www.amazon.com/dp/B0BT1PMM5J?tag=kim09f4-20"
       },
       "note": "The waterproof fibre mascara that holds a curl all day. e.l.f.'s Lash ’N Roll mascara is the $2.39-cheaper volume swap.",
       "matchScore": "80% Formula Match",
@@ -14375,7 +14389,8 @@ const LOOKS = [
         "price": 8.99,
         "retailer": "amazon",
         "query": "korean lip balm",
-        "src": "amazon.com US$8.99"
+        "src": "amazon.com US$8.99",
+        "url": "https://www.amazon.com/dp/B0GKNKLZ7K?tag=kim09f4-20"
       },
       "note": "The clear 100% gold-pearl balm that gives bare lips a wet glow. Haruharu's rose peptide balm is the $1-cheaper glossy Korean lip balm.",
       "matchScore": "82% Finish Match",
@@ -14441,7 +14456,8 @@ const LOOKS = [
         "price": 8,
         "retailer": "amazon",
         "query": "elf glow reviver lip oil",
-        "src": "amazon.com US$8.00 (list)"
+        "src": "amazon.com US$8.00 (list)",
+        "url": "https://www.amazon.com/dp/B0CMJZ8G6Y?tag=kim09f4-20"
       },
       "note": "The mauve-pink dazzle tint with blue opal pearls for a cool glassy lip. e.l.f.'s Glow Reviver Lip Oil is the $2-cheaper glossy swap.",
       "matchScore": "78% Finish Match",
@@ -15859,7 +15875,8 @@ const LOOKS = [
           "price": 8.0,
           "retailer": "amazon",
           "query": "elf hydrating camo concealer",
-          "src": "amazon.com US$8.00"
+          "src": "amazon.com US$8.00",
+          "url": "https://www.amazon.com/dp/B07ZR1DXGX?tag=kim09f4-20"
         },
         "note": "The light beige concealer she dots under the eye before powder, so the glitter above stays the focus. e.l.f.'s Hydrating Camo is the $32-cheaper skin-like swap.",
         "matchScore": "80% Formula Match",
@@ -15881,7 +15898,8 @@ const LOOKS = [
           "price": 8.98,
           "retailer": "amazon",
           "query": "maybelline fit me loose powder",
-          "src": "amazon.com US$8.98"
+          "src": "amazon.com US$8.98",
+          "url": "https://www.amazon.com/dp/B06XDX6YGD?tag=kim09f4-20"
         },
         "note": "She presses this cool lavender powder under the eyes and on the cheeks to cancel sallow tones before the glitter. Fit Me loose powder is the $39-cheaper setting step.",
         "matchScore": "76% Tone Match",
@@ -15903,7 +15921,8 @@ const LOOKS = [
           "price": 8.0,
           "retailer": "amazon",
           "query": "elf putty blush",
-          "src": "amazon.com US$8.00"
+          "src": "amazon.com US$8.00",
+          "url": "https://www.amazon.com/dp/B08T7FGVXD?tag=kim09f4-20"
         },
         "note": "A milky pink cream blush tapped high on the cheek so the sheer glitter on the lids has a soft flush under it. e.l.f. Putty Blush is the $3-cheaper cream-to-powder match.",
         "matchScore": "84% Shade Match",
@@ -16059,7 +16078,8 @@ const LOOKS = [
           "price": 8.88,
           "retailer": "amazon",
           "query": "peripera ink mood glowy tint",
-          "src": "amazon.com US$8.88"
+          "src": "amazon.com US$8.88",
+          "url": "https://www.amazon.com/dp/B0GFGXPY9H?tag=kim09f4-20"
         },
         "note": "The juicy strawberry-milk tint she layers as the base of a glassy holiday lip. Peripera Ink Mood Glowy Tint is the $2-cheaper Korean glow tint.",
         "matchScore": "86% Formula Match",
@@ -16081,7 +16101,8 @@ const LOOKS = [
           "price": 5.97,
           "retailer": "amazon",
           "query": "nyx butter gloss",
-          "src": "amazon.com US$5.97"
+          "src": "amazon.com US$5.97",
+          "url": "https://www.amazon.com/dp/B00ICU1JIC?tag=kim09f4-20"
         },
         "note": "The clear crystal gloss she presses over the tint and on the centre of the lid for a light-catching wet finish. NYX Butter Gloss is the $16-cheaper glossy topper.",
         "matchScore": "78% Finish Match",
@@ -17442,7 +17463,8 @@ const LOOKS = [
           "price": 16.88,
           "retailer": "amazon",
           "query": "korean bubble pore mask",
-          "src": "amazon.com US$16.88"
+          "src": "amazon.com US$16.88",
+          "url": "https://www.amazon.com/dp/B0DSZJNTWV?tag=kim09f4-20"
         },
         "note": "The two-step mask she leaves on overnight; the bubbles lift blackheads while the barrier gel keeps the skin calm. P.CALM's Holy Basil bubble mask is the $7-cheaper pore mask.",
         "matchScore": "80% Formula Match",
@@ -17641,7 +17663,8 @@ const LOOKS = [
           "price": 12,
           "retailer": "amazon",
           "query": "celimax real cica soothing cream",
-          "src": "amazon.com US$12.00 (list US$20.00, Dec 23, 2026)"
+          "src": "amazon.com US$12.00 (list US$20.00, Dec 23, 2026)",
+          "url": "https://www.amazon.com/dp/B0B3RR9WQH?tag=kim09f4-20"
         },
         "note": "A lightweight heartleaf tube she carries in the bag to calm sudden redness and heat. celimax's Real Cica Soothing Cream is the $3.30-cheaper cica calming swap, but a smaller size: 50 ml at $0.24/ml against $0.20/ml for Abib's 75 ml tube.",
         "matchScore": "82% Formula Match",
@@ -19368,7 +19391,8 @@ const LOOKS = [
           "price": 8.99,
           "retailer": "amazon",
           "query": "cluster lashes natural",
-          "src": "amazon.com US$8.99"
+          "src": "amazon.com US$8.99",
+          "url": "https://www.amazon.com/dp/B0G4LFJQQZ?tag=kim09f4-20"
         },
         "note": "The wispy natural cluster lashes she adds only to the outer corner for a softly elongated eye. The Amazon cluster kit is the $2-cheaper pre-glued set.",
         "matchScore": "80% Match",
@@ -19390,7 +19414,8 @@ const LOOKS = [
           "price": 5.97,
           "retailer": "amazon",
           "query": "nyx butter gloss",
-          "src": "amazon.com US$5.97"
+          "src": "amazon.com US$5.97",
+          "url": "https://www.amazon.com/dp/B00ICU1JIC?tag=kim09f4-20"
         },
         "note": "The syrupy latte-nude gloss she layers on the centre of the lip for a plush, expensive finish. NYX Butter Gloss in Praline is the $5-cheaper warm nude.",
         "matchScore": "82% Shade Match",
@@ -19674,7 +19699,8 @@ const LOOKS = [
           "price": 8.99,
           "retailer": "amazon",
           "query": "cluster lashes natural",
-          "src": "amazon.com US$8.99"
+          "src": "amazon.com US$8.99",
+          "url": "https://www.amazon.com/dp/B0G4LFJQQZ?tag=kim09f4-20"
         },
         "note": "The soft-brown self-adhesive lashes she places under the outer corner for a feathery party eye. The Amazon lash-cluster kit is the $5-cheaper DIY set that needs glue.",
         "matchScore": "80% Match",
@@ -19826,7 +19852,8 @@ const LOOKS = [
           "price": 11.97,
           "retailer": "amazon",
           "query": "good molecules hyaluronic acid serum",
-          "src": "amazon.com US$11.97"
+          "src": "amazon.com US$11.97",
+          "url": "https://www.amazon.com/dp/B08RD9ZZT7?tag=kim09f4-20"
         },
         "note": "The viral mixsoon essence: a thick, jelly-like fermented bean essence that sloughs dead skin and floods hydration in one step. Good Molecules' hyaluronic serum is the $10-cheaper hydrating slip.",
         "matchScore": "78% Formula Match",
@@ -19871,7 +19898,8 @@ const LOOKS = [
           "price": 9.0,
           "retailer": "amazon",
           "query": "the inkey list oat cleansing balm",
-          "src": "amazon.com US$9.00"
+          "src": "amazon.com US$9.00",
+          "url": "https://www.amazon.com/dp/B0H1MYWNHP?tag=kim09f4-20"
         },
         "note": "A lightweight bean-oil cleanser that melts sunscreen and makeup without stripping. The INKEY List's oat cleansing balm is the $9-cheaper gentle first cleanser.",
         "matchScore": "80% Formula Match",
@@ -19893,7 +19921,8 @@ const LOOKS = [
           "price": 13.96,
           "retailer": "amazon",
           "query": "korean peeling pad",
-          "src": "amazon.com US$13.96"
+          "src": "amazon.com US$13.96",
+          "url": "https://www.amazon.com/dp/B07MG4J44D?tag=kim09f4-20"
         },
         "note": "The soft cotton pad soaked in bean extract for a quick gentle exfoliating toner step. celimax's heartleaf peeling pad is the $9-cheaper Korean pad with BHA.",
         "matchScore": "80% Routine Match",
@@ -20200,7 +20229,8 @@ const LOOKS = [
           "price": 13.96,
           "retailer": "amazon",
           "query": "korean peeling pad",
-          "src": "amazon.com US$13.96"
+          "src": "amazon.com US$13.96",
+          "url": "https://www.amazon.com/dp/B07MG4J44D?tag=kim09f4-20"
         },
         "note": "The PHA-soaked pads that wipe away dead skin on the nose and chin in one swipe. celimax's heartleaf BHA pad is the $1-cheaper Korean peeling pad.",
         "matchScore": "82% Routine Match",
@@ -20332,7 +20362,8 @@ const LOOKS = [
           "price": 9.0,
           "retailer": "amazon",
           "query": "the ordinary glycolic acid 7% toner",
-          "src": "amazon.com US$9.00"
+          "src": "amazon.com US$9.00",
+          "url": "https://www.amazon.com/dp/B0DMTDN158?tag=kim09f4-20"
         },
         "note": "A galactomyces ferment toner that gently clears dead skin and keeps pores clean. The Ordinary's glycolic toner is the $5-cheaper exfoliating toner.",
         "matchScore": "78% Formula Match",
@@ -20377,7 +20408,8 @@ const LOOKS = [
           "price": 11.97,
           "retailer": "amazon",
           "query": "good molecules hyaluronic acid serum",
-          "src": "amazon.com US$11.97"
+          "src": "amazon.com US$11.97",
+          "url": "https://www.amazon.com/dp/B08RD9ZZT7?tag=kim09f4-20"
         },
         "note": "An overnight bifida ferment serum that repairs and plumps the barrier while you sleep. Good Molecules' hyaluronic serum is the $6-cheaper hydrating night serum.",
         "matchScore": "78% Formula Match",
@@ -20399,7 +20431,8 @@ const LOOKS = [
           "price": 6.5,
           "retailer": "amazon",
           "query": "pha toner",
-          "src": "amazon.com US$6.50"
+          "src": "amazon.com US$6.50",
+          "url": "https://www.amazon.com/dp/B08S581RXJ?tag=kim09f4-20"
         },
         "note": "The milky ampoule toner that adds a layer of bifida biome and ceramides before the serum. Minimalist's 3% PHA toner is the $4-cheaper gentle hydrating toner.",
         "matchScore": "76% Formula Match",
@@ -20421,7 +20454,8 @@ const LOOKS = [
           "price": 14.1,
           "retailer": "amazon",
           "query": "korean gel cream",
-          "src": "amazon.com US$14.10"
+          "src": "amazon.com US$14.10",
+          "url": "https://www.amazon.com/dp/B073JBWN86?tag=kim09f4-20"
         },
         "note": "The watery gel-cream packed with bifida biome that seals in the ferment routine without heaviness. IsNtree's hyaluronic aqua gel cream is the $2-cheaper Korean gel moisturizer.",
         "matchScore": "80% Formula Match",
@@ -20530,7 +20564,8 @@ const LOOKS = [
           "price": 17.99,
           "retailer": "amazon",
           "query": "illiyoon ceramide ato cream",
-          "src": "amazon.com US$17.99"
+          "src": "amazon.com US$17.99",
+          "url": "https://www.amazon.com/dp/B0CQ4XZNQF?tag=kim09f4-20"
         },
         "note": "The thick rice-bran cream with ceramide that locks in the serum for a squishy glass finish. Illiyoon's Ceramide Ato cream is the $9-cheaper Korean barrier cream.",
         "matchScore": "80% Formula Match",
@@ -20574,7 +20609,8 @@ const LOOKS = [
           "price": 14.39,
           "retailer": "amazon",
           "query": "korean clay mask",
-          "src": "amazon.com US$14.39"
+          "src": "amazon.com US$14.39",
+          "url": "https://www.amazon.com/dp/B0CPDBW579?tag=kim09f4-20"
         },
         "note": "The sticky honey mask that leaves skin soft and glazed after a wash-off. FULLY's green tomato clay mask is the $6-cheaper Korean wash-off mask.",
         "matchScore": "72% Formula Match",
@@ -21039,7 +21075,8 @@ const LOOKS = [
           "price": 14.1,
           "retailer": "amazon",
           "query": "korean gel cream",
-          "src": "amazon.com US$14.10"
+          "src": "amazon.com US$14.10",
+          "url": "https://www.amazon.com/dp/B073JBWN86?tag=kim09f4-20"
         },
         "note": "A five-ceramide cream that seals the barrier without a greasy finish. IsNtree's hyaluronic aqua gel cream is the $2-cheaper Korean gel moisturizer.",
         "matchScore": "80% Formula Match",
@@ -21084,7 +21121,8 @@ const LOOKS = [
           "price": 9.9,
           "retailer": "amazon",
           "query": "retinol serum",
-          "src": "amazon.com US$9.90"
+          "src": "amazon.com US$9.90",
+          "url": "https://www.amazon.com/dp/B0779YGB2G?tag=kim09f4-20"
         },
         "note": "A gentle nightly retinol serum wrapped in black rice for texture and fine lines. The Ordinary's Retinol 1% in Squalane is the $5-cheaper evening retinol.",
         "matchScore": "80% Formula Match",
@@ -21170,7 +21208,8 @@ const LOOKS = [
           "price": 9.9,
           "retailer": "amazon",
           "query": "retinol serum",
-          "src": "amazon.com US$9.90"
+          "src": "amazon.com US$9.90",
+          "url": "https://www.amazon.com/dp/B0779YGB2G?tag=kim09f4-20"
         },
         "note": "The viral retinal booster that tightens and smooths in one thin layer. The Ordinary's Retinol 1% in Squalane is the $5-cheaper evening retinol.",
         "matchScore": "80% Formula Match",
@@ -21192,7 +21231,8 @@ const LOOKS = [
           "price": 11.97,
           "retailer": "amazon",
           "query": "good molecules hyaluronic acid serum",
-          "src": "amazon.com US$11.97"
+          "src": "amazon.com US$11.97",
+          "url": "https://www.amazon.com/dp/B08RD9ZZT7?tag=kim09f4-20"
         },
         "note": "The noni-fruit ampoule that hydrates and soothes tired skin before the retinal. Good Molecules' hyaluronic serum is the $5-cheaper hydrating layer.",
         "matchScore": "78% Formula Match",
@@ -21214,7 +21254,8 @@ const LOOKS = [
           "price": 17.99,
           "retailer": "amazon",
           "query": "illiyoon ceramide ato cream",
-          "src": "amazon.com US$17.99"
+          "src": "amazon.com US$17.99",
+          "url": "https://www.amazon.com/dp/B0CQ4XZNQF?tag=kim09f4-20"
         },
         "note": "The five-ceramide cream that wraps the skin like a second layer after retinal. Illiyoon's Ceramide Ato cream is the $1-cheaper Korean ceramide cream.",
         "matchScore": "82% Formula Match",
@@ -21391,7 +21432,8 @@ const LOOKS = [
           "price": 14.3,
           "retailer": "amazon",
           "query": "isntree hyaluronic acid watery sun gel",
-          "src": "amazon.com US$14.30"
+          "src": "amazon.com US$14.30",
+          "url": "https://www.amazon.com/dp/B0C7B55GS3?tag=kim09f4-20"
         },
         "note": "The gentle SPF 50 daily sunscreen that doubles as a moisturizer on sensitive skin. IsNtree's hyaluronic daily sun gel is the $1.60-cheaper Korean sun gel (SPF 30), but a smaller size: 1.69 fl oz at $0.29/ml against $0.27/ml for Purito's 2.02 fl oz.",
         "matchScore": "80% Formula Match",
@@ -23185,7 +23227,8 @@ const LOOKS = [
           "price": 6.0,
           "retailer": "amazon",
           "query": "cream blush",
-          "src": "amazon.com US$6.00"
+          "src": "amazon.com US$6.00",
+          "url": "https://www.amazon.com/dp/B088W7L534?tag=kim09f4-20"
         },
         "note": "The velvet lip-and-cheek mousse she blurs over the centre of the lip for a soft-matte rose finish. e.l.f.'s Multi Stick is the $29-cheaper two-way cream.",
         "matchScore": "78% Finish Match",
@@ -23339,7 +23382,8 @@ const LOOKS = [
           "price": 10.97,
           "retailer": "amazon",
           "query": "cerave hydrating facial cleanser",
-          "src": "amazon.com US$10.97"
+          "src": "amazon.com US$10.97",
+          "url": "https://www.amazon.com/dp/B00D7BZJ3C?tag=kim09f4-20"
         },
         "note": "The gentle milky cleanser with yam root extract that leaves the barrier intact after a long day. CeraVe's Hydrating Cleanser is the $8-cheaper non-foaming wash in a bigger 8oz bottle.",
         "matchScore": "82% Formula Match",
@@ -23361,7 +23405,8 @@ const LOOKS = [
           "price": 9.99,
           "retailer": "amazon",
           "query": "tocobo bio watery sun cream",
-          "src": "amazon.com US$9.99"
+          "src": "amazon.com US$9.99",
+          "url": "https://www.amazon.com/dp/B0F67GLF54?tag=kim09f4-20"
         },
         "note": "The no-white-cast watery sun gel Isntree is known for, light enough to wear over the emulsion. TOCOBO's Bio Watery Sunscreen is the $7-cheaper watery SPF 50.",
         "matchScore": "84% Finish Match",
@@ -23469,7 +23514,8 @@ const LOOKS = [
           "price": 14.1,
           "retailer": "amazon",
           "query": "isntree hyaluronic acid moist cream",
-          "src": "amazon.com US$14.10"
+          "src": "amazon.com US$14.10",
+          "url": "https://www.amazon.com/dp/B073JBWN86?tag=kim09f4-20"
         },
         "note": "The ceramide-and-hyaluronic cream for skin that turns red easily in winter. IsNtree's hyaluronic Aqua Gel Cream is the $5.90-cheaper gel that hydrates the same sensitive barrier.",
         "matchScore": "80% Formula Match",
@@ -23491,7 +23537,8 @@ const LOOKS = [
           "price": 11.97,
           "retailer": "amazon",
           "query": "good molecules hyaluronic acid serum",
-          "src": "amazon.com US$11.97"
+          "src": "amazon.com US$11.97",
+          "url": "https://www.amazon.com/dp/B08RD9ZZT7?tag=kim09f4-20"
         },
         "note": "The thick, sticky hydrating ampoule PKY sells as a minimal-ingredient deep moisture hit. Good Molecules' Hyaluronic Acid Serum is the $14-cheaper hydrating serum in a 2.5 oz bottle.",
         "matchScore": "80% Formula Match",
@@ -23536,7 +23583,8 @@ const LOOKS = [
           "price": 15.97,
           "retailer": "amazon",
           "query": "cetaphil moisturizing cream",
-          "src": "amazon.com US$15.97"
+          "src": "amazon.com US$15.97",
+          "url": "https://www.amazon.com/dp/B099N1LC4R?tag=kim09f4-20"
         },
         "note": "The ceramide cream PKY formulated for babies and very dry skin, safe enough for the whole family. Cetaphil's Moisturizing Cream is the $2-cheaper fragrance-free tub in a much larger 20oz size.",
         "matchScore": "78% Formula Match",
@@ -23913,7 +23961,8 @@ const LOOKS = [
           "price": 13.96,
           "retailer": "amazon",
           "query": "celimax heartleaf blemish soothing pad",
-          "src": "amazon.com US$13.96"
+          "src": "amazon.com US$13.96",
+          "url": "https://www.amazon.com/dp/B07MG4J44D?tag=kim09f4-20"
         },
         "note": "The pre-soaked brightening pad Dr.G sells for a quick smoothing swipe before moisturiser. celimax's Heartleaf BHA Peeling Pad is the $8-cheaper Korean pad with a similar 60-count jar.",
         "matchScore": "80% Routine Match",
@@ -23999,7 +24048,8 @@ const LOOKS = [
           "price": 17.99,
           "retailer": "amazon",
           "query": "ceramide cream",
-          "src": "amazon.com US$17.99"
+          "src": "amazon.com US$17.99",
+          "url": "https://www.amazon.com/dp/B0CQ4XZNQF?tag=kim09f4-20"
         },
         "note": "The ceramide-and-panthenol cream that is Dr.Jart+'s winter hero for a flaky, sore barrier. Illiyoon's Ceramide Ato Concentrate Cream is the $18-cheaper ceramide cream Koreans swear by.",
         "matchScore": "84% Formula Match",
@@ -24089,7 +24139,8 @@ const LOOKS = [
           "price": 14.1,
           "retailer": "amazon",
           "query": "isntree hyaluronic acid moist cream",
-          "src": "amazon.com US$14.10"
+          "src": "amazon.com US$14.10",
+          "url": "https://www.amazon.com/dp/B073JBWN86?tag=kim09f4-20"
         },
         "note": "The ectoin-infused richer ceramidin cream for skin that is too dry even for the original. IsNtree's hyaluronic Aqua Gel Cream is the $34-cheaper hydrating cream for a winter barrier.",
         "matchScore": "76% Formula Match",
@@ -24554,7 +24605,8 @@ const LOOKS = [
           "price": 18.96,
           "retailer": "amazon",
           "query": "ceramide cream",
-          "src": "amazon.com US$18.96"
+          "src": "amazon.com US$18.96",
+          "url": "https://www.amazon.com/dp/B00TTD9BRC?tag=kim09f4-20"
         },
         "note": "The thick ceramide cream in the big squeeze tube that dry and sensitive skin can use head to toe. CeraVe's Moisturizing Cream is the $6-cheaper ceramide tub in an even larger 19oz size.",
         "matchScore": "84% Formula Match",
@@ -24576,7 +24628,8 @@ const LOOKS = [
           "price": 14.97,
           "retailer": "amazon",
           "query": "cerave moisturizing lotion",
-          "src": "amazon.com US$14.97"
+          "src": "amazon.com US$14.97",
+          "url": "https://www.amazon.com/dp/B000YJ2SLG?tag=kim09f4-20"
         },
         "note": "The lightweight ceramide lotion Illiyoon makes for a whole-body barrier routine. CeraVe's Daily Moisturizing Lotion is the $10-cheaper ceramide lotion in a 12oz bottle.",
         "matchScore": "84% Formula Match",
@@ -24598,7 +24651,8 @@ const LOOKS = [
           "price": 14.1,
           "retailer": "amazon",
           "query": "isntree hyaluronic acid moist cream",
-          "src": "amazon.com US$14.10"
+          "src": "amazon.com US$14.10",
+          "url": "https://www.amazon.com/dp/B073JBWN86?tag=kim09f4-20"
         },
         "note": "The cooling gel version of the ato line for skin that feels hot and irritated under a cream. IsNtree's hyaluronic Aqua Gel Cream is the $11-cheaper cooling gel moisturiser.",
         "matchScore": "80% Formula Match",
