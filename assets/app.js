@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261230c";
+const ASSET_V = "20261230d";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -9511,7 +9511,8 @@ const LOOKS = [
         "price": 14.1,
         "retailer": "amazon",
         "query": "korean gel cream",
-        "src": "amazon.com US$14.10"
+        "src": "amazon.com US$14.10",
+        "url": "https://www.amazon.com/dp/B073JBWN86?tag=kim09f4-20"
       },
       "note": "A gel-cream that seals the ampoule in without a heavy film. IsNtree's Hyaluronic Acid Aqua Gel Cream is the $1.89-cheaper hydrating swap.",
       "matchScore": "78% Formula Match",
@@ -9556,7 +9557,8 @@ const LOOKS = [
         "price": 9.8,
         "retailer": "amazon",
         "query": "cosrx low ph good morning gel cleanser",
-        "src": "amazon.com US$9.80"
+        "src": "amazon.com US$9.80",
+        "url": "https://www.amazon.com/dp/B016NRXO06?tag=kim09f4-20"
       },
       "note": "A low-pH gel cleanser that starts the brightening routine without stripping. COSRX's Low pH gel is the $4-cheaper everyday gel for sensitive skin.",
       "matchScore": "84% Formula Match",
@@ -9724,7 +9726,8 @@ const LOOKS = [
         "price": 16.0,
         "retailer": "amazon",
         "query": "laneige cream skin refiner",
-        "src": "amazon.com US$16.00"
+        "src": "amazon.com US$16.00",
+        "url": "https://www.amazon.com/dp/B09P54X2NS?tag=kim09f4-20"
       },
       "note": "A milky toner with visible ceramide capsules that preps the skin for the cream. Laneige's Cream Skin Refiner is the $3-cheaper milky toner.",
       "matchScore": "82% Formula Match",
@@ -9746,7 +9749,8 @@ const LOOKS = [
         "price": 9.9,
         "retailer": "amazon",
         "query": "korean mist serum",
-        "src": "amazon.com US$9.90"
+        "src": "amazon.com US$9.90",
+        "url": "https://www.amazon.com/dp/B0FPPKK2Z5?tag=kim09f4-20"
       },
       "note": "A bi-phase barrier mist to re-seal skin midday without touch-ups. medicube's PDRN jelly mist is the $14-cheaper glow mist.",
       "matchScore": "78% Formula Match",
@@ -9828,7 +9832,8 @@ const LOOKS = [
         "price": 14.6,
         "retailer": "amazon",
         "query": "medicube zero pore pad",
-        "src": "amazon.com US$14.60"
+        "src": "amazon.com US$14.60",
+        "url": "https://www.amazon.com/dp/B09V7Z4TJG?tag=kim09f4-20"
       },
       "note": "The #1 pad of the 2026 awards: a madecassoside-soaked pad that calms redness and fades post-blemish marks. medicube's Zero Pore Pad is the $3-cheaper pore-clearing pad.",
       "matchScore": "82% Formula Match",
@@ -9850,7 +9855,8 @@ const LOOKS = [
         "price": 14.6,
         "retailer": "amazon",
         "query": "medicube zero pore pad",
-        "src": "amazon.com US$14.60"
+        "src": "amazon.com US$14.60",
+        "url": "https://www.amazon.com/dp/B09V7Z4TJG?tag=kim09f4-20"
       },
       "note": "A bouncy collagen-ampoule pad for a plumped morning face — leave it on the cheeks for ten minutes. medicube's Zero Pore Pad is the other $14 pad to rotate in.",
       "matchScore": "78% Formula Match",
@@ -9872,7 +9878,8 @@ const LOOKS = [
         "price": 14.6,
         "retailer": "amazon",
         "query": "medicube zero pore pad",
-        "src": "amazon.com US$14.60"
+        "src": "amazon.com US$14.60",
+        "url": "https://www.amazon.com/dp/B09V7Z4TJG?tag=kim09f4-20"
       },
       "note": "The oily-skin pad of the line: tea tree and cica to dry down active breakouts. medicube's Zero Pore Pad is the $3-cheaper exfoliating swap.",
       "matchScore": "80% Formula Match",
@@ -9894,7 +9901,8 @@ const LOOKS = [
         "price": 14.6,
         "retailer": "amazon",
         "query": "medicube zero pore pad",
-        "src": "amazon.com US$14.60"
+        "src": "amazon.com US$14.60",
+        "url": "https://www.amazon.com/dp/B09V7Z4TJG?tag=kim09f4-20"
       },
       "note": "The newest pad in the range — salmon PDRN for firmness and glow on tired cheeks. medicube's Zero Pore Pad is the $3-cheaper daily pad to alternate with.",
       "matchScore": "78% Formula Match",
@@ -9998,7 +10006,8 @@ const LOOKS = [
         "price": 13.59,
         "retailer": "amazon",
         "query": "cosrx snail 96 mucin essence",
-        "src": "amazon.com US$13.59"
+        "src": "amazon.com US$13.59",
+        "url": "https://www.amazon.com/dp/B00PBX3L7K?tag=kim09f4-20"
       },
       "note": "The milky-slippery No.3 toner that makes the face look lit after one pad-in. COSRX's snail 96 essence is the $6-cheaper glass-skin layer.",
       "matchScore": "80% Formula Match",
@@ -10020,7 +10029,8 @@ const LOOKS = [
         "price": 9.9,
         "retailer": "amazon",
         "query": "the ordinary hyaluronic acid 2% b5",
-        "src": "amazon.com US$9.90"
+        "src": "amazon.com US$9.90",
+        "url": "https://www.amazon.com/dp/B01MYEZPC8?tag=kim09f4-20"
       },
       "note": "The serum that blurs bumpy texture and leaves the skin soft to the touch. The Ordinary's hyaluronic serum is the $6-cheaper hydration base.",
       "matchScore": "78% Formula Match",
@@ -10042,7 +10052,8 @@ const LOOKS = [
         "price": 14.6,
         "retailer": "amazon",
         "query": "medicube zero pore pad",
-        "src": "amazon.com US$14.60"
+        "src": "amazon.com US$14.60",
+        "url": "https://www.amazon.com/dp/B09V7Z4TJG?tag=kim09f4-20"
       },
       "note": "The tomato-and-egg pore pad that leaves skin glassy and tight in the morning. medicube's Zero Pore Pad is the $5-cheaper pore-clearing pad.",
       "matchScore": "82% Formula Match",
@@ -10064,7 +10075,8 @@ const LOOKS = [
         "price": 6.0,
         "retailer": "amazon",
         "query": "the ordinary niacinamide 10% zinc 1%",
-        "src": "amazon.com US$6.00"
+        "src": "amazon.com US$6.00",
+        "url": "https://www.amazon.com/dp/B01MDTVZTZ?tag=kim09f4-20"
       },
       "note": "The 2026 Olive Young Awards top-10 vitamin shot — glutathione and vitamin C for dark marks. The Ordinary's niacinamide is the $7-cheaper tone brightener.",
       "matchScore": "78% Formula Match",
@@ -10086,7 +10098,8 @@ const LOOKS = [
         "price": 6.0,
         "retailer": "amazon",
         "query": "the ordinary niacinamide 10% zinc 1%",
-        "src": "amazon.com US$6.00"
+        "src": "amazon.com US$6.00",
+        "url": "https://www.amazon.com/dp/B01MDTVZTZ?tag=kim09f4-20"
       },
       "note": "The original No.5 vitamin C serum for dull, sallow days. The Ordinary's niacinamide is the $7-cheaper everyday brightener.",
       "matchScore": "80% Formula Match",
@@ -10167,7 +10180,8 @@ const LOOKS = [
         "price": 14.7,
         "retailer": "amazon",
         "query": "cosrx 6 peptide skin booster serum",
-        "src": "amazon.com US$14.70"
+        "src": "amazon.com US$14.70",
+        "url": "https://www.amazon.com/dp/B0CCJ3SRB9?tag=kim09f4-20"
       },
       "note": "The most popular Reedle Shot level — a cica-and-spicule serum you pat on first after cleansing. COSRX's 6 Peptide booster is the $9-cheaper first-step booster without the tingle.",
       "matchScore": "78% Formula Match",
@@ -10189,7 +10203,8 @@ const LOOKS = [
         "price": 14.6,
         "retailer": "amazon",
         "query": "korean pdrn serum",
-        "src": "amazon.com US$14.60"
+        "src": "amazon.com US$14.60",
+        "url": "https://www.amazon.com/dp/B0DBF65JYY?tag=kim09f4-20"
       },
       "note": "The strongest daily level — 300 for rough, bumpy cheeks and stubborn texture. medicube's PDRN peptide serum is the $11-cheaper firming alternative for sensitive skin.",
       "matchScore": "76% Formula Match",
@@ -10233,7 +10248,8 @@ const LOOKS = [
         "price": 14.6,
         "retailer": "amazon",
         "query": "korean pdrn serum",
-        "src": "amazon.com US$14.60"
+        "src": "amazon.com US$14.60",
+        "url": "https://www.amazon.com/dp/B0DBF65JYY?tag=kim09f4-20"
       },
       "note": "A wild-ginseng-derived PDRN ampoule with cica exosomes for tired, sagging skin. medicube's PDRN Pink Peptide is the $7-cheaper salmon-DNA alternative.",
       "matchScore": "82% Formula Match",
@@ -10255,7 +10271,8 @@ const LOOKS = [
         "price": 16.1,
         "retailer": "amazon",
         "query": "pdrn collagen capsule cream",
-        "src": "amazon.com US$16.10"
+        "src": "amazon.com US$16.10",
+        "url": "https://www.amazon.com/dp/B0DTKCN3Z4?tag=kim09f4-20"
       },
       "note": "A rich capsule cream that seals in the ampoule — the last step of the VT PDRN routine. medicube's capsule cream is the $2-cheaper salmon-DNA balm-cream.",
       "matchScore": "84% Formula Match",
@@ -10337,7 +10354,8 @@ const LOOKS = [
         "price": 10.2,
         "retailer": "amazon",
         "query": "korean lip balm",
-        "src": "amazon.com US$10.20"
+        "src": "amazon.com US$10.20",
+        "url": "https://www.amazon.com/dp/B0FWCF61VF?tag=kim09f4-20"
       },
       "note": "The new jam-glow balm: hyaluronic spheres melt on contact and leave a wet, plumped lip. Anua's PDRN lip serum is the $4-cheaper treatment-gloss hybrid.",
       "matchScore": "84% Finish Match",
@@ -10361,7 +10379,8 @@ const LOOKS = [
         "price": 12.0,
         "retailer": "amazon",
         "query": "korean lip tint",
-        "src": "amazon.com US$12.00"
+        "src": "amazon.com US$12.00",
+        "url": "https://www.amazon.com/dp/B0G4KJG6WH?tag=kim09f4-20"
       },
       "note": "The glassy gel tint that hince is known for — sheer colour with a wet finish. rom&nd's Juicy Lasting Tint is the $5-cheaper fruit-tint version.",
       "matchScore": "84% Formula Match",
@@ -10535,7 +10554,8 @@ const LOOKS = [
         "price": 11.2,
         "retailer": "amazon",
         "query": "romand glasting color gloss",
-        "src": "amazon.com US$11.20"
+        "src": "amazon.com US$11.20",
+        "url": "https://www.amazon.com/dp/B0GSH1QL8N?tag=kim09f4-20"
       },
       "note": "The sheer rose-rosewood gloss that pairs over the Kiss Proof Gloss. rom&nd's Cream Nude gloss is the $3-cheaper creamy topper.",
       "matchScore": "84% Formula Match",
@@ -10559,7 +10579,8 @@ const LOOKS = [
         "price": 12.0,
         "retailer": "amazon",
         "query": "korean lip tint",
-        "src": "amazon.com US$12.00"
+        "src": "amazon.com US$12.00",
+        "url": "https://www.amazon.com/dp/B0G4KJG6WH?tag=kim09f4-20"
       },
       "note": "A soft-matte tint for the days you want colour without shine — light, powdery and buildable. rom&nd's Juicy Lasting Tint is the $10-cheaper glossy alternative.",
       "matchScore": "78% Formula Match",
@@ -10665,7 +10686,8 @@ const LOOKS = [
         "price": 10.2,
         "retailer": "amazon",
         "query": "korean lip balm",
-        "src": "amazon.com US$10.20"
+        "src": "amazon.com US$10.20",
+        "url": "https://www.amazon.com/dp/B0FWCF61VF?tag=kim09f4-20"
       },
       "note": "The new December balm: a gliding stick with lasting colour and a juicy shine. Anua's PDRN lip serum is the $2.50-cheaper glossy treatment.",
       "matchScore": "82% Formula Match",
@@ -10689,7 +10711,8 @@ const LOOKS = [
         "price": 12.1,
         "retailer": "amazon",
         "query": "korean cushion foundation",
-        "src": "amazon.com US$12.10"
+        "src": "amazon.com US$12.10",
+        "url": "https://www.amazon.com/dp/B00U3TE9ZU?tag=kim09f4-20"
       },
       "note": "The cushion that went viral on TikTok for 72-hour wear in red-carpet coverage. MISSHA's Magic Cushion is the $10-cheaper dewy alternative.",
       "matchScore": "82% Formula Match",
@@ -10711,7 +10734,8 @@ const LOOKS = [
         "price": 12.0,
         "retailer": "amazon",
         "query": "korean lip tint",
-        "src": "amazon.com US$12.00"
+        "src": "amazon.com US$12.00",
+        "url": "https://www.amazon.com/dp/B0G4KJG6WH?tag=kim09f4-20"
       },
       "note": "A watery gloss tint with a glass-like finish for daytime. rom&nd's Juicy Lasting Tint is the $1.50-cheaper fruit-stain classic.",
       "matchScore": "82% Formula Match",
@@ -10735,7 +10759,8 @@ const LOOKS = [
         "price": 11.19,
         "retailer": "amazon",
         "query": "pyunkang yul essence toner",
-        "src": "amazon.com US$11.19 (list US$14.99, Dec 23, 2026)"
+        "src": "amazon.com US$11.19 (list US$14.99, Dec 23, 2026)",
+        "url": "https://www.amazon.com/dp/B0D3TP6DNS?tag=kim09f4-20"
       },
       "note": "A milky niacinamide toner that softens the face before the cushion. Pyunkang Yul's PKY Essence Toner is the $0.51-cheaper minimal-ingredient hydrating swap.",
       "matchScore": "80% Formula Match",
@@ -10815,7 +10840,8 @@ const LOOKS = [
         "price": 9.8,
         "retailer": "amazon",
         "query": "cosrx low ph good morning gel cleanser",
-        "src": "amazon.com US$9.80"
+        "src": "amazon.com US$9.80",
+        "url": "https://www.amazon.com/dp/B016NRXO06?tag=kim09f4-20"
       },
       "note": "The #1 cleanser of the 2026 Olive Young Awards: a mung-bean foam that cleans sebum while keeping the barrier intact. COSRX's Low pH gel is the $6-cheaper gentle alternative.",
       "matchScore": "84% Formula Match",
@@ -10859,7 +10885,8 @@ const LOOKS = [
         "price": 14.99,
         "retailer": "amazon",
         "query": "korean clay mask",
-        "src": "amazon.com US$14.99"
+        "src": "amazon.com US$14.99",
+        "url": "https://www.amazon.com/dp/B0BJPKX14D?tag=kim09f4-20"
       },
       "note": "A cooling wash-off mask with ground mung bean that calms heat and softens pores. Beauty of Joseon's red bean mud mask is the $1-cheaper pore clay.",
       "matchScore": "84% Formula Match",
@@ -10881,7 +10908,8 @@ const LOOKS = [
         "price": 14.0,
         "retailer": "amazon",
         "query": "korean cleansing oil",
-        "src": "amazon.com US$14.00"
+        "src": "amazon.com US$14.00",
+        "url": "https://www.amazon.com/dp/B0BN2PX8V3?tag=kim09f4-20"
       },
       "note": "The first cleanser of the double cleanse — a mung-bean oil that melts sunscreen and makeup. Anua's Heartleaf cleansing oil is the $2-cheaper pore-control oil.",
       "matchScore": "84% Formula Match",
@@ -12430,7 +12458,8 @@ const LOOKS = [
         "price": 16.99,
         "retailer": "amazon",
         "query": "korean contour shading",
-        "src": "amazon.com US$16.99"
+        "src": "amazon.com US$16.99",
+        "url": "https://www.amazon.com/dp/B01M345Z4K?tag=kim09f4-20"
       },
       "note": "A cool-neutral contour she sweeps under the cheekbone and jaw to push the face forward. Too Cool For School's Rodin shading is the cult $17 alternative.",
       "matchScore": "82% Shade Match",
@@ -13101,7 +13130,8 @@ const LOOKS = [
         "price": 8.99,
         "retailer": "amazon",
         "query": "collagen face mask korean",
-        "src": "amazon.com US$8.99"
+        "src": "amazon.com US$8.99",
+        "url": "https://www.amazon.com/dp/B0GK1WLZBH?tag=kim09f4-20"
       },
       "note": "The peel-off collagen film that sets overnight and leaves the skin dewy in the morning. An 8-pack of hydrogel collagen face masks is the $5.61-cheaper overnight swap.",
       "matchScore": "80% Finish Match",
@@ -13123,7 +13153,8 @@ const LOOKS = [
         "price": 9.12,
         "retailer": "amazon",
         "query": "exfoliating toner pads",
-        "src": "amazon.com US$9.12"
+        "src": "amazon.com US$9.12",
+        "url": "https://www.amazon.com/dp/B0G26M3ZCK?tag=kim09f4-20"
       },
       "note": "The dual-sided toner pad that wipes the T-zone clean before the mask. Thayers' 2% AHA pad is the $5-cheaper exfoliating swap for the same step.",
       "matchScore": "78% Formula Match",
@@ -13168,7 +13199,8 @@ const LOOKS = [
         "price": 14.9,
         "retailer": "amazon",
         "query": "korean vitamin c cream",
-        "src": "amazon.com US$14.90"
+        "src": "amazon.com US$14.90",
+        "url": "https://www.amazon.com/dp/B0FX418XT8?tag=kim09f4-20"
       },
       "note": "The vitamin-C capsule cream for uneven tone, tapped over the cheeks in the morning. Arencia's Vitamin C booster is the $1-cheaper brightening swap.",
       "matchScore": "80% Formula Match",
@@ -13252,7 +13284,8 @@ const LOOKS = [
         "price": 11.19,
         "retailer": "amazon",
         "query": "korean toner",
-        "src": "amazon.com US$11.19"
+        "src": "amazon.com US$11.19",
+        "url": "https://www.amazon.com/dp/B08FM5BTF6?tag=kim09f4-20"
       },
       "note": "The watery 77% heartleaf toner that calms redness after cleansing. Round Lab's Dokdo toner is the $11-cheaper daily Korean toner for the same step.",
       "matchScore": "82% Formula Match",
@@ -13297,7 +13330,8 @@ const LOOKS = [
         "price": 9.8,
         "retailer": "amazon",
         "query": "cosrx low ph good morning gel cleanser",
-        "src": "amazon.com US$9.80"
+        "src": "amazon.com US$9.80",
+        "url": "https://www.amazon.com/dp/B016NRXO06?tag=kim09f4-20"
       },
       "note": "The gentle second cleanse she uses when the skin feels congested. COSRX's Low pH gel is the $3.20-cheaper gentle cleanser.",
       "matchScore": "80% Formula Match",
@@ -13319,7 +13353,8 @@ const LOOKS = [
         "price": 17.99,
         "retailer": "amazon",
         "query": "korean moisturizer",
-        "src": "amazon.com US$17.99"
+        "src": "amazon.com US$17.99",
+        "url": "https://www.amazon.com/dp/B0D1FQ5QMH?tag=kim09f4-20"
       },
       "note": "The light lotion that locks the toner in without a heavy film. Pyunkang Yul's calming cream is the $1-cheaper Korean moisturiser alternative.",
       "matchScore": "80% Texture Match",
@@ -13402,7 +13437,8 @@ const LOOKS = [
         "price": 10.39,
         "retailer": "amazon",
         "query": "korean eye cream",
-        "src": "amazon.com US$10.39"
+        "src": "amazon.com US$10.39",
+        "url": "https://www.amazon.com/dp/B09ZB7GDJL?tag=kim09f4-20"
       },
       "note": "The gentle retinal-and-ginseng eye serum that made BoJ a US bestseller. haruharu wonder's Black Rice Bakuchiol Eye Cream is the $1.51-cheaper retinol-free swap.",
       "matchScore": "82% Formula Match",
@@ -13424,7 +13460,8 @@ const LOOKS = [
         "price": 14.1,
         "retailer": "amazon",
         "query": "korean gel cream",
-        "src": "amazon.com US$14.10"
+        "src": "amazon.com US$14.10",
+        "url": "https://www.amazon.com/dp/B073JBWN86?tag=kim09f4-20"
       },
       "note": "The watery gel cream she layers under makeup for pore-blurred hydration. IsNtree's Hyaluronic Acid Aqua Gel Cream is the $1.20-cheaper water-gel swap.",
       "matchScore": "80% Texture Match",
@@ -13446,7 +13483,8 @@ const LOOKS = [
         "price": 14.2,
         "retailer": "amazon",
         "query": "cetaphil moisturizing lotion",
-        "src": "amazon.com US$14.20"
+        "src": "amazon.com US$14.20",
+        "url": "https://www.amazon.com/dp/B099N2SLT9?tag=kim09f4-20"
       },
       "note": "The rich, bouncy barrier cream that caps the evening routine. Cetaphil's Moisturizing Lotion is the $3.80-cheaper fragrance-free barrier swap.",
       "matchScore": "80% Texture Match",
@@ -13468,7 +13506,8 @@ const LOOKS = [
         "price": 11.5,
         "retailer": "amazon",
         "query": "korean alpha arbutin serum",
-        "src": "amazon.com US$11.50"
+        "src": "amazon.com US$11.50",
+        "url": "https://www.amazon.com/dp/B06XCZFCFZ?tag=kim09f4-20"
       },
       "note": "The rice-and-arbutin serum she taps on before the cream for an even tone. The Ordinary's Alpha Arbutin 2% + HA is the $0.48-cheaper brightening serum.",
       "matchScore": "78% Formula Match",
@@ -13549,7 +13588,8 @@ const LOOKS = [
         "price": 15.0,
         "retailer": "amazon",
         "query": "korean lip mask",
-        "src": "amazon.com US$15.00"
+        "src": "amazon.com US$15.00",
+        "url": "https://www.amazon.com/dp/B0FT2X553X?tag=kim09f4-20"
       },
       "note": "The berry lip mask you leave on overnight for soft lips by morning. Laka's Korean prep lip mask is the $9-cheaper peel-off alternative.",
       "matchScore": "84% Formula Match",
@@ -13571,7 +13611,8 @@ const LOOKS = [
         "price": 11.19,
         "retailer": "amazon",
         "query": "korean toner",
-        "src": "amazon.com US$11.19"
+        "src": "amazon.com US$11.19",
+        "url": "https://www.amazon.com/dp/B08FM5BTF6?tag=kim09f4-20"
       },
       "note": "The milky essence-toner that preps the skin after cleansing. Round Lab's Dokdo toner is the $20-cheaper daily toner swap.",
       "matchScore": "78% Formula Match",
@@ -13593,7 +13634,8 @@ const LOOKS = [
         "price": 17.99,
         "retailer": "amazon",
         "query": "korean moisturizer",
-        "src": "amazon.com US$17.99"
+        "src": "amazon.com US$17.99",
+        "url": "https://www.amazon.com/dp/B0D1FQ5QMH?tag=kim09f4-20"
       },
       "note": "The barrier cream that seals the Blue Hyaluronic line for winter. Pyunkang Yul's calming cream is the $20-cheaper Korean cream alternative.",
       "matchScore": "78% Texture Match",
@@ -13615,7 +13657,8 @@ const LOOKS = [
         "price": 8.99,
         "retailer": "amazon",
         "query": "korean lip balm",
-        "src": "amazon.com US$8.99"
+        "src": "amazon.com US$8.99",
+        "url": "https://www.amazon.com/dp/B0GKNKLZ7K?tag=kim09f4-20"
       },
       "note": "The tinted daytime balm that gives a soft glossy flush. Haruharu's rose PDRN peptide balm is the $10-cheaper glossy lip balm.",
       "matchScore": "84% Finish Match",
@@ -13722,7 +13765,8 @@ const LOOKS = [
         "price": 14.1,
         "retailer": "amazon",
         "query": "korean gel cream",
-        "src": "amazon.com US$14.10"
+        "src": "amazon.com US$14.10",
+        "url": "https://www.amazon.com/dp/B073JBWN86?tag=kim09f4-20"
       },
       "note": "The 92% snail cream that locks the essence in and leaves a bouncy finish. IsNtree's Hyaluronic Acid Aqua Gel Cream is the $2.40-cheaper hydrating swap.",
       "matchScore": "80% Texture Match",
@@ -13744,7 +13788,8 @@ const LOOKS = [
         "price": 11.9,
         "retailer": "amazon",
         "query": "korean eye cream",
-        "src": "amazon.com US$11.90"
+        "src": "amazon.com US$11.90",
+        "url": "https://www.amazon.com/dp/B0B45LL4DD?tag=kim09f4-20"
       },
       "note": "The peptide-and-snail eye cream for the fine lines around the eyes. BoJ's retinal eye serum is the $4-cheaper Korean eye treatment.",
       "matchScore": "80% Formula Match",
@@ -13915,7 +13960,8 @@ const LOOKS = [
         "price": 11.98,
         "retailer": "amazon",
         "query": "korean serum",
-        "src": "amazon.com US$11.98"
+        "src": "amazon.com US$11.98",
+        "url": "https://www.amazon.com/dp/B09DLFCB69?tag=kim09f4-20"
       },
       "note": "The brightening glutathione serum for a dull, tired tone. BoJ's rice-arbutin serum is the $2-cheaper Korean brightening swap.",
       "matchScore": "80% Formula Match",
@@ -13998,7 +14044,8 @@ const LOOKS = [
         "price": 12.1,
         "retailer": "amazon",
         "query": "korean cushion foundation",
-        "src": "amazon.com US$12.10"
+        "src": "amazon.com US$12.10",
+        "url": "https://www.amazon.com/dp/B00U3TE9ZU?tag=kim09f4-20"
       },
       "note": "The viral high-coverage red cushion that stays put a full day. MISSHA's Magic Cushion is the $10-cheaper dewy Korean cushion swap.",
       "matchScore": "80% Formula Match",
@@ -14042,7 +14089,8 @@ const LOOKS = [
         "price": 16.99,
         "retailer": "amazon",
         "query": "korean tone up base",
-        "src": "amazon.com US$16.99"
+        "src": "amazon.com US$16.99",
+        "url": "https://www.amazon.com/dp/B0DKJ3BX2F?tag=kim09f4-20"
       },
       "note": "The tone-up essence she mixes into the cushion for a brighter base. d'alba's tone-up sun serum is the $1-cheaper pink-base swap.",
       "matchScore": "80% Finish Match",
@@ -14064,7 +14112,8 @@ const LOOKS = [
         "price": 10.49,
         "retailer": "amazon",
         "query": "milani make it last setting spray",
-        "src": "amazon.com US$10.49"
+        "src": "amazon.com US$10.49",
+        "url": "https://www.amazon.com/dp/B01N9KIKZA?tag=kim09f4-20"
       },
       "note": "The mist that sets the cushion and stops mask transfer. Milani's Make It Last is the $2-cheaper long-wear setting spray.",
       "matchScore": "80% Finish Match",
@@ -14169,7 +14218,8 @@ const LOOKS = [
         "price": 22.5,
         "retailer": "amazon",
         "query": "tirtir mask fit red cushion",
-        "src": "amazon.com US$22.50"
+        "src": "amazon.com US$22.50",
+        "url": "https://www.amazon.com/dp/B09LCMQM44?tag=kim09f4-20"
       },
       "note": "The semi-matte blur version for oily skin and visible pores. TIRTIR's Red Cushion is the $2-cheaper full-cover matt swap.",
       "matchScore": "80% Coverage Match",
@@ -16110,7 +16160,8 @@ const LOOKS = [
           "price": 14.9,
           "retailer": "amazon",
           "query": "korean jelly serum mist",
-          "src": "amazon.com US$14.90"
+          "src": "amazon.com US$14.90",
+          "url": "https://www.amazon.com/dp/B0FPPKK2Z5?tag=kim09f4-20"
         },
         "note": "The jelly-textured serum mist she sprays over the mask residue for a dewy, glassy finish. medicube's PDRN Jelly Mist is the $2-cheaper Korean spray with the same bouncy texture.",
         "matchScore": "86% Finish Match",
@@ -16132,7 +16183,8 @@ const LOOKS = [
           "price": 12.99,
           "retailer": "amazon",
           "query": "medicube capsule cream pdrn",
-          "src": "amazon.com US$12.99"
+          "src": "amazon.com US$12.99",
+          "url": "https://www.amazon.com/dp/B0DTKCN3Z4?tag=kim09f4-20"
         },
         "note": "A jelly cream with visible PDRN capsules that burst as you press it into the cheeks and neck. medicube's Pink Collagen Capsule Cream is the $13-cheaper capsule cream that started the trend.",
         "matchScore": "82% Formula Match",
@@ -16154,7 +16206,8 @@ const LOOKS = [
           "price": 20.99,
           "retailer": "amazon",
           "query": "korean hydrogel eye patches",
-          "src": "amazon.com US$20.99"
+          "src": "amazon.com US$20.99",
+          "url": "https://www.amazon.com/dp/B0DFHNKH9M?tag=kim09f4-20"
         },
         "note": "The caviar-PDRN hydrogel eye patches she sticks on before the mask for a de-puffed morning eye. TEREZ & HONOR's caffeine patches are the $2-cheaper 60-count jar.",
         "matchScore": "78% Formula Match",
@@ -16239,7 +16292,8 @@ const LOOKS = [
           "price": 25.0,
           "retailer": "amazon",
           "query": "korean pdrn gift set",
-          "src": "amazon.com US$25.00"
+          "src": "amazon.com US$25.00",
+          "url": "https://www.amazon.com/dp/B0FSJQ3KJT?tag=kim09f4-20"
         },
         "note": "The boxed set of full-size and mini PDRN pieces that sold out over the holidays. Anua's salmon-DNA starter kit is the $10-cheaper way to try the same PDRN routine.",
         "matchScore": "80% Routine Match",
@@ -16261,7 +16315,8 @@ const LOOKS = [
           "price": 14.0,
           "retailer": "amazon",
           "query": "korean pdrn balm stick",
-          "src": "amazon.com US$14.00"
+          "src": "amazon.com US$14.00",
+          "url": "https://www.amazon.com/dp/B0F28NKKW7?tag=kim09f4-20"
         },
         "note": "The twist-up balm she glides over smile lines, neck creases and dry patches without getting the hands messy. VT's PDRN Essence Stick is the $6-cheaper pocket balm.",
         "matchScore": "82% Formula Match",
@@ -16283,7 +16338,8 @@ const LOOKS = [
           "price": 14.7,
           "retailer": "amazon",
           "query": "korean peptide serum",
-          "src": "amazon.com US$14.70"
+          "src": "amazon.com US$14.70",
+          "url": "https://www.amazon.com/dp/B0CCJ3SRB9?tag=kim09f4-20"
         },
         "note": "A lightweight peptide serum that tightens the look of pores overnight. COSRX's peptide toner-serum is the $5-cheaper first-step peptide booster.",
         "matchScore": "78% Formula Match",
@@ -16305,7 +16361,8 @@ const LOOKS = [
           "price": 15.65,
           "retailer": "amazon",
           "query": "goodal green tangerine vita c dark spot serum",
-          "src": "amazon.com US$15.65"
+          "src": "amazon.com US$15.65",
+          "url": "https://www.amazon.com/dp/B0DDPBV9JK?tag=kim09f4-20"
         },
         "note": "The yellow capsule cream that bursts on contact to brighten dull winter skin. Arencia's vitamin C shot is the $5-cheaper brightening booster.",
         "matchScore": "78% Formula Match",
@@ -16391,7 +16448,8 @@ const LOOKS = [
           "price": 17.0,
           "retailer": "amazon",
           "query": "korean azelaic acid serum",
-          "src": "amazon.com US$17.00"
+          "src": "amazon.com US$17.00",
+          "url": "https://www.amazon.com/dp/B0FP1PBQSW?tag=kim09f4-20"
         },
         "note": "A 10% azelaic acid serum that targets redness, breakouts and post-blemish marks in one step. PURITO's azelaic 10% serum is the $5-cheaper sensitive-skin alternative.",
         "matchScore": "84% Formula Match",
@@ -16413,7 +16471,8 @@ const LOOKS = [
           "price": 14.9,
           "retailer": "amazon",
           "query": "korean serum mist",
-          "src": "amazon.com US$14.90"
+          "src": "amazon.com US$14.90",
+          "url": "https://www.amazon.com/dp/B0FPPKK2Z5?tag=kim09f4-20"
         },
         "note": "The bi-phase mist she shakes and sprays over toner to seal in hydration with a glassy glow. medicube's Jelly Mist is the $6.10-cheaper PDRN spray, but a smaller size: 60 ml at $0.25/ml against $0.21/ml for Anua's 100 ml bottle.",
         "matchScore": "84% Finish Match",
@@ -16435,7 +16494,8 @@ const LOOKS = [
           "price": 18.99,
           "retailer": "amazon",
           "query": "korean cica cream",
-          "src": "amazon.com US$18.99"
+          "src": "amazon.com US$18.99",
+          "url": "https://www.amazon.com/dp/B0BTPGPK7H?tag=kim09f4-20"
         },
         "note": "A ceramide-barrier cream with 70% heartleaf that soothes the flush after azelaic acid. SKIN1004 Probio-Cica Enrich Cream is the $6-cheaper cica barrier cream.",
         "matchScore": "80% Formula Match",
@@ -16457,7 +16517,8 @@ const LOOKS = [
           "price": 13.96,
           "retailer": "amazon",
           "query": "korean peeling pad",
-          "src": "amazon.com US$13.96"
+          "src": "amazon.com US$13.96",
+          "url": "https://www.amazon.com/dp/B07MG4J44D?tag=kim09f4-20"
         },
         "note": "A soaked toner pad she swipes over the cheeks before the serum for a plumped, dewy base. celimax's heartleaf BHA pad is the $8-cheaper 60-pad Korean jar.",
         "matchScore": "76% Step Match",
@@ -16587,7 +16648,8 @@ const LOOKS = [
           "price": 9.8,
           "retailer": "amazon",
           "query": "cosrx low ph good morning gel cleanser",
-          "src": "amazon.com US$9.80"
+          "src": "amazon.com US$9.80",
+          "url": "https://www.amazon.com/dp/B016NRXO06?tag=kim09f4-20"
         },
         "note": "The low-pH green plum gel cleanser she uses so the green-tea serum actually sinks in. COSRX Good Morning Gel Cleanser is the $3-cheaper classic pH-balanced cleanser.",
         "matchScore": "84% Formula Match",
@@ -16695,7 +16757,8 @@ const LOOKS = [
           "price": 20.0,
           "retailer": "amazon",
           "query": "korean rice milk toner",
-          "src": "amazon.com US$20.00"
+          "src": "amazon.com US$20.00",
+          "url": "https://www.amazon.com/dp/B0CG1H8YRS?tag=kim09f4-20"
         },
         "note": "The creamy ceramide toner that doubles as a light moisturiser for combination winter skin. TIRTIR's Milk Skin toner is the $11-cheaper milky Korean toner.",
         "matchScore": "82% Formula Match",
@@ -16761,7 +16824,8 @@ const LOOKS = [
           "price": 14.0,
           "retailer": "amazon",
           "query": "korean setting powder",
-          "src": "amazon.com US$14.00"
+          "src": "amazon.com US$14.00",
+          "url": "https://www.amazon.com/dp/B0CWN955CQ?tag=kim09f4-20"
         },
         "note": "The soft-focus powder she presses over the T-zone and under the eyes to blur pores without drying. innisfree No Sebum is the cult $14 mattifying mineral powder.",
         "matchScore": "80% Finish Match",
@@ -16783,7 +16847,8 @@ const LOOKS = [
           "price": 17.35,
           "retailer": "amazon",
           "query": "skin1004 hyalu cica water fit sun serum",
-          "src": "amazon.com US$17.35"
+          "src": "amazon.com US$17.35",
+          "url": "https://www.amazon.com/dp/B0FXH5LHN8?tag=kim09f4-20"
         },
         "note": "The watery daily SPF she wears over the gel so winter sun does not undo the barrier work. SKIN1004's Hyalu-Cica Sun Serum is the $16-cheaper K-beauty SPF.",
         "matchScore": "80% Finish Match",
@@ -16869,7 +16934,8 @@ const LOOKS = [
           "price": 11.5,
           "retailer": "amazon",
           "query": "korean alpha arbutin serum",
-          "src": "amazon.com US$11.50"
+          "src": "amazon.com US$11.50",
+          "url": "https://www.amazon.com/dp/B06XCZFCFZ?tag=kim09f4-20"
         },
         "note": "The 2% alpha-arbutin serum that targets melasma, acne marks and sun spots. The Ordinary's Alpha Arbutin 2% is the $13-cheaper one-ingredient hero.",
         "matchScore": "88% Formula Match",
@@ -16891,7 +16957,8 @@ const LOOKS = [
           "price": 11.19,
           "retailer": "amazon",
           "query": "korean toner",
-          "src": "amazon.com US$11.19"
+          "src": "amazon.com US$11.19",
+          "url": "https://www.amazon.com/dp/B08FM5BTF6?tag=kim09f4-20"
         },
         "note": "A 72% propolis toner that preps the skin with a honeyed glow before the actives. ROUND LAB's 1025 Dokdo Toner is the $6-cheaper gentle Korean toner.",
         "matchScore": "76% Step Match",
@@ -16958,7 +17025,8 @@ const LOOKS = [
           "price": 16.73,
           "retailer": "amazon",
           "query": "korean retinol cream",
-          "src": "amazon.com US$16.73"
+          "src": "amazon.com US$16.73",
+          "url": "https://www.amazon.com/dp/B0GSVHQT27?tag=kim09f4-20"
         },
         "note": "A low-strength 0.1% retinol cream she uses on the eye and neck area twice a week. Dr.Althea's 0.15% pure retinol cream is the $5-cheaper Korean retinol step.",
         "matchScore": "80% Formula Match",
@@ -17087,7 +17155,8 @@ const LOOKS = [
           "price": 12.1,
           "retailer": "amazon",
           "query": "korean cushion compact",
-          "src": "amazon.com US$12.10"
+          "src": "amazon.com US$12.10",
+          "url": "https://www.amazon.com/dp/B00U3TE9ZU?tag=kim09f4-20"
         },
         "note": "A semi-glow vegan cushion with full coverage and a dewy finish for the holiday base. MISSHA's Magic Cushion is the $5-cheaper Korean dew cushion.",
         "matchScore": "82% Formula Match",
@@ -17215,7 +17284,8 @@ const LOOKS = [
           "price": 9.99,
           "retailer": "amazon",
           "query": "lip gloss korean",
-          "src": "amazon.com US$9.99"
+          "src": "amazon.com US$9.99",
+          "url": "https://www.amazon.com/dp/B0BWX6NZLT?tag=kim09f4-20"
         },
         "note": "The oil that coats the lips in a flash of berry shine without the sticky gloss feel. NOONI's Korean Lip Oil is the $2-cheaper plumping lip oil.",
         "matchScore": "84% Formula Match",
@@ -17366,7 +17436,8 @@ const LOOKS = [
           "price": 12.1,
           "retailer": "amazon",
           "query": "korean cushion compact",
-          "src": "amazon.com US$12.10"
+          "src": "amazon.com US$12.10",
+          "url": "https://www.amazon.com/dp/B00U3TE9ZU?tag=kim09f4-20"
         },
         "note": "A satin-finish cushion with centella and green-tea extract for a healthy, glassy base that wears all day. MISSHA's Magic Cushion is the $14-cheaper Korean cushion.",
         "matchScore": "82% Finish Match",
@@ -17496,7 +17567,8 @@ const LOOKS = [
           "price": 9.29,
           "retailer": "amazon",
           "query": "skin1004 tone brightening capsule ampoule",
-          "src": "amazon.com US$9.29"
+          "src": "amazon.com US$9.29",
+          "url": "https://www.amazon.com/dp/B0DBR61WV9?tag=kim09f4-20"
         },
         "note": "The liposomal glutathione serum that fades dark spots and uneven tone at a drugstore price. SKIN1004's Tone Brightening Capsule Ampoule is the similar-priced centella brightener.",
         "matchScore": "80% Formula Match",
@@ -17518,7 +17590,8 @@ const LOOKS = [
           "price": 12.99,
           "retailer": "amazon",
           "query": "medicube capsule cream pdrn",
-          "src": "amazon.com US$12.99"
+          "src": "amazon.com US$12.99",
+          "url": "https://www.amazon.com/dp/B0DTKCN3Z4?tag=kim09f4-20"
         },
         "note": "A peptide-PDRN booster cream that plumps hollows on the cheek and under-eye. medicube's PDRN Pink Collagen Capsule Cream is the $1-cheaper PDRN cream.",
         "matchScore": "84% Formula Match",
@@ -17648,7 +17721,8 @@ const LOOKS = [
           "price": 14.7,
           "retailer": "amazon",
           "query": "cosrx 6 peptide skin booster serum",
-          "src": "amazon.com US$14.70"
+          "src": "amazon.com US$14.70",
+          "url": "https://www.amazon.com/dp/B0CCJ3SRB9?tag=kim09f4-20"
         },
         "note": "A peptide-and-NAD+ serum she layers after toner for a firmer, bouncier face and neck. COSRX's 6 Peptide Skin Booster is the $6.30-cheaper peptide firming swap.",
         "matchScore": "84% Formula Match",
@@ -17670,7 +17744,8 @@ const LOOKS = [
           "price": 11.19,
           "retailer": "amazon",
           "query": "korean toner",
-          "src": "amazon.com US$11.19"
+          "src": "amazon.com US$11.19",
+          "url": "https://www.amazon.com/dp/B08FM5BTF6?tag=kim09f4-20"
         },
         "note": "A milky salmon-PDRN toner that primes the skin for the peptide serum. ROUND LAB's 1025 Dokdo Toner is the $5-cheaper everyday Korean toner.",
         "matchScore": "76% Step Match",
@@ -17692,7 +17767,8 @@ const LOOKS = [
           "price": 19.98,
           "retailer": "amazon",
           "query": "korean gel cream",
-          "src": "amazon.com US$19.98"
+          "src": "amazon.com US$19.98",
+          "url": "https://www.amazon.com/dp/B0CM2PPNMW?tag=kim09f4-20"
         },
         "note": "The gold-flecked 3D firming cream she works into the jawline and neck for a lifted look. medicube's Collagen Jelly Cream is the $5-cheaper plumping gel cream.",
         "matchScore": "80% Formula Match",
@@ -17714,7 +17790,8 @@ const LOOKS = [
           "price": 10.39,
           "retailer": "amazon",
           "query": "korean eye cream",
-          "src": "amazon.com US$10.39"
+          "src": "amazon.com US$10.39",
+          "url": "https://www.amazon.com/dp/B09ZB7GDJL?tag=kim09f4-20"
         },
         "note": "A gentle retinol eye cream she taps around the eye and smile lines at night. medicube's PDRN eye serum is the $2-cheaper Korean retinol-peptide eye step.",
         "matchScore": "82% Formula Match",
@@ -19086,7 +19163,8 @@ const LOOKS = [
           "price": 12.1,
           "retailer": "amazon",
           "query": "korean cushion foundation",
-          "src": "amazon.com US$12.10"
+          "src": "amazon.com US$12.10",
+          "url": "https://www.amazon.com/dp/B00U3TE9ZU?tag=kim09f4-20"
         },
         "note": "The heavier full-cover formula Haeni dabs only where the skin needs it, so the finish stays natural. MISSHA's Magic Cushion is the $25-cheaper Korean base with the same light-beige tone.",
         "matchScore": "78% Finish Match",
@@ -19391,7 +19469,8 @@ const LOOKS = [
           "price": 11.5,
           "retailer": "amazon",
           "query": "korean primer",
-          "src": "amazon.com US$11.50"
+          "src": "amazon.com US$11.50",
+          "url": "https://www.amazon.com/dp/B002C5IUWQ?tag=kim09f4-20"
         },
         "note": "The pore-filling primer prep she uses in place of a separate primer and prep before the base. MISSHA's BB Boomer is the $6-cheaper Korean glow base.",
         "matchScore": "80% Finish Match",
