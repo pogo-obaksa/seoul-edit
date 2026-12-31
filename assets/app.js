@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261231e";
+const ASSET_V = "20261231f";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -6146,12 +6146,11 @@ const LOOKS = [
       {
         role: "Satin cushion base",
         original: { brand: "Amuse", name: "Dew Jelly Vegan Cushion 15 g", query: "amuse dew jelly cushion", price: 24, src: "amuseseoulmakeup.com US$24" },
-        dupe: { brand: "Amazon", name: "Korean Cushion Foundation", price: 25.0, retailer: "amazon", query: "korean cushion foundation", src: "Amazon US live, Dec 2026", url: "https://www.amazon.com/dp/B0CS6BFDM7?tag=kim09f4-20" },
-        note: "The dewy, skin-first base that lets the blush show through. Any Korean glow cushion from Amazon gets the same satin finish at a lower price.",
-        matchScore: "78% Shade Match",
-        compareNote: "Same: dewy Korean cushion with light coverage · Diff: dupe has fewer shades and a less bouncy wear",
-        checkedAt: "Checked Dec 2026",
-        "alternative": true
+        dupe: { brand: "MISSHA", name: "Magic Cushion Foundation No.21 Light Beige — Dewy Coverage, 15 g", price: 12.1, retailer: "amazon", query: "missha magic cushion foundation dewy", src: "amazon.com US$12.10 (Dec 31, 2026); 4.3 stars, 10,519 ratings", url: "https://www.amazon.com/dp/B00U3TE9ZU?tag=kim09f4-20" },
+        note: "The dewy, skin-first base that lets the blush show through. MISSHA's Magic Cushion in No.21 is the $11.90-cheaper dewy Korean cushion that gives the same satin glow.",
+        matchScore: "82% Finish Match",
+        compareNote: "Same: dewy Korean cushion with light-to-medium coverage · Diff: Amuse is a wet jelly cushion, MISSHA is a satin-dewy cushion in fewer shades",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -7061,12 +7060,11 @@ const LOOKS = [
       {
         role: "Aegyo-sal liner",
         original: { brand: "Lilybyred", name: "Smiley Aegyo-sal Liner — 01 Smile", query: "lilybyred smiley aegyo sal liner", price: 12.63, src: "amazon.com US$12.63 (KRW 11,000 at Olive Young)" },
-        dupe: { brand: "COLORGRAM", name: "Under Eye Highlighter Stick — 03 Real Tone", price: 13.0, retailer: "amazon", query: "under eye aegyo sal pencil", src: "Amazon US live, Dec 2026", url: "https://www.amazon.com/dp/B09LY4VDZX?tag=kim09f4-20" },
-        note: "One stroke under the eye and the aegyo-sal pops. COLORGRAM's stick is the same matte-satin beige in a thinner tip.",
+        dupe: { brand: "COLORGRAM", name: "Under Eye Highlighter Stick — 03 Real Tone", price: 5.0, retailer: "amazon", query: "under eye aegyo sal pencil", src: "amazon.com US$5.00 (Dec 31, 2026); 4.1 stars, 1,553 ratings", url: "https://www.amazon.com/dp/B09LY4VDZX?tag=kim09f4-20" },
+        note: "One stroke under the eye and the aegyo-sal pops. COLORGRAM's stick is the same matte-satin beige in a thinner tip — $7.63 cheaper than the Lilybyred pencil.",
         matchScore: "90% Match",
         compareNote: "Same: peachy-beige shading stick for the under-eye line · Diff: COLORGRAM is a touch cooler and needs a lighter hand",
-        checkedAt: "Checked Dec 2026",
-        "alternative": true
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Glossy lip glaze",
@@ -7089,12 +7087,11 @@ const LOOKS = [
       {
         role: "Tone-up sunscreen",
         original: { brand: "d'Alba", name: "Waterfull Tone-Up Sun Cream — Blue", query: "dalba waterfull tone up sun cream", price: 16.99, src: "amazon.com US$16.99 (KRW 36,000 at Olive Young)" },
-        dupe: { brand: "SKIN1004", name: "Hyalu-Cica Water-Fit Sun Serum SPF50+", price: 17.1, retailer: "amazon", query: "korean sunscreen spf50", src: "Amazon US live, Dec 2026", url: "https://www.amazon.com/dp/B0FXH5LHN8?tag=kim09f4-20" },
-        note: "The blue tone-up cream ANDA reaches for on no-makeup days — it cools redness and leaves a soft pink cast. SKIN1004 is the cheaper daily SPF that does not tint.",
-        matchScore: "80% Formula Match",
-        compareNote: "Same: light SPF50+ Korean sunscreen with a hydrating finish · Diff: d'Alba has the blue tone-up pigment, SKIN1004 is clear",
-        checkedAt: "Checked Dec 2026",
-        "alternative": true
+        dupe: { brand: "ROUND LAB", name: "Birch Juice Mild-up UV LOCK SPF 50+ — 1.69 fl oz", price: 9.99, retailer: "amazon", query: "round lab birch juice mild up uv lock", src: "amazon.com US$9.99 (Dec 31, 2026); 4.3 stars, 896 ratings", url: "https://www.amazon.com/dp/B0DK4MXPMD?tag=kim09f4-20" },
+        note: "The blue tone-up cream ANDA reaches for on no-makeup days — it cools redness and leaves a soft pink cast. ROUND LAB's Birch Juice Mild-up is the $7-cheaper tone-up SPF with the same pink lift.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: light SPF50+ Korean sunscreen with a tone-up finish · Diff: d'Alba is a blue tone-up cream, ROUND LAB is a pink mild-up fluid with no white cast",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Trouble serum",
@@ -7239,42 +7236,38 @@ const LOOKS = [
       {
         role: "Collagen peptide gua sha cream",
         original: { brand: "Biodance", name: "Collagen Peptide Gua Sha Cream", query: "biodance collagen peptide gua sha cream", price: 26.99, src: "biodance.com US$26.99 (list US$32.00)" },
-        dupe: { brand: "Medicube", name: "PDRN Collagen Gua Sha Neck Wrinkle Cream", price: 29.9, retailer: "amazon", query: "gua sha cream", src: "Amazon US live, Dec 2026", url: "https://www.amazon.com/dp/B0GVQ6NYR3?tag=kim09f4-20" },
-        note: "The pink jar WONI keeps on her desk — a thick cream built to be dragged with a gua sha stone. medicube's PDRN version is the closest formula at $4 less.",
-        matchScore: "86% Formula Match",
-        compareNote: "Same: firming gua sha cream with collagen peptides · Diff: Biodance is peptide-led and slightly pinker; medicube adds PDRN",
-        checkedAt: "Checked Dec 2026",
-        "alternative": true
+        dupe: { brand: "medicube", name: "Collagen Jelly Cream — Moisturizing Cream for Plump Skin, 3.71 fl oz", price: 19.98, retailer: "amazon", query: "medicube collagen jelly cream", src: "amazon.com US$19.98 (Dec 31, 2026); 4.5 stars, 48,707 ratings", url: "https://www.amazon.com/dp/B0CM2PPNMW?tag=kim09f4-20" },
+        note: "The pink jar WONI keeps on her desk — a thick cream built to be dragged with a gua sha stone. medicube's Collagen Jelly Cream is the $7.01-cheaper collagen step for the same massage.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: collagen firming cream for jawline and cheek · Diff: Biodance is a thick gua sha cream, medicube is a jelly cream you can still drag with a stone",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Caviar PDRN gua sha cream",
         original: { brand: "Biodance", name: "Caviar PDRN Gua Sha Cream", query: "biodance caviar pdrn gua sha cream", price: 26.99, src: "biodance.com US$26.99 (list US$32.00)" },
-        dupe: { brand: "Anua", name: "Collagen Retinol Refining Gua Sha Cream", price: 28.5, retailer: "amazon", query: "gua sha cream", src: "Amazon US live, Dec 2026", url: "https://www.amazon.com/dp/B0GKFD9ZQW?tag=kim09f4-20" },
-        note: "The richer night version with caviar extract and PDRN for the jawline. Anua's refiner is the retinol alternative if you want smoothing too.",
-        matchScore: "82% Formula Match",
-        compareNote: "Same: rich gua sha massage cream for firmness · Diff: Biodance adds caviar and PDRN; Anua adds retinol",
-        checkedAt: "Checked Dec 2026",
-        "alternative": true
+        dupe: { brand: "SUNGBOON EDITOR", name: "Deep Collagen 7GF Night Cream — 1.69 fl oz", price: 13.0, retailer: "amazon", query: "sungboon editor deep collagen 7gf night cream", src: "amazon.com US$13.00 (Dec 31, 2026); 4.3 stars, 100 ratings", url: "https://www.amazon.com/dp/B0G3PBBTQ5?tag=kim09f4-20" },
+        note: "The richer night version with caviar extract and PDRN for the jawline. SUNGBOON EDITOR's Deep Collagen night cream is the $13.99-cheaper firming collagen step.",
+        matchScore: "80% Formula Match",
+        compareNote: "Same: rich collagen firming cream for jawline and neck · Diff: Biodance adds caviar and PDRN, SUNGBOON pairs deep collagen with 7GF",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Caviar PDRN eye cream",
         original: { brand: "Biodance", name: "PDRN Caviar Eye Cream", query: "biodance caviar pdrn eye cream", price: 16.99, src: "amazon.com US$16.99" },
-        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 23.0, retailer: "amazon", query: "eye patch hydrogel", src: "Amazon US live, Dec 2026", url: "https://www.amazon.com/dp/B0DLKCCPYZ?tag=kim09f4-20" },
-        note: "The cream WONI taps under the eye before the gua sha stroke. COSRX's hydrogel patches are the quicker fix for morning puffiness.",
+        dupe: { brand: "Haruharu Wonder", name: "Black Rice Bakuchiol Eye Cream — 0.67 fl oz", price: 10.39, retailer: "amazon", query: "haruharu wonder black rice bakuchiol eye cream", src: "amazon.com US$10.39 (Dec 31, 2026); 4.4 stars, 6,589 ratings", url: "https://www.amazon.com/dp/B09ZB7GDJL?tag=kim09f4-20" },
+        note: "The cream WONI taps under the eye before the gua sha stroke. Haruharu Wonder's bakuchiol eye cream is the $6.60-cheaper leave-on eye cream for the same fine-line step.",
         matchScore: "80% Formula Match",
-        compareNote: "Same: under-eye firming care for fine lines and puffiness · Diff: Biodance is a leave-on cream, COSRX is a 20-minute patch",
-        checkedAt: "Checked Dec 2026",
-        "alternative": true
+        compareNote: "Same: firming eye cream for fine lines and puffiness · Diff: Biodance uses PDRN with caviar, Haruharu Wonder uses bakuchiol with black rice",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Collagen hydrogel eye patches",
         original: { brand: "Biodance", name: "Collagen Eye Patches (60 count)", query: "biodance eye patches", price: 19.0, src: "amazon.com US$19.00" },
-        dupe: { brand: "Medicube", name: "Hydrogel Eye Patches with PDRN, Caffeine & Collagen (60 count)", price: 21.9, retailer: "amazon", query: "collagen eye patches", src: "Amazon US live, Dec 2026", url: "https://www.amazon.com/dp/B0G38FGSKL?tag=kim09f4-20" },
-        note: "The hydrogel eye patches that made Biodance famous in the US, now in a 60-count jar. medicube's PDRN patches are $2 cheaper and more cooling.",
-        matchScore: "86% Formula Match",
-        compareNote: "Same: 60-count collagen hydrogel under-eye patches · Diff: Biodance gel is thicker; medicube has caffeine and PDRN",
-        checkedAt: "Checked Dec 2026",
-        "alternative": true
+        dupe: { brand: "Petitfee", name: "Black Pearl & Gold Hydrogel Eye Patch — 60 pcs", price: 13.5, retailer: "amazon", query: "petitfee black pearl gold hydrogel eye patch", src: "amazon.com US$13.50 (Dec 31, 2026); 4.5 stars, 846 ratings", url: "https://www.amazon.com/dp/B00OOKJF2Q?tag=kim09f4-20" },
+        note: "The hydrogel eye patches that made Biodance famous in the US, now in a 60-count jar. Petitfee's Black Pearl & Gold jar is the $5.50-cheaper 60-piece hydrogel patch.",
+        matchScore: "84% Formula Match",
+        compareNote: "Same: 60-count hydrogel under-eye patch jar · Diff: Biodance gel is thicker, Petitfee pairs black pearl and gold in a 60-piece jar",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -7410,12 +7403,11 @@ const LOOKS = [
       {
         role: "Peptide eye patches",
         original: { brand: "Biodance", name: "Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 count)", query: "biodance collagen eye patches", retailer: "stylevana", price: 19.0, src: "amazon.com US$19.00" },
-        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 23.0, retailer: "amazon", query: "eye patch hydrogel", src: "Amazon US live, Dec 2026", url: "https://www.amazon.com/dp/B0DLKCCPYZ?tag=kim09f4-20" },
-        note: "The under-eye step COSRX pairs with the peptides. COSRX's own peptide eye patch is $3.70 cheaper than Biodance's jar.",
-        matchScore: "84% Formula Match",
-        compareNote: "Same: 60-count hydrogel under-eye patch for fine lines · Diff: Biodance is thicker and scented; COSRX is thinner and wetter",
-        checkedAt: "Checked Dec 2026",
-        "alternative": true
+        dupe: { brand: "Petitfee", name: "Gold & Snail Hydrogel Eye Patch — 60 pcs", price: 9.99, retailer: "amazon", query: "petitfee gold snail hydrogel eye patch", src: "amazon.com US$9.99 (Dec 31, 2026); 4.3 stars, 3,104 ratings", url: "https://www.amazon.com/dp/B014BVW62S?tag=kim09f4-20" },
+        note: "The under-eye step COSRX pairs with the peptides. Petitfee's Gold & Snail jar is the $9.01-cheaper 60-piece hydrogel patch that does the same firming job.",
+        matchScore: "82% Formula Match",
+        compareNote: "Same: 60-count hydrogel under-eye patch for fine lines · Diff: Biodance is thicker and unscented, Petitfee adds snail filtrate and 24k gold",
+        checkedAt: "Checked Dec 2026"
       }
     ]
   },
@@ -7464,7 +7456,7 @@ const LOOKS = [
         role: "Bouncy firm serum",
         original: { brand: "Laneige", name: "Bouncy & Firm Serum", query: "laneige bouncy firm serum", price: 45, src: "us.laneige.com US$45.00" },
         dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 21.0, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "Amazon US live, Dec 2026", url: "https://www.amazon.com/dp/B0CCJ3SRB9?tag=kim09f4-20" },
-        note: "The serum that turns the patch results into a routine — a bouncy, slightly tacky layer. COSRX's peptide booster is the $30-cheaper step-in.",
+        note: "The serum that turns the patch results into a routine — a bouncy, slightly tacky layer. COSRX's peptide booster is the $24-cheaper step-in.",
         matchScore: "82% Formula Match",
         compareNote: "Same: everyday peptide serum for bounce and firmness · Diff: Laneige has a heavier gel texture; COSRX is watery",
         checkedAt: "Checked Dec 2026"
@@ -7482,7 +7474,7 @@ const LOOKS = [
         role: "Water bank cream",
         original: { brand: "Laneige", name: "Water Bank Blue Hyaluronic Moisturizer", query: "laneige water bank blue hyaluronic cream", price: 38, src: "us.laneige.com US$38.00" },
         dupe: { brand: "Medicube", name: "PDRN Pink Collagen Capsule Cream", price: 19.9, retailer: "amazon", query: "pdrn collagen capsule cream", src: "Amazon US live, Dec 2026", url: "https://www.amazon.com/dp/B0DTKCN3Z4?tag=kim09f4-20" },
-        note: "The blue hyaluronic moisturiser that closes the routine. medicube's capsule cream is the $22-cheaper barrier alternative.",
+        note: "The blue hyaluronic moisturiser that closes the routine. medicube's capsule cream is the $18.10-cheaper barrier alternative.",
         matchScore: "80% Formula Match",
         compareNote: "Same: lightweight moisture that locks in hydration · Diff: Laneige is a hyaluronic gel-cream; medicube is a denser PDRN capsule cream",
         checkedAt: "Checked Dec 2026"
@@ -7525,7 +7517,7 @@ const LOOKS = [
         role: "Relief Sun SPF50+",
         original: { brand: "Beauty of Joseon", name: "Relief Sun : Rice + Probiotics SPF50+ PA++++", query: "beauty of joseon relief sun", retailer: "stylevana", price: 18, src: "beautyofjoseon.com US$18.00 (Amazon US$17.98)" },
         dupe: { brand: "SKIN1004", name: "Hyalu-Cica Water-Fit Sun Serum SPF50+", price: 17.1, retailer: "amazon", query: "korean sunscreen spf50", src: "Amazon US live, Dec 2026", url: "https://www.amazon.com/dp/B0FXH5LHN8?tag=kim09f4-20" },
-        note: "A creamy, non-white-cast SPF50+ that sits like a moisturiser. SKIN1004's water-fit sun serum is the lighter, $4-cheaper daily swap.",
+        note: "A creamy, non-white-cast SPF50+ that sits like a moisturiser. SKIN1004's water-fit sun serum is the lighter, $0.90-cheaper daily swap.",
         matchScore: "88% Formula Match",
         compareNote: "Same: Korean SPF50+ cream with no white cast · Diff: BoJ is creamier with rice extract; SKIN1004 is a watery serum",
         checkedAt: "Checked Dec 2026"
@@ -7674,7 +7666,7 @@ const LOOKS = [
         role: "Dokdo ampoule",
         original: { brand: "ROUND LAB", name: "1025 Dokdo Ampoule", query: "round lab dokdo ampoule", price: 24.8, src: "roundlab.com US$24.80 (Amazon US$19.68)" },
         dupe: { brand: "COSRX", name: "The 6 Peptide Skin Booster Serum", price: 21.0, retailer: "amazon", query: "cosrx 6 peptide skin booster serum", src: "Amazon US live, Dec 2026", url: "https://www.amazon.com/dp/B0CCJ3SRB9?tag=kim09f4-20" },
-        note: "The thicker serum step built on the same deep-sea water. COSRX's peptide booster is the $10-cheaper alternative for a first serum.",
+        note: "The thicker serum step built on the same deep-sea water. COSRX's peptide booster is the $3.80-cheaper alternative for a first serum.",
         matchScore: "80% Formula Match",
         compareNote: "Same: hydrating first serum that plumps the skin · Diff: Dokdo is mineral water and hyaluronic; COSRX is peptides",
         checkedAt: "Checked Dec 2026"
@@ -7734,22 +7726,20 @@ const LOOKS = [
       {
         role: "PDRN retinal eye patch",
         original: { brand: "Abib", name: "PDRN Retinal Eye Patch (60 count)", query: "abib pdrn eye patch", price: 16.1, src: "amazon.com US$16.10" },
-        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 23.0, retailer: "amazon", query: "eye patch hydrogel", src: "Amazon US live, Dec 2026", url: "https://www.amazon.com/dp/B0DLKCCPYZ?tag=kim09f4-20" },
-        note: "The new patch in the test — a glossy gel that stays on the cheekbone for 20 minutes. COSRX's peptide patch is the closest price match.",
+        dupe: { brand: "Petitfee", name: "Gold Hydrogel Eye Patch — 60 pcs", price: 9.99, retailer: "amazon", query: "petitfee gold hydrogel eye patch", src: "amazon.com US$9.99 (Dec 31, 2026); 4.5 stars, 1,381 ratings", url: "https://www.amazon.com/dp/B01N4LH1PN?tag=kim09f4-20" },
+        note: "The new patch in the test — a glossy gel that stays on the cheekbone for 20 minutes. Petitfee's Gold Hydrogel jar is the $6.11-cheaper 60-piece patch.",
         matchScore: "82% Formula Match",
-        compareNote: "Same: 60-count hydrogel under-eye patch for fine lines · Diff: Abib adds PDRN and retinal; COSRX is peptide-collagen only",
-        checkedAt: "Checked Dec 2026",
-        "alternative": true
+        compareNote: "Same: 60-count hydrogel under-eye patch for fine lines · Diff: Abib adds PDRN and retinal, Petitfee is gold and collagen only",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Collagen eye patch",
         original: { brand: "Abib", name: "Collagen Eye Patch Jericho Rose Jelly (60 count)", query: "abib collagen eye patch", price: 16.1, src: "amazon.com US$16.10" },
-        dupe: { brand: "COSRX", name: "Peptide Collagen Hydrogel Under Eye Patches (60 count)", price: 23.0, retailer: "amazon", query: "eye patch hydrogel", src: "Amazon US live, Dec 2026", url: "https://www.amazon.com/dp/B0DLKCCPYZ?tag=kim09f4-20" },
-        note: "The original Jericho Rose jelly patch that made Abib a name. COSRX's 60-count peptide collagen hydrogel patches are the $0.80-cheaper jar.",
+        dupe: { brand: "Petitfee", name: "Agave Cooling Hydrogel Eye Mask — 60 pcs", price: 9.99, retailer: "amazon", query: "petitfee agave cooling hydrogel eye mask", src: "amazon.com US$9.99 (Dec 31, 2026); 4.4 stars, 534 ratings", url: "https://www.amazon.com/dp/B07K14Y254?tag=kim09f4-20" },
+        note: "The original Jericho Rose jelly patch that made Abib a name. Petitfee's Agave cooling hydrogel is the $6.11-cheaper 60-piece jar for the same morning de-puff.",
         matchScore: "84% Formula Match",
-        compareNote: "Same: collagen hydrogel eye patch with a cooling gel · Diff: Abib is rose-jelly scented; COSRX adds peptides and collagen in a 60-count jar",
-        checkedAt: "Checked Dec 2026",
-        "alternative": true
+        compareNote: "Same: collagen hydrogel eye patch with a cooling gel · Diff: Abib is rose-jelly scented, Petitfee Agave is a cooling blue gel patch",
+        checkedAt: "Checked Dec 2026"
       },
       {
         role: "Quick sunstick",
@@ -8662,32 +8652,31 @@ const LOOKS = [
       "compareNote": "Same: wispy natural cluster lashes for a daily doll eye · Diff: Coringco is a no-glue value pack, dupe is pre-glued clusters you stick on",
       "checkedAt": "Checked Dec 2026"
     },
-    {
-      "role": "Glossy lip",
-      "original": {
-        "brand": "Alternative Stereo",
-        "name": "Lip Potion Caramel Glaze — 23 Custard Bean",
-        "query": "alternative stereo lip potion",
-        "price": 14.99,
-        "src": "amazon.com US$14.99 (KRW 19,000 at Olive Young)"
+          {
+        "role": "Glossy lip",
+        "original": {
+          "brand": "Alternative Stereo",
+          "name": "Lip Potion Caramel Glaze — 23 Custard Bean",
+          "query": "alternative stereo lip potion",
+          "price": 14.99,
+          "src": "amazon.com US$14.99 (KRW 19,000 at Olive Young)"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Glow Reviver Lip Oil — Honey Talks",
+          "price": 9.0,
+          "retailer": "amazon",
+          "query": "e.l.f. glow reviver lip oil honey talks",
+          "src": "amazon.com US$9.00 (Dec 31, 2026); 4.6 stars, 38,893 ratings",
+          "url": "https://www.amazon.com/dp/B0CMJZVT5P?tag=kim09f4-20"
+        },
+        "note": "A caramel-nude lip glaze that stays glossy without the sticky film. e.l.f.'s Glow Reviver Lip Oil in Honey Talks is the $5.99-cheaper everyday shine in a similar warm nude.",
+        "matchScore": "84% Finish Match",
+        "compareNote": "Same: glassy Korean-style lip gloss with a warm nude tint · Diff: Alternative Stereo is a thicker glaze, e.l.f. is a tinted lip oil that feels lighter",
+        "checkedAt": "Checked Dec 2026",
+        "swatchOriginal": "#B6785E",
+        "swatchDupe": "#C07A6E"
       },
-      "dupe": {
-        "brand": "NOONI",
-        "name": "Korean Lip Oil — Applewine",
-        "price": 15.0,
-        "retailer": "amazon",
-        "query": "korean lip oil",
-        "src": "Amazon US live, Dec 2026",
-        "url": "https://www.amazon.com/dp/B0CZJMQXSY?tag=kim09f4-20"
-      },
-      "note": "A caramel-nude lip glaze that stays glossy without the sticky film. NOONI's pH-shift lip oil is the $5-cheaper everyday shine.",
-      "matchScore": "84% Formula Match",
-      "compareNote": "Same: glassy Korean lip gloss with a warm nude-brown tint · Diff: Alternative Stereo is a thicker glaze, NOONI is an oil that turns pink",
-      "checkedAt": "Checked Dec 2026",
-      "swatchOriginal": "#B6785E",
-      "swatchDupe": "#C07A6E",
-      "alternative": true
-    },
     {
       "role": "Lip pencil",
       "original": {
@@ -8800,7 +8789,7 @@ const LOOKS = [
         "src": "Amazon US live, Dec 2026",
         "url": "https://www.amazon.com/dp/B08SYYNH8S?tag=kim09f4-20"
       },
-      "note": "The luxury luminous cheek Minsco admits is her priciest pick. Milani's cream blush is the $31-cheaper warm nude that mimics the wet glow.",
+      "note": "The luxury luminous cheek Minsco admits is her priciest pick. Milani's cream blush is the $28.23-cheaper warm nude that mimics the wet glow.",
       "matchScore": "78% Finish Match",
       "compareNote": "Same: luminous sheer cheek colour for a lit-from-within flush · Diff: Chantecaille is a gel-powder, Milani is a creamy balm",
       "checkedAt": "Checked Dec 2026",
@@ -9045,7 +9034,7 @@ const LOOKS = [
         "query": "elf bite size eyeshadow",
         "src": "amazon.com US$7.64"
       },
-      "note": "A sheer beige multi-palette that doubles for shadow, blush and contour. e.l.f.'s Bite Size palette is the $16-cheaper neutral quad.",
+      "note": "A sheer beige multi-palette that doubles for shadow, blush and contour. e.l.f.'s Bite Size palette is the $16.60-cheaper neutral quad.",
       "matchScore": "78% Finish Match",
       "compareNote": "Same: sheer beige multi-use palette for eyes and cheeks · Diff: Wakemake is a softer baked powder, e.l.f. is a tighter 4-pan",
       "checkedAt": "Checked Dec 2026"
@@ -9073,32 +9062,31 @@ const LOOKS = [
       "compareNote": "Same: slim-wand lengthening mascara that holds a curl · Diff: Neogen is a flexible metal wand, Heroine Make is a fibre brush",
       "checkedAt": "Checked Dec 2026"
     },
-    {
-      "role": "Glossy lip",
-      "original": {
-        "brand": "LAKA",
-        "name": "Fruity Lip Glossant — 707 Tweed",
-        "query": "laka fruity lip glossant",
-        "price": 14.4,
-        "src": "amazon.com US$14.40"
+          {
+        "role": "Glossy lip",
+        "original": {
+          "brand": "LAKA",
+          "name": "Fruity Lip Glossant — 707 Tweed",
+          "query": "laka fruity lip glossant",
+          "price": 14.4,
+          "src": "amazon.com US$14.40"
+        },
+        "dupe": {
+          "brand": "rom&nd",
+          "name": "Glasting Color Gloss — Rose Finch",
+          "price": 11.2,
+          "retailer": "amazon",
+          "query": "romand glasting color gloss rose finch",
+          "src": "amazon.com US$11.20 (Dec 31, 2026); 4.6 stars, 2,585 ratings",
+          "url": "https://www.amazon.com/dp/B0CP7T2SPC?tag=kim09f4-20"
+        },
+        "note": "The sheer rose-rosewood gloss that finishes the date look. rom&nd's Glasting Color Gloss in Rose Finch is the $3.20-cheaper wet-shine layer in a similar muted rose.",
+        "matchScore": "84% Finish Match",
+        "compareNote": "Same: glossy Korean lip colour with a comfortable, non-sticky film · Diff: LAKA is a gloss with a fixed rose tint, rom&nd is a sheerer plumping gloss",
+        "checkedAt": "Checked Dec 2026",
+        "swatchOriginal": "#C77A7F",
+        "swatchDupe": "#CC7C86"
       },
-      "dupe": {
-        "brand": "NOONI",
-        "name": "Korean Lip Oil — Applewine",
-        "price": 15.0,
-        "retailer": "amazon",
-        "query": "korean lip oil",
-        "src": "Amazon US live, Dec 2026",
-        "url": "https://www.amazon.com/dp/B0CZJMQXSY?tag=kim09f4-20"
-      },
-      "note": "The sheer rose-rosewood gloss that finishes the date look. NOONI's lip oil is the $4-cheaper wet-shine layer in a similar muted pink.",
-      "matchScore": "84% Formula Match",
-      "compareNote": "Same: glossy Korean lip colour with a comfortable, non-sticky film · Diff: LAKA is a gloss with a fixed rose tint, NOONI is an oil that shifts pink",
-      "checkedAt": "Checked Dec 2026",
-      "swatchOriginal": "#C77A7F",
-      "swatchDupe": "#CC7C86",
-      "alternative": true
-    },
     {
       "role": "Lip essence",
       "original": {
@@ -9232,30 +9220,29 @@ const LOOKS = [
       "compareNote": "Same: multi-weight hyaluronic serum that plumps and layers · Diff: Torriden adds panthenol and ceramides, The Ordinary is pure HA",
       "checkedAt": "Checked Dec 2026"
     },
-    {
-      "role": "Toner mist — #1",
-      "original": {
-        "brand": "d'Alba",
-        "name": "White Truffle First Spray Serum 100 ml",
-        "query": "dalba white truffle first spray serum",
-        "price": 17.99,
-        "src": "amazon.com US$17.99"
+          {
+        "role": "Toner mist — #1",
+        "original": {
+          "brand": "d'Alba",
+          "name": "White Truffle First Spray Serum 100 ml",
+          "query": "dalba white truffle first spray serum",
+          "price": 17.99,
+          "src": "amazon.com US$17.99"
+        },
+        "dupe": {
+          "brand": "medicube",
+          "name": "Jelly Mist Serum with PDRN Collagen — 2.02 fl oz",
+          "price": 14.9,
+          "retailer": "amazon",
+          "query": "medicube jelly mist serum",
+          "src": "amazon.com US$14.90 (Dec 31, 2026); 4.6 stars, 4,817 ratings",
+          "url": "https://www.amazon.com/dp/B0FYN9CJKC?tag=kim09f4-20"
+        },
+        "note": "The #1 toner/mist: a bi-phase spray with white truffle that turns a tired face dewy before anything else. medicube's PDRN jelly mist is the $3.09-cheaper glow spray in a smaller 60 ml bottle ($0.25/ml against $0.18/ml).",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: Korean glow mist that can replace a serum step · Diff: d'Alba is an oil-water bi-phase in 100 ml, medicube is a collagen jelly mist — smaller size ($0.25/ml vs $0.18/ml)",
+        "checkedAt": "Checked Dec 2026"
       },
-      "dupe": {
-        "brand": "Medicube",
-        "name": "Jelly Mist Serum with PDRN Collagen",
-        "price": 19.8,
-        "retailer": "amazon",
-        "query": "korean mist serum",
-        "src": "Amazon US live, Dec 2026",
-        "url": "https://www.amazon.com/dp/B0FPPKK2Z5?tag=kim09f4-20"
-      },
-      "note": "The #1 toner/mist: a bi-phase spray with white truffle that turns a tired face dewy before anything else. medicube's PDRN jelly mist is the $8-cheaper glow spray.",
-      "matchScore": "80% Formula Match",
-      "compareNote": "Same: Korean glow mist that can replace a serum step · Diff: d'Alba is an oil-water bi-phase, medicube is a collagen jelly mist",
-      "checkedAt": "Checked Dec 2026",
-      "alternative": true
-    },
     {
       "role": "Mask — #1",
       "original": {
@@ -9278,30 +9265,29 @@ const LOOKS = [
       "compareNote": "Same: Korean soothing sheet mask for tired, red skin · Diff: Mediheal is a madecassoside cotton sheet, the Amazon 10-pack is a hydrating essence sheet",
       "checkedAt": "Checked Dec 2026"
     },
-    {
-      "role": "Pad — #1",
-      "original": {
-        "brand": "MEDIHEAL",
-        "name": "Madecassoside Blemish Pad",
-        "query": "mediheal madecassoside blemish pad",
-        "price": 17.64,
-        "src": "amazon.com US$17.64"
+          {
+        "role": "Pad — #1",
+        "original": {
+          "brand": "MEDIHEAL",
+          "name": "Madecassoside Blemish Pad",
+          "query": "mediheal madecassoside blemish pad",
+          "price": 17.64,
+          "src": "amazon.com US$17.64"
+        },
+        "dupe": {
+          "brand": "Pyunkang Yul",
+          "name": "PKY Ultimate Calming Solution Toner Pad — 70 Pads",
+          "price": 13.59,
+          "retailer": "amazon",
+          "query": "pyunkang yul ultimate calming solution toner pad",
+          "src": "amazon.com US$13.59 (Dec 31, 2026); 4.4 stars, 79 ratings",
+          "url": "https://www.amazon.com/dp/B0DJ1ZRTD5?tag=kim09f4-20"
+        },
+        "note": "The #1 pad: a double-sided toner pad with madecassoside for post-blemish marks. Pyunkang Yul's Ultimate Calming pad is the $4.05-cheaper cica-and-tea-tree pad for redness.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: Korean calming toner pad wiped on after cleansing · Diff: MEDIHEAL targets post-blemish marks with madecassoside, Pyunkang Yul uses cica and tea tree in a 70-pad jar",
+        "checkedAt": "Checked Dec 2026"
       },
-      "dupe": {
-        "brand": "Medicube",
-        "name": "Zero Pore Pad 2.0",
-        "price": 18.9,
-        "retailer": "amazon",
-        "query": "medicube zero pore pad",
-        "src": "Amazon US live, Dec 2026",
-        "url": "https://www.amazon.com/dp/B09V7Z4TJG?tag=kim09f4-20"
-      },
-      "note": "The #1 pad: a double-sided toner pad with madecassoside for post-blemish marks. medicube's Zero Pore Pad is the $3-cheaper pore-clearing pad.",
-      "matchScore": "80% Formula Match",
-      "compareNote": "Same: Korean toner pad wiped on after cleansing · Diff: Mediheal targets marks and redness, medicube targets blackheads and oil",
-      "checkedAt": "Checked Dec 2026",
-      "alternative": true
-    },
     {
       "role": "Sun care — #1",
       "original": {
@@ -9347,30 +9333,29 @@ const LOOKS = [
       "compareNote": "Same: low-pH daily Korean foaming cleanser · Diff: beplain is a fine creamy foam, COSRX is a gel with tea tree",
       "checkedAt": "Checked Dec 2026"
     },
-    {
-      "role": "Eye makeup — #1",
-      "original": {
-        "brand": "Too Cool For School",
-        "name": "Artclass Frottage Pencil",
-        "query": "too cool for school frottage pencil",
-        "price": 9.99,
-        "src": "amazon.com US$9.99"
+          {
+        "role": "Eye makeup — #1",
+        "original": {
+          "brand": "Too Cool For School",
+          "name": "Artclass Frottage Pencil",
+          "query": "too cool for school frottage pencil",
+          "price": 9.99,
+          "src": "amazon.com US$9.99"
+        },
+        "dupe": {
+          "brand": "COLORGRAM",
+          "name": "Under Eye Highlighter Stick — 03 Real Tone",
+          "price": 5.0,
+          "retailer": "amazon",
+          "query": "colorgram under eye highlighter stick",
+          "src": "amazon.com US$5.00 (Dec 31, 2026); 4.1 stars, 1,553 ratings",
+          "url": "https://www.amazon.com/dp/B09LY4VDZX?tag=kim09f4-20"
+        },
+        "note": "The #1 eye-makeup item: a soft-liner that draws a natural aegyo-sal under the eye. COLORGRAM's stick is the $4.99-cheaper matte-satin highlighter.",
+        "matchScore": "88% Match",
+        "compareNote": "Same: peachy-beige under-eye shading stick for the aegyo-sal · Diff: Frottage is a pencil, COLORGRAM is a thicker twist stick",
+        "checkedAt": "Checked Dec 2026"
       },
-      "dupe": {
-        "brand": "COLORGRAM",
-        "name": "Under Eye Highlighter Stick — 03 Real Tone",
-        "price": 13.0,
-        "retailer": "amazon",
-        "query": "under eye aegyo sal pencil",
-        "src": "Amazon US live, Dec 2026",
-        "url": "https://www.amazon.com/dp/B09LY4VDZX?tag=kim09f4-20"
-      },
-      "note": "The #1 eye-makeup item: a soft-liner that draws a natural aegyo-sal under the eye. COLORGRAM's stick is the $4-cheaper matte-satin highlighter.",
-      "matchScore": "88% Match",
-      "compareNote": "Same: peachy-beige under-eye shading stick for the aegyo-sal · Diff: Frottage is a pencil, COLORGRAM is a thicker twist stick",
-      "checkedAt": "Checked Dec 2026",
-      "alternative": true
-    },
     {
       "role": "Base — #1",
       "original": {
@@ -9545,7 +9530,7 @@ const LOOKS = [
         "src": "Amazon US live, Dec 2026",
         "url": "https://www.amazon.com/dp/B0DDPBV9JK?tag=kim09f4-20"
       },
-      "note": "The hero of the line: a watery centella ampoule with visible capsules of niacinamide that brightens uneven tone. Goodal's Vita-C serum is the $14-cheaper citrus brightener.",
+      "note": "The hero of the line: a watery centella ampoule with visible capsules of niacinamide that brightens uneven tone. Goodal's Vita-C serum is the $8.99-cheaper citrus brightener.",
       "matchScore": "84% Formula Match",
       "compareNote": "Same: K-beauty brightening serum for dark spots and dullness · Diff: SKIN1004 leads with centella and niacinamide, Goodal leads with green tangerine vitamin C",
       "checkedAt": "Checked Dec 2026"
@@ -9766,30 +9751,29 @@ const LOOKS = [
       "compareNote": "Same: cooling gel-cream that hydrates without oil · Diff: Aestura is barrier-focused with ceramides, Neutrogena is purely hyaluronic",
       "checkedAt": "Checked Dec 2026"
     },
-    {
-      "role": "Capsule toner",
-      "original": {
-        "brand": "AESTURA",
-        "name": "Atobarrier 365 Capsule Toner",
-        "query": "aestura atobarrier 365 capsule toner",
-        "price": 19.2,
-        "src": "amazon.com US$19.20"
+          {
+        "role": "Capsule toner",
+        "original": {
+          "brand": "AESTURA",
+          "name": "Atobarrier 365 Capsule Toner",
+          "query": "aestura atobarrier 365 capsule toner",
+          "price": 19.2,
+          "src": "amazon.com US$19.20"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Hyalu-TECA Glass Skin Milk — 7.10 fl oz",
+          "price": 13.99,
+          "retailer": "amazon",
+          "query": "skin1004 hyalu-teca glass skin milk",
+          "src": "amazon.com US$13.99 (Dec 31, 2026); 4.7 stars, 6,211 ratings",
+          "url": "https://www.amazon.com/dp/B0GWLXBW74?tag=kim09f4-20"
+        },
+        "note": "A milky toner with visible ceramide capsules that preps the skin for the cream. SKIN1004's Hyalu-TECA Glass Skin Milk is the $5.21-cheaper milky toner that does the same barrier prep.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: milky barrier toner that softens and preps dry skin · Diff: AESTURA has visible ceramide capsules, SKIN1004 is a hyaluronic milky toner in a 210 ml bottle",
+        "checkedAt": "Checked Dec 2026"
       },
-      "dupe": {
-        "brand": "Laneige",
-        "name": "Cream Skin Refiner",
-        "price": 31.58,
-        "retailer": "amazon",
-        "query": "laneige cream skin refiner",
-        "src": "Amazon US live, Dec 2026",
-        "url": "https://www.amazon.com/dp/B09P54X2NS?tag=kim09f4-20"
-      },
-      "note": "A milky toner with visible ceramide capsules that preps the skin for the cream. Laneige's Cream Skin Toner & Moisturizer is the closest milky toner, but the 170 ml full size is $31.58 — $12.38 more than the Aestura toner.",
-      "matchScore": "82% Formula Match",
-      "compareNote": "Same: milky barrier toner that softens and preps dry skin · Diff: Aestura has visible capsules, Laneige is a clear-ish cream-water · Size: 170 ml",
-      "checkedAt": "Checked Dec 2026",
-      "alternative": true
-    },
     {
       "role": "Cream mist",
       "original": {
@@ -9808,7 +9792,7 @@ const LOOKS = [
         "src": "Amazon US live, Dec 2026",
         "url": "https://www.amazon.com/dp/B0FPPKK2Z5?tag=kim09f4-20"
       },
-      "note": "A bi-phase barrier mist to re-seal skin midday without touch-ups. medicube's PDRN jelly mist is the $14-cheaper glow mist.",
+      "note": "A bi-phase barrier mist to re-seal skin midday without touch-ups. medicube's PDRN jelly mist is the $4.20-cheaper glow mist.",
       "matchScore": "78% Formula Match",
       "compareNote": "Same: fine Korean facial mist that adds hydration and glow · Diff: Aestura is a cream-oil barrier mist, medicube is a collagen jelly mist",
       "checkedAt": "Checked Dec 2026"
@@ -9873,102 +9857,98 @@ const LOOKS = [
   },
   "blurb": "Mediheal's Derma Pad line, fronted by KAI of EXO, is the Korean toner-pad routine that won #1 in two 2026 Olive Young Awards categories (mask and pad). Seven pads cover each concern — Madecassoside Blemish for marks, Collagen Ampoule for bounce, Tea Tree for breakouts and PDRN for firmness — plus the Madecassoside Essential Mask. The five products come to about $89 at list and $70 with the dupes below.",
   "items": [
-    {
-      "role": "Blemish pad",
-      "original": {
-        "brand": "MEDIHEAL",
-        "name": "Madecassoside Blemish Pad",
-        "query": "mediheal madecassoside blemish pad",
-        "price": 17.64,
-        "src": "amazon.com US$17.64"
+          {
+        "role": "Blemish pad",
+        "original": {
+          "brand": "MEDIHEAL",
+          "name": "Madecassoside Blemish Pad",
+          "query": "mediheal madecassoside blemish pad",
+          "price": 17.64,
+          "src": "amazon.com US$17.64"
+        },
+        "dupe": {
+          "brand": "Pyunkang Yul",
+          "name": "PKY Calming Toner Pad with Tea Tree — 70 Pads",
+          "price": 14.99,
+          "retailer": "amazon",
+          "query": "pyunkang yul calming toner pad tea tree",
+          "src": "amazon.com US$14.99 (Dec 31, 2026); 4.4 stars, 395 ratings",
+          "url": "https://www.amazon.com/dp/B09B9TW7HV?tag=kim09f4-20"
+        },
+        "note": "The #1 pad of the 2026 awards: a madecassoside-soaked pad that calms redness and fades post-blemish marks. Pyunkang Yul's tea tree calming pad is the $2.65-cheaper pad for the same post-blemish step.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: clarifying Korean toner pad for blemish-prone skin · Diff: MEDIHEAL uses madecassoside, Pyunkang Yul uses tea tree and 5 hyaluronic acids in a 70-pad jar",
+        "checkedAt": "Checked Dec 2026"
       },
-      "dupe": {
-        "brand": "Medicube",
-        "name": "Zero Pore Pad 2.0",
-        "price": 18.9,
-        "retailer": "amazon",
-        "query": "medicube zero pore pad",
-        "src": "Amazon US live, Dec 2026",
-        "url": "https://www.amazon.com/dp/B09V7Z4TJG?tag=kim09f4-20"
+          {
+        "role": "Collagen pad",
+        "original": {
+          "brand": "MEDIHEAL",
+          "name": "Collagen Ampoule Pad",
+          "query": "mediheal collagen ampoule pad",
+          "price": 17.64,
+          "src": "amazon.com US$17.64"
+        },
+        "dupe": {
+          "brand": "Pyunkang Yul",
+          "name": "Essence Toner Pad — 70 Pads",
+          "price": 14.39,
+          "retailer": "amazon",
+          "query": "pyunkang yul essence toner pad",
+          "src": "amazon.com US$14.39 (Dec 31, 2026); 4.5 stars, 184 ratings",
+          "url": "https://www.amazon.com/dp/B0CQ8DWSH8?tag=kim09f4-20"
+        },
+        "note": "A bouncy collagen-ampoule pad for a plumped morning face — leave it on the cheeks for ten minutes. Pyunkang Yul's Essence Toner Pad is the $3.25-cheaper essence pad to rotate in.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: ampoule-soaked Korean toner pad for a daily mask step · Diff: MEDIHEAL targets firmness with collagen, Pyunkang Yul is an essence pad with astragalus root and ceramide",
+        "checkedAt": "Checked Dec 2026"
       },
-      "note": "The #1 pad of the 2026 awards: a madecassoside-soaked pad that calms redness and fades post-blemish marks. medicube's Zero Pore Pad is the $3-cheaper pore-clearing pad.",
-      "matchScore": "82% Formula Match",
-      "compareNote": "Same: Korean toner pad wiped on after cleansing · Diff: Mediheal calms and fades marks, medicube clears pores and oil",
-      "checkedAt": "Checked Dec 2026",
-      "alternative": true
-    },
-    {
-      "role": "Collagen pad",
-      "original": {
-        "brand": "MEDIHEAL",
-        "name": "Collagen Ampoule Pad",
-        "query": "mediheal collagen ampoule pad",
-        "price": 17.64,
-        "src": "amazon.com US$17.64"
+          {
+        "role": "Tea tree pad",
+        "original": {
+          "brand": "MEDIHEAL",
+          "name": "Tea Tree Trouble Pad",
+          "query": "mediheal tea tree trouble pad",
+          "price": 17.64,
+          "src": "amazon.com US$17.64"
+        },
+        "dupe": {
+          "brand": "Pyunkang Yul",
+          "name": "PKY Ultimate Calming Solution Toner Pad — 70 Pads",
+          "price": 13.59,
+          "retailer": "amazon",
+          "query": "pyunkang yul ultimate calming solution toner pad",
+          "src": "amazon.com US$13.59 (Dec 31, 2026); 4.4 stars, 79 ratings",
+          "url": "https://www.amazon.com/dp/B0DJ1ZRTD5?tag=kim09f4-20"
+        },
+        "note": "The oily-skin pad of the line: tea tree and cica to dry down active breakouts. Pyunkang Yul's Ultimate Calming pad is the $4.05-cheaper cica pad for the same job.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: clarifying Korean toner pad for oily, bumpy skin · Diff: MEDIHEAL is tea-tree calming, Pyunkang Yul pairs cica with tea tree",
+        "checkedAt": "Checked Dec 2026"
       },
-      "dupe": {
-        "brand": "Medicube",
-        "name": "Zero Pore Pad 2.0",
-        "price": 18.9,
-        "retailer": "amazon",
-        "query": "medicube zero pore pad",
-        "src": "Amazon US live, Dec 2026",
-        "url": "https://www.amazon.com/dp/B09V7Z4TJG?tag=kim09f4-20"
+          {
+        "role": "PDRN pad",
+        "original": {
+          "brand": "MEDIHEAL",
+          "name": "PDRN Derma Pad",
+          "query": "mediheal pdrn pad",
+          "price": 17.64,
+          "src": "amazon.com US$17.64"
+        },
+        "dupe": {
+          "brand": "MAREE",
+          "name": "PDRN Salmon DNA Firming Toner Pads — 100 Ct",
+          "price": 7.99,
+          "retailer": "amazon",
+          "query": "maree pdrn salmon dna firming toner pads",
+          "src": "amazon.com US$7.99 (Dec 31, 2026); 4.4 stars, 10,936 ratings",
+          "url": "https://www.amazon.com/dp/B0FRSFRZJ3?tag=kim09f4-20"
+        },
+        "note": "The newest pad in the range — salmon PDRN for firmness and glow on tired cheeks. MAREE's PDRN Salmon DNA Firming Pads are the $9.65-cheaper 100-count PDRN pad to alternate with.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: PDRN firming toner pad used as a ten-minute mask · Diff: MEDIHEAL is a K-beauty derma pad, MAREE is a US salmon-DNA pad in a 100-count tub",
+        "checkedAt": "Checked Dec 2026"
       },
-      "note": "A bouncy collagen-ampoule pad for a plumped morning face — leave it on the cheeks for ten minutes. medicube's Zero Pore Pad is the other $14 pad to rotate in.",
-      "matchScore": "78% Formula Match",
-      "compareNote": "Same: ampoule-soaked Korean toner pad for a daily mask step · Diff: Mediheal targets firmness with collagen, medicube targets pores",
-      "checkedAt": "Checked Dec 2026",
-      "alternative": true
-    },
-    {
-      "role": "Tea tree pad",
-      "original": {
-        "brand": "MEDIHEAL",
-        "name": "Tea Tree Trouble Pad",
-        "query": "mediheal tea tree trouble pad",
-        "price": 17.64,
-        "src": "amazon.com US$17.64"
-      },
-      "dupe": {
-        "brand": "Medicube",
-        "name": "Zero Pore Pad 2.0",
-        "price": 18.9,
-        "retailer": "amazon",
-        "query": "medicube zero pore pad",
-        "src": "Amazon US live, Dec 2026",
-        "url": "https://www.amazon.com/dp/B09V7Z4TJG?tag=kim09f4-20"
-      },
-      "note": "The oily-skin pad of the line: tea tree and cica to dry down active breakouts. medicube's Zero Pore Pad is the $3-cheaper exfoliating swap.",
-      "matchScore": "80% Formula Match",
-      "compareNote": "Same: clarifying Korean toner pad for oily, bumpy skin · Diff: Mediheal is tea-tree calming, medicube is AHA-BHA exfoliating",
-      "checkedAt": "Checked Dec 2026",
-      "alternative": true
-    },
-    {
-      "role": "PDRN pad",
-      "original": {
-        "brand": "MEDIHEAL",
-        "name": "PDRN Derma Pad",
-        "query": "mediheal pdrn pad",
-        "price": 17.64,
-        "src": "amazon.com US$17.64"
-      },
-      "dupe": {
-        "brand": "Medicube",
-        "name": "Zero Pore Pad 2.0",
-        "price": 18.9,
-        "retailer": "amazon",
-        "query": "medicube zero pore pad",
-        "src": "Amazon US live, Dec 2026",
-        "url": "https://www.amazon.com/dp/B09V7Z4TJG?tag=kim09f4-20"
-      },
-      "note": "The newest pad in the range — salmon PDRN for firmness and glow on tired cheeks. medicube's Zero Pore Pad is the $3-cheaper daily pad to alternate with.",
-      "matchScore": "78% Formula Match",
-      "compareNote": "Same: Korean ampoule toner pad used as a ten-minute mask · Diff: Mediheal is PDRN firming, medicube is pore-tightening",
-      "checkedAt": "Checked Dec 2026",
-      "alternative": true
-    },
     {
       "role": "Calming mask",
       "original": {
@@ -10069,7 +10049,7 @@ const LOOKS = [
         "src": "Amazon US live, Dec 2026",
         "url": "https://www.amazon.com/dp/B00PBX3L7K?tag=kim09f4-20"
       },
-      "note": "The milky-slippery No.3 toner that makes the face look lit after one pad-in. COSRX's snail 96 essence is the $6-cheaper glass-skin layer.",
+      "note": "The milky-slippery No.3 toner that makes the face look lit after one pad-in. COSRX's snail 96 essence is the $1.49-cheaper glass-skin layer.",
       "matchScore": "80% Formula Match",
       "compareNote": "Same: Korean glass-skin essence layer for glow and bounce · Diff: numbuzin is a watery ferment toner, COSRX is a thick snail mucin",
       "checkedAt": "Checked Dec 2026"
@@ -10115,7 +10095,7 @@ const LOOKS = [
         "src": "Amazon US live, Dec 2026",
         "url": "https://www.amazon.com/dp/B09V7Z4TJG?tag=kim09f4-20"
       },
-      "note": "The tomato-and-egg pore pad that leaves skin glassy and tight in the morning. medicube's Zero Pore Pad is the $5-cheaper pore-clearing pad.",
+      "note": "The tomato-and-egg pore pad that leaves skin glassy and tight in the morning. medicube's Zero Pore Pad is the $0.30-cheaper pore-clearing pad.",
       "matchScore": "82% Formula Match",
       "compareNote": "Same: Korean toner pad for clogged pores and rough texture · Diff: numbuzin is a soft softening pad, medicube is an exfoliating pad",
       "checkedAt": "Checked Dec 2026"
@@ -10243,7 +10223,7 @@ const LOOKS = [
         "src": "Amazon US live, Dec 2026",
         "url": "https://www.amazon.com/dp/B0CCJ3SRB9?tag=kim09f4-20"
       },
-      "note": "The most popular Reedle Shot level — a cica-and-spicule serum you pat on first after cleansing. COSRX's 6 Peptide booster is the $9-cheaper first-step booster without the tingle.",
+      "note": "The most popular Reedle Shot level — a cica-and-spicule serum you pat on first after cleansing. COSRX's 6 Peptide booster is the $2.50-cheaper first-step booster without the tingle.",
       "matchScore": "78% Formula Match",
       "compareNote": "Same: first-step Korean booster serum that preps the routine · Diff: Reedle Shot has physical spicules and a warm tingle, COSRX is a clear peptide serum",
       "checkedAt": "Checked Dec 2026"
@@ -10266,7 +10246,7 @@ const LOOKS = [
         "src": "Amazon US live, Dec 2026",
         "url": "https://www.amazon.com/dp/B0DBF65JYY?tag=kim09f4-20"
       },
-      "note": "The strongest daily level — 300 for rough, bumpy cheeks and stubborn texture. medicube's PDRN peptide serum is the $11-cheaper firming alternative for sensitive skin.",
+      "note": "The strongest daily level — 300 for rough, bumpy cheeks and stubborn texture. medicube's PDRN peptide serum is the $6.57-cheaper firming alternative for sensitive skin.",
       "matchScore": "76% Formula Match",
       "compareNote": "Same: firming, texture-smoothing Korean serum · Diff: Reedle Shot 300 uses spicules and cranks up absorption, medicube is a gentle PDRN serum",
       "checkedAt": "Checked Dec 2026"
@@ -10312,35 +10292,34 @@ const LOOKS = [
         "src": "Amazon US live, Dec 2026",
         "url": "https://www.amazon.com/dp/B0DBF65JYY?tag=kim09f4-20"
       },
-      "note": "A wild-ginseng-derived PDRN ampoule with cica exosomes for tired, sagging skin. medicube's PDRN Pink Peptide is the $7-cheaper salmon-DNA alternative.",
+      "note": "A wild-ginseng-derived PDRN ampoule with cica exosomes for tired, sagging skin. medicube's PDRN Pink Peptide is the $3.10-cheaper salmon-DNA alternative.",
       "matchScore": "82% Formula Match",
       "compareNote": "Same: Korean PDRN firming ampoule for loss of bounce · Diff: VT uses wild-ginseng PDRN and cica exosomes, medicube uses salmon DNA and peptides",
       "checkedAt": "Checked Dec 2026"
     },
-    {
-      "role": "PDRN cream",
-      "original": {
-        "brand": "VT COSMETICS",
-        "name": "PDRN Capsule Cream",
-        "query": "vt pdrn capsule cream",
-        "price": 18.0,
-        "src": "amazon.com US$18.00"
-      },
-      "dupe": {
-        "brand": "Medicube",
-        "name": "PDRN Pink Collagen Capsule Cream",
-        "price": 19.9,
-        "retailer": "amazon",
-        "query": "pdrn collagen capsule cream",
-        "src": "Amazon US live, Dec 2026",
-        "url": "https://www.amazon.com/dp/B0DTKCN3Z4?tag=kim09f4-20"
-      },
-      "note": "A rich capsule cream that seals in the ampoule — the last step of the VT PDRN routine. medicube's capsule cream is the $2-cheaper salmon-DNA balm-cream.",
-      "matchScore": "84% Formula Match",
-      "compareNote": "Same: Korean capsule cream with PDRN for bounce and glow · Diff: VT is ginseng PDRN, medicube is salmon DNA with collagen",
-      "checkedAt": "Checked Dec 2026",
-      "alternative": true
-    }
+          {
+        "role": "PDRN cream",
+        "original": {
+          "brand": "VT COSMETICS",
+          "name": "PDRN Capsule Cream",
+          "query": "vt pdrn capsule cream",
+          "price": 18.0,
+          "src": "amazon.com US$18.00"
+        },
+        "dupe": {
+          "brand": "realori",
+          "name": "PDRN Capsule Cream with Vitamin C & Collagen — Korean Boba Moisturizer",
+          "price": 14.98,
+          "retailer": "amazon",
+          "query": "realori pdrn capsule cream vitamin c",
+          "src": "amazon.com US$14.98 (Dec 31, 2026); 4.5 stars, 668 ratings",
+          "url": "https://www.amazon.com/dp/B0F6BSH8SG?tag=kim09f4-20"
+        },
+        "note": "A rich capsule cream that seals in the ampoule — the last step of the VT PDRN routine. realori's PDRN Capsule Cream is the $3.02-cheaper pink-jelly capsule cream.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: Korean PDRN capsule cream for bounce and glow · Diff: VT uses ginseng PDRN, realori pairs salmon PDRN with vitamin C and collagen",
+        "checkedAt": "Checked Dec 2026"
+      }
   ]
 },
 {
@@ -10596,7 +10575,7 @@ const LOOKS = [
         "src": "Amazon US live, Dec 2026",
         "url": "https://www.amazon.com/dp/B0CZJMQXSY?tag=kim09f4-20"
       },
-      "note": "The gloss Minsco calls the closest she has seen to a no-transfer formula: it stains the lip and keeps its shine. NOONI's pH lip oil is the $8-cheaper glossy layer.",
+      "note": "The gloss Minsco calls the closest she has seen to a no-transfer formula: it stains the lip and keeps its shine. NOONI's pH lip oil is the $2.60-cheaper glossy layer.",
       "matchScore": "84% Formula Match",
       "compareNote": "Same: Korean glossy lip with a long-wearing stain · Diff: LAKA sets to a transfer-proof film, NOONI stays an oil that shifts pink",
       "checkedAt": "Checked Dec 2026",
@@ -10809,30 +10788,29 @@ const LOOKS = [
       "swatchOriginal": "#C4707B",
       "swatchDupe": "#BF6C78"
     },
-    {
-      "role": "Milky toner",
-      "original": {
-        "brand": "TIRTIR",
-        "name": "Milk Skin Toner",
-        "query": "tirtir milk skin toner",
-        "price": 11.7,
-        "src": "amazon.com US$11.70"
-      },
-      "dupe": {
-        "brand": "Pyunkang Yul",
-        "name": "PKY Essence Toner 100 ml",
-        "price": 16.99,
-        "retailer": "amazon",
-        "query": "pyunkang yul essence toner",
-        "src": "Amazon US live, Dec 2026",
-        "url": "https://www.amazon.com/dp/B0D3TP6DNS?tag=kim09f4-20"
-      },
-      "note": "A milky niacinamide toner that softens the face before the cushion. Pyunkang Yul's PKY Essence Toner is the $0.51-cheaper minimal-ingredient hydrating swap.",
-      "matchScore": "80% Formula Match",
-      "compareNote": "Same: hydrating Korean toner that preps skin before makeup · Diff: TIRTIR is a thin milky toner with niacinamide, Pyunkang Yul is a clear essence toner",
-      "checkedAt": "Checked Dec 2026",
-      "alternative": true
-    }
+          {
+        "role": "Milky toner",
+        "original": {
+          "brand": "TIRTIR",
+          "name": "Milk Skin Toner",
+          "query": "tirtir milk skin toner",
+          "price": 11.7,
+          "src": "amazon.com US$11.70"
+        },
+        "dupe": {
+          "brand": "naturie",
+          "name": "Hatomugi Skin Conditioner — 500 ml",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "naturie hatomugi skin conditioner",
+          "src": "amazon.com US$9.99 (Dec 31, 2026); 4.5 stars, 176 ratings",
+          "url": "https://www.amazon.com/dp/B0DBF8GGQY?tag=kim09f4-20"
+        },
+        "note": "A milky niacinamide toner that softens the face before the cushion. naturie's Hatomugi Skin Conditioner is the $1.71-cheaper hydrating toner — a 500 ml bottle that lasts months.",
+        "matchScore": "80% Routine Match",
+        "compareNote": "Same: hydrating toner that preps skin before makeup · Diff: TIRTIR is a thin milky toner with niacinamide, naturie is a lighter adlay lotion in a 500 ml bottle",
+        "checkedAt": "Checked Dec 2026"
+      }
   ]
 },
 {
@@ -10914,78 +10892,75 @@ const LOOKS = [
       "compareNote": "Same: low-pH daily Korean foaming cleanser · Diff: beplain is a fine creamy foam with mung bean, COSRX is a clear tea-tree gel",
       "checkedAt": "Checked Dec 2026"
     },
-    {
-      "role": "Sebum softener",
-      "original": {
-        "brand": "beplain",
-        "name": "Mung Bean Sebum Softener",
-        "query": "beplain mung bean sebum softener",
-        "price": 21.75,
-        "src": "amazon.com US$21.75"
+          {
+        "role": "Sebum softener",
+        "original": {
+          "brand": "beplain",
+          "name": "Mung Bean Sebum Softener",
+          "query": "beplain mung bean sebum softener",
+          "price": 21.75,
+          "src": "amazon.com US$21.75"
+        },
+        "dupe": {
+          "brand": "ilso",
+          "name": "Melting Sebum Softener Cleanser — 3.38 fl oz",
+          "price": 21.11,
+          "retailer": "amazon",
+          "query": "ilso melting sebum softener cleanser",
+          "src": "amazon.com US$21.11 (Dec 31, 2026); 4.6 stars, 30 ratings",
+          "url": "https://www.amazon.com/dp/B0HJ5KRBQH?tag=kim09f4-20"
+        },
+        "note": "The viral blackhead step: a mung-bean liquid you soak on the nose to melt sebum before wiping. ilso's Melting Sebum Softener is the $0.64-cheaper pore-melting classic in the 3.38 fl oz size.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: Korean sebum softener that melts blackheads before cleansing · Diff: beplain is a mung-bean water, ilso is a stronger enzyme softener in a 100 ml bottle",
+        "checkedAt": "Checked Dec 2026"
       },
-      "dupe": {
-        "brand": "ilso",
-        "name": "Super Melting Sebum Softener",
-        "price": 24.79,
-        "retailer": "amazon",
-        "query": "ilso sebum softener",
-        "src": "Amazon US live, Dec 2026",
-        "url": "https://www.amazon.com/dp/B0FK9YMPTH?tag=kim09f4-20"
+          {
+        "role": "Mung bean mask",
+        "original": {
+          "brand": "beplain",
+          "name": "Mung Bean Wash-Off Mask",
+          "query": "beplain mung bean mask",
+          "price": 15.9,
+          "src": "amazon.com US$15.90"
+        },
+        "dupe": {
+          "brand": "IsNtree",
+          "name": "Mugwort Calming Clay Mask",
+          "price": 12.9,
+          "retailer": "amazon",
+          "query": "isntree mugwort calming clay mask",
+          "src": "amazon.com US$12.90 (Dec 31, 2026); 4.5 stars, 606 ratings",
+          "url": "https://www.amazon.com/dp/B07KQYWBP7?tag=kim09f4-20"
+        },
+        "note": "A cooling wash-off mask with ground mung bean that calms heat and softens pores. IsNtree's Mugwort Calming Clay Mask is the $3.00-cheaper Korean clay mask.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: Korean wash-off clay mask for pores and heat · Diff: beplain is a mung-bean grain mask, IsNtree is a mugwort clay",
+        "checkedAt": "Checked Dec 2026"
       },
-      "note": "The viral blackhead step: a mung-bean liquid you soak on the nose to melt sebum before wiping. ilso's Super Melting Softener is the $3-cheaper pore-melting classic.",
-      "matchScore": "84% Formula Match",
-      "compareNote": "Same: Korean sebum softener that melts blackheads before cleansing · Diff: beplain is a mung-bean water, ilso is a stronger enzyme softener",
-      "checkedAt": "Checked Dec 2026",
-      "alternative": true
-    },
-    {
-      "role": "Mung bean mask",
-      "original": {
-        "brand": "beplain",
-        "name": "Mung Bean Wash-Off Mask",
-        "query": "beplain mung bean mask",
-        "price": 15.9,
-        "src": "amazon.com US$15.90"
-      },
-      "dupe": {
-        "brand": "Beauty of Joseon",
-        "name": "Red Bean Pore Refreshing Mud Mask",
-        "price": 20.0,
-        "retailer": "amazon",
-        "query": "korean clay mask",
-        "src": "Amazon US live, Dec 2026",
-        "url": "https://www.amazon.com/dp/B0BJPKX14D?tag=kim09f4-20"
-      },
-      "note": "A cooling wash-off mask with ground mung bean that calms heat and softens pores. Beauty of Joseon's red bean mud mask is the $1-cheaper pore clay.",
-      "matchScore": "84% Formula Match",
-      "compareNote": "Same: Korean wash-off clay mask for pores and heat · Diff: beplain is a mung-bean grain mask, BoJ is a red-bean mud",
-      "checkedAt": "Checked Dec 2026",
-      "alternative": true
-    },
-    {
-      "role": "Cleansing oil",
-      "original": {
-        "brand": "beplain",
-        "name": "Greenful Cleansing Oil",
-        "query": "beplain greenful cleansing oil",
-        "price": 15.9,
-        "src": "amazon.com US$15.90"
-      },
-      "dupe": {
-        "brand": "Anua",
-        "name": "Heartleaf Pore Control Cleansing Oil",
-        "price": 17.0,
-        "retailer": "amazon",
-        "query": "korean cleansing oil",
-        "src": "Amazon US live, Dec 2026",
-        "url": "https://www.amazon.com/dp/B0BN2PX8V3?tag=kim09f4-20"
-      },
-      "note": "The first cleanser of the double cleanse — a mung-bean oil that melts sunscreen and makeup. Anua's Heartleaf cleansing oil is the $2-cheaper pore-control oil.",
-      "matchScore": "84% Formula Match",
-      "compareNote": "Same: light Korean cleansing oil for step one · Diff: beplain is a mung-bean oil, Anua is heartleaf for clogged pores",
-      "checkedAt": "Checked Dec 2026",
-      "alternative": true
-    }
+          {
+        "role": "Cleansing oil",
+        "original": {
+          "brand": "beplain",
+          "name": "Greenful Cleansing Oil",
+          "query": "beplain greenful cleansing oil",
+          "price": 15.9,
+          "src": "amazon.com US$15.90"
+        },
+        "dupe": {
+          "brand": "KOSE COSMEPORT",
+          "name": "Softymo Speedy Cleansing Oil — 200 ml refill",
+          "price": 9.97,
+          "retailer": "amazon",
+          "query": "kose softymo speedy cleansing oil refill",
+          "src": "amazon.com US$9.97 (Dec 31, 2026); 4.7 stars, 2,963 ratings",
+          "url": "https://www.amazon.com/dp/B002IT6GTU?tag=kim09f4-20"
+        },
+        "note": "The first cleanser of the double cleanse — a mung-bean oil that melts sunscreen and makeup. KOSE Softymo Speedy Cleansing Oil is the $5.93-cheaper Japanese cleansing oil.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: light Korean cleansing oil for step one · Diff: beplain is a mung-bean oil in a pump bottle, KOSE Softymo is a rice-bran cleansing oil refill pouch",
+        "checkedAt": "Checked Dec 2026"
+      }
   ]
 },
 {
@@ -11063,7 +11038,7 @@ const LOOKS = [
         "query": "blue cardigan men",
         "src": "amazon.com US$22.05"
       },
-      "note": "The off-duty hero of episode 7 — a textured royal-blue double-breasted cardigan thrown over a plain white tee and cream trousers. The Amazon cardigan is the $930-cheaper blue knit base.",
+      "note": "The off-duty hero of episode 7 — a textured royal-blue double-breasted cardigan thrown over a plain white tee and cream trousers. The Amazon cardigan is the $932.95-cheaper blue knit base.",
       "matchScore": "78% Silhouette Match",
       "compareNote": "Same: relaxed blue knit cardigan layered over a tee · Diff: BODE is a textured boxy cotton knit, dupe is a standard cable cardigan",
       "checkedAt": "Checked Dec 2026"
@@ -11086,7 +11061,7 @@ const LOOKS = [
         "src": "amazon.com US$54.99",
         "url": "https://www.amazon.com/dp/B07KWSNTQR?tag=kim09f4-20"
       },
-      "note": "The moody late-night trench with white button accents he drapes over a white tee. The Amazon single-breasted trench is the $890-cheaper black overcoat.",
+      "note": "The moody late-night trench with white button accents he drapes over a white tee. The Amazon single-breasted trench is the $893.01-cheaper black overcoat.",
       "matchScore": "80% Silhouette Match",
       "compareNote": "Same: oversized long black trench with a clean lapel · Diff: EENK is a relaxed wool blend, dupe is a lighter polyester",
       "checkedAt": "Checked Dec 2026"
@@ -11599,7 +11574,7 @@ const LOOKS = [
         "src": "amazon.com US$28.99",
         "url": "https://www.amazon.com/dp/B0D8475BJ9?tag=kim09f4-20"
       },
-      "note": "The cozy ivory cardigan she wears for the soft, preppy scenes. GRACE KARIN's button cardigan is the $296-cheaper plain ivory knit.",
+      "note": "The cozy ivory cardigan she wears for the soft, preppy scenes. GRACE KARIN's button cardigan is the $296.51-cheaper plain ivory knit.",
       "matchScore": "78% Silhouette Match",
       "compareNote": "Same: soft ivory button-front cardigan · Diff: Sea NY has embroidered details and a boxy fit, dupe is a basic slim knit",
       "checkedAt": "Checked Dec 2026"
@@ -13286,30 +13261,29 @@ const LOOKS = [
       "compareNote": "Same: Korean collagen moisturiser for a plump, dewy finish · Diff: Medicube is a bouncy translucent jelly cream; SUNGBOON EDITOR is a richer collagen night cream for face and neck",
       "checkedAt": "Checked Dec 2026"
     },
-    {
-      "role": "Vitamin C capsule cream",
-      "original": {
-        "brand": "Medicube",
-        "name": "Deep Vita C Capsule Cream",
-        "query": "medicube deep vita c capsule cream",
-        "price": 16.1,
-        "src": "amazon.com US$16.10"
-      },
-      "dupe": {
-        "brand": "Arencia",
-        "name": "Vitamin C Booster Shot Serum",
-        "price": 22.0,
-        "retailer": "amazon",
-        "query": "korean vitamin c cream",
-        "src": "Amazon US live, Dec 2026",
-        "url": "https://www.amazon.com/dp/B0FX418XT8?tag=kim09f4-20"
-      },
-      "note": "The vitamin-C capsule cream for uneven tone, tapped over the cheeks in the morning. Arencia's Vitamin C booster is the $1-cheaper brightening swap.",
-      "matchScore": "80% Formula Match",
-      "compareNote": "Same: Korean vitamin C brightening step for uneven tone · Diff: Medicube is a capsule cream, Arencia is a shot-type serum with glutathione",
-      "checkedAt": "Checked Dec 2026",
-      "alternative": true
-    }
+          {
+        "role": "Vitamin C capsule cream",
+        "original": {
+          "brand": "Medicube",
+          "name": "Deep Vita C Capsule Cream",
+          "query": "medicube deep vita c capsule cream",
+          "price": 16.1,
+          "src": "amazon.com US$16.10"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Discoloration Correcting Serum — 1 fl oz",
+          "price": 11.97,
+          "retailer": "amazon",
+          "query": "good molecules discoloration correcting serum",
+          "src": "amazon.com US$11.97 (Dec 31, 2026); 4.4 stars, 17,517 ratings",
+          "url": "https://www.amazon.com/dp/B08RJ4ZHXJ?tag=kim09f4-20"
+        },
+        "note": "The vitamin-C capsule cream for uneven tone, tapped over the cheeks in the morning. Good Molecules' Discoloration Correcting Serum is the $4.13-cheaper brightening step.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: vitamin C brightening step for dull, uneven tone · Diff: Medicube is a capsule cream, Good Molecules is a lightweight serum with tranexamic acid",
+        "checkedAt": "Checked Dec 2026"
+      }
   ]
 },
 {
@@ -14501,7 +14475,7 @@ const LOOKS = [
         "query": "romand juicy lasting tint",
         "src": "amazon.com US$6.40"
       },
-      "note": "The non-sticky glitter tint that layers a rose-red glass shine. rom&nd's Juicy Lasting Tint mini is the $2-cheaper juicy Korean tint swap.",
+      "note": "The non-sticky glitter tint that layers a rose-red glass shine. rom&nd's Juicy Lasting Tint mini is the $2.59-cheaper juicy Korean tint swap.",
       "matchScore": "82% Finish Match",
       "compareNote": "Same: glossy Korean lip tint with a long-wear stain · Diff: Unleashia adds gold and pink opal pearls, rom&nd is a juicy fruit tint",
       "checkedAt": "Checked Dec 2026"
@@ -14524,7 +14498,7 @@ const LOOKS = [
         "src": "amazon.com US$8.00 (list)",
         "url": "https://www.amazon.com/dp/B0CMJZ8G6Y?tag=kim09f4-20"
       },
-      "note": "The mauve-pink dazzle tint with blue opal pearls for a cool glassy lip. e.l.f.'s Glow Reviver Lip Oil is the $2-cheaper glossy swap. Size: 0.25 fl oz (7.4 ml), shade Rose Envy.",
+      "note": "The mauve-pink dazzle tint with blue opal pearls for a cool glassy lip. e.l.f.'s Glow Reviver Lip Oil is the $0.99-cheaper glossy swap. Size: 0.25 fl oz (7.4 ml), shade Rose Envy.",
       "matchScore": "78% Finish Match",
       "compareNote": "Same: glassy Korean lip gloss with a buildable tint · Diff: Unleashia is a pearl glitter tint, e.l.f. Glow Reviver is a clear tinted lip oil",
       "checkedAt": "Checked Dec 2026"
@@ -14607,7 +14581,7 @@ const LOOKS = [
         "src": "amazon.com US$39.99",
         "url": "https://www.amazon.com/dp/B0CM5RZY1Q?tag=kim09f4-20"
       },
-      "note": "The olive floral-embroidered quilted jacket that opens her Episode 2 off-duty look. The $40 reversible quilted puffer is the $220-cheaper stand-in.",
+      "note": "The olive floral-embroidered quilted jacket that opens her Episode 2 off-duty look. The $40 reversible quilted puffer is the $220.69-cheaper stand-in.",
       "matchScore": "78% Silhouette Match",
       "compareNote": "Same: reversible floral-quilted cropped jacket in an olive tone · Diff: FRITUR is a textured designer weave, dupe is a thin nylon puffer",
       "checkedAt": "Checked Dec 2026"
@@ -16151,7 +16125,7 @@ const LOOKS = [
         "compareNote": "Same: slim retractable pencil for a soft lower-lash line · Diff: COLORGRAM is a sheer rosy brown Korean liner, wet n wild is a deeper black-brown gel",
         "checkedAt": "Checked Dec 2026"
       },
-      {
+            {
         "role": "Glaze lip tint",
         "original": {
           "brand": "Alternative Stereo",
@@ -16161,19 +16135,18 @@ const LOOKS = [
           "src": "Haeni video description, KRW 16,080"
         },
         "dupe": {
-          "brand": "Peripera",
-          "name": "Ink Mood Glowy Tint",
-          "price": 12.9,
+          "brand": "ETUDE",
+          "name": "Dear Darling Water Tint — Cherry Ade, 9 g",
+          "price": 9.99,
           "retailer": "amazon",
-          "query": "peripera ink mood glowy tint",
-          "src": "Amazon US live, Dec 2026",
-          "url": "https://www.amazon.com/dp/B0GFGXPY9H?tag=kim09f4-20"
+          "query": "etude dear darling water tint cherry ade",
+          "src": "amazon.com US$9.99 (Dec 31, 2026); 4.2 stars, 19,877 ratings",
+          "url": "https://www.amazon.com/dp/B0GL89YGGG?tag=kim09f4-20"
         },
-        "note": "The juicy strawberry-milk tint she layers as the base of a glassy holiday lip. Peripera Ink Mood Glowy Tint is the $2-cheaper Korean glow tint.",
-        "matchScore": "86% Formula Match",
-        "compareNote": "Same: glossy Korean water-gel lip tint with a sheer juicy finish · Diff: Alternative Stereo's Sugar Glaze is a thicker syrup, Peripera is a lighter watery tint",
-        "checkedAt": "Checked Dec 2026",
-        "alternative": true
+        "note": "The juicy strawberry-milk tint she layers as the base of a glassy holiday lip. ETUDE's Dear Darling Water Tint is the $1.50-cheaper Korean water tint in a 9 g bottle.",
+        "matchScore": "84% Finish Match",
+        "compareNote": "Same: glossy Korean water-gel lip tint with a sheer juicy finish · Diff: Alternative Stereo's Sugar Glaze is a thicker syrup, ETUDE is a lighter water tint",
+        "checkedAt": "Checked Dec 2026"
       },
       {
         "role": "Crystal lip gloss",
@@ -16283,7 +16256,7 @@ const LOOKS = [
         "compareNote": "Same: hydrogel sheet mask left on for hours to plump and firm · Diff: Biodance is a thick caviar-PDRN gel mask, the dupe is a thinner 8-sheet collagen hydrogel",
         "checkedAt": "Checked Dec 2026"
       },
-      {
+            {
         "role": "PDRN glow mist",
         "original": {
           "brand": "Biodance",
@@ -16293,19 +16266,18 @@ const LOOKS = [
           "src": "amazon.com US$16.99"
         },
         "dupe": {
-          "brand": "Medicube",
-          "name": "Jelly Mist Serum with PDRN Collagen — 2.02 fl.oz",
-          "price": 19.8,
+          "brand": "medicube",
+          "name": "Jelly Mist Serum with PDRN Collagen — 2.02 fl oz",
+          "price": 14.9,
           "retailer": "amazon",
-          "query": "korean jelly serum mist",
-          "src": "Amazon US live, Dec 2026",
-          "url": "https://www.amazon.com/dp/B0FPPKK2Z5?tag=kim09f4-20"
+          "query": "medicube jelly mist serum",
+          "src": "amazon.com US$14.90 (Dec 31, 2026); 4.6 stars, 4,817 ratings",
+          "url": "https://www.amazon.com/dp/B0FYN9CJKC?tag=kim09f4-20"
         },
-        "note": "The jelly-textured serum mist she sprays over the mask residue for a dewy, glassy finish. medicube's PDRN Jelly Mist is the Korean spray with the same bouncy texture in a 100 ml (3.38 fl oz) bottle — $2.81 more than Biodance's 50 ml.",
+        "note": "The jelly-textured serum mist she sprays over the mask residue for a dewy, glassy finish. medicube's PDRN Jelly Mist is the $2.09-cheaper Korean spray with the same bouncy texture.",
         "matchScore": "86% Finish Match",
-        "compareNote": "Same: fine PDRN serum mist that leaves a wet-dewy layer on the skin · Diff: Biodance adds caviar extract in a 50ml bottle, medicube is a 100 ml (3.38 fl oz) salmon-DNA mist",
-        "checkedAt": "Checked Dec 2026",
-        "alternative": true
+        "compareNote": "Same: PDRN serum-in-mist that leaves a dewy glow over skincare · Diff: Biodance adds caviar extract in a 50 ml bottle, medicube is a 60 ml salmon-DNA jelly mist",
+        "checkedAt": "Checked Dec 2026"
       },
       {
         "role": "PDRN capsule cream",
@@ -16325,7 +16297,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0DTKCN3Z4?tag=kim09f4-20"
         },
-        "note": "A jelly cream with visible PDRN capsules that burst as you press it into the cheeks and neck. medicube's Pink Collagen Capsule Cream is the $13-cheaper capsule cream that started the trend.",
+        "note": "A jelly cream with visible PDRN capsules that burst as you press it into the cheeks and neck. medicube's Pink Collagen Capsule Cream is the $6.09-cheaper capsule cream that started the trend.",
         "matchScore": "82% Formula Match",
         "compareNote": "Same: capsule-loaded Korean jelly cream with salmon-DNA PDRN for firming glow · Diff: Biodance pairs it with caviar extract, medicube's is the pink-collagen original",
         "checkedAt": "Checked Dec 2026"
@@ -16462,7 +16434,7 @@ const LOOKS = [
         "compareNote": "Same: PDRN-loaded solid balm stick for wrinkles, neck and dry patches · Diff: medicube's is a larger balm with volufiline, VT's is a smaller essence balm stick",
         "checkedAt": "Checked Dec 2026"
       },
-      {
+            {
         "role": "Pore peptide serum",
         "original": {
           "brand": "Medicube",
@@ -16472,21 +16444,20 @@ const LOOKS = [
           "src": "amazon.com US$19.80"
         },
         "dupe": {
-          "brand": "COSRX",
-          "name": "Peptide Collagen Serum Toner — Skin Prep Booster, 5.07 fl oz",
-          "price": 21.0,
+          "brand": "Good Molecules",
+          "name": "Copper Peptide Serum with PDRN — GHK-Cu 1 fl oz",
+          "price": 11.99,
           "retailer": "amazon",
-          "query": "korean peptide serum",
-          "src": "Amazon US live, Dec 2026",
-          "url": "https://www.amazon.com/dp/B0CCJ3SRB9?tag=kim09f4-20"
+          "query": "good molecules copper peptide serum",
+          "src": "amazon.com US$11.99 (Dec 31, 2026); 4.8 stars, 418 ratings",
+          "url": "https://www.amazon.com/dp/B0HHGBJ65Z?tag=kim09f4-20"
         },
-        "note": "A lightweight peptide serum that tightens the look of pores overnight. COSRX's peptide toner-serum is the $5-cheaper first-step peptide booster.",
-        "matchScore": "78% Formula Match",
-        "compareNote": "Same: light peptide first-step that plumps and blurs pore texture · Diff: medicube is a dedicated overnight serum in a dropper, COSRX is a watery toner-serum",
-        "checkedAt": "Checked Dec 2026",
-        "alternative": true
+        "note": "A lightweight peptide serum that tightens the look of pores overnight. Good Molecules' Copper Peptide Serum is the $7.81-cheaper peptide serum.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: light peptide first-step serum that plumps and blurs pore texture · Diff: Medicube is a 10-peptide pore serum, Good Molecules pairs GHK-Cu copper peptide with PDRN",
+        "checkedAt": "Checked Dec 2026"
       },
-      {
+            {
         "role": "Vitamin C capsule cream",
         "original": {
           "brand": "Medicube",
@@ -16496,19 +16467,18 @@ const LOOKS = [
           "src": "amazon.com US$19.90"
         },
         "dupe": {
-          "brand": "goodal",
-          "name": "Green Tangerine Vita-C Dark Spot Care Serum",
-          "price": 21.0,
+          "brand": "realori",
+          "name": "PDRN Capsule Cream with Vitamin C & Collagen — Korean Boba Moisturizer",
+          "price": 14.98,
           "retailer": "amazon",
-          "query": "goodal green tangerine vita c dark spot serum",
-          "src": "Amazon US live, Dec 2026",
-          "url": "https://www.amazon.com/dp/B0DDPBV9JK?tag=kim09f4-20"
+          "query": "realori pdrn capsule cream vitamin c",
+          "src": "amazon.com US$14.98 (Dec 31, 2026); 4.5 stars, 668 ratings",
+          "url": "https://www.amazon.com/dp/B0F6BSH8SG?tag=kim09f4-20"
         },
-        "note": "The yellow capsule cream that bursts on contact to brighten dull winter skin. Arencia's vitamin C shot is the $5-cheaper brightening booster.",
-        "matchScore": "78% Formula Match",
-        "compareNote": "Same: vitamin C brightening step for dull, uneven skin tone · Diff: medicube is a capsule gel cream, Arencia is a concentrated booster serum",
-        "checkedAt": "Checked Dec 2026",
-        "alternative": true
+        "note": "The yellow capsule cream that bursts on contact to brighten dull winter skin. realori's PDRN Capsule Cream with Vitamin C is the $4.92-cheaper capsule cream.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: vitamin C capsule cream for dull, uneven skin tone · Diff: Medicube bursts into a yellow gel on contact, realori pairs PDRN and collagen in a pink capsule cream",
+        "checkedAt": "Checked Dec 2026"
       }
     ]
   },
@@ -16597,7 +16567,7 @@ const LOOKS = [
         "compareNote": "Same: 10% azelaic acid Korean serum for redness and uneven tone · Diff: Anua pairs it with hyaluronic acid for a lighter gel-slip, PURITO adds kojic acid for dark spots",
         "checkedAt": "Checked Dec 2026"
       },
-      {
+            {
         "role": "PDRN glow spray",
         "original": {
           "brand": "Anua",
@@ -16607,17 +16577,17 @@ const LOOKS = [
           "src": "amazon.com US$21.00"
         },
         "dupe": {
-          "brand": "Medicube",
-          "name": "Jelly Mist Serum with PDRN Collagen — 2.02 fl.oz",
-          "price": 19.8,
+          "brand": "VT COSMETICS",
+          "name": "PDRN Glow Ampoule Facial Mist — 3.38 fl oz",
+          "price": 18.9,
           "retailer": "amazon",
-          "query": "korean serum mist",
-          "src": "Amazon US live, Dec 2026",
-          "url": "https://www.amazon.com/dp/B0FPPKK2Z5?tag=kim09f4-20"
+          "query": "vt cosmetics pdrn glow ampoule facial mist",
+          "src": "amazon.com US$18.90 (Dec 31, 2026); 4.7 stars, 694 ratings",
+          "url": "https://www.amazon.com/dp/B0F3HXJ8Q5?tag=kim09f4-20"
         },
-        "note": "The bi-phase mist she shakes and sprays over toner to seal in hydration with a glassy glow. medicube's Jelly Mist is the $1.20-cheaper PDRN spray in the same 100 ml (3.38 fl oz) size — about $0.20/ml against $0.21/ml for Anua's 100 ml bottle.",
+        "note": "The bi-phase mist she shakes and sprays over toner to seal in hydration with a glassy glow. VT's PDRN Glow Ampoule Facial Mist is the $2.10-cheaper PDRN mist in the same 100 ml (3.38 fl oz) size.",
         "matchScore": "84% Finish Match",
-        "compareNote": "Same: PDRN serum-in-mist that leaves a dewy glow over skincare · Diff: Anua is a 100 ml spray bottle for daily use, medicube is the same 100 ml (3.38 fl oz) jelly-texture mist at $0.20/ml vs $0.21/ml",
+        "compareNote": "Same: PDRN serum-in-mist that leaves a dewy glow over skincare · Diff: Anua is a bi-phase collagen spray, VT is a PDRN ampoule mist in the same 100 ml size",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -16901,7 +16871,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0CG1H8YRS?tag=kim09f4-20"
         },
-        "note": "The creamy ceramide toner that doubles as a light moisturiser for combination winter skin. TIRTIR's Milk Skin toner is the $11-cheaper milky Korean toner.",
+        "note": "The creamy ceramide toner that doubles as a light moisturiser for combination winter skin. TIRTIR's Milk Skin toner is the $15.33-cheaper milky Korean toner.",
         "matchScore": "82% Formula Match",
         "compareNote": "Same: milky Korean toner-moisturiser that leaves a dewy, soft layer · Diff: Laneige Cream Skin is a ceramide-peptide emulsion, TIRTIR is a rice-extract milk toner",
         "checkedAt": "Checked Dec 2026"
@@ -16991,7 +16961,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0FXH5LHN8?tag=kim09f4-20"
         },
-        "note": "The watery daily SPF she wears over the gel so winter sun does not undo the barrier work. SKIN1004's Hyalu-Cica Sun Serum is the $16-cheaper K-beauty SPF.",
+        "note": "The watery daily SPF she wears over the gel so winter sun does not undo the barrier work. SKIN1004's Hyalu-Cica Sun Serum is the $12.90-cheaper K-beauty SPF.",
         "matchScore": "80% Finish Match",
         "compareNote": "Same: lightweight Korean daily sunscreen with a hydrating serum finish · Diff: Laneige is a water-gel SPF 50+ with hyaluronic acid, SKIN1004 adds centella for calming",
         "checkedAt": "Checked Dec 2026"
@@ -17276,7 +17246,7 @@ const LOOKS = [
           "query": "romand juicy lasting tint",
           "src": "amazon.com US$6.40"
         },
-        "note": "A milky-rose dew tint with a petal-soft shine that looks like a just-bitten lip. The rom&nd Juicy Lasting Tint mini is the $12-cheaper glassy Korean tint.",
+        "note": "A milky-rose dew tint with a petal-soft shine that looks like a just-bitten lip. The rom&nd Juicy Lasting Tint mini is the $12.59-cheaper glassy Korean tint.",
         "matchScore": "80% Finish Match",
         "compareNote": "Same: glossy Korean water-tint in a milk-rose shade · Diff: Amuse is a thicker dew that plumps the lip, rom&nd is a lighter watery syrup",
         "checkedAt": "Checked Dec 2026"
@@ -17472,7 +17442,7 @@ const LOOKS = [
           "query": "elf bite size eyeshadow palette",
           "src": "amazon.com US$7.76"
         },
-        "note": "The 05 Shade & Shadow Garden is rom&nd's soft cool-brown palette for contouring the eye with natural shadow. e.l.f.'s Bite-Size palette is the $23-cheaper neutral stand-in.",
+        "note": "The 05 Shade & Shadow Garden is rom&nd's soft cool-brown palette for contouring the eye with natural shadow. e.l.f.'s Bite-Size palette is the $22.49-cheaper neutral stand-in.",
         "matchScore": "74% Shade Match",
         "compareNote": "Same: 10-pan soft matte-and-shimmer eye palette for a shadowing look · Diff: rom&nd's Garden is a cool-toned Korean shading palette, e.l.f. is a smaller warm-neutral set",
         "checkedAt": "Checked Dec 2026"
@@ -17558,7 +17528,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0DSZJNTWV?tag=kim09f4-20"
         },
-        "note": "The two-step mask she leaves on overnight; the bubbles lift blackheads while the barrier gel keeps the skin calm. P.CALM's Holy Basil bubble mask is the $7-cheaper pore mask.",
+        "note": "The two-step mask she leaves on overnight; the bubbles lift blackheads while the barrier gel keeps the skin calm. P.CALM's Holy Basil bubble mask is the $11-cheaper pore mask.",
         "matchScore": "80% Formula Match",
         "compareNote": "Same: bubble-textured Korean pore mask with AHA/BHA exfoliation · Diff: Unleashia is an overnight 2-step bubble + barrier pack, P.CALM is a 10-minute wash-off bubble mask",
         "checkedAt": "Checked Dec 2026"
@@ -17694,7 +17664,7 @@ const LOOKS = [
     },
     "blurb": "Abib's December shelf pairs a glutathione brightener with a PDRN plumping cream: the Glutathiosome Dark Spot Serum ($10) fades marks, the PDRN Volume fill-it Booster Cream ($14) bounces the cheeks, the Heartleaf Cream Calming Tube ($15.30) soothes and the Airy Sunstick ($14) protects. The four come to about $53 at list and $46 with the dupes below.",
     "items": [
-      {
+            {
         "role": "Glutathione dark spot serum",
         "original": {
           "brand": "Abib",
@@ -17704,21 +17674,20 @@ const LOOKS = [
           "src": "amazon.com US$10.00"
         },
         "dupe": {
-          "brand": "SKIN1004",
-          "name": "Tone Brightening Capsule Ampoule",
-          "price": 12.99,
+          "brand": "Good Molecules",
+          "name": "Daily Brightening Serum with Beta Arbutin — 1 fl oz",
+          "price": 7.97,
           "retailer": "amazon",
-          "query": "skin1004 tone brightening capsule ampoule",
-          "src": "Amazon US live, Dec 2026",
-          "url": "https://www.amazon.com/dp/B0DBR61WV9?tag=kim09f4-20"
+          "query": "good molecules daily brightening serum beta arbutin",
+          "src": "amazon.com US$7.97 (Dec 31, 2026); 4.6 stars, 5,715 ratings",
+          "url": "https://www.amazon.com/dp/B091MGP94B?tag=kim09f4-20"
         },
-        "note": "The liposomal glutathione serum that fades dark spots and uneven tone at a drugstore price. SKIN1004's Tone Brightening Capsule Ampoule is the similar-priced centella brightener.",
+        "note": "The liposomal glutathione serum that fades dark spots and uneven tone at a drugstore price. Good Molecules' Daily Brightening Serum is the $2.03-cheaper arbutin brightener, but a smaller 1 fl oz bottle ($0.27/ml against $0.20/ml).",
         "matchScore": "80% Formula Match",
-        "compareNote": "Same: Korean brightening serum for dark spots and uneven tone · Diff: Abib uses liposomal glutathione, SKIN1004 uses centella + niacinamide capsules",
-        "checkedAt": "Checked Dec 2026",
-        "alternative": true
+        "compareNote": "Same: brightening serum for dark spots and uneven tone · Diff: Abib uses liposomal glutathione, Good Molecules uses beta arbutin — smaller size ($0.27/ml vs $0.20/ml), lower upfront price",
+        "checkedAt": "Checked Dec 2026"
       },
-      {
+            {
         "role": "PDRN volume booster cream",
         "original": {
           "brand": "Abib",
@@ -17728,19 +17697,18 @@ const LOOKS = [
           "src": "amazon.com US$14.00"
         },
         "dupe": {
-          "brand": "Medicube",
-          "name": "PDRN Pink Collagen Capsule Cream with Salmon DNA",
-          "price": 19.9,
+          "brand": "BALOOM",
+          "name": "Collagen Booster Gel — 3.38 fl oz",
+          "price": 8.5,
           "retailer": "amazon",
-          "query": "medicube capsule cream pdrn",
-          "src": "Amazon US live, Dec 2026",
-          "url": "https://www.amazon.com/dp/B0DTKCN3Z4?tag=kim09f4-20"
+          "query": "baloom collagen booster gel",
+          "src": "amazon.com US$8.50 (Dec 31, 2026); 4.4 stars, 1,190 ratings",
+          "url": "https://www.amazon.com/dp/B0CP8RH214?tag=kim09f4-20"
         },
-        "note": "A peptide-PDRN booster cream that plumps hollows on the cheek and under-eye. medicube's PDRN Pink Collagen Capsule Cream is the $1-cheaper PDRN cream.",
-        "matchScore": "84% Formula Match",
-        "compareNote": "Same: PDRN + peptide Korean cream for volume and firming · Diff: Abib's is a lighter volufiline-rich booster tube, medicube is a denser pink capsule jelly cream",
-        "checkedAt": "Checked Dec 2026",
-        "alternative": true
+        "note": "A peptide-PDRN booster cream that plumps hollows on the cheek and under-eye. BALOOM's Collagen Booster Gel is the $5.50-cheaper collagen gel for the same plumping step.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: collagen firming booster for volume and glow · Diff: Abib is a volufiline-rich PDRN booster tube, BALOOM is a collagen gel that layers before makeup",
+        "checkedAt": "Checked Dec 2026"
       },
       {
         "role": "Heartleaf calming tube",
@@ -17851,7 +17819,7 @@ const LOOKS = [
     },
     "blurb": "numbuzin's No.9 line is built around NAD+ and peptides: the No.9 NAD+ Peptide Serum ($21), the No.9 NAD+ Salmon PDRN Toner ($16), the No.9 NAD+GOLD 3D Firming Cream ($24.80) and the No.9 NAD+ Retinol Eye Cream ($16.19). The four come to about $78 at list and $56 with the dupes below.",
     "items": [
-      {
+            {
         "role": "NAD+ peptide serum",
         "original": {
           "brand": "numbuzin",
@@ -17861,19 +17829,18 @@ const LOOKS = [
           "src": "amazon.com US$21.00"
         },
         "dupe": {
-          "brand": "COSRX",
-          "name": "The 6 Peptide Skin Booster Serum",
-          "price": 21.0,
+          "brand": "Good Molecules",
+          "name": "Copper Peptide Serum with PDRN — GHK-Cu 1 fl oz",
+          "price": 11.99,
           "retailer": "amazon",
-          "query": "cosrx 6 peptide skin booster serum",
-          "src": "Amazon US live, Dec 2026",
-          "url": "https://www.amazon.com/dp/B0CCJ3SRB9?tag=kim09f4-20"
+          "query": "good molecules copper peptide serum",
+          "src": "amazon.com US$11.99 (Dec 31, 2026); 4.8 stars, 418 ratings",
+          "url": "https://www.amazon.com/dp/B0HHGBJ65Z?tag=kim09f4-20"
         },
-        "note": "A peptide-and-NAD+ serum she layers after toner for a firmer, bouncier face and neck. COSRX's 6 Peptide Skin Booster is the $6.30-cheaper peptide firming swap.",
-        "matchScore": "84% Formula Match",
-        "compareNote": "Same: anti-aging peptide serum for elasticity and firmness on face and neck · Diff: numbuzin pairs NAD+ with peptides, COSRX's 6 Peptide booster uses six peptides without NAD+",
-        "checkedAt": "Checked Dec 2026",
-        "alternative": true
+        "note": "A peptide-and-NAD+ serum she layers after toner for a firmer, bouncier face and neck. Good Molecules' Copper Peptide Serum is the $9.01-cheaper peptide firming swap.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: anti-aging peptide serum for elasticity and firmness on face and neck · Diff: numbuzin pairs NAD+ with peptides, Good Molecules pairs GHK-Cu copper peptide with PDRN",
+        "checkedAt": "Checked Dec 2026"
       },
       {
         "role": "Salmon PDRN toner",
@@ -17939,7 +17906,7 @@ const LOOKS = [
           "src": "amazon.com US$10.39",
           "url": "https://www.amazon.com/dp/B09ZB7GDJL?tag=kim09f4-20"
         },
-        "note": "A gentle retinol eye cream she taps around the eye and smile lines at night. medicube's PDRN eye serum is the $2-cheaper Korean retinol-peptide eye step.",
+        "note": "A gentle retinol eye cream she taps around the eye and smile lines at night. medicube's PDRN eye serum is the $5.80-cheaper Korean retinol-peptide eye step.",
         "matchScore": "82% Formula Match",
         "compareNote": "Same: low-irritation Korean retinol eye cream for fine lines and puffiness · Diff: numbuzin pairs NAD+ with retinol, medicube uses salmon-DNA PDRN peptides",
         "checkedAt": "Checked Dec 2026"
@@ -19990,7 +19957,7 @@ const LOOKS = [
           "src": "amazon.com US$11.98",
           "url": "https://www.amazon.com/dp/B09DLFCB69?tag=kim09f4-20"
         },
-        "note": "A watery fermented essence that strengthens the barrier after the bean exfoliation. Beauty of Joseon's Glow Deep Serum is the $2-cheaper brightening rice serum for the same step.",
+        "note": "A watery fermented essence that strengthens the barrier after the bean exfoliation. Beauty of Joseon's Glow Deep Serum is the $2.52-cheaper brightening rice serum for the same step.",
         "matchScore": "78% Formula Match",
         "compareNote": "Same: light, quickly absorbed Korean essence-serum for barrier and glow · Diff: mixsoon is a fermented bifida essence, Beauty of Joseon is a niacinamide rice serum",
         "checkedAt": "Checked Dec 2026"
@@ -20390,7 +20357,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0DBF65JYY?tag=kim09f4-20"
         },
-        "note": "The pink B12 PDRN ampoule that adds the glow after the pore steps. medicube's PDRN Pink Peptide Serum is the $9-cheaper Korean salmon-DNA glow serum.",
+        "note": "The pink B12 PDRN ampoule that adds the glow after the pore steps. medicube's PDRN Pink Peptide Serum is the $5-cheaper Korean salmon-DNA glow serum.",
         "matchScore": "80% Formula Match",
         "compareNote": "Same: pink PDRN glow serum for plump, bouncy skin · Diff: Sungboon Editor pairs PDRN with vitamin B12, medicube pairs it with peptides for firming",
         "checkedAt": "Checked Dec 2026"
@@ -20477,7 +20444,7 @@ const LOOKS = [
           "src": "amazon.com US$9.00",
           "url": "https://www.amazon.com/dp/B0DMTDN158?tag=kim09f4-20"
         },
-        "note": "A galactomyces ferment toner that gently clears dead skin and keeps pores clean. The Ordinary's glycolic toner is the $5-cheaper exfoliating toner.",
+        "note": "A galactomyces ferment toner that gently clears dead skin and keeps pores clean. The Ordinary's glycolic toner is the $5.60-cheaper exfoliating toner.",
         "matchScore": "78% Formula Match",
         "compareNote": "Same: daily exfoliating toner for a smoother, clearer surface · Diff: ma:nyo is a fermented galactomyces toner with trace acids, The Ordinary is a straight 7% glycolic acid",
         "checkedAt": "Checked Dec 2026"
@@ -20546,7 +20513,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B08S581RXJ?tag=kim09f4-20"
         },
-        "note": "The milky ampoule toner that adds a layer of bifida biome and ceramides before the serum. Minimalist's 3% PHA toner is the $4-cheaper gentle hydrating toner.",
+        "note": "The milky ampoule toner that adds a layer of bifida biome and ceramides before the serum. Minimalist's 3% PHA toner is the $1.02-cheaper gentle hydrating toner.",
         "matchScore": "76% Formula Match",
         "compareNote": "Same: gentle Korean-style toner for hydration and smooth texture · Diff: ma:nyo is a bifida ampoule toner that feels milky, Minimalist is a clear PHA 3% toner",
         "checkedAt": "Checked Dec 2026"
@@ -20724,7 +20691,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0CPDBW579?tag=kim09f4-20"
         },
-        "note": "The sticky honey mask that leaves skin soft and glazed after a wash-off. FULLY's green tomato clay mask is the $6-cheaper Korean wash-off mask.",
+        "note": "The sticky honey mask that leaves skin soft and glazed after a wash-off. FULLY's green tomato clay mask is the $2.91-cheaper Korean wash-off mask.",
         "matchScore": "72% Formula Match",
         "compareNote": "Same: wash-off Korean mask for soft, smooth skin · Diff: i'm from is a nourishing natural honey mask for glow, FULLY is a pore-clearing clay mask",
         "checkedAt": "Checked Dec 2026"
@@ -20993,7 +20960,7 @@ const LOOKS = [
         "compareNote": "Same: daily exfoliating toner to smooth texture and clear pores · Diff: SKIN1004 is a gentle PHA centella toner in a budget 400 ml size, The Ordinary is a straight 7% glycolic acid",
         "checkedAt": "Checked Dec 2026"
       },
-      {
+            {
         "role": "Hyalu-Cica sleeping pack",
         "original": {
           "brand": "SKIN1004",
@@ -21004,16 +20971,16 @@ const LOOKS = [
         },
         "dupe": {
           "brand": "Pyunkang Yul",
-          "name": "PKY Calming Moisture Barrier Cream — 1.69 Fl. Oz",
-          "price": 15.99,
+          "name": "PKY Sleeping Mask — 4.05 fl oz",
+          "price": 12.79,
           "retailer": "amazon",
-          "query": "pyunkang yul calming moisture cream",
-          "src": "Amazon US live, Dec 2026",
-          "url": "https://www.amazon.com/dp/B08Q7LYHSZ?tag=kim09f4-20"
+          "query": "pyunkang yul sleeping mask",
+          "src": "amazon.com US$12.79 (Dec 31, 2026); 4.5 stars, 521 ratings",
+          "url": "https://www.amazon.com/dp/B09JYXXVHB?tag=kim09f4-20"
         },
-        "note": "The overnight gel-cream that seals in hyaluronic acid and centella while you sleep. Pyunkang Yul's calming moisture barrier cream is the $6.21-cheaper Korean night cream, but a smaller size: 1.69 fl oz (50 ml) at $0.26/ml against $0.19/ml for SKIN1004's 100 ml.",
-        "matchScore": "80% Routine Match",
-        "compareNote": "Same: soothing Korean moisture layer that seals the evening routine · Diff: SKIN1004 is an overnight sleeping pack, Pyunkang Yul is a daily calming barrier cream — smaller size ($0.26/ml vs $0.19/ml), lower upfront price",
+        "note": "The overnight gel-cream that seals in hyaluronic acid and centella while you sleep. Pyunkang Yul's PKY Sleeping Mask is the $6.21-cheaper ceramide sleeping mask — 4.05 fl oz (120 ml) at $0.11/ml against $0.19/ml for SKIN1004's 100 ml.",
+        "matchScore": "82% Routine Match",
+        "compareNote": "Same: soothing Korean overnight moisture mask that seals the evening routine · Diff: SKIN1004 is a hyaluronic gel-cream sleeping pack, Pyunkang Yul is a ceramide sleeping mask — 4.05 fl oz at $0.11/ml vs $0.19/ml",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -21195,7 +21162,7 @@ const LOOKS = [
         "compareNote": "Same: lightweight Korean barrier moisturizer for daily use · Diff: Haruharu is a 5-ceramide rice cream, IsNtree is a hyaluronic acid aqua gel cream",
         "checkedAt": "Checked Dec 2026"
       },
-      {
+            {
         "role": "Botanical 2GF ampoule",
         "original": {
           "brand": "Haruharu Wonder",
@@ -21205,19 +21172,18 @@ const LOOKS = [
           "src": "amazon.com US$17.99"
         },
         "dupe": {
-          "brand": "medicube",
-          "name": "PDRN Pink Peptide Serum with Salmon DNA",
-          "price": 18.9,
+          "brand": "The Ordinary",
+          "name": "Matrixyl 10% + Hyaluronic Acid — 1 fl oz",
+          "price": 10.9,
           "retailer": "amazon",
-          "query": "korean serum",
-          "src": "Amazon US live, Dec 2026",
-          "url": "https://www.amazon.com/dp/B0DBF65JYY?tag=kim09f4-20"
+          "query": "the ordinary matrixyl 10% hyaluronic acid",
+          "src": "amazon.com US$10.90 (Dec 31, 2026); 4.6 stars, 4,846 ratings",
+          "url": "https://www.amazon.com/dp/B071J1PBQ6?tag=kim09f4-20"
         },
-        "note": "An EGF peptide ampoule for firming and wrinkle care built on black rice. medicube's PDRN Pink Peptide Serum is the $3-cheaper firming peptide serum.",
-        "matchScore": "78% Formula Match",
-        "compareNote": "Same: peptide Korean serum for firming and fine lines · Diff: Haruharu is a botanical EGF ampoule with black rice, medicube is a salmon-DNA PDRN peptide serum",
-        "checkedAt": "Checked Dec 2026",
-        "alternative": true
+        "note": "An EGF peptide ampoule for firming and wrinkle care built on black rice. The Ordinary's Matrixyl 10% + HA is the $7.09-cheaper peptide serum.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: peptide serum for firming and fine lines · Diff: Haruharu Wonder is a botanical EGF ampoule with black rice, The Ordinary pairs matrixyl peptides with hyaluronic acid",
+        "checkedAt": "Checked Dec 2026"
       },
       {
         "role": "Night Knight retinol serum",
@@ -21415,7 +21381,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0GSZPM83S?tag=kim09f4-20"
         },
-        "note": "The heartleaf-and-centella capsule serum that calms redness on the days you skip retinal. Beauty of Joseon's green tea calming serum is the $0.60-cheaper soothing serum.",
+        "note": "The heartleaf-and-centella capsule serum that calms redness on the days you skip retinal. Beauty of Joseon's green tea calming serum is the $4.85-cheaper soothing serum.",
         "matchScore": "82% Formula Match",
         "compareNote": "Same: calming Korean serum for redness and a stressed barrier · Diff: celimax is a heartleaf TECA capsule serum, Beauty of Joseon is a green tea and panthenol calming serum",
         "checkedAt": "Checked Dec 2026"
@@ -23509,7 +23475,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0DBR61WV9?tag=kim09f4-20"
         },
-        "note": "The onion-extract ampoule Isntree sells for uneven tone and post-blemish marks. SKIN1004's Tone Balancing Capsule Ampoule is the $11-cheaper niacinamide ampoule for the same job.",
+        "note": "The onion-extract ampoule Isntree sells for uneven tone and post-blemish marks. SKIN1004's Tone Balancing Capsule Ampoule is the $7.71-cheaper niacinamide ampoule for the same job.",
         "matchScore": "80% Formula Match",
         "compareNote": "Same: Korean ampoule for uneven tone and dullness · Diff: Isntree is an onion-extract ampoule with niacinamide, SKIN1004 is a centella niacinamide capsule ampoule",
         "checkedAt": "Checked Dec 2026"
@@ -24376,7 +24342,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0DBF65JYY?tag=kim09f4-20"
         },
-        "note": "The tenth-anniversary ferment serum Missha sells as a night repair ampoule with bifida and probiotics. Medicube's PDRN Pink Peptide Serum is the $16-cheaper Korean peptide serum for firming overnight.",
+        "note": "The tenth-anniversary ferment serum Missha sells as a night repair ampoule with bifida and probiotics. Medicube's PDRN Pink Peptide Serum is the $12.20-cheaper Korean peptide serum for firming overnight.",
         "matchScore": "80% Formula Match",
         "compareNote": "Same: Korean anti-aging serum layered at night for firmness and glow · Diff: MISSHA is a fermented bifida night-repair serum, Medicube is a salmon PDRN peptide serum",
         "checkedAt": "Checked Dec 2026"
@@ -24468,7 +24434,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B08Q7LYHSZ?tag=kim09f4-20"
         },
-        "note": "The rich ferment cream that seals the night-repair routine in. Pyunkang Yul's Calming Moisture Barrier Cream is the $18-cheaper ceramide cream in the same 50ml jar.",
+        "note": "The rich ferment cream that seals the night-repair routine in. Pyunkang Yul's Calming Moisture Barrier Cream is the $15.11-cheaper ceramide cream in the same 50ml jar.",
         "matchScore": "76% Routine Match",
         "compareNote": "Same: Korean night cream that seals in hydration and supports the barrier · Diff: MISSHA is a ferment ampoule cream for anti-aging, Pyunkang Yul is a calming ceramide barrier cream",
         "checkedAt": "Checked Dec 2026"
@@ -25070,7 +25036,7 @@ const LOOKS = [
         "compareNote": "Same: brightening serum for dark spots and uneven tone · Diff: Axis-Y is a niacinamide gel serum with squalane, Good Molecules is a tranexamic acid and niacinamide serum",
         "checkedAt": "Checked Dec 2026"
       },
-      {
+            {
         "role": "Glow cream",
         "original": {
           "brand": "Axis-Y",
@@ -25080,19 +25046,18 @@ const LOOKS = [
           "src": "amazon.com US$14.95"
         },
         "dupe": {
-          "brand": "Pyunkang Yul",
-          "name": "PKY Calming Moisture Barrier Cream — 1.69 Fl. Oz / 50ml",
-          "price": 15.99,
+          "brand": "Advanced Clinicals",
+          "name": "Brightening Vitamin C Face Cream Gel — 2.5 Fl Oz",
+          "price": 9.99,
           "retailer": "amazon",
-          "query": "pyunkang yul calming moisture barrier cream",
-          "src": "Amazon US live, Dec 2026",
-          "url": "https://www.amazon.com/dp/B08Q7LYHSZ?tag=kim09f4-20"
+          "query": "advanced clinicals brightening vitamin c face cream",
+          "src": "amazon.com US$9.99 (Dec 31, 2026); 4.5 stars, 1,929 ratings",
+          "url": "https://www.amazon.com/dp/B09ZQ1DTPZ?tag=kim09f4-20"
         },
-        "note": "The niacinamide cream Axis-Y pairs with the serum to lock in the glow. Pyunkang Yul's Calming Moisture Barrier Cream is the $2-cheaper ceramide cream in the same 50ml jar.",
-        "matchScore": "78% Routine Match",
-        "compareNote": "Same: Korean moisturiser layered over serum for a bright, even glow · Diff: Axis-Y is a niacinamide brightening cream, Pyunkang Yul is a calming ceramide barrier cream",
-        "checkedAt": "Checked Dec 2026",
-        "alternative": true
+        "note": "The niacinamide-first glow cream that follows the Axis-Y serum. Advanced Clinicals' Brightening Vitamin C Face Cream Gel is the $4.96-cheaper brightening moisturizer in a 2.5 fl oz jar.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: brightening niacinamide moisturizer for uneven tone · Diff: Axis-Y is a Korean glow cream with squalane, Advanced Clinicals is a vitamin C gel-cream with hyaluronic acid",
+        "checkedAt": "Checked Dec 2026"
       },
       {
         "role": "Glow toner",
@@ -27142,7 +27107,7 @@ const LOOKS = [
         "compareNote": "Same: Korean eye cream for dark circles and fine lines · Diff: Goodal is a vitamin C dark circle cream, Haruharu pairs black rice with bakuchiol — smaller size ($0.52/ml vs $0.46/ml), lower upfront price",
         "checkedAt": "Checked Dec 2026"
       },
-      {
+            {
         "role": "VITA C toner pads",
         "original": {
           "brand": "Goodal",
@@ -27152,19 +27117,18 @@ const LOOKS = [
           "src": "amazon.com US$16.56"
         },
         "dupe": {
-          "brand": "Medicube",
-          "name": "Zero Pore Pad 2.0 — toner pads",
-          "price": 18.9,
+          "brand": "MAREE",
+          "name": "Vitamin C Toner Pads — 60 Ct",
+          "price": 9.99,
           "retailer": "amazon",
-          "query": "korean toner pad",
-          "src": "Amazon US live, Dec 2026",
-          "url": "https://www.amazon.com/dp/B09V7Z4TJG?tag=kim09f4-20"
+          "query": "maree vitamin c toner pads",
+          "src": "amazon.com US$9.99 (Dec 31, 2026); 4.4 stars, 10,936 ratings",
+          "url": "https://www.amazon.com/dp/B0FS77YW7R?tag=kim09f4-20"
         },
-        "note": "The exfoliating toner pads Goodal made for dark-spot care before the serum. Medicube's Zero Pore Pad 2.0 is the $1.96-cheaper Korean toner pad for daily resurfacing.",
-        "matchScore": "78% Routine Match",
-        "compareNote": "Same: Korean exfoliating toner pad used before serum · Diff: Goodal is a vitamin C brightening pad, Medicube is a pore-care AHA/BHA pad",
-        "checkedAt": "Checked Dec 2026",
-        "alternative": true
+        "note": "The exfoliating toner pads Goodal made for dark-spot care before the serum. MAREE's Vitamin C Toner Pads are the $6.57-cheaper brightening pad.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: vitamin C brightening toner pad used before serum · Diff: Goodal is a green-tangerine K-beauty pad, MAREE is a US vitamin C pad with TXA at 60 count",
+        "checkedAt": "Checked Dec 2026"
       },
       {
         "role": "Vita-C UV defense sunscreen",
@@ -27339,7 +27303,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0FMWPNKJR?tag=kim09f4-20"
         },
-        "note": "The creamy ceramide mist AESTURA sells for a barrier top-up over makeup. Dr.Althea's 345 Relief Cream Mist is the $10.07-cheaper milky mist in a similar 100ml size.",
+        "note": "The creamy ceramide mist AESTURA sells for a barrier top-up over makeup. Dr.Althea's 345 Relief Cream Mist is the $4.10-cheaper milky mist in a similar 100ml size.",
         "matchScore": "80% Routine Match",
         "compareNote": "Same: milky cream mist that re-hydrates a dry barrier through the day · Diff: AESTURA is a 10,000 ppm ceramide mist, Dr.Althea is a panthenol relief cream mist",
         "checkedAt": "Checked Dec 2026"
@@ -27624,7 +27588,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0DJ1D917P?tag=kim09f4-20"
         },
-        "note": "The sheet mask Torriden sells as a once-a-week hydration hit for a desert-dry face. Mediheal's Madecassoside Essential Mask is the $9.97-cheaper Korean sheet mask for the same soak.",
+        "note": "The sheet mask Torriden sells as a once-a-week hydration hit for a desert-dry face. Mediheal's Madecassoside Essential Mask is the $4.49-cheaper Korean sheet mask for the same soak.",
         "matchScore": "80% Routine Match",
         "compareNote": "Same: hydrating Korean sheet mask for a once-a-week boost · Diff: Torriden is a hyaluronic acid mask, Mediheal is a madecassoside soothing mask",
         "checkedAt": "Checked Dec 2026"
@@ -28530,7 +28494,7 @@ const LOOKS = [
     },
     "blurb": "Wakemake is the Korean makeup brand behind Olive Young's soft-matte shelves: the Soft Sheer Multi Palette in 02 Lazy Rose ($24.58) carries eyeshadow and cheek in one slim palette, the Sheer Blurring Matte Stick ($16.45) is the blurry lip-and-cheek colour, the Real Ash Pencil Liner in Soft Brown ($19.50) softens the lash line, and the Any Proof Eyeliner ($29.00) is the fine-tip liquid liner for a clean wing. The four come to about $90 at list and $46 with the dupes below.",
     "items": [
-      {
+            {
         "role": "Soft sheer multi palette",
         "original": {
           "brand": "Wakemake",
@@ -28540,19 +28504,18 @@ const LOOKS = [
           "src": "amazon.com US$24.58"
         },
         "dupe": {
-          "brand": "CLIO",
-          "name": "Pro Eye Palette Air — 12-color wearable eyeshadow",
-          "price": 27.99,
+          "brand": "rom&nd",
+          "name": "Better Than Palette — 05 Shade & Shadow Garden",
+          "price": 18.89,
           "retailer": "amazon",
-          "query": "korean eyeshadow palette",
-          "src": "Amazon US live, Dec 2026",
-          "url": "https://www.amazon.com/dp/B0H3ZJNFBY?tag=kim09f4-20"
+          "query": "romand better than palette shade shadow garden",
+          "src": "amazon.com US$18.89 (Dec 31, 2026); 4.5 stars, 2,752 ratings",
+          "url": "https://www.amazon.com/dp/B09247SG83?tag=kim09f4-20"
         },
-        "note": "The slim multi palette Wakemake made for eyes and cheeks in one. CLIO's Pro Eye Palette Air is the $4.01-cheaper 12-colour Korean palette in the same soft-matte register. Shade: M21 MOGAMJU LIBRARY.",
-        "matchScore": "78% Palette Match",
-        "compareNote": "Same: soft-matte Korean palette for a daily low-key eye · Diff: Wakemake is a multi-use palette with cheek shades, CLIO Pro Air is a 12-shade eyeshadow palette",
-        "checkedAt": "Checked Dec 2026",
-        "alternative": true
+        "note": "The slim multi palette Wakemake made for eyes and cheeks in one. rom&nd's Better Than Palette in 05 Shade & Shadow Garden is the $5.69-cheaper soft-neutral Korean palette.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: soft-matte Korean palette for a daily low-key eye · Diff: Wakemake is a multi-use palette with cheek shades, rom&nd Better Than Palette is a 10-shade eyeshadow palette",
+        "checkedAt": "Checked Dec 2026"
       },
       {
         "role": "Sheer blurring matte stick",
@@ -28595,7 +28558,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0DL5LY1PM?tag=kim09f4-20"
         },
-        "note": "The soft brown pencil Wakemake made for tight-lining and a smudged lower lash. CLIO's 2mm Sharp So Simple is the $11.49-cheaper waterproof slim pencil. Shade: 003 Black Brown.",
+        "note": "The soft brown pencil Wakemake made for tight-lining and a smudged lower lash. CLIO's 2mm Sharp So Simple is the $8.60-cheaper waterproof slim pencil. Shade: 003 Black Brown.",
         "matchScore": "80% Style Match",
         "compareNote": "Same: slim waterproof Korean pencil liner for the lash line · Diff: Wakemake is a real-ash set-and-smudge pencil, CLIO is an ultra-thin stable-tip pencil",
         "checkedAt": "Checked Dec 2026"
@@ -28789,7 +28752,7 @@ const LOOKS = [
           "src": "amazon.com US$47.99",
           "url": "https://www.amazon.com/dp/B0FW4T76TL?tag=kim09f4-20"
         },
-        "note": "The teal-and-gold plaid tweed dress she layers over the cream blouse in episode 5. The $48 long-sleeve A-line knit mini is the $100-cheaper structured mini dress.",
+        "note": "The teal-and-gold plaid tweed dress she layers over the cream blouse in episode 5. The $48 long-sleeve A-line knit mini is the $100.51-cheaper structured mini dress.",
         "matchScore": "74% Silhouette Match",
         "compareNote": "Same: structured long-sleeve mini dress for the office · Diff: L'Agence is a square-neck plaid tweed dress, the dupe is an A-line knit sweater dress",
         "checkedAt": "Checked Dec 2026"
@@ -30427,7 +30390,7 @@ const LOOKS = [
         "compareNote": "Same: moisturizing Korean toner pad for daily barrier care · Diff: Banila Co is a pink hyaluronic hydrating pad, P.CALM is a barrier-cycle pad with cica",
         "checkedAt": "Checked Dec 2026"
       },
-      {
+            {
         "role": "Cool-down mist",
         "original": {
           "brand": "Banila Co",
@@ -30437,19 +30400,18 @@ const LOOKS = [
           "src": "amazon.com US$15.99"
         },
         "dupe": {
-          "brand": "Dr.Althea",
-          "name": "345 Relief Cream Mist — 3.38 fl oz",
-          "price": 19.9,
+          "brand": "HARUHARU wonder",
+          "name": "Black Bamboo Mist — 2.7 fl.oz, Hydrating Face Mist",
+          "price": 9.49,
           "retailer": "amazon",
-          "query": "korean serum mist",
-          "src": "Amazon US live, Dec 2026",
-          "url": "https://www.amazon.com/dp/B0FMWPNKJR?tag=kim09f4-20"
+          "query": "haruharu wonder black bamboo mist",
+          "src": "amazon.com US$9.49 (Dec 31, 2026); 4.5 stars, 1,055 ratings",
+          "url": "https://www.amazon.com/dp/B07THBLRCK?tag=kim09f4-20"
         },
-        "note": "The fine cooling mist Banila Co makes to calm skin and set the base between layers. Dr.Althea's 345 Relief Cream Mist — 3.38 fl oz is the $2.06-cheaper hydrating face mist in this edit.",
-        "matchScore": "78% Routine Match",
-        "compareNote": "Same: fine hydrating mist to cool and set a makeup base · Diff: Banila Co is a cooling hydration mist, Dr.Althea is a 345 relief cream-infused mist",
-        "checkedAt": "Checked Dec 2026",
-        "alternative": true
+        "note": "The fine cooling mist Banila Co makes to calm skin and set the base between layers. HARUHARU wonder's Black Bamboo Mist is the $6.50-cheaper hydrating face mist — $0.12/ml against $0.16/ml for Banila Co's 99 ml.",
+        "matchScore": "82% Routine Match",
+        "compareNote": "Same: fine hydrating face mist that cools and sets the base · Diff: Banila Co is a cooling hydration mist, HARUHARU wonder is a bamboo-water mist — 2.7 fl oz at $0.12/ml vs $0.16/ml",
+        "checkedAt": "Checked Dec 2026"
       },
       {
         "role": "Setting powder",
@@ -30621,7 +30583,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0C5T25JJP?tag=kim09f4-20"
         },
-        "note": "The mist version of the First Care serum, made for a glow top-up over makeup. d'Alba's White Truffle First Spray Serum is the $13.02-cheaper first-step glow mist in this edit.",
+        "note": "The mist version of the First Care serum, made for a glow top-up over makeup. d'Alba's White Truffle First Spray Serum is the $36.02-cheaper first-step glow mist in this edit.",
         "matchScore": "78% Finish Match",
         "compareNote": "Same: first-step glow mist or essence spray for makeup prep and top-ups · Diff: Sulwhasoo is a fine herbal serum mist, d'Alba is an oil-and-serum bi-phase glow spray",
         "checkedAt": "Checked Dec 2026"
@@ -30774,7 +30736,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B07H7ZPPC1?tag=kim09f4-20"
         },
-        "note": "The powder cleanser that foams up with water to gently refine texture, from AP Beauty by Amorepacific. MAKE P:REM's Safe Me. Relief Moisture Cleansing Foam — 150mL is the $36.41-cheaper exfoliating cleanser in this edit.",
+        "note": "The powder cleanser that foams up with water to gently refine texture, from AP Beauty by Amorepacific. MAKE P:REM's Safe Me. Relief Moisture Cleansing Foam — 150mL is the $42.41-cheaper exfoliating cleanser in this edit.",
         "matchScore": "72% Routine Match",
         "compareNote": "Same: gentle low-pH daily cleanser that refines texture · Diff: Amorepacific is a powder-to-foam enzyme cleanser, Make P:rem is a low-pH gel foam",
         "checkedAt": "Checked Dec 2026"
@@ -30950,7 +30912,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B07H7ZPPC1?tag=kim09f4-20"
         },
-        "note": "The rice nuruk daily cleanser from su:m37 that softly smooths while it washes. MAKE P:REM's Safe Me. Relief Moisture Cleansing Foam — 150mL is the $7.00-cheaper daily exfoliating cleanser in this edit.",
+        "note": "The rice nuruk daily cleanser from su:m37 that softly smooths while it washes. MAKE P:REM's Safe Me. Relief Moisture Cleansing Foam — 150mL is the $13.00-cheaper daily exfoliating cleanser in this edit.",
         "matchScore": "76% Routine Match",
         "compareNote": "Same: gentle daily cleanser that softly refines texture · Diff: su:m37 is a rice-nuruk exfoliating cleanser, Make P:rem is a low-pH gel foam",
         "checkedAt": "Checked Dec 2026"
@@ -31035,7 +30997,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0FT7YD8GT?tag=kim09f4-20"
         },
-        "note": "The hyaluronic toner from belif's Aqua Bomb line that calms and waters skin before the gel cream. COSRX's 5 PDRN B5 Soothing Toner — 9.46 fl oz is the $13.90-cheaper hydrating toner in this edit.",
+        "note": "The hyaluronic toner from belif's Aqua Bomb line that calms and waters skin before the gel cream. COSRX's 5 PDRN B5 Soothing Toner — 9.46 fl oz is the $7-cheaper hydrating toner in this edit.",
         "matchScore": "82% Formula Match",
         "compareNote": "Same: soothing hyaluronic toner for a hydrated, plump base · Diff: belif is a lightweight aqua bomb toner, COSRX is a PDRN B5 soothing toner",
         "checkedAt": "Checked Dec 2026"
@@ -31610,7 +31572,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0DJGWH3TC?tag=kim09f4-20"
         },
-        "note": "The vegan calming sun cream from Make P:rem's UV Defense Me line for sensitive skin. Round Lab's Birch Juice Mild-up UV LOCK SPF 50+ — 1.69 fl oz is the $7.50-cheaper daily sunscreen in this edit.",
+        "note": "The vegan calming sun cream from Make P:rem's UV Defense Me line for sensitive skin. Round Lab's Birch Juice Mild-up UV LOCK SPF 50+ — 1.69 fl oz is the $3.44-cheaper daily sunscreen in this edit.",
         "matchScore": "82% Finish Match",
         "compareNote": "Same: gentle SPF 50 daily sunscreen for sensitive skin · Diff: Make P:rem is a vegan calming cream sunscreen, Round Lab is a birch-juice mild-up fluid",
         "checkedAt": "Checked Dec 2026"
@@ -31700,7 +31662,7 @@ const LOOKS = [
     "credit": "Amazon — AHC Hydra B5 Toner listing",
     "blurb": "AHC's Hydra B5 routine starts with the Hydra B5 Toner ($17.50) and Premium Hydra B5 Cream ($47.89), treats the eyes with Premier Ampoule T7 Eye Cream ($22.80) and resets hydration with the Hydra Gold Foil Mask ($21.94 for five). The four come to about $110 at list and $54 with the dupes below.",
     "items": [
-      {
+            {
         "role": "B5 toner",
         "original": {
           "brand": "AHC",
@@ -31710,19 +31672,18 @@ const LOOKS = [
           "src": "amazon.com US$17.50"
         },
         "dupe": {
-          "brand": "TIAM",
-          "name": "Vita B5 Toner — 6.1 fl oz",
-          "price": 18.99,
+          "brand": "COSNORI",
+          "name": "Panthenol Barrier Toner — 6.93 fl oz",
+          "price": 12.99,
           "retailer": "amazon",
-          "query": "korean b5 toner",
-          "src": "Amazon US live, Dec 2026",
-          "url": "https://www.amazon.com/dp/B0B5X6T75Z?tag=kim09f4-20"
+          "query": "cosnori panthenol barrier toner",
+          "src": "amazon.com US$12.99 (Dec 31, 2026); 4.3 stars, 37 ratings",
+          "url": "https://www.amazon.com/dp/B0CVS12QYV?tag=kim09f4-20"
         },
-        "note": "The alcohol-free B5 toner AHC makes for calming and repairing a dehydrated barrier. TIAM's Vita B5 Toner — 6.1 fl oz is the $3.24-cheaper B5 hydrating toner in this edit.",
+        "note": "The alcohol-free B5 toner AHC makes for calming and repairing a dehydrated barrier. COSNORI's Panthenol Barrier Toner is the $4.51-cheaper B5 toner — $0.06/ml against $0.09/ml for AHC's 205 ml.",
         "matchScore": "82% Formula Match",
-        "compareNote": "Same: alcohol-free B5 hydrating tonic for dry, repaired skin · Diff: AHC is a Korean Hydra B5 toner, TIAM is a Vita B5 panthenol toner",
-        "checkedAt": "Checked Dec 2026",
-        "alternative": true
+        "compareNote": "Same: alcohol-free panthenol (B5) barrier toner for dehydrated skin · Diff: AHC is a Hydra B5 toner, COSNORI is a panthenol 50,000 ppm barrier toner — 6.93 fl oz at $0.06/ml vs $0.09/ml",
+        "checkedAt": "Checked Dec 2026"
       },
       {
         "role": "B5 cream",
@@ -31788,7 +31749,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0FBFS8LPT?tag=kim09f4-20"
         },
-        "note": "The gold foil hydrating mask AHC makes for a quick glow rescue before an event. Amazon's No.1 Pantothenic B5 Hyaluronic Active Clear Mask — 5 Sheets is the $10.09-cheaper hydrating sheet mask in this edit.",
+        "note": "The gold foil hydrating mask AHC makes for a quick glow rescue before an event. Amazon's No.1 Pantothenic B5 Hyaluronic Active Clear Mask — 5 Sheets is the $1.94-cheaper hydrating sheet mask in this edit.",
         "matchScore": "78% Routine Match",
         "compareNote": "Same: 5-sheet B5 hyaluronic mask for a quick hydration rescue · Diff: AHC is a gold-foil ampoule mask, the dupe is a panthenol B5 clear mask",
         "checkedAt": "Checked Dec 2026"
@@ -33519,7 +33480,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B07BYJF7L7?tag=kim09f4-20"
         },
-        "note": "The PHA+BHA pore-tight toner is the weekly smoothing step of the watermelon line. SOME BY MI's AHA BHA PHA 30 Days Miracle Toner — 150 ml is the $23.77-cheaper PHA+BHA exfoliating toner in this edit.",
+        "note": "The PHA+BHA pore-tight toner is the weekly smoothing step of the watermelon line. SOME BY MI's AHA BHA PHA 30 Days Miracle Toner — 150 ml is the $18.04-cheaper PHA+BHA exfoliating toner in this edit.",
         "matchScore": "80% Formula Match",
         "compareNote": "Same: a gentle multi-acid toner that tightens pores and smooths texture · Diff: Glow Recipe is a watermelon PHA+BHA toner, the dupe is Some By Mi's 30 Days Miracle toner",
         "checkedAt": "Checked Dec 2026"
@@ -33734,7 +33695,7 @@ const LOOKS = [
     "credit": "Amazon — Heimish product listings",
     "blurb": "Heimish doubles down on cleansing and calming: All Clean Balm Mandarin ($20.00), Matcha Biome Oil-free Calming Gel ($16.99), Marine Care Retinol 0.1% Eye Serum ($18.99) and Artless Glow Base SPF 50+ ($22.00). The four come to about $78 at list and $54 with the dupes below.",
     "items": [
-      {
+            {
         "role": "Cleansing balm",
         "original": {
           "brand": "Heimish",
@@ -33744,19 +33705,18 @@ const LOOKS = [
           "src": "amazon.com US$20.00"
         },
         "dupe": {
-          "brand": "Banila Co",
-          "name": "Clean it Zero Original Cleansing Balm — 100 ml",
-          "price": 20.99,
+          "brand": "JUNO & Co.",
+          "name": "Clean 10 Cleansing Balm — 85g",
+          "price": 14.99,
           "retailer": "amazon",
-          "query": "korean oil cleanser",
-          "src": "Amazon US live, Dec 2026",
-          "url": "https://www.amazon.com/dp/B0CW7LGBB6?tag=kim09f4-20"
+          "query": "juno and co clean 10 cleansing balm",
+          "src": "amazon.com US$14.99 (Dec 31, 2026); 4.6 stars, 18,333 ratings",
+          "url": "https://www.amazon.com/dp/B08Q3CQM7X?tag=kim09f4-20"
         },
-        "note": "All Clean Balm Mandarin is the sherbet cleansing balm that melts makeup and sunscreen. Banila Co's Clean it Zero Original Cleansing Balm — 100 ml is the $2.01-cheaper cleansing balm, but a smaller size: $0.18/ml against $0.17/ml for Heimish's 120 ml.",
-        "matchScore": "82% Formula Match",
-        "compareNote": "Same: a sherbet balm that melts waterproof makeup and rinses clean without film · Diff: Heimish is a mandarin-scented sherbet balm, the dupe is Banila Co's Clean it Zero balm — smaller size ($0.18/ml vs $0.17/ml), lower upfront price",
-        "checkedAt": "Checked Dec 2026",
-        "alternative": true
+        "note": "All Clean Balm Mandarin is the sherbet cleansing balm that melts makeup and sunscreen. JUNO & Co.'s Clean 10 Cleansing Balm is the $5.01-cheaper sherbet balm, but a smaller 85 g tub ($0.18/g against $0.17/ml for Heimish's 120 ml).",
+        "matchScore": "86% Formula Match",
+        "compareNote": "Same: sherbet cleansing balm that melts waterproof makeup and rinses clean · Diff: Heimish is a mandarin-scented 120 ml balm, JUNO is an 85 g balm with 10 ingredients — smaller size ($0.18/g vs $0.17/ml), lower upfront price",
+        "checkedAt": "Checked Dec 2026"
       },
       {
         "role": "Matcha biome gel",
@@ -33946,7 +33906,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B09YDCCJBJ?tag=kim09f4-20"
         },
-        "note": "The Stem III Clinical Recovery Cream is the rich ceramide barrier cream that closes the routine. AESTURA's Atobarrier 365 Cream is the $45.00-cheaper barrier recovery cream in this edit.",
+        "note": "The Stem III Clinical Recovery Cream is the rich ceramide barrier cream that closes the routine. AESTURA's Atobarrier 365 Cream is the $37-cheaper barrier recovery cream in this edit.",
         "matchScore": "80% Formula Match",
         "compareNote": "Same: a rich ceramide cream that rebuilds a weakened skin barrier · Diff: IOPE is a Stem III recovery cream, the dupe is AESTURA's Atobarrier 365 cream",
         "checkedAt": "Checked Dec 2026"
@@ -34052,7 +34012,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B0CCJ3SRB9?tag=kim09f4-20"
         },
-        "note": "The Bichup Ultimate Recovery Youth Serum is the first-step anti-aging serum of the gifting set. COSRX's Peptide Collagen Serum Toner — 5.07 fl oz is the $150.30-cheaper first-step youth serum in this edit.",
+        "note": "The Bichup Ultimate Recovery Youth Serum is the first-step anti-aging serum of the gifting set. COSRX's Peptide Collagen Serum Toner — 5.07 fl oz is the $144-cheaper first-step youth serum in this edit.",
         "matchScore": "70% Formula Match",
         "compareNote": "Same: a peptide-boosting first serum that preps and firms the skin · Diff: THE WHOO is a luxurious NAD+ youth serum, the dupe is COSRX's peptide collagen serum toner",
         "checkedAt": "Checked Dec 2026"
@@ -34372,7 +34332,7 @@ const LOOKS = [
           "src": "Amazon US live, Dec 2026",
           "url": "https://www.amazon.com/dp/B09YDCCJBJ?tag=kim09f4-20"
         },
-        "note": "The two-pack gift set is the holiday value buy of the Madeca line. AESTURA's Atobarrier 365 Cream is the $28.00-cheaper ceramide barrier cream in this edit.",
+        "note": "The two-pack gift set is the holiday value buy of the Madeca line. AESTURA's Atobarrier 365 Cream is the $20-cheaper ceramide barrier cream in this edit.",
         "matchScore": "76% Formula Match",
         "compareNote": "Same: a ceramide cream that repairs and holds the barrier through winter · Diff: Centellian24 is a TECA cream two-pack, the dupe is AESTURA's Atobarrier 365 cream",
         "checkedAt": "Checked Dec 2026"
