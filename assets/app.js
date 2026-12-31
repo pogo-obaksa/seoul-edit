@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261231g";
+const ASSET_V = "20270101a";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -1892,7 +1892,8 @@ const LOOKS = [
           price: 48.72,
           retailer: "amazon",
           query: "led face mask",
-          src: "amazon.com US$48.72 (typical US$51.29)"
+          src: "amazon.com US$48.72 (typical US$51.29)",
+          "url": "https://www.amazon.com/dp/B0CC6BYNPB?tag=kim09f4-20"
         },
         note: "Red and near-infrared light are the two modes worth using, ten to fifteen minutes at a time. The FDA-cleared Aphrona is the safer splurge; the cheap 7-colour masks work but the fit and LED count vary.",
         matchScore: "68% Formula Match",
@@ -2042,10 +2043,11 @@ const LOOKS = [
         dupe: {
           brand: "Milani",
           name: "Baked Blush",
-          price: 9.09,
+          price: 12.97,
           retailer: "amazon",
           query: "milani baked blush",
-          src: "amazon.com US$9.09"
+          src: "Amazon US live, Dec 2026",
+          "url": "https://www.amazon.com/dp/B0G59RRB2S?tag=kim09f4-20"
         },
         note: "Layer the powder over the jelly pot on the apples to lock the colour in. Blueberry Sorbet is a cool lilac-pink; Milani's baked blush gives a similar cool flush with more shimmer, so dust it lightly.",
         matchScore: "78% Shade Match",
@@ -2416,7 +2418,7 @@ const LOOKS = [
       {
         role: "Glow cushion base",
         original: { brand: "CLIO", name: "Kill Cover Mesh Glow Cushion Set", query: "clio kill cover mesh glow cushion", price: 27.7, src: "yesstyle.com US$27.70 (list)" },
-        dupe: { brand: "Maybelline", name: "Fit Me Matte + Poreless Foundation", price: 8.99, retailer: "amazon", query: "maybelline fit me foundation", src: "Amazon list price, Dec 2026" },
+        dupe: { brand: "Maybelline", name: "Fit Me Matte + Poreless Foundation", price: 8.98, retailer: "amazon", query: "maybelline fit me foundation", src: "Amazon US live, Dec 2026", "url": "https://www.amazon.com/dp/B00PFCSURS?tag=kim09f4-20" },
         note: "Tap the cushion on the high points of the face only — the rest gets a sheer veil. The set ships with a refill, so the CLIO is cheaper per month than it looks.",
         matchScore: "70% Formula Match",
         compareNote: "Same: glow on the high points, sheer elsewhere · Diff: matte finish, no cushion refill, needs dry-skin prep",
@@ -5344,10 +5346,11 @@ const LOOKS = [
         dupe: {
           brand: "Milani",
           name: "Keep It Full Plumping Gloss",
-          price: 9.49,
+          price: 9.97,
           retailer: "amazon",
           query: "milani keep it full plumping gloss",
-          src: "Amazon list price, Dec 2026"
+          src: "Amazon US live, Dec 2026",
+          "url": "https://www.amazon.com/dp/B07C7213G6?tag=kim09f4-20"
         },
         note: "Dab the centre, press your lips together, then blur the edge with a finger. Do not line the whole lip.",
         matchScore: "72% Shade Match",
@@ -5929,7 +5932,7 @@ const LOOKS = [
       {
         role: "Pore tightening serum",
         original: { brand: "TIRTIR", name: "Hydro Boost Rapid Pore Tightening Serum 30 ml", query: "tirtir hydro boost rapid pore tightening serum", price: 22, src: "tirtir.com US$22" },
-        dupe: { brand: "Amazon", name: "Pore Tightening Serum 30 ml", price: 12, retailer: "amazon", query: "pore tightening serum", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Pore Tightening Serum 30 ml", price: 9.98, retailer: "amazon", query: "pore tightening serum", src: "Amazon US live, Dec 2026", "url": "https://www.amazon.com/dp/B099MZGLHP?tag=kim09f4-20" },
         note: "The watery prep layer that makes the cushion sit on pores instead of in them. Generic pore serums on Amazon are similar niacinamide gels.",
         matchScore: "76% Formula Match",
         compareNote: "Same: watery niacinamide serum for tighter-looking pores · Diff: dupe has fewer ingredients and a thinner texture",
@@ -6219,7 +6222,7 @@ const LOOKS = [
       {
         role: "Cream blush",
         original: { brand: "dasique", name: "Blending Mood Cheek 5.5 g", query: "dasique blending mood cheek", price: 22, src: "yesstyle.com US$22.00 (list)" },
-        dupe: { brand: "Amazon", name: "Cream Blush", price: 10, retailer: "amazon", query: "cream blush", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Cream Blush", price: 9.9, retailer: "amazon", query: "cream blush", src: "Amazon US live, Dec 2026", "url": "https://www.amazon.com/dp/B0C3LQJZLL?tag=kim09f4-20" },
         note: "Patted on the apple with fingers for the warm flush. Any drugstore cream blush from Amazon gives the same finger-painted finish.",
         matchScore: "84% Shade Match",
         compareNote: "Same: soft cream blush that melts into the base · Diff: dupe is creamier and less finely milled",
@@ -6282,7 +6285,7 @@ const LOOKS = [
       {
         role: "PDRN mist",
         original: { brand: "Anua", name: "PDRN Hyaluronic Acid Capsule 100 Mist 100 ml", query: "anua pdrn mist", price: 22, src: "anua.com US$22" },
-        dupe: { brand: "Amazon", name: "Korean Face Mist 100 ml", price: 14, retailer: "amazon", query: "korean face mist", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Korean Face Mist 100 ml", price: 13.99, retailer: "amazon", query: "korean face mist", src: "Amazon US live, Dec 2026", "url": "https://www.amazon.com/dp/B06ZYFDSGZ?tag=kim09f4-20" },
         note: "The over-makeup mist that keeps the glow through the day. Any Korean hydrating mist from Amazon does the same job at a lower price.",
         matchScore: "76% Formula Match",
         compareNote: "Same: fine hydrating mist for a dewy mid-day refresh · Diff: dupe has no PDRN and a coarser spray",
@@ -6291,7 +6294,7 @@ const LOOKS = [
       {
         role: "PDRN gel mask",
         original: { brand: "Anua", name: "PDRN Hyaluronic Acid Capsule 100 Mask, 5 sheets", query: "anua pdrn mask", price: 25, src: "anua.com US$25" },
-        dupe: { brand: "Amazon", name: "Collagen Face Mask, 10 pack", price: 13, retailer: "amazon", query: "collagen face mask", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Collagen Face Mask, 10 pack", price: 11.39, retailer: "amazon", query: "collagen face mask", src: "Amazon US live, Dec 2026", "url": "https://www.amazon.com/dp/B0CKDKRQJ5?tag=kim09f4-20" },
         note: "The weekly sheet-mask step for the glass finish. Mass-market collagen masks from Amazon are thinner but hold plenty of essence for the same plumped morning.",
         matchScore: "78% Formula Match",
         compareNote: "Same: collagen sheet mask for a plumped, dewy morning · Diff: dupe sheets are thinner and hold less essence",
@@ -6365,7 +6368,7 @@ const LOOKS = [
       {
         role: "Lip liner pencil",
         original: { brand: "dasique", name: "Lip Liner Pencil 0.8 g", query: "dasique lip liner", price: 12, src: "dasique.com US$12" },
-        dupe: { brand: "NYX", name: "Slim Lip Pencil 1 g", price: 6, retailer: "amazon", query: "nyx slim lip pencil", src: "amazon.com US$6.00 (list)" },
+        dupe: { brand: "NYX", name: "Slim Lip Pencil 1 g", price: 6, retailer: "amazon", query: "nyx slim lip pencil", src: "amazon.com US$6.00 (list)", "url": "https://www.amazon.com/dp/B079ZX2WJ7?tag=kim09f4-20" },
         note: "The soft blur under the tint that keeps it from bleeding. NYX Slim Lip Pencil is the drugstore staple with the same creamy, blendable tip.",
         matchScore: "86% Shade Match",
         compareNote: "Same: creamy lip liner that defines and softens the lip line · Diff: NYX is slightly waxier and comes in more shades",
@@ -7525,7 +7528,7 @@ const LOOKS = [
       {
         role: "Relief Sun Aqua-Fresh",
         original: { brand: "Beauty of Joseon", name: "Relief Sun Aqua-Fresh : Rice + B5 SPF50+ PA++++", query: "beauty of joseon relief sun aqua fresh", retailer: "stylevana", price: 18, src: "beautyofjoseon.com US$18.00 (Amazon US$18.85)" },
-        dupe: { brand: "ROUND LAB", name: "Birch Juice Moisturizing Sunscreen SPF50+", price: 17.45, retailer: "amazon", query: "round lab birch juice sunscreen", src: "amazon.com US$17.45" },
+        dupe: { brand: "ROUND LAB", name: "Birch Juice Moisturizing Sunscreen SPF50+", price: 11.99, retailer: "amazon", query: "round lab birch juice sunscreen", src: "Amazon US live, Dec 2026", "url": "https://www.amazon.com/dp/B0DWXHG9L8?tag=kim09f4-20" },
         note: "The 2026 aqua-fresh version for oily and combination skin — lighter than the original, with panthenol. Round Lab's birch sunscreen is the milky alternative.",
         matchScore: "86% Formula Match",
         compareNote: "Same: lightweight Korean SPF50+ for daily wear · Diff: BoJ Aqua-Fresh is a bouncy gel-cream; Round Lab is milkier",
@@ -8642,12 +8645,13 @@ const LOOKS = [
       "dupe": {
         "brand": "Amazon",
         "name": "Natural Lash Clusters Kit — Short Wispy",
-        "price": 8.99,
+        "price": 7.99,
         "retailer": "amazon",
         "query": "cluster lashes natural",
-        "src": "amazon.com US$8.99"
+        "src": "Amazon US live, Dec 2026",
+        "url": "https://www.amazon.com/dp/B0FSWRWP2P?tag=kim09f4-20"
       },
-      "note": "Minsco's 2026 lash pick: a self-adhesive cluster set she says pops on in seconds. The Amazon lash-cluster kit is the $9 DIY version that needs glue.",
+      "note": "Minsco's 2026 lash pick: a self-adhesive cluster set she says pops on in seconds. The Amazon lash-cluster kit is the $8 DIY version that needs glue.",
       "matchScore": "80% Match",
       "compareNote": "Same: wispy natural cluster lashes for a daily doll eye · Diff: Coringco is a no-glue value pack, dupe is pre-glued clusters you stick on",
       "checkedAt": "Checked Dec 2026"
@@ -8692,7 +8696,8 @@ const LOOKS = [
         "price": 2.0,
         "retailer": "amazon",
         "query": "lip liner pencil",
-        "src": "amazon.com US$2.00"
+        "src": "amazon.com US$2.00",
+        "url": "https://www.amazon.com/dp/B0CMYRXKYL?tag=kim09f4-20"
       },
       "note": "The beige-salmon base Minsco overlines her water tint with. e.l.f.'s Cream Glide is the $12-cheaper drugstore pencil in a similar nude.",
       "matchScore": "82% Shade Match",
@@ -8741,7 +8746,8 @@ const LOOKS = [
         "price": 8.49,
         "retailer": "amazon",
         "query": "nyx micro brow pencil",
-        "src": "amazon.com US$8.49 (Taupe; list US$12.00, Dec 23, 2026)"
+        "src": "amazon.com US$8.49 (Taupe; list US$12.00, Dec 23, 2026)",
+        "url": "https://www.amazon.com/dp/B00WZRJSPY?tag=kim09f4-20"
       },
       "note": "A 1.5 mm brow pencil for hair-by-hair strokes. NYX's Micro Brow is the Western equivalent with the same ultra-fine tip.",
       "matchScore": "86% Match",
@@ -8899,7 +8905,8 @@ const LOOKS = [
         "price": 8.98,
         "retailer": "amazon",
         "query": "maybelline fit me foundation",
-        "src": "amazon.com US$8.98"
+        "src": "amazon.com US$8.98",
+        "url": "https://www.amazon.com/dp/B00PFCSURS?tag=kim09f4-20"
       },
       "note": "The thin, second-skin base Hyojin buffs in with a damp sponge. Maybelline's Fit Me is the $39-cheaper sheer-medium swap in the same beige range.",
       "matchScore": "80% Formula Match",
@@ -8918,10 +8925,11 @@ const LOOKS = [
       "dupe": {
         "brand": "L'Oréal Paris",
         "name": "True Match Super-Blendable Foundation",
-        "price": 15.82,
+        "price": 9.97,
         "retailer": "amazon",
         "query": "loreal true match foundation",
-        "src": "amazon.com US$15.82"
+        "src": "Amazon US live, Dec 2026",
+        "url": "https://www.amazon.com/dp/B0BCH5WVW6?tag=kim09f4-20"
       },
       "note": "The luxury cream foundation she dots only on the high points. L'Oréal's True Match blends out to a similar lit-from-within sheen for a tenth of the price.",
       "matchScore": "76% Finish Match",
@@ -8940,10 +8948,11 @@ const LOOKS = [
       "dupe": {
         "brand": "e.l.f.",
         "name": "Face Palette — warm neutral mix",
-        "price": 8.62,
+        "price": 9,
         "retailer": "amazon",
         "query": "e.l.f. face palette",
-        "src": "amazon.com US$8.62"
+        "src": "Amazon US live, Dec 2026",
+        "url": "https://www.amazon.com/dp/B01D1DRCTY?tag=kim09f4-20"
       },
       "note": "The one-palette face edit — contour, blush, highlight and neutral shadows. e.l.f.'s face palette does the same four jobs for $60 less.",
       "matchScore": "78% Formula Match",
@@ -8965,7 +8974,8 @@ const LOOKS = [
         "price": 8.98,
         "retailer": "amazon",
         "query": "maybelline fit me loose powder",
-        "src": "amazon.com US$8.98"
+        "src": "amazon.com US$8.98",
+        "url": "https://www.amazon.com/dp/B06XDZ93P5?tag=kim09f4-20"
       },
       "note": "A finely milled pore powder she presses under the eyes and around the nose. Maybelline's loose powder is the $16-cheaper blur.",
       "matchScore": "82% Finish Match",
@@ -9255,12 +9265,13 @@ const LOOKS = [
       "dupe": {
         "brand": "Amazon",
         "name": "Korean Hydrating Sheet Mask, 10 pack",
-        "price": 12,
+        "price": 13.93,
         "retailer": "amazon",
         "query": "korean hydrating sheet mask",
-        "src": "Amazon search, Dec 2026 range"
+        "src": "Amazon US live, Dec 2026",
+        "url": "https://www.amazon.com/dp/B0DY11WJ3R?tag=kim09f4-20"
       },
-      "note": "The #1 sheet mask: a centella-soaked cotton mask that calms redness and fades marks. A 10-pack of Korean hydrating sheet masks is the $6.61-cheaper box for the same nightly habit.",
+      "note": "The #1 sheet mask: a centella-soaked cotton mask that calms redness and fades marks. A 10-pack of Korean hydrating sheet masks is the $4.68-cheaper box for the same nightly habit.",
       "matchScore": "80% Formula Match",
       "compareNote": "Same: Korean soothing sheet mask for tired, red skin · Diff: Mediheal is a madecassoside cotton sheet, the Amazon 10-pack is a hydrating essence sheet",
       "checkedAt": "Checked Dec 2026"
@@ -9722,7 +9733,8 @@ const LOOKS = [
         "price": 14.2,
         "retailer": "amazon",
         "query": "cetaphil moisturizing lotion",
-        "src": "amazon.com US$14.20"
+        "src": "amazon.com US$14.20",
+        "url": "https://www.amazon.com/dp/B099N2SLT9?tag=kim09f4-20"
       },
       "note": "The lighter daytime step of the 365 line — same ceramide complex in a milky lotion. Cetaphil's lotion is the $18-cheaper pharmacy alternative.",
       "matchScore": "80% Formula Match",
@@ -9741,12 +9753,13 @@ const LOOKS = [
       "dupe": {
         "brand": "Neutrogena",
         "name": "Hydro Boost Water Gel Cream",
-        "price": 22.99,
+        "price": 22.35,
         "retailer": "amazon",
         "query": "neutrogena hydro boost gel cream",
-        "src": "amazon.com US$22.99"
+        "src": "Amazon US live, Dec 2026",
+        "url": "https://www.amazon.com/dp/B0CX3CCJWV?tag=kim09f4-20"
       },
-      "note": "A cooling gel-cream for flushed, overheated skin in winter heating. Neutrogena's Hydro Boost is the $9-cheaper hyaluronic gel for the same refreshed finish.",
+      "note": "A cooling gel-cream for flushed, overheated skin in winter heating. Neutrogena's Hydro Boost is the $9.65-cheaper hyaluronic gel for the same refreshed finish.",
       "matchScore": "80% Formula Match",
       "compareNote": "Same: cooling gel-cream that hydrates without oil · Diff: Aestura is barrier-focused with ceramides, Neutrogena is purely hyaluronic",
       "checkedAt": "Checked Dec 2026"
@@ -9964,7 +9977,8 @@ const LOOKS = [
         "price": 12,
         "retailer": "amazon",
         "query": "korean hydrating sheet mask",
-        "src": "Amazon search, Dec 2026 range"
+        "src": "Amazon search, Dec 2026 range",
+        "url": "https://www.amazon.com/dp/B0DYDQS6RC?tag=kim09f4-20"
       },
       "note": "The sheet-mask twin of the #1 pad — same madecassoside serum for a night of redness. A 10-pack of Korean hydrating sheet masks is the $6.61-cheaper box.",
       "matchScore": "80% Formula Match",
@@ -10470,7 +10484,8 @@ const LOOKS = [
         "price": 10.0,
         "retailer": "amazon",
         "query": "elf halo glow beauty wand",
-        "src": "amazon.com US$10.00"
+        "src": "amazon.com US$10.00",
+        "url": "https://www.amazon.com/dp/B0C6V67KJW?tag=kim09f4-20"
       },
       "note": "The 2026 Olive Young Awards #2 contouring pick — a balmy highlight for cheekbones and the nose bridge. e.l.f.'s Halo Glow wand is the $10-cheaper liquid highlight.",
       "matchScore": "82% Finish Match",
@@ -10492,7 +10507,8 @@ const LOOKS = [
         "price": 10.0,
         "retailer": "amazon",
         "query": "elf halo glow beauty wand",
-        "src": "amazon.com US$10.00"
+        "src": "amazon.com US$10.00",
+        "url": "https://www.amazon.com/dp/B0C7SGCC2Z?tag=kim09f4-20"
       },
       "note": "A liquid highlighter that mixes into foundation for an all-over wet glow. e.l.f.'s Halo Glow wand is the $4-cheaper drop-and-mix glow.",
       "matchScore": "80% Finish Match",
@@ -12390,10 +12406,11 @@ const LOOKS = [
       "dupe": {
         "brand": "Maybelline",
         "name": "Fit Me Concealer — 20 Light",
-        "price": 8.19,
+        "price": 8.98,
         "retailer": "amazon",
         "query": "maybelline fit me concealer",
-        "src": "amazon.com US$8.19"
+        "src": "Amazon US live, Dec 2026",
+        "url": "https://www.amazon.com/dp/B0046VGJGI?tag=kim09f4-20"
       },
       "note": "The thin, buildable concealer Hyojin pats over the inner-eye shadow. Maybelline's Fit Me is the $10-cheaper pharmacy swap with the same wand-and-liquid format.",
       "matchScore": "84% Formula Match",
@@ -12437,7 +12454,8 @@ const LOOKS = [
         "price": 8.98,
         "retailer": "amazon",
         "query": "maybelline fit me loose powder",
-        "src": "amazon.com US$8.98"
+        "src": "amazon.com US$8.98",
+        "url": "https://www.amazon.com/dp/B06XDZ93P5?tag=kim09f4-20"
       },
       "note": "The micro-fine pressed powder she presses over concealer to stop it creasing. Maybelline's loose powder is the $55-cheaper setting step.",
       "matchScore": "82% Finish Match",
@@ -12456,12 +12474,13 @@ const LOOKS = [
       "dupe": {
         "brand": "e.l.f.",
         "name": "Face Palette",
-        "price": 8.62,
+        "price": 9,
         "retailer": "amazon",
         "query": "e.l.f. face palette",
-        "src": "amazon.com US$8.62"
+        "src": "Amazon US live, Dec 2026",
+        "url": "https://www.amazon.com/dp/B01D1DRCTY?tag=kim09f4-20"
       },
-      "note": "The cream-and-powder palette Hyojin uses for a lifted cheek and soft highlight. e.l.f.'s compact face palette is the $60-cheaper travel edit.",
+      "note": "The cream-and-powder palette Hyojin uses for a lifted cheek and soft highlight. e.l.f.'s compact face palette is the $59.85-cheaper travel edit.",
       "matchScore": "78% Palette Match",
       "compareNote": "Same: multi-product face palette with cream blush, highlight and contour · Diff: MUFE's H1 Harmony is a pro HD palette, e.l.f. is a smaller 4-pan set",
       "checkedAt": "Checked Dec 2026"
@@ -12503,7 +12522,8 @@ const LOOKS = [
         "price": 6.0,
         "retailer": "amazon",
         "query": "brow mascara",
-        "src": "amazon.com US$6.00"
+        "src": "amazon.com US$6.00",
+        "url": "https://www.amazon.com/dp/B0815D98F3?tag=kim09f4-20"
       },
       "note": "The tinted brow mascara that lifts the front hairs and softens the black. e.l.f. Wow Brow is the $3-cheaper fibre gel.",
       "matchScore": "84% Formula Match",
@@ -12570,7 +12590,8 @@ const LOOKS = [
         "price": 9.99,
         "retailer": "amazon",
         "query": "about tone shadow palette",
-        "src": "amazon.com US$9.99"
+        "src": "amazon.com US$9.99",
+        "url": "https://www.amazon.com/dp/B07MQJRK7N?tag=kim09f4-20"
       },
       "note": "A soft neutral palette she uses to shade the outer corner and lower lash line. UCANBE's neutral palette is the $6-cheaper stand-in.",
       "matchScore": "78% Shade Match",
@@ -12614,7 +12635,8 @@ const LOOKS = [
         "price": 2.0,
         "retailer": "amazon",
         "query": "lip liner pencil",
-        "src": "amazon.com US$2.00"
+        "src": "amazon.com US$2.00",
+        "url": "https://www.amazon.com/dp/B0CMYQBRTW?tag=kim09f4-20"
       },
       "note": "The muted brown-nude pencil she uses to redraw the upper-lip edge and lift the mouth corner. e.l.f.'s Cream Glide liner is the $8-cheaper dupe at the same muted tone.",
       "matchScore": "82% Shade Match",
@@ -12636,7 +12658,8 @@ const LOOKS = [
         "price": 10,
         "retailer": "amazon",
         "query": "korean powder blush",
-        "src": "Amazon search, Dec 2026 range"
+        "src": "Amazon search, Dec 2026 range",
+        "url": "https://www.amazon.com/dp/B0BGKT8622?tag=kim09f4-20"
       },
       "note": "The soft, muted powder blush she sweeps high on the cheek to shorten the mid-face. Amazon's Korean powder blush is the $0.71-cheaper muted match.",
       "matchScore": "80% Shade Match",
@@ -12724,7 +12747,8 @@ const LOOKS = [
         "price": 8.98,
         "retailer": "amazon",
         "query": "maybelline fit me foundation",
-        "src": "amazon.com US$8.98"
+        "src": "amazon.com US$8.98",
+        "url": "https://www.amazon.com/dp/B00PFCSURS?tag=kim09f4-20"
       },
       "note": "The satin, skin-like foundation she buffs in with a brush for the holiday base. Maybelline Fit Me is the $11-cheaper matte-satin alternative.",
       "matchScore": "82% Formula Match",
@@ -12743,12 +12767,13 @@ const LOOKS = [
       "dupe": {
         "brand": "Maybelline",
         "name": "Fit Me Concealer — 20 Light",
-        "price": 8.19,
+        "price": 8.98,
         "retailer": "amazon",
         "query": "maybelline fit me concealer",
-        "src": "amazon.com US$8.19"
+        "src": "Amazon US live, Dec 2026",
+        "url": "https://www.amazon.com/dp/B0046VGJGI?tag=kim09f4-20"
       },
-      "note": "The full-coverage creamy concealer Haeni dabs under the eyes and around the nose. Fit Me is the $31-cheaper drugstore stand-in.",
+      "note": "The full-coverage creamy concealer Haeni dabs under the eyes and around the nose. Fit Me is the $30.02-cheaper drugstore stand-in.",
       "matchScore": "80% Coverage Match",
       "compareNote": "Same: creamy full-coverage liquid concealer that blends to satin · Diff: Hourglass is a lighter airbrush formula, Fit Me is thicker and dewier",
       "checkedAt": "Checked Dec 2026"
@@ -15912,12 +15937,13 @@ const LOOKS = [
         "dupe": {
           "brand": "Maybelline",
           "name": "Fit Me Matte + Poreless Foundation",
-          "price": 8.99,
+          "price": 8.98,
           "retailer": "amazon",
           "query": "maybelline fit me foundation",
-          "src": "amazon.com US$8.99"
+          "src": "Amazon US live, Dec 2026",
+          "url": "https://www.amazon.com/dp/B00PFCSURS?tag=kim09f4-20"
         },
-        "note": "The semi-matte, skin-like foundation Haeni builds the whole holiday look on. Maybelline Fit Me is the $31-cheaper drugstore base with the same soft-focus finish.",
+        "note": "The semi-matte, skin-like foundation Haeni builds the whole holiday look on. Maybelline Fit Me is the $30.77-cheaper drugstore base with the same soft-focus finish.",
         "matchScore": "80% Finish Match",
         "compareNote": "Same: medium-coverage liquid foundation with a satin-matte finish · Diff: HERA sets to a Korean silky glow, Fit Me is more matte and heavier",
         "checkedAt": "Checked Dec 2026"
@@ -16096,7 +16122,8 @@ const LOOKS = [
           "price": 10.0,
           "retailer": "amazon",
           "query": "elf halo glow beauty wand",
-          "src": "amazon.com US$10.00"
+          "src": "amazon.com US$10.00",
+          "url": "https://www.amazon.com/dp/B0C6V67KJW?tag=kim09f4-20"
         },
         "note": "The liquid, salt-white highlighter she pats on the cheekbone and nose tip for a wet, icy sparkle. e.l.f. Halo Glow Beauty Wand is the $29-cheaper liquid glow.",
         "matchScore": "78% Finish Match",
@@ -16118,7 +16145,8 @@ const LOOKS = [
           "price": 2.28,
           "retailer": "amazon",
           "query": "nauet eyeliner",
-          "src": "amazon.com US$2.28"
+          "src": "amazon.com US$2.28",
+          "url": "https://www.amazon.com/dp/B082YPRCMM?tag=kim09f4-20"
         },
         "note": "The 70% sheer rose-brown liner she draws along the outer lower lash line for a soft shadow instead of a harsh black wing. wet n wild's gel liner is the $3-cheaper pencil.",
         "matchScore": "80% Shade Match",
@@ -16249,7 +16277,8 @@ const LOOKS = [
           "price": 8.99,
           "retailer": "amazon",
           "query": "collagen face mask korean",
-          "src": "amazon.com US$8.99"
+          "src": "amazon.com US$8.99",
+          "url": "https://www.amazon.com/dp/B0GK1WLZBH?tag=kim09f4-20"
         },
         "note": "The thick gel sheet you leave on overnight so the caviar PDRN and collagen soak in while you sleep. The 8-sheet collagen hydrogel pack is the $10-cheaper twice-weekly swap.",
         "matchScore": "80% Formula Match",
@@ -17373,7 +17402,8 @@ const LOOKS = [
           "price": 7.0,
           "retailer": "amazon",
           "query": "elf glossy lip stain",
-          "src": "amazon.com US$7.00"
+          "src": "amazon.com US$7.00",
+          "url": "https://www.amazon.com/dp/B0B4F85K9R?tag=kim09f4-20"
         },
         "note": "Bare Fig is the muted fig-rose shade that makes the glossy Juicy Lasting Tint look like a bitten lip. e.l.f. Glossy Lip Stain is the $5-cheaper glassy stain.",
         "matchScore": "82% Finish Match",
@@ -19249,7 +19279,8 @@ const LOOKS = [
           "price": 10.0,
           "retailer": "amazon",
           "query": "elf halo glow beauty wand",
-          "src": "amazon.com US$10.00"
+          "src": "amazon.com US$10.00",
+          "url": "https://www.amazon.com/dp/B0C6V67KJW?tag=kim09f4-20"
         },
         "note": "The luminous beige base Haeni taps over the high points before foundation so the face reads lit from within, not shiny. e.l.f.'s Halo Glow wand is the $6-cheaper liquid glow that does the same job.",
         "matchScore": "80% Finish Match",
@@ -19271,7 +19302,8 @@ const LOOKS = [
           "price": 8.98,
           "retailer": "amazon",
           "query": "maybelline fit me foundation",
-          "src": "amazon.com US$8.98"
+          "src": "amazon.com US$8.98",
+          "url": "https://www.amazon.com/dp/B0169YYGPU?tag=kim09f4-20"
         },
         "note": "The thin, second-skin foundation she builds in a warm beige — enough coverage to blur, light enough to look like bare skin. Maybelline Fit Me is the $11-cheaper everyday base.",
         "matchScore": "80% Finish Match",
@@ -19316,7 +19348,8 @@ const LOOKS = [
           "price": 8.0,
           "retailer": "amazon",
           "query": "elf hydrating camo concealer",
-          "src": "amazon.com US$8.00"
+          "src": "amazon.com US$8.00",
+          "url": "https://www.amazon.com/dp/B07ZQZVMRW?tag=kim09f4-20"
         },
         "note": "The creamy, waterproof pot concealer she pinches on with a tiny brush for blemishes and dark circles. e.l.f.'s Hydrating Camo is the $19-cheaper full-cover liquid.",
         "matchScore": "80% Formula Match",
@@ -19338,7 +19371,8 @@ const LOOKS = [
           "price": 8.98,
           "retailer": "amazon",
           "query": "maybelline fit me loose powder",
-          "src": "amazon.com US$8.98"
+          "src": "amazon.com US$8.98",
+          "url": "https://www.amazon.com/dp/B06XDZ93P5?tag=kim09f4-20"
         },
         "note": "The fine Japanese pressed powder she presses into the T-zone and under-eye to blur pores without chalk. Fit Me loose powder is the $3-cheaper translucent set.",
         "matchScore": "80% Finish Match",
@@ -19426,7 +19460,8 @@ const LOOKS = [
           "price": 2.28,
           "retailer": "amazon",
           "query": "nauet eyeliner",
-          "src": "amazon.com US$2.28"
+          "src": "amazon.com US$2.28",
+          "url": "https://www.amazon.com/dp/B0BQWVKSGL?tag=kim09f4-20"
         },
         "note": "The soft cloudy-grey liner she smudges into the lash line — softer than black, and the reason the eyes look smoky without effort. wet n wild's gel pencil is the $7-cheaper line.",
         "matchScore": "80% Shade Match",
@@ -19646,7 +19681,8 @@ const LOOKS = [
           "price": 8.98,
           "retailer": "amazon",
           "query": "maybelline fit me loose powder",
-          "src": "amazon.com US$8.98"
+          "src": "amazon.com US$8.98",
+          "url": "https://www.amazon.com/dp/B06XDZ93P5?tag=kim09f4-20"
         },
         "note": "The ultra-blur pressed powder she dusts over the base to mattify the T-zone before the glittery eye work. Fit Me loose powder is the $55-cheaper translucent set.",
         "matchScore": "78% Finish Match",
@@ -19712,7 +19748,8 @@ const LOOKS = [
           "price": 9.49,
           "retailer": "amazon",
           "query": "brow gel",
-          "src": "amazon.com US$9.49"
+          "src": "amazon.com US$9.49",
+          "url": "https://www.amazon.com/dp/B08M58SWB1?tag=kim09f4-20"
         },
         "note": "The clear sealer she brushes through the brow to lock every hair upward before the eye makeup. NYX The Brow Glue is the $1-cheaper extreme-hold gel.",
         "matchScore": "82% Formula Match",
@@ -19756,7 +19793,8 @@ const LOOKS = [
           "price": 2.28,
           "retailer": "amazon",
           "query": "nauet eyeliner",
-          "src": "amazon.com US$2.28"
+          "src": "amazon.com US$2.28",
+          "url": "https://www.amazon.com/dp/B082YPRCMM?tag=kim09f4-20"
         },
         "note": "The creamy americano-brown gel pencil she tightlines with for a soft, expensive definition instead of a hard wing. wet n wild's retractable gel pencil is the $2-cheaper line.",
         "matchScore": "80% Shade Match",
@@ -19823,7 +19861,8 @@ const LOOKS = [
           "price": 2.0,
           "retailer": "amazon",
           "query": "lip liner pencil",
-          "src": "amazon.com US$2.00"
+          "src": "amazon.com US$2.00",
+          "url": "https://www.amazon.com/dp/B0CMYQBRTW?tag=kim09f4-20"
         },
         "note": "The mocha-bun lip shaper she lines and overlines with before the tint, sharpening the cupid's bow. e.l.f.'s Cream Glide liner is the $10-cheaper creamy pencil.",
         "matchScore": "80% Shade Match",
@@ -20109,7 +20148,8 @@ const LOOKS = [
           "price": 9.0,
           "retailer": "amazon",
           "query": "the ordinary glycolic acid 7% toner",
-          "src": "amazon.com US$9.00"
+          "src": "amazon.com US$9.00",
+          "url": "https://www.amazon.com/dp/B0DMTDN158?tag=kim09f4-20"
         },
         "note": "The famous gentle acid toner that tightens pores and calms breakouts over a month. The Ordinary's 7% glycolic toner is the $2-cheaper single-acid exfoliating toner.",
         "matchScore": "80% Formula Match",
@@ -20953,7 +20993,8 @@ const LOOKS = [
           "price": 9.0,
           "retailer": "amazon",
           "query": "the ordinary glycolic acid 7% toner",
-          "src": "amazon.com US$9.00"
+          "src": "amazon.com US$9.00",
+          "url": "https://www.amazon.com/dp/B0DMTDN158?tag=kim09f4-20"
         },
         "note": "The gentle PHA centella toner that smooths texture without the sting. The Ordinary's 7% glycolic toner is the $17-cheaper exfoliating toner.",
         "matchScore": "76% Formula Match",
@@ -22946,7 +22987,8 @@ const LOOKS = [
           "price": 8.98,
           "retailer": "amazon",
           "query": "maybelline fit me loose powder",
-          "src": "amazon.com US$8.98"
+          "src": "amazon.com US$8.98",
+          "url": "https://www.amazon.com/dp/B06XDZ93P5?tag=kim09f4-20"
         },
         "note": "The cult translucent loose powder she bakes into the under-eye and smile lines so the base never creases. Maybelline's Fit Me loose powder is the $34-cheaper everyday set.",
         "matchScore": "78% Finish Match",
@@ -23097,7 +23139,8 @@ const LOOKS = [
           "price": 8.98,
           "retailer": "amazon",
           "query": "maybelline fit me foundation",
-          "src": "amazon.com US$8.98"
+          "src": "amazon.com US$8.98",
+          "url": "https://www.amazon.com/dp/B00PFCSURS?tag=kim09f4-20"
         },
         "note": "The thin, cool-toned foundation ANDA builds in a pale ivory base for the undead skin. Maybelline Fit Me is the $11-cheaper everyday liquid base.",
         "matchScore": "80% Finish Match",
@@ -23119,7 +23162,8 @@ const LOOKS = [
           "price": 8.0,
           "retailer": "amazon",
           "query": "elf hydrating camo concealer",
-          "src": "amazon.com US$8.00"
+          "src": "amazon.com US$8.00",
+          "url": "https://www.amazon.com/dp/B07ZQZVMRW?tag=kim09f4-20"
         },
         "note": "The pale concealer she taps under the eyes and over blemishes before the powder gets any work. e.l.f.'s Hydrating Camo is the $2.70-cheaper full-cover liquid.",
         "matchScore": "80% Formula Match",
@@ -23141,7 +23185,8 @@ const LOOKS = [
           "price": 8.98,
           "retailer": "amazon",
           "query": "maybelline fit me loose powder",
-          "src": "amazon.com US$8.98"
+          "src": "amazon.com US$8.98",
+          "url": "https://www.amazon.com/dp/B06XDZ93P5?tag=kim09f4-20"
         },
         "note": "The blurring loose powder she presses in to take the shine down without dulling the pale base. Fit Me loose powder is the $34-cheaper translucent set.",
         "matchScore": "78% Finish Match",
@@ -23229,7 +23274,8 @@ const LOOKS = [
           "price": 8.0,
           "retailer": "amazon",
           "query": "elf putty blush",
-          "src": "amazon.com US$8.00"
+          "src": "amazon.com US$8.00",
+          "url": "https://www.amazon.com/dp/B0947CYBHW?tag=kim09f4-20"
         },
         "note": "The rosy-brown baked blush she swirls high on the cheekbone for the flush of a webtoon heroine. e.l.f. Putty Blush is the $18-cheaper creamy flush.",
         "matchScore": "80% Finish Match",
@@ -23296,7 +23342,8 @@ const LOOKS = [
           "price": 2.28,
           "retailer": "amazon",
           "query": "nauet eyeliner",
-          "src": "amazon.com US$2.28"
+          "src": "amazon.com US$2.28",
+          "url": "https://www.amazon.com/dp/B0BQWVKSGL?tag=kim09f4-20"
         },
         "note": "The brush-tip black liner she flicks into a thin, sharp puppy wing for the webtoon eye. wet n wild's gel pencil is the $13-cheaper everyday line.",
         "matchScore": "76% Shade Match",
@@ -24227,12 +24274,13 @@ const LOOKS = [
         "dupe": {
           "brand": "Amazon",
           "name": "Pure Cica Tiger Grass Color Correcting Repair Cream",
-          "price": 12.99,
+          "price": 18.73,
           "retailer": "amazon",
           "query": "dr jart cicapair tiger grass color correcting treatment",
-          "src": "amazon.com US$12.99"
+          "src": "Amazon US live, Dec 2026",
+          "url": "https://www.amazon.com/dp/B0CQX7F6P8?tag=kim09f4-20"
         },
-        "note": "The green-to-beige cult treatment that neutralises redness and doubles as a light base. The Pure Cica tiger-grass cream is the $12-cheaper green-to-beige colour corrector.",
+        "note": "The green-to-beige cult treatment that neutralises redness and doubles as a light base. The Pure Cica tiger-grass cream is the $6.27-cheaper green-to-beige colour corrector.",
         "matchScore": "80% Formula Match",
         "compareNote": "Same: green colour-correcting cream with tiger grass extract that neutralises redness · Diff: Dr.Jart+ adds SPF 30 as a finish-all treatment, Pure Cica is a soothing repair cream",
         "checkedAt": "Checked Dec 2026"
@@ -26721,7 +26769,8 @@ const LOOKS = [
           "price": 10.0,
           "retailer": "amazon",
           "query": "elf halo glow beauty wand",
-          "src": "amazon.com US$10.00"
+          "src": "amazon.com US$10.00",
+          "url": "https://www.amazon.com/dp/B0C6V67KJW?tag=kim09f4-20"
         },
         "note": "The balm-mist ANDA spritzes on for a wet glow before sunscreen. e.l.f.'s Halo Glow wand is the $4.29-cheaper liquid glow that gives the same lit-from-within base.",
         "matchScore": "80% Finish Match",
@@ -26766,7 +26815,8 @@ const LOOKS = [
           "price": 8.98,
           "retailer": "amazon",
           "query": "maybelline fit me foundation",
-          "src": "amazon.com US$8.98"
+          "src": "amazon.com US$8.98",
+          "url": "https://www.amazon.com/dp/B00PFCSURS?tag=kim09f4-20"
         },
         "note": "The silk-finish Korean foundation that gives ANDA full but skin-like coverage. Maybelline's Fit Me is the $25.31-cheaper buildable drugstore foundation in the same mid-coverage slot.",
         "matchScore": "76% Finish Match",
@@ -30038,7 +30088,8 @@ const LOOKS = [
           "price": 7.99,
           "retailer": "amazon",
           "query": "happy steam eye mask",
-          "src": "amazon.com US$7.99"
+          "src": "amazon.com US$7.99",
+          "url": "https://www.amazon.com/dp/B0FNDQCXCX?tag=kim09f4-20"
         },
         "note": "The 15-minute warm steam eye mask she uses to unwind before bed. MAREE's Heated Eye Masks for Dry Eyes — Disposable Lavender Steam Eye Mask is the $7.00-cheaper self-heating eye mask in this edit.",
         "matchScore": "82% Routine Match",
@@ -30057,12 +30108,13 @@ const LOOKS = [
         "dupe": {
           "brand": "Sweet Almond Oil",
           "name": "Sweet Almond Oil — 16 fl oz",
-          "price": 9.99,
+          "price": 8.99,
           "retailer": "amazon",
           "query": "loccitane almond supple skin oil",
-          "src": "amazon.com US$9.99"
+          "src": "Amazon US live, Dec 2026",
+          "url": "https://www.amazon.com/dp/B0CNM5Y352?tag=kim09f4-20"
         },
-        "note": "The fast-absorbing almond oil she smooths over damp skin after the shower is L'Occitane. Sweet Almond Oil's Sweet Almond Oil — 16 fl oz is the $43.01-cheaper almond body oil in this edit.",
+        "note": "The fast-absorbing almond oil she smooths over damp skin after the shower is L'Occitane. Sweet Almond Oil's Sweet Almond Oil — 16 fl oz is the $44.01-cheaper almond body oil in this edit.",
         "matchScore": "76% Formula Match",
         "compareNote": "Same: lightweight sweet-almond body oil that sinks in without grease · Diff: L'Occitane is a perfumed silky dry oil, the dupe is a plain carrier oil in a larger bottle",
         "checkedAt": "Checked Dec 2026"
@@ -30105,7 +30157,8 @@ const LOOKS = [
           "price": 9.99,
           "retailer": "amazon",
           "query": "kleenex derma facial towel",
-          "src": "amazon.com US$9.99"
+          "src": "amazon.com US$9.99",
+          "url": "https://www.amazon.com/dp/B0CBKZ1GV5?tag=kim09f4-20"
         },
         "note": "The soft disposable cotton face towel she pats her face dry with instead of a bathroom towel. Derma Care Pro's 100% USDA Biobased Face Towels — Extra Large is the $7.96-cheaper disposable face towel in this edit.",
         "matchScore": "82% Routine Match",
@@ -30558,7 +30611,8 @@ const LOOKS = [
           "price": 16.07,
           "retailer": "amazon",
           "query": "korean ginseng face cream",
-          "src": "amazon.com US$16.07"
+          "src": "amazon.com US$16.07",
+          "url": "https://www.amazon.com/dp/B08WJQ3XJD?tag=kim09f4-20"
         },
         "note": "The rich ginseng cream that seals the Sulwhasoo routine. Amazon's Ginseng Peptide Anti-Aging Face Cream — 86% Ginseng Extract, 80ml is the $243.93-cheaper firming ginseng cream in this edit.",
         "matchScore": "74% Formula Match",
@@ -33038,12 +33092,13 @@ const LOOKS = [
         "dupe": {
           "brand": "Bear Lip Glaze",
           "name": "4Pcs Bear Lip Glaze Hydrating Jelly Lip Gloss",
-          "price": 8.99,
+          "price": 5.87,
           "retailer": "amazon",
           "query": "korean lip gloss",
-          "src": "amazon.com US$8.99"
+          "src": "Amazon US live, Dec 2026",
+          "url": "https://www.amazon.com/dp/B00ICS9JN6?tag=kim09f4-20"
         },
-        "note": "The glossy Ginger Sugar lip serum she swatches on the hand is one of the Wish Edition drops she keeps. Bear Lip Glaze's 4Pcs Bear Lip Glaze Hydrating Jelly Lip Gloss is the $6.00-cheaper tinted lip serum in this edit.",
+        "note": "The glossy Ginger Sugar lip serum she swatches on the hand is one of the Wish Edition drops she keeps. Bear Lip Glaze's 4Pcs Bear Lip Glaze Hydrating Jelly Lip Gloss is the $9.12-cheaper tinted lip serum in this edit.",
         "matchScore": "78% Finish Match",
         "compareNote": "Same: a glossy, non-sticky Korean lip serum that adds a sheer beige tint · Diff: Etude is a gingery lip serum balm in a tube, the dupe is a set of jelly lip glazes",
         "checkedAt": "Checked Dec 2026"
@@ -33083,12 +33138,13 @@ const LOOKS = [
         "dupe": {
           "brand": "6 Colors Lip Gloss",
           "name": "6 Colors Lip Gloss Set, Korean Lip Gloss",
-          "price": 8.99,
+          "price": 6.25,
           "retailer": "amazon",
           "query": "korean lip gloss",
-          "src": "amazon.com US$8.99"
+          "src": "Amazon US live, Dec 2026",
+          "url": "https://www.amazon.com/dp/B0C6LZS9D5?tag=kim09f4-20"
         },
-        "note": "Mia's top pick of the nine-shade Soft Rolling Gloss line is 09 Candy Blush. 6 Colors Lip Gloss's 6 Colors Lip Gloss Set, Korean Lip Gloss is the $2.60-cheaper Korean lip gloss in this edit.",
+        "note": "Mia's top pick of the nine-shade Soft Rolling Gloss line is 09 Candy Blush. 6 Colors Lip Gloss's 6 Colors Lip Gloss Set, Korean Lip Gloss is the $5.34-cheaper Korean lip gloss in this edit.",
         "matchScore": "76% Finish Match",
         "compareNote": "Same: a cushioned, glossy tint that reads like a candy blush pink · Diff: Holika Holika is a single gloss with a doe-foot applicator, the dupe is a six-shade gloss set",
         "checkedAt": "Checked Dec 2026"
@@ -33752,12 +33808,13 @@ const LOOKS = [
         "dupe": {
           "brand": "COSRX",
           "name": "Snail Mucin Nicotinamide Peptide Under Eye Cream — 0.57 fl oz",
-          "price": 9.79,
+          "price": 9,
           "retailer": "amazon",
           "query": "cosrx snail peptide eye cream",
-          "src": "amazon.com US$9.79"
+          "src": "Amazon US live, Dec 2026",
+          "url": "https://www.amazon.com/dp/B01D1DR514?tag=kim09f4-20"
         },
-        "note": "The Marine Care Retinol eye serum is the firming step under the eyes. COSRX's Snail Mucin Nicotinamide Peptide Under Eye Cream — 0.57 fl oz is the $9.20-cheaper retinol eye serum in this edit.",
+        "note": "The Marine Care Retinol eye serum is the firming step under the eyes. COSRX's Snail Mucin Nicotinamide Peptide Under Eye Cream — 0.57 fl oz is the $9.99-cheaper retinol eye serum in this edit.",
         "matchScore": "76% Formula Match",
         "compareNote": "Same: a gentle retinol eye serum for firming and fine lines · Diff: Heimish is a marine retinol eye serum, the dupe is COSRX's snail peptide eye cream",
         "checkedAt": "Checked Dec 2026"
@@ -34560,7 +34617,8 @@ const LOOKS = [
           "price": 9.99,
           "retailer": "amazon",
           "query": "korean pdrn serum",
-          "src": "amazon.com US$9.99"
+          "src": "amazon.com US$9.99",
+          "url": "https://www.amazon.com/dp/B0GMKBWV7L?tag=kim09f4-20"
         },
         "note": "The Turnover Ampoule is Rejuran's c-PDRN serum for turnover and elasticity. NIDA's Salmon PDRN Peptide Serum is the $42.01-cheaper c-PDRN face serum in this edit.",
         "matchScore": "78% Formula Match",
