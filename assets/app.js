@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20261231d";
+const ASSET_V = "20261231e";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -44452,6 +44452,1534 @@ const LOOKS = [
         "note": "Moka's December 26 mirror selfie shows her in the UNIQLO x Cecilie Bahnsen fleece jacket in pink, a cropped zip fleece with small flower embroidery. Amazon Essentials Women's Regular Fit Full-Zip Polar Soft Fleece Jacket — Pink is the $23.67-cheaper pink fleece jacket in this edit.",
         "matchScore": "80% Style Match",
         "compareNote": "Same: a pink full-zip fleece jacket with a regular fit and cuffed sleeves · Diff: UNIQLO x Cecilie Bahnsen is a cropped floral-embroidered fleece, the dupe is Amazon Essentials' full-zip polar fleece jacket in pink",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "PONY Syndrome",
+    "show": "Creator Video",
+    "episode": "PONY Syndrome — Winter Peach Glow Makeup (YouTube, Dec 30 2026)",
+    "shopQuery": {
+      "amazon": "korean peach makeup",
+      "yesstyle": "korean makeup",
+      "stylevana": "korean makeup"
+    },
+    "eyebrow": "Creator Picks",
+    "cat": "creator",
+    "tags": [
+      "creator",
+      "kbeauty",
+      "makeup",
+      "peach-makeup",
+      "winter-makeup",
+      "blush",
+      "lip-gloss",
+      "eyeshadow",
+      "korean-makeup"
+    ],
+    "styles": [
+      "clean-girl",
+      "glass-skin"
+    ],
+    "mood": [
+      "fresh",
+      "dewy"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday",
+      "date"
+    ],
+    "concern": [
+      "dullness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "creator",
+    "cardLabel": "PONY",
+    "slug": "creator-pony-winter-peach-glow-makeup",
+    "title": "PONY's Winter Peach Glow Makeup: TOCOBO Lip Mask, CLIO Pro Eye Palette, ABOUT TONE Blush & Heart Percent Lip Pencil",
+    "image": "assets/img/look-creator-pony-winter-peach-glow-makeup.jpg",
+    "alt": "PONY's winter peach glow makeup products: TOCOBO Vita Glazed Lip Mask, Heart Percent Dote On Mood Lip Liner Pencil 06 Rose Beige, ABOUT TONE Fluffy Wear Blusher 05 Daily Coral, SHEGLAM Freck Please Freckle Tint 02 Tan, Peripera Ink Glasting Lip Gloss, BANILA CO Cover Lip Base, CLIO Pro Eye Palette Air and DEAR DAHLIA Petal Drop Liquid Blush",
+    "credit": "PONY Syndrome — Winter Peach Glow Makeup (YouTube) · product imagery via Amazon listings",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@PONYMakeup",
+      "caption": "PONY's winter peach glow makeup video (Dec 30, 2026) lists every product in the description: THE HARNAY Hyzulene Collagen Toner, De:maf EGF Peptide Ampoule, APOTHE Exosome Squal-Tox Cream, BONAMEDUSA Skin Changing Makeup Base, GLOW MANSION Glass Dew Skin Cushion, TOCOBO Vita Glazed Lip Mask, JUDYDOLL Cloud-Touch Concealer Palette, heme Pressed Setting Powder, SISTER ANN Zero Skill Fixing Eyebrow, VEGAN SUPER Shine Eyeshadow, SHEGLAM Big N' Bright Eye Pencil, PERIPERA Blurry Tok Cheek, DEAR DAHLIA Petal Drop Liquid Blush, CLIO Pro Eye Palette Air #01 Coral Studio, too cool for school Two Tone Volume Liner, ABOUT_TONE Fluffy Wear Blusher #05 Daily Coral, SHEGLAM Freck Please Freckle Tint, OHAYOH Flash Veil Highlighter, too cool for school Veiled Contour, HEART PERCENT Dote on Mood Lip Pencil #06 Rose Beige, B.by BANILA Cover Lip Base, and PERIPERA Ink Glasting Lip Gloss #19 Peach Latte.",
+      "embedUrl": "https://www.youtube.com/embed/-VDf7Cx4u3M",
+      "postUrl": "https://www.youtube.com/watch?v=-VDf7Cx4u3M"
+    },
+    "blurb": "In her December 30 winter peach glow video, PONY builds a soft coral-peach face and lists every product in the description. Eight of them are on Amazon US: TOCOBO Vita Glazed Lip Mask ($12.20), Heart Percent Dote On Mood Lip Liner Pencil #06 Rose Beige ($13.99), ABOUT TONE Fluffy Wear Blusher 05 Daily Coral ($12.99), SHEGLAM Freck Please Freckle Tint 02 Tan ($6.99), Peripera Ink Glasting Lip Gloss 009 Grow On You ($11.99), BANILA CO Cover Lip Base Full Gray ($18.00), CLIO Pro Eye Palette Air 09 Peach Mate Apple ($27.99) and DEAR DAHLIA Petal Drop Liquid Blush Barely ($18.90). The eight come to about $123 at list and $55 with the dupes below.",
+    "items": [
+      {
+        "role": "Overnight lip mask",
+        "original": {
+          "brand": "TOCOBO",
+          "name": "Vita Glazed Lip Mask — 0.68 oz",
+          "query": "tocobo vita glazed lip mask",
+          "price": 12.2,
+          "src": "amazon.com US$12.20 (Dec 31, 2026); 4.6 stars, 1,640 ratings",
+          "url": "https://www.amazon.com/dp/B0CBTJNF6Z?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "SKIN Holy Hydration! Lip Mask",
+          "price": 8.0,
+          "retailer": "amazon",
+          "query": "elf holy hydration lip mask",
+          "src": "amazon.com US$8.00 (Dec 31, 2026); 4.6 stars, 5,863 ratings",
+          "url": "https://www.amazon.com/dp/B0B5MGPXPN?tag=kim09f4-20"
+        },
+        "note": "PONY preps her lips with TOCOBO's Vita Glazed Lip Mask, the vegan overnight PHA sleeping mask she taps on before the peach base goes on. e.l.f. SKIN Holy Hydration! Lip Mask is the $4.20-cheaper overnight lip mask in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a leave-on overnight lip mask that exfoliates and softens flaky lips · Diff: TOCOBO is a 0.68 oz vegan PHA lip sleeping mask, the dupe is e.l.f.'s Holy Hydration! lip mask with hyaluronic acid",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Lip liner pencil",
+        "original": {
+          "brand": "Heart Percent",
+          "name": "Dote On Mood Lip Liner Pencil — #06 Rose Beige, 0.8g",
+          "query": "heart percent dote on mood lip pencil rose beige",
+          "price": 13.99,
+          "src": "amazon.com US$13.99 (Dec 31, 2026); 4.3 stars, 836 ratings",
+          "url": "https://www.amazon.com/dp/B0BHNZZVBM?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "NYX Professional Makeup",
+          "name": "Slim Lip Pencil — Peakaboo Neutral",
+          "price": 5.97,
+          "retailer": "amazon",
+          "query": "nyx slim lip pencil peakaboo neutral",
+          "src": "amazon.com US$5.97 (Dec 31, 2026); 4.5 stars, 55,369 ratings",
+          "url": "https://www.amazon.com/dp/B07B16HMSM?tag=kim09f4-20"
+        },
+        "note": "She lines and fills her lips with Heart Percent's Dote On Mood Lip Pencil in #06 Rose Beige, the creamy rose-beige shade that sets the peach lip base. NYX Professional Makeup Slim Lip Pencil — Peakaboo Neutral is the $8.02-cheaper lip liner pencil in this edit.",
+        "matchScore": "84% Style Match",
+        "compareNote": "Same: a creamy retractable lip liner that defines and fills the lip line · Diff: Heart Percent is a 0.8g retractable lip pencil in #06 Rose Beige, the dupe is NYX's Slim Lip Pencil in the pinky-nude Peakaboo Neutral",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Pressed powder blusher",
+        "original": {
+          "brand": "ABOUT TONE",
+          "name": "Fluffy Wear Blusher — 05 Daily Coral",
+          "query": "about tone fluffy wear blusher 05 daily coral",
+          "price": 12.99,
+          "src": "amazon.com US$12.99 (Dec 31, 2026); 3.8 stars, 43 ratings",
+          "url": "https://www.amazon.com/dp/B0CHHY23W9?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Blush",
+          "price": 4.0,
+          "retailer": "amazon",
+          "query": "elf blush powder",
+          "src": "amazon.com US$4.00 (Dec 31, 2026); 4.1 stars, 2,474 ratings",
+          "url": "https://www.amazon.com/dp/B007NW2DLM?tag=kim09f4-20"
+        },
+        "note": "The soft peach flush is ABOUT TONE's Fluffy Wear Blusher in 05 Daily Coral, the airy soft-matte pressed powder PONY sweeps over both cheeks. e.l.f. Blush is the $8.99-cheaper pressed powder blusher in this edit.",
+        "matchScore": "80% Finish Match",
+        "compareNote": "Same: an airy, soft-matte pressed powder blush for a soft daily flush · Diff: ABOUT TONE is a vegan soft-matte pressed blush in 05 Daily Coral, the dupe is e.l.f.'s long-lasting pressed blush",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Faux freckle tint",
+        "original": {
+          "brand": "SHEGLAM",
+          "name": "Freck Please Freckle Tint — 02 Tan",
+          "query": "sheglam freck please freckle tint tan",
+          "price": 6.99,
+          "src": "amazon.com US$6.99 (Dec 31, 2026); 4.0 stars, 66 ratings",
+          "url": "https://www.amazon.com/dp/B0GGHTL1JX?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "KYDA",
+          "name": "Liquid Freckle Makeup",
+          "price": 4.99,
+          "retailer": "amazon",
+          "query": "kyda liquid freckle makeup",
+          "src": "amazon.com US$4.99 (Dec 31, 2026); 4.0 stars, 730 ratings",
+          "url": "https://www.amazon.com/dp/B0GXMH3YLS?tag=kim09f4-20"
+        },
+        "note": "PONY dots SHEGLAM's Freck Please Freckle Tint in 02 Tan across her nose and cheeks for the freckled, sun-kissed part of the peach glow. KYDA Liquid Freckle Makeup is the $2.00-cheaper freckle tint in this edit.",
+        "matchScore": "82% Style Match",
+        "compareNote": "Same: a water-resistant faux-freckle tint dotted over the nose and cheeks · Diff: SHEGLAM is a $6.99 freckle tint in 02 Tan, the dupe is KYDA's water-resistant liquid freckle makeup",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "High-shine lip gloss",
+        "original": {
+          "brand": "Peripera",
+          "name": "Ink Glasting Lip Gloss — 009 Grow On You",
+          "query": "peripera ink glasting lip gloss",
+          "price": 11.99,
+          "src": "amazon.com US$11.99 (Dec 31, 2026); 4.2 stars, 1,989 ratings",
+          "url": "https://www.amazon.com/dp/B0CJ46VNB4?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "NYX Professional Makeup",
+          "name": "Butter Gloss — Praline (Deep Nude)",
+          "price": 5.97,
+          "retailer": "amazon",
+          "query": "nyx butter gloss praline",
+          "src": "amazon.com US$5.97 (Dec 31, 2026); 4.5 stars, 126,278 ratings",
+          "url": "https://www.amazon.com/dp/B00ICU1JIC?tag=kim09f4-20"
+        },
+        "note": "The juicy peach lip is Peripera's Ink Glasting Lip Gloss — PONY wears #19 Peach Latte in the Korean lineup, and Amazon US lists the same gloss in 009 Grow On You. NYX Professional Makeup Butter Gloss — Praline (Deep Nude) is the $6.02-cheaper high-shine lip gloss in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a non-sticky high-shine lip gloss with a sheer syrupy finish · Diff: Peripera is a Korean Ink Glasting Lip Gloss (PONY's shade #19 Peach Latte), the dupe is NYX's Butter Gloss in Praline, a warm deep nude",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Lip colour corrector",
+        "original": {
+          "brand": "BANILA CO",
+          "name": "Cover Lip Base — Full Gray, 0.06 oz",
+          "query": "banila co cover lip base",
+          "price": 18.0,
+          "src": "amazon.com US$18.00 (Dec 31, 2026); 4.5 stars, 2 ratings",
+          "url": "https://www.amazon.com/dp/B0GLMKTJYP?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Heart Percent",
+          "name": "Dote On Mood All Cover Lip Base — #01 Creamy Beige",
+          "price": 14.99,
+          "retailer": "amazon",
+          "query": "heart percent cover lip base",
+          "src": "amazon.com US$14.99 (Dec 31, 2026); 3.9 stars, 209 ratings",
+          "url": "https://www.amazon.com/dp/B0F2H7S22K?tag=kim09f4-20"
+        },
+        "note": "Before colour she blanks out her natural lip line with BANILA CO's Cover Lip Base (PONY's shade is Full Skin; Amazon US lists Full Gray), the beige base that lets a light peach gloss read true. Heart Percent Dote On Mood All Cover Lip Base — #01 Creamy Beige is the $3.01-cheaper lip colour corrector in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a creamy lip base that covers the natural lip colour before gloss or tint · Diff: BANILA CO is a 0.06 oz lip colour corrector in Full Gray, the dupe is Heart Percent's All Cover Lip Base in #01 Creamy Beige",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Eyeshadow palette",
+        "original": {
+          "brand": "CLIO",
+          "name": "Pro Eye Palette Air — 09 Peach Mate Apple",
+          "query": "clio pro eye palette air",
+          "price": 27.99,
+          "src": "amazon.com US$27.99 (Dec 31, 2026); 4.5 stars, 784 ratings",
+          "url": "https://www.amazon.com/dp/B0CYLLKYLF?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "L.A. COLORS",
+          "name": "Color Vibe 12-Color Eyeshadow Palette — Nude CES787TAG",
+          "price": 2.98,
+          "retailer": "amazon",
+          "query": "la colors color vibe 12 color eyeshadow palette",
+          "src": "amazon.com US$2.98 (Dec 31, 2026); 4.4 stars, 663 ratings",
+          "url": "https://www.amazon.com/dp/B09T2L8B8W?tag=kim09f4-20"
+        },
+        "note": "Her eyes are a soft coral-peach wash from CLIO's Pro Eye Palette Air — PONY uses 01 Coral Studio in Korea, and 09 Peach Mate Apple is the peach-coral shade Amazon US carries. L.A. COLORS Color Vibe 12-Color Eyeshadow Palette — Nude CES787TAG is the $25.01-cheaper 12-pan eyeshadow palette in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a 12-pan matte-and-shimmer palette in peach, coral and warm brown tones · Diff: CLIO is a 12-colour air-fit palette (PONY's #01 Coral Studio), the dupe is L.A. COLORS' Color Vibe 12-Color palette in Nude",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Liquid blush",
+        "original": {
+          "brand": "DEAR DAHLIA",
+          "name": "Petal Drop Liquid Blush — Barely",
+          "query": "dear dahlia petal drop liquid blush",
+          "price": 18.9,
+          "src": "amazon.com US$18.90 (Dec 31, 2026); 4.0 stars, 139 ratings",
+          "url": "https://www.amazon.com/dp/B0CT2L2V97?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Camo Liquid Blush — Dusty Rosé",
+          "price": 8.0,
+          "retailer": "amazon",
+          "query": "elf camo liquid blush dusty rose",
+          "src": "amazon.com US$8.00 (Dec 31, 2026); 4.6 stars, 17,192 ratings",
+          "url": "https://www.amazon.com/dp/B0CPFYGNR7?tag=kim09f4-20"
+        },
+        "note": "For the dewy peach glow PONY mixes in DEAR DAHLIA's Petal Drop Liquid Blush — she wears the Blooming Edition shade Breezy, and Amazon US lists Barely, a soft rosy nude from the same drop. e.l.f. Camo Liquid Blush — Dusty Rosé is the $10.90-cheaper liquid blush in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a sheer, buildable liquid blush that melts into a dewy flush · Diff: DEAR DAHLIA is a sheer petal liquid blush (PONY's shade Breezy; US listing Barely), the dupe is e.l.f.'s Camo Liquid Blush in Dusty Rosé",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Dr.Althea — 345 Relief & 147 Barrier cream line (December 2026)",
+    "shopQuery": {
+      "amazon": "dr althea 345 relief cream",
+      "yesstyle": "dr althea",
+      "stylevana": "dr althea"
+    },
+    "eyebrow": "K-Beauty Barrier Relief",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "dr-althea",
+      "centella",
+      "pdrn",
+      "barrier",
+      "vitamin-c",
+      "sensitive-skin",
+      "korean-skincare"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "calm",
+      "fresh"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "redness",
+      "blemishes",
+      "dark-spots",
+      "dryness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "dr-althea-345-relief-barrier-edit",
+    "title": "Dr. Althea 345 Relief Edit: PDRN Reju 5000 Cream, 147 Barrier Cream, Relief Serum, Vitamin C Serum & Mist",
+    "image": "assets/img/look-dr-althea-345-relief-barrier-edit.jpg",
+    "alt": "Dr.Althea 345 Relief line: 345 Relief Cream, 147 Barrier Cream, PDRN Reju 5000 Cream, 345 Relief Serum, Vitamin C Boosting Serum and 345 Relief Cream Mist",
+    "credit": "Dr.Althea — 345 Relief Cream, 147 Barrier Cream, PDRN Reju 5000 Cream, 345 Relief Serum, Vitamin C Boosting Serum & 345 Relief Cream Mist (product imagery via Amazon listings)",
+    "blurb": "Dr.Althea's 345 Relief line is the Korean cica barrier routine for red, post-blemish skin: 345 Relief Cream 50ml ($27.00), 147 Barrier Cream 50ml ($26.97), PDRN Reju 5000 Cream 20ml ($24.00), 345 Relief Serum 30ml ($22.00), Vitamin C Boosting Serum 30ml ($23.90) and 345 Relief Cream Mist 100ml ($19.90). The six come to about $144 at list and $103 with the dupes below.",
+    "items": [
+      {
+        "role": "Soothing relief cream",
+        "original": {
+          "brand": "Dr.Althea",
+          "name": "345 Relief Cream — 1.69 Fl Oz (Ver.2)",
+          "query": "dr althea 345 relief cream",
+          "price": 27.0,
+          "src": "amazon.com US$27.00 (Dec 31, 2026); 4.6 stars, 27,828 ratings",
+          "url": "https://www.amazon.com/dp/B0FKGJYFC8?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Centella Soothing Cream — 2.53 fl oz",
+          "price": 13.99,
+          "retailer": "amazon",
+          "query": "skin1004 centella soothing cream",
+          "src": "amazon.com US$13.99 (Dec 31, 2026); 4.6 stars, 12,670 ratings",
+          "url": "https://www.amazon.com/dp/B09B221Q7K?tag=kim09f4-20"
+        },
+        "note": "Dr.Althea's 345 Relief Cream is the cica-and-niacinamide moisturizer Korean reviewers keep on hand for redness and post-blemish skin. SKIN1004 Centella Soothing Cream — 2.53 fl oz is the $13.01-cheaper soothing relief cream in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a calming cica cream for red, irritated and post-blemish skin · Diff: Dr.Althea is a 50ml centella-and-niacinamide relief cream, the dupe is SKIN1004's 75ml Centella Soothing Cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Barrier cream",
+        "original": {
+          "brand": "Dr.Althea",
+          "name": "147 Barrier Cream — 1.69 Fl Oz (Ver.2)",
+          "query": "dr althea 147 barrier cream",
+          "price": 26.97,
+          "src": "amazon.com US$26.97 (Dec 31, 2026); 4.7 stars, 1,120 ratings",
+          "url": "https://www.amazon.com/dp/B0GPPRTD32?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "HARUHARU",
+          "name": "wonder Black Rice 5 Ceramide Barrier Moisturizing Cream — 1.69 fl.oz",
+          "price": 15.99,
+          "retailer": "amazon",
+          "query": "haruharu black rice ceramide barrier cream",
+          "src": "amazon.com US$15.99 (Dec 31, 2026); 4.6 stars, 928 ratings",
+          "url": "https://www.amazon.com/dp/B0DZNFQ6FQ?tag=kim09f4-20"
+        },
+        "note": "The 147 Barrier Cream is Dr.Althea's ceramide, hyaluronic acid and peptide cream for a stressed, flaky barrier. HARUHARU wonder Black Rice 5 Ceramide Barrier Moisturizing Cream — 1.69 fl.oz is the $10.98-cheaper ceramide barrier cream in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a ceramide barrier cream that seals in moisture and calms tight, flaky skin · Diff: Dr.Althea is a 50ml barrier cream with ceramides, HA and peptides, the dupe is HARUHARU's 1.69 fl oz Black Rice 5 Ceramide Barrier Cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "PDRN cream",
+        "original": {
+          "brand": "Dr.Althea",
+          "name": "PDRN Reju 5000 Cream — 0.70 Fl Oz",
+          "query": "dr althea pdrn reju 5000 cream",
+          "price": 24.0,
+          "src": "amazon.com US$24.00 (Dec 31, 2026); 4.4 stars, 785 ratings",
+          "url": "https://www.amazon.com/dp/B0G26XC6KT?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "VT COSMETICS",
+          "name": "PDRN Capsule Cream 100 — 1.69 fl. oz.",
+          "price": 18.0,
+          "retailer": "amazon",
+          "query": "vt cosmetics pdrn capsule cream 100",
+          "src": "amazon.com US$18.00 (Dec 31, 2026); 4.5 stars, 2,028 ratings",
+          "url": "https://www.amazon.com/dp/B0FCMH43M9?tag=kim09f4-20"
+        },
+        "note": "The PDRN Reju 5000 Cream is the salmon-DNA cream in the line, a concentrated 5,000 ppm PDRN treatment for a firmer, plumper look. VT COSMETICS PDRN Capsule Cream 100 — 1.69 fl. oz. is the $6.00-cheaper PDRN cream in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a salmon-DNA PDRN cream for firmness and a plumper, dewier look · Diff: Dr.Althea is a 20ml PDRN 5000 cream, the dupe is VT COSMETICS' 50ml PDRN Capsule Cream 100",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Calming face serum",
+        "original": {
+          "brand": "Dr.Althea",
+          "name": "345 Relief Serum — 1.01 Fl Oz",
+          "query": "dr althea 345 relief serum",
+          "price": 22.0,
+          "src": "amazon.com US$22.00 (Dec 31, 2026); 4.7 stars, 440 ratings",
+          "url": "https://www.amazon.com/dp/B0GVYHRV8X?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Soothing & Barrier Support Serum",
+          "price": 17.0,
+          "retailer": "amazon",
+          "query": "the ordinary soothing barrier support serum",
+          "src": "amazon.com US$17.00 (Dec 31, 2026); 4.5 stars, 2,533 ratings",
+          "url": "https://www.amazon.com/dp/B0CJ3CXTW6?tag=kim09f4-20"
+        },
+        "note": "The 345 Relief Serum brings the same centella-and-panthenol relief to the serum step for skin that flushes easily. The Ordinary Soothing & Barrier Support Serum is the $5.00-cheaper calming face serum in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a redness-reducing serum that supports the skin barrier with centella · Diff: Dr.Althea is a 30ml centella relief serum, the dupe is The Ordinary's Soothing & Barrier Support Serum with centella asiatica",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Vitamin C boosting serum",
+        "original": {
+          "brand": "Dr.Althea",
+          "name": "Vitamin C Boosting Serum — TXA, 1.01 Fl Oz",
+          "query": "dr althea vitamin c boosting serum",
+          "price": 23.9,
+          "src": "amazon.com US$23.90 (Dec 31, 2026); 4.6 stars, 3,382 ratings",
+          "url": "https://www.amazon.com/dp/B0DGLCRZZ3?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "medicube",
+          "name": "Deep Vitamin C Capsule Serum — 1.01 fl.oz",
+          "price": 19.8,
+          "retailer": "amazon",
+          "query": "medicube deep vitamin c capsule serum",
+          "src": "amazon.com US$19.80 (Dec 31, 2026); 4.7 stars, 1,807 ratings",
+          "url": "https://www.amazon.com/dp/B0FR4QYNK5?tag=kim09f4-20"
+        },
+        "note": "The Vitamin C Boosting Serum pairs vitamin C with tranexamic acid for dark spots and dullness. medicube Deep Vitamin C Capsule Serum — 1.01 fl.oz is the $4.10-cheaper vitamin C brightening serum in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a vitamin C serum that brightens uneven tone and fades dark spots · Diff: Dr.Althea pairs vitamin C with TXA in 30ml, the dupe is medicube's Deep Vitamin C Capsule Serum in 30ml",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Cream mist",
+        "original": {
+          "brand": "Dr.Althea",
+          "name": "345 Relief Cream Mist — 3.38 Fl Oz",
+          "query": "dr althea 345 relief cream mist",
+          "price": 19.9,
+          "src": "amazon.com US$19.90 (Dec 31, 2026); 4.7 stars, 3,727 ratings",
+          "url": "https://www.amazon.com/dp/B0FMWPNKJR?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "d'alba Piedmont",
+          "name": "Italian White Truffle First Spray Serum — 3.38 fl oz",
+          "price": 17.99,
+          "retailer": "amazon",
+          "query": "dalba first spray serum",
+          "src": "amazon.com US$17.99 (Dec 31, 2026); 4.5 stars, 39,418 ratings",
+          "url": "https://www.amazon.com/dp/B0BFQ9RD5B?tag=kim09f4-20"
+        },
+        "note": "The 345 Relief Cream Mist is the fine cica mist the brand sells for a quick mid-day layer over makeup. d'alba Piedmont Italian White Truffle First Spray Serum — 3.38 fl oz is the $1.91-cheaper face mist in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a fine hydrating face mist that layers moisture over makeup · Diff: Dr.Althea is a 100ml cica cream mist, the dupe is d'alba Piedmont's 3.38 fl oz White Truffle First Spray Serum mist",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "JUMISO — All Day Vitamin Serum & Snail Mucin line (December 2026)",
+    "shopQuery": {
+      "amazon": "jumiso serum",
+      "yesstyle": "jumiso",
+      "stylevana": "jumiso"
+    },
+    "eyebrow": "K-Beauty Vitamin Routine",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "jumiso",
+      "vitamin-c",
+      "niacinamide",
+      "snail-mucin",
+      "retinal",
+      "pdrn",
+      "brightening",
+      "korean-skincare"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "fresh"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "dullness",
+      "dark-spots",
+      "fine-lines",
+      "redness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "jumiso-all-day-vitamin-serum-edit",
+    "title": "JUMISO All Day Vitamin Edit: Vitamin C Serum, VC-IP Firming Serum, 10% Niacinamide, Snail Mucin Essence & Retinal PDRN Cream",
+    "image": "assets/img/look-jumiso-all-day-vitamin-serum-edit.jpg",
+    "alt": "JUMISO routine: All Day Vitamin Serum, All Day Vitamin VC-IP 1.0 Firming Serum, 10% Niacinamide Dark Spot Serum, Snail Mucin 95% + 5 Peptide Essence, Retinal 0.1 + PDRN 5000 Face Moisturizer Cream and D-panthenol Cica Barrier Repair Cream",
+    "credit": "JUMISO — All Day Vitamin Serum, VC-IP Firming Serum, 10% Niacinamide Serum, Snail Mucin 95% + 5 Peptide Essence, Retinal 0.1 + PDRN 5000 Cream & D-panthenol Cica Barrier Repair Cream (product imagery via Amazon listings)",
+    "blurb": "JUMISO's All Day Vitamin and Snail Mucin lines are the budget Korean brightening routine for dull, uneven skin: All Day Vitamin Serum 30ml ($19.00), All Day Vitamin VC-IP 1.0 Firming Serum 30ml ($18.67), 10% Niacinamide Dark Spot Serum 40ml ($18.14), Snail Mucin 95% + 5 Peptide Essence 140ml ($18.20), Retinal 0.1 + PDRN 5000 Face Moisturizer Cream 20ml ($24.00) and D-panthenol Cica Barrier Repair Cream 2.71 oz ($24.00). The six come to about $122 at list and $79 with the dupes below.",
+    "items": [
+      {
+        "role": "Vitamin serum",
+        "original": {
+          "brand": "JUMISO",
+          "name": "All Day Vitamin Serum — Brightening & Balancing, 1.01 fl oz",
+          "query": "jumiso all day vitamin serum",
+          "price": 19.0,
+          "src": "amazon.com US$19.00 (Dec 31, 2026); 4.5 stars, 1,794 ratings",
+          "url": "https://www.amazon.com/dp/B07QSF1LK3?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Vitamin C Serum with Oryzanol — 1 fl oz",
+          "price": 13.99,
+          "retailer": "amazon",
+          "query": "good molecules vitamin c serum oryzanol",
+          "src": "amazon.com US$13.99 (Dec 31, 2026); 4.6 stars, 1,159 ratings",
+          "url": "https://www.amazon.com/dp/B0D48KTS8C?tag=kim09f4-20"
+        },
+        "note": "JUMISO's All Day Vitamin Serum is the vitamin-tree and multi-vitamin brightening serum that started the line. Good Molecules Vitamin C Serum with Oryzanol — 1 fl oz is the $5.01-cheaper brightening vitamin serum in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a vitamin C serum that brightens dull, uneven skin · Diff: JUMISO is a 30ml vitamin-tree extract serum with niacinamide, the dupe is Good Molecules' 1 fl oz Vitamin C Serum with oryzanol",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Firming vitamin C serum",
+        "original": {
+          "brand": "JUMISO",
+          "name": "All Day Vitamin VC-IP 1.0 Firming Serum — 1.01 fl oz",
+          "query": "jumiso all day vitamin vcip firming serum",
+          "price": 18.67,
+          "src": "amazon.com US$18.67 (Dec 31, 2026); 4.4 stars, 218 ratings",
+          "url": "https://www.amazon.com/dp/B0BRPV85T8?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Super Peptide Serum — 1 fl oz",
+          "price": 12.0,
+          "retailer": "amazon",
+          "query": "good molecules super peptide serum",
+          "src": "amazon.com US$12.00 (Dec 31, 2026); 4.6 stars, 4,634 ratings",
+          "url": "https://www.amazon.com/dp/B091MTKS35?tag=kim09f4-20"
+        },
+        "note": "The All Day Vitamin VC-IP 1.0 Firming Serum uses oil-soluble vitamin C with bakuchiol and ferulic acid for fine lines and firmness. Good Molecules Super Peptide Serum — 1 fl oz is the $6.67-cheaper firming serum in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: an antioxidant serum for firmness, fine lines and collagen support · Diff: JUMISO is a 30ml VC-IP vitamin C serum with bakuchiol, the dupe is Good Molecules' 1 fl oz Super Peptide Serum with copper tripeptides",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Niacinamide serum",
+        "original": {
+          "brand": "JUMISO",
+          "name": "10% Niacinamide Dark Spot Serum — 1.35 fl oz",
+          "query": "jumiso 10 niacinamide dark spot serum",
+          "price": 18.14,
+          "src": "amazon.com US$18.14 (Dec 31, 2026); 4.3 stars, 140 ratings",
+          "url": "https://www.amazon.com/dp/B0FPLYCS8D?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Niacinamide Serum 10% — 1 fl oz",
+          "price": 5.97,
+          "retailer": "amazon",
+          "query": "good molecules niacinamide serum",
+          "src": "amazon.com US$5.97 (Dec 31, 2026); 4.6 stars, 14,668 ratings",
+          "url": "https://www.amazon.com/dp/B08R994Q1L?tag=kim09f4-20"
+        },
+        "note": "JUMISO's 10% Niacinamide Dark Spot Serum steps down from the 20% jar for uneven tone and old blemish marks. Good Molecules Niacinamide Serum 10% — 1 fl oz is the $12.17-cheaper niacinamide serum in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a 10% niacinamide serum for pores, uneven tone and dark spots · Diff: JUMISO is a 10% niacinamide serum in 1.35 fl oz, the dupe is Good Molecules' 10% Niacinamide Serum in 1 fl oz; smaller size (1 fl oz vs 1.35 fl oz)",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Snail mucin essence",
+        "original": {
+          "brand": "JUMISO",
+          "name": "Snail Mucin 95% + 5 Peptide Essence — 4.73 fl oz",
+          "query": "jumiso snail mucin 95 5 peptide essence",
+          "price": 18.2,
+          "src": "amazon.com US$18.20 (Dec 31, 2026); 4.6 stars, 561 ratings",
+          "url": "https://www.amazon.com/dp/B0C61B962G?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Cos De BAHA",
+          "name": "Snail Repair Intensive Facial Serum — 4 fl oz (120ml)",
+          "price": 17.97,
+          "retailer": "amazon",
+          "query": "cos de baha snail serum",
+          "src": "amazon.com US$17.97 (Dec 31, 2026); 4.6 stars, 993 ratings",
+          "url": "https://www.amazon.com/dp/B07QDB8VLR?tag=kim09f4-20"
+        },
+        "note": "The Snail Mucin 95% + 5 Peptide Essence is JUMISO's big 140ml bottle of snail filtrate with five peptides for bounce and repair. Cos De BAHA Snail Repair Intensive Facial Serum — 4 fl oz (120ml) is the $0.23-cheaper snail mucin essence in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a snail mucin serum that hydrates and smooths stressed skin · Diff: JUMISO is a 140ml snail mucin and peptide essence, the dupe is Cos De BAHA's 120ml Snail Repair Intensive Facial Serum; smaller size ($0.150/ml vs $0.130/ml)",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Retinal night cream",
+        "original": {
+          "brand": "JUMISO",
+          "name": "Retinal 0.1 + PDRN 5000 Face Moisturizer Cream — 0.67 fl oz",
+          "query": "jumiso retinal pdrn 5000 cream",
+          "price": 24.0,
+          "src": "amazon.com US$24.00 (Dec 31, 2026); 4.8 stars, 25 ratings",
+          "url": "https://www.amazon.com/dp/B0HHMWTM3K?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "celimax",
+          "name": "The Vita A Retinal Shot Tightening Booster — 0.51 fl.oz",
+          "price": 17.13,
+          "retailer": "amazon",
+          "query": "celimax vita a retinal shot booster",
+          "src": "amazon.com US$17.13 (Dec 31, 2026); 4.5 stars, 39,262 ratings",
+          "url": "https://www.amazon.com/dp/B0DK4Y2YP3?tag=kim09f4-20"
+        },
+        "note": "The Retinal 0.1 + PDRN 5000 Face Moisturizer pairs encapsulated retinal with salmon DNA for smoother, firmer skin overnight. celimax The Vita A Retinal Shot Tightening Booster — 0.51 fl.oz is the $6.87-cheaper retinal treatment in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a retinal night treatment for fine lines, texture and firmness · Diff: JUMISO is a 20ml retinal 0.1 + PDRN 5000 cream, the dupe is celimax's 15ml Vita A Retinal Shot Tightening Booster; smaller size (0.51 fl oz vs 0.67 fl oz)",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Cica barrier cream",
+        "original": {
+          "brand": "JUMISO",
+          "name": "D-panthenol Cica Barrier Repair Cream — 2.71 oz",
+          "query": "jumiso d panthenol cica barrier cream",
+          "price": 24.0,
+          "src": "amazon.com US$24.00 (Dec 31, 2026); 4.1 stars, 81 ratings",
+          "url": "https://www.amazon.com/dp/B0FPPY95MK?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "NACIFIC",
+          "name": "Cica PDRN Barrier Repair Cream — 1.76 oz (50g)",
+          "price": 12.0,
+          "retailer": "amazon",
+          "query": "nacific cica pdrn barrier repair cream",
+          "src": "amazon.com US$12.00 (Dec 31, 2026); 4.8 stars, 50 ratings",
+          "url": "https://www.amazon.com/dp/B0FJLTVZDN?tag=kim09f4-20"
+        },
+        "note": "The D-panthenol Cica Barrier Repair Cream is the soothing panthenol-and-centella cream JUMISO makes for sensitive, red skin. NACIFIC Cica PDRN Barrier Repair Cream — 1.76 oz (50g) is the $12.00-cheaper cica barrier cream in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a panthenol and centella cream that calms redness and repairs the barrier · Diff: JUMISO is a 2.71 oz D-panthenol cica cream, the dupe is NACIFIC's 50g Cica PDRN Barrier Repair Cream with 76% centella",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "MIZON — All-in-One Snail Repair line (December 2026)",
+    "shopQuery": {
+      "amazon": "mizon snail repair",
+      "yesstyle": "mizon",
+      "stylevana": "mizon"
+    },
+    "eyebrow": "K-Beauty Snail Routine",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "mizon",
+      "snail-mucin",
+      "repair",
+      "dry-skin",
+      "korean-skincare",
+      "classic"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "calm"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "dryness",
+      "fine-lines",
+      "blemishes"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "mizon-all-in-one-snail-repair-edit",
+    "title": "MIZON Snail Repair Edit: All-in-One Cream 4.06 oz, Intensive Ampoule, Intensive Essence & Eye Cream",
+    "image": "assets/img/look-mizon-all-in-one-snail-repair-edit.jpg",
+    "alt": "MIZON snail repair routine: All-in-One Snail Repair Cream 4.06 fl oz, Snail Repair Intensive Ampoule, Snail Repair Intensive Essence and Snail Repair Eye Cream",
+    "credit": "MIZON — All-in-One Snail Repair Cream, Snail Repair Intensive Ampoule, Snail Repair Intensive Essence & Snail Repair Eye Cream (product imagery via Amazon listings)",
+    "blurb": "MIZON's All-in-One Snail Repair line is the budget Korean snail routine that has stayed on shelves for years: All-in-One Snail Repair Cream 4.06 fl oz ($30.00), Snail Repair Intensive Ampoule 1.01 fl oz ($20.00), Snail Repair Intensive Essence 3.38 fl oz ($26.00) and Snail Repair Eye Cream 0.84 oz ($16.87). The four come to about $93 at list and $66 with the dupes below.",
+    "items": [
+      {
+        "role": "Snail repair cream",
+        "original": {
+          "brand": "MIZON",
+          "name": "All-in-One Snail Repair Cream — 4.06 fl oz",
+          "query": "mizon all in one snail repair cream",
+          "price": 30.0,
+          "src": "amazon.com US$30.00 (Dec 31, 2026); 4.4 stars, 9,042 ratings",
+          "url": "https://www.amazon.com/dp/B015O2V4ZS?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "COSRX",
+          "name": "Snail Mucin Moisturizer 92% All-in-One Cream — 3.52 fl oz",
+          "price": 19.97,
+          "retailer": "amazon",
+          "query": "cosrx snail mucin 92 cream",
+          "src": "amazon.com US$19.97 (Dec 31, 2026); 4.5 stars, 65,643 ratings",
+          "url": "https://www.amazon.com/dp/B01LEJ5MSK?tag=kim09f4-20"
+        },
+        "note": "MIZON's All-in-One Snail Repair Cream in the 120ml jar is the original drugstore snail cream: 92% snail filtrate for scarring and dry, rough skin. COSRX Snail Mucin Moisturizer 92% All-in-One Cream — 3.52 fl oz is the $10.03-cheaper snail repair cream in this edit.",
+        "matchScore": "86% Formula Match",
+        "compareNote": "Same: a snail mucin moisturizer that repairs and smooths dry, textured skin · Diff: MIZON is a 120ml 92% snail cream, the dupe is COSRX's 3.52 fl oz Snail Mucin 92% All-in-One Cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Snail ampoule",
+        "original": {
+          "brand": "MIZON",
+          "name": "Snail Repair Intensive Ampoule — 1.01 fl oz",
+          "query": "mizon snail repair intensive ampoule",
+          "price": 20.0,
+          "src": "amazon.com US$20.00 (Dec 31, 2026); 4.5 stars, 5,352 ratings",
+          "url": "https://www.amazon.com/dp/B00B73SMFY?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Peach Slices",
+          "name": "Snail Rescue Intensive Serum — 1.01 oz",
+          "price": 17.99,
+          "retailer": "amazon",
+          "query": "peach slices snail rescue serum",
+          "src": "amazon.com US$17.99 (Dec 31, 2026); 4.5 stars, 224 ratings",
+          "url": "https://www.amazon.com/dp/B0D2PRZ7QD?tag=kim09f4-20"
+        },
+        "note": "The Snail Repair Intensive Ampoule is the concentrated snail serum MIZON layers under the cream for blemish scars and fine lines. Peach Slices Snail Rescue Intensive Serum — 1.01 oz is the $2.01-cheaper snail serum in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a concentrated snail mucin serum for scars, fine lines and hydration · Diff: MIZON is a 1.01 fl oz snail ampoule, the dupe is Peach Slices' 1.01 oz Snail Rescue Intensive Serum with 95% snail mucin",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Snail essence",
+        "original": {
+          "brand": "MIZON",
+          "name": "Snail Repair Intensive Essence — 3.38 fl oz",
+          "query": "mizon snail repair intensive essence",
+          "price": 26.0,
+          "src": "amazon.com US$26.00 (Dec 31, 2026); 4.5 stars, 1,035 ratings",
+          "url": "https://www.amazon.com/dp/B07H78DBLP?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "COSRX",
+          "name": "Snail Mucin 96% Repairing Face Serum — 3.38 fl oz",
+          "price": 18.99,
+          "retailer": "amazon",
+          "query": "cosrx snail mucin 96 essence",
+          "src": "amazon.com US$18.99 (Dec 31, 2026); 4.6 stars, 110,877 ratings",
+          "url": "https://www.amazon.com/dp/B00PBX3L7K?tag=kim09f4-20"
+        },
+        "note": "MIZON's Snail Repair Intensive Essence is the 100ml essence step the Korean snail routine is known for. COSRX Snail Mucin 96% Repairing Face Serum — 3.38 fl oz is the $7.01-cheaper snail essence in this edit.",
+        "matchScore": "86% Formula Match",
+        "compareNote": "Same: a 96% snail mucin essence that hydrates and gives glass-skin bounce · Diff: MIZON is a 3.38 fl oz snail essence, the dupe is COSRX's 3.38 fl oz Snail Mucin 96% essence",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Snail eye cream",
+        "original": {
+          "brand": "MIZON",
+          "name": "Snail Repair Eye Cream — 0.84 oz",
+          "query": "mizon snail repair eye cream",
+          "price": 16.87,
+          "src": "amazon.com US$16.87 (Dec 31, 2026); 4.3 stars, 4,849 ratings",
+          "url": "https://www.amazon.com/dp/B00AFLSE7U?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Caffeine Solution 5% + EGCG Eye Serum — 30ml",
+          "price": 9.2,
+          "retailer": "amazon",
+          "query": "the ordinary caffeine solution eye serum",
+          "src": "amazon.com US$9.20 (Dec 31, 2026); 4.4 stars, 20,880 ratings",
+          "url": "https://www.amazon.com/dp/B01MUZVE1C?tag=kim09f4-20"
+        },
+        "note": "The Snail Repair Eye Cream is MIZON's small jar for puffiness and fine lines around the eyes. The Ordinary Caffeine Solution 5% + EGCG Eye Serum — 30ml is the $7.67-cheaper eye cream in this edit.",
+        "matchScore": "78% Style Match",
+        "compareNote": "Same: an under-eye serum for puffiness, dark circles and tired eyes · Diff: MIZON is a 0.84 oz snail eye cream, the dupe is The Ordinary's 30ml Caffeine Solution 5% + EGCG eye serum",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "AROMATICA — Rosemary Scalp Scaling hair care line (December 2026)",
+    "shopQuery": {
+      "amazon": "aromatica rosemary",
+      "yesstyle": "aromatica",
+      "stylevana": "aromatica"
+    },
+    "eyebrow": "K-Beauty Scalp Care",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "hair-care",
+      "scalp-care",
+      "aromatica",
+      "rosemary",
+      "shampoo",
+      "conditioner",
+      "hair-growth",
+      "korean-hair"
+    ],
+    "styles": [
+      "clean-girl"
+    ],
+    "mood": [
+      "fresh",
+      "calm"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "concern": [
+      "hair-loss",
+      "oiliness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "aromatica-rosemary-scalp-scaling-edit",
+    "title": "AROMATICA Rosemary Scalp Edit: Scaling Shampoo, Thickening Conditioner, PDRN Scalp Serum & Salt Scrub Shampoo",
+    "image": "assets/img/look-aromatica-rosemary-scalp-scaling-edit.jpg",
+    "alt": "AROMATICA rosemary scalp care line: Rosemary Scalp Scaling Shampoo, Rosemary Hair Thickening Conditioner, Overnight Rosemary PDRN Scalp Serum, Root Enhancer Rosemary Water and Rosemary Salt Scrub Shampoo",
+    "credit": "AROMATICA — Rosemary Scalp Scaling Shampoo, Rosemary Hair Thickening Conditioner, Overnight Rosemary PDRN Scalp Serum, Root Enhancer Rosemary Water & Rosemary Salt Scrub Shampoo (product imagery via Amazon listings)",
+    "blurb": "AROMATICA's rosemary line is the Korean scalp-care routine for oily roots and thinning hair: Rosemary Scalp Scaling Shampoo ($24.86), Rosemary Hair Thickening Conditioner 13.53 oz ($26.40), Overnight Rosemary PDRN Scalp Serum ($30.50), Root Enhancer Rosemary Water 3.3 fl oz ($13.56) and Rosemary Salt Scrub Shampoo 10.5 oz ($30.00). The five come to about $125 at list and $73 with the dupes below.",
+    "items": [
+      {
+        "role": "Rosemary scalp shampoo",
+        "original": {
+          "brand": "AROMATICA",
+          "name": "Rosemary Scalp Scaling Shampoo for Hair Growth",
+          "query": "aromatica rosemary scalp scaling shampoo",
+          "price": 24.86,
+          "src": "amazon.com US$24.86 (Dec 31, 2026); 4.4 stars, 2,037 ratings",
+          "url": "https://www.amazon.com/dp/B01NBJ9LTS?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Mielle Organics",
+          "name": "Rosemary Mint Biotin Strengthening Shampoo — 12 oz",
+          "price": 9.97,
+          "retailer": "amazon",
+          "query": "mielle rosemary mint shampoo",
+          "src": "amazon.com US$9.97 (Dec 31, 2026); 4.4 stars, 38,739 ratings",
+          "url": "https://www.amazon.com/dp/B07N7MWX72?tag=kim09f4-20"
+        },
+        "note": "AROMATICA's Rosemary Scalp Scaling Shampoo is the Korean scalp-care shampoo that deep-cleanses oily roots with rosemary and salt. Mielle Organics Rosemary Mint Biotin Strengthening Shampoo — 12 oz is the $14.89-cheaper rosemary scalp shampoo in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a rosemary shampoo that clarifies the scalp and supports hair growth · Diff: AROMATICA is a rosemary scalp-scaling shampoo, the dupe is Mielle Organics' 12 oz Rosemary Mint Biotin Strengthening Shampoo",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Rosemary thickening conditioner",
+        "original": {
+          "brand": "AROMATICA",
+          "name": "Rosemary Hair Thickening Conditioner — 13.53 oz",
+          "query": "aromatica rosemary hair thickening conditioner",
+          "price": 26.4,
+          "src": "amazon.com US$26.40 (Dec 31, 2026); 4.5 stars, 716 ratings",
+          "url": "https://www.amazon.com/dp/B01N4MNW05?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Mielle Organics",
+          "name": "Rosemary Mint Biotin Strengthening Conditioner — 12 oz",
+          "price": 8.97,
+          "retailer": "amazon",
+          "query": "mielle rosemary mint conditioner",
+          "src": "amazon.com US$8.97 (Dec 31, 2026); 4.5 stars, 14,312 ratings",
+          "url": "https://www.amazon.com/dp/B0BMJGYVRW?tag=kim09f4-20"
+        },
+        "note": "The Rosemary Hair Thickening Conditioner is the biotin-and-rosemary conditioner that follows the shampoo for fine, flat hair. Mielle Organics Rosemary Mint Biotin Strengthening Conditioner — 12 oz is the $17.43-cheaper rosemary conditioner in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a rosemary and biotin conditioner that detangles and thickens fine hair · Diff: AROMATICA is a 13.53 oz rosemary thickening conditioner, the dupe is Mielle Organics' 12 oz Rosemary Mint Biotin Strengthening Conditioner",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "PDRN scalp serum",
+        "original": {
+          "brand": "AROMATICA",
+          "name": "Overnight Rosemary PDRN Scalp Serum for Scalp Treatment",
+          "query": "aromatica overnight rosemary pdrn scalp serum",
+          "price": 30.5,
+          "src": "amazon.com US$30.50 (Dec 31, 2026); 4.6 stars, 99 ratings",
+          "url": "https://www.amazon.com/dp/B0GYRQ4PQB?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Multi-Peptide Serum for Hair Density",
+          "price": 24.0,
+          "retailer": "amazon",
+          "query": "the ordinary multi peptide serum hair density",
+          "src": "amazon.com US$24.00 (Dec 31, 2026); 4.0 stars, 2,211 ratings",
+          "url": "https://www.amazon.com/dp/B09WMT8HYB?tag=kim09f4-20"
+        },
+        "note": "The Overnight Rosemary PDRN Scalp Serum is AROMATICA's leave-on overnight scalp treatment with salmon DNA and rosemary for thinning roots. The Ordinary Multi-Peptide Serum for Hair Density is the $6.50-cheaper scalp serum in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a leave-on peptide serum that supports hair density and a healthier scalp · Diff: AROMATICA is an overnight rosemary PDRN scalp serum, the dupe is The Ordinary's Multi-Peptide Serum for Hair Density",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Rosemary scalp spray",
+        "original": {
+          "brand": "AROMATICA",
+          "name": "Root Enhancer Rosemary Water for Scalp Spray — 3.3 fl oz",
+          "query": "aromatica root enhancer rosemary water",
+          "price": 13.56,
+          "src": "amazon.com US$13.56 (Dec 31, 2026); 4.5 stars, 4,682 ratings",
+          "url": "https://www.amazon.com/dp/B01MU9AUX7?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Mielle Organics",
+          "name": "Rosemary Mint Hair Oil with Biotin — 2 oz",
+          "price": 9.94,
+          "retailer": "amazon",
+          "query": "mielle rosemary mint hair oil",
+          "src": "amazon.com US$9.94 (Dec 31, 2026); 4.5 stars, 125,277 ratings",
+          "url": "https://www.amazon.com/dp/B07N7PK9QK?tag=kim09f4-20"
+        },
+        "note": "The Root Enhancer Rosemary Water is the cooling scalp spray AROMATICA sells to wake up the roots between washes. Mielle Organics Rosemary Mint Hair Oil with Biotin — 2 oz is the $3.62-cheaper rosemary scalp treatment in this edit.",
+        "matchScore": "78% Style Match",
+        "compareNote": "Same: a rosemary and mint scalp treatment that wakes up the roots and adds shine · Diff: AROMATICA is a 3.3 fl oz rosemary water scalp spray, the dupe is Mielle Organics' 2 oz Rosemary Mint Hair Oil with biotin; smaller size (2 oz vs 3.3 fl oz)",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Salt scrub shampoo",
+        "original": {
+          "brand": "AROMATICA",
+          "name": "Rosemary Salt Scrub Shampoo — 10.5 oz",
+          "query": "aromatica rosemary salt scrub shampoo",
+          "price": 30.0,
+          "src": "amazon.com US$30.00 (Dec 31, 2026); 4.6 stars, 131 ratings",
+          "url": "https://www.amazon.com/dp/B0CD1XHKYN?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "NatureLab.TOKYO",
+          "name": "Perfect Clean Scalp Scrub & Clarifying Shampoo — 8.1 oz",
+          "price": 19.99,
+          "retailer": "amazon",
+          "query": "naturelab tokyo perfect clean scalp scrub",
+          "src": "amazon.com US$19.99 (Dec 31, 2026); 4.6 stars, 4,218 ratings",
+          "url": "https://www.amazon.com/dp/B07TSQC9HJ?tag=kim09f4-20"
+        },
+        "note": "The Rosemary Salt Scrub Shampoo is the gritty weekly scrub that clears product buildup off the scalp. NatureLab.TOKYO Perfect Clean Scalp Scrub & Clarifying Shampoo — 8.1 oz is the $10.01-cheaper scalp scrub shampoo in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a clarifying scalp scrub shampoo that lifts buildup and treats flaky scalp · Diff: AROMATICA is a 10.5 oz rosemary salt scrub shampoo, the dupe is NatureLab.TOKYO's 8.1 oz Perfect Clean Scalp Scrub & Clarifying Shampoo",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "WELLAGE — Real Hyaluronic 100 & Hyper line (December 2026)",
+    "shopQuery": {
+      "amazon": "wellage hyaluronic",
+      "yesstyle": "wellage",
+      "stylevana": "wellage"
+    },
+    "eyebrow": "K-Beauty Hyaluronic Hydration",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "wellage",
+      "hyaluronic-acid",
+      "pdrn",
+      "peptide",
+      "hydration",
+      "dry-skin",
+      "korean-skincare"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "dewy",
+      "calm"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "dryness",
+      "fine-lines",
+      "redness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "wellage-real-hyaluronic-100-edit",
+    "title": "WELLAGE Real Hyaluronic Edit: Blue Ampoule 100, Cream 100, Soothing Cream 100, Peptide Booster Toner & Hyper PDRN Ampoule",
+    "image": "assets/img/look-wellage-real-hyaluronic-100-edit.jpg",
+    "alt": "WELLAGE routine: Real Hyaluronic Blue Ampoule 100, Real Hyaluronic Cream 100, Real Hyaluronic Soothing Cream 100, Hyper Peptide Skin Booster Face Toner and Hyper PDRN Repair Ampoule",
+    "credit": "WELLAGE — Real Hyaluronic Blue Ampoule 100, Real Hyaluronic Cream 100, Real Hyaluronic Soothing Cream 100, Hyper Peptide Skin Booster Face Toner & Hyper PDRN Repair Ampoule (product imagery via Amazon listings)",
+    "blurb": "WELLAGE's Real Hyaluronic 100 line is the no-fragrance Korean hydration routine for dry winter skin: Real Hyaluronic Blue Ampoule 100 30ml ($14.00), Real Hyaluronic Cream 100 50ml ($20.00), Real Hyaluronic Soothing Cream 100 80ml ($25.00), Hyper Peptide Skin Booster Face Toner 200ml ($20.00) and Hyper PDRN Repair Ampoule 30ml ($28.00). The five come to about $107 at list and $71 with the dupes below.",
+    "items": [
+      {
+        "role": "Hyaluronic ampoule",
+        "original": {
+          "brand": "WELLAGE",
+          "name": "Real Hyaluronic Blue Ampoule 100 — 1.01 fl oz",
+          "query": "wellage real hyaluronic blue ampoule 100",
+          "price": 14.0,
+          "src": "amazon.com US$14.00 (Dec 31, 2026); 4.4 stars, 194 ratings",
+          "url": "https://www.amazon.com/dp/B0D6MXWY98?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Hyaluronic Acid 2% + B5 (with Ceramides) — 30ml",
+          "price": 9.9,
+          "retailer": "amazon",
+          "query": "the ordinary hyaluronic acid 2 b5",
+          "src": "amazon.com US$9.90 (Dec 31, 2026); 4.7 stars, 45,944 ratings",
+          "url": "https://www.amazon.com/dp/B01MYEZPC8?tag=kim09f4-20"
+        },
+        "note": "WELLAGE's Real Hyaluronic Blue Ampoule 100 is the fragrance-free hyaluronic serum with panthenol and centella for dry, dehydrated skin. The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) — 30ml is the $4.10-cheaper hyaluronic serum in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a multi-depth hyaluronic acid serum with panthenol for plump hydration · Diff: WELLAGE is a 30ml fragrance-free hyaluronic ampoule with panthenol and centella, the dupe is The Ordinary's 30ml Hyaluronic Acid 2% + B5",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Hyaluronic cream",
+        "original": {
+          "brand": "WELLAGE",
+          "name": "Real Hyaluronic Cream 100 — 1.69 oz",
+          "query": "wellage real hyaluronic cream 100",
+          "price": 20.0,
+          "src": "amazon.com US$20.00 (Dec 31, 2026); 4.4 stars, 113 ratings",
+          "url": "https://www.amazon.com/dp/B0CN2XDZTB?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "medicube",
+          "name": "Jelly Cream with Hyaluronic Acid",
+          "price": 14.9,
+          "retailer": "amazon",
+          "query": "medicube jelly cream hyaluronic",
+          "src": "amazon.com US$14.90 (Dec 31, 2026); 4.5 stars, 48,673 ratings",
+          "url": "https://www.amazon.com/dp/B0FPQ3Z16S?tag=kim09f4-20"
+        },
+        "note": "The Real Hyaluronic Cream 100 is the ceramide-and-panthenol gel cream that seals in the ampoule for a bouncy finish. medicube Jelly Cream with Hyaluronic Acid is the $5.10-cheaper hyaluronic gel cream in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a bouncy hyaluronic gel cream for long-lasting hydration · Diff: WELLAGE is a 1.69 oz ceramide and hyaluronic cream, the dupe is medicube's Jelly Cream with Hyaluronic Acid",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "PDRN soothing cream",
+        "original": {
+          "brand": "WELLAGE",
+          "name": "Real Hyaluronic Soothing Cream 100 — 2.7 oz",
+          "query": "wellage real hyaluronic soothing cream 100",
+          "price": 25.0,
+          "src": "amazon.com US$25.00 (Dec 31, 2026); 4.5 stars, 70 ratings",
+          "url": "https://www.amazon.com/dp/B0GG8M37TD?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Madagascar Centella Hyalu-Cica Cream — 2.53 fl oz",
+          "price": 13.49,
+          "retailer": "amazon",
+          "query": "skin1004 centella hyalu cica cream",
+          "src": "amazon.com US$13.49 (Dec 31, 2026); 4.6 stars, 12,670 ratings",
+          "url": "https://www.amazon.com/dp/B09XKFFQQX?tag=kim09f4-20"
+        },
+        "note": "The Real Hyaluronic Soothing Cream 100 adds PDRN to the hyaluronic line for red, irritated skin that needs calming. SKIN1004 Madagascar Centella Hyalu-Cica Cream — 2.53 fl oz is the $11.51-cheaper soothing cream in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a hyaluronic cica cream that calms redness and hydrates sensitive skin · Diff: WELLAGE is an 80ml hyaluronic and PDRN soothing cream, the dupe is SKIN1004's 2.53 fl oz Centella Hyalu-Cica Cream",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "Peptide booster toner",
+        "original": {
+          "brand": "WELLAGE",
+          "name": "Hyper Peptide Skin Booster Face Toner — 6.76 fl oz",
+          "query": "wellage hyper peptide toner",
+          "price": 20.0,
+          "src": "amazon.com US$20.00 (Dec 31, 2026); 4.5 stars, 41 ratings",
+          "url": "https://www.amazon.com/dp/B0DBKQV6H5?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "THE LAB by BLANC DOUX",
+          "name": "Oligo Hyaluronic Acid Deep Toner — 6.76 fl oz",
+          "price": 14.3,
+          "retailer": "amazon",
+          "query": "the lab by blanc doux oligo hyaluronic toner",
+          "src": "amazon.com US$14.30 (Dec 31, 2026); 4.3 stars, 146 ratings",
+          "url": "https://www.amazon.com/dp/B0CQQCRF2D?tag=kim09f4-20"
+        },
+        "note": "The Hyper Peptide Skin Booster Face Toner is the peptide toner WELLAGE markets for fine lines and elasticity. THE LAB by BLANC DOUX Oligo Hyaluronic Acid Deep Toner — 6.76 fl oz is the $5.70-cheaper peptide toner in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a hydrating toner that plumps and preps skin for the serum step · Diff: WELLAGE is a 6.76 fl oz peptide booster toner, the dupe is THE LAB by BLANC DOUX's 6.76 fl oz Oligo Hyaluronic Acid Deep Toner",
+        "checkedAt": "Checked Dec 2026"
+      },
+      {
+        "role": "PDRN repair ampoule",
+        "original": {
+          "brand": "WELLAGE",
+          "name": "Hyper PDRN Repair Ampoule — 1.01 fl oz",
+          "query": "wellage hyper pdrn repair ampoule",
+          "price": 28.0,
+          "src": "amazon.com US$28.00 (Dec 31, 2026); 3.9 stars, 38 ratings",
+          "url": "https://www.amazon.com/dp/B0FK51S7SH?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "medicube",
+          "name": "PDRN Pink Peptide Serum with Salmon DNA — 1.01 fl oz",
+          "price": 18.9,
+          "retailer": "amazon",
+          "query": "medicube pdrn pink peptide serum",
+          "src": "amazon.com US$18.90 (Dec 31, 2026); 4.7 stars, 31,241 ratings",
+          "url": "https://www.amazon.com/dp/B0DBF65JYY?tag=kim09f4-20"
+        },
+        "note": "The Hyper PDRN Repair Ampoule is the salmon-DNA ampoule for firmness and barrier repair in the Hyper line. medicube PDRN Pink Peptide Serum with Salmon DNA — 1.01 fl oz is the $9.10-cheaper PDRN ampoule in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a salmon-DNA PDRN peptide serum for firmer, even-looking skin · Diff: WELLAGE is a 1.01 fl oz PDRN repair ampoule, the dupe is medicube's 1.01 fl oz PDRN Pink Peptide Serum with salmon DNA",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Jueun (Hearts2Hearts)",
+    "show": "Official Video & Photos",
+    "episode": "Jueun (Hearts2Hearts) at Universal Studios Japan — December 27, 2026 · RSSC Washed Leather Mustang Jacket Black",
+    "shopQuery": {
+      "amazon": "black faux leather shearling jacket women",
+      "yesstyle": "faux leather shearling jacket"
+    },
+    "eyebrow": "K-Idol Leather Mustang Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "hearts2hearts",
+      "jueun",
+      "leather-jacket",
+      "mustang",
+      "shearling",
+      "black",
+      "winter",
+      "airport"
+    ],
+    "styles": [
+      "cozy",
+      "edgy"
+    ],
+    "mood": [
+      "edgy",
+      "cool"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday",
+      "airport"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Jueun",
+    "section": "fashion",
+    "slug": "jueun-hearts2hearts-rssc-washed-leather-mustang-jacket-black",
+    "title": "Jueun's RSSC Washed Leather Mustang Jacket: The Black Shearling-Trim Aviator for Less",
+    "image": "assets/img/look-jueun-hearts2hearts-rssc-washed-leather-mustang-jacket-black.jpg",
+    "alt": "Jueun of Hearts2Hearts in the black RSSC Washed Leather Mustang Jacket with shearling collar and metal buckles at Universal Studios Japan, December 27, 2026",
+    "credit": "READY TO FASHION — Jueun's RSSC Washed Leather Mustang Jacket Black (readytofashion.com) · RSSC official store (rshemiste-store.com)",
+    "blurb": "At Universal Studios Japan on December 27 Jueun wore RSSC's Washed Leather Mustang Jacket in black (₩379,000, ≈$274.64), a washed faux-leather aviator with fur at the collar and cuffs and two metal buckles beside the diagonal zip. The jacket comes to about $275 at list and $63 with the dupe below.",
+    "items": [
+      {
+        "role": "Washed leather shearling mustang jacket",
+        "original": {
+          "brand": "RSSC",
+          "name": "Washed Leather Mustang Jacket — Black",
+          "query": "rssc washed leather mustang jacket black",
+          "price": 274.64,
+          "src": "readytofashion.com / RSSC, ₩379,000 (≈US$274.64 @ ₩1,380/$)",
+          "officialUrl": "https://rshemiste-store.com/product/washed-leather-mustang-jacket-black/2057/"
+        },
+        "dupe": {
+          "brand": "DIASHINY",
+          "name": "Women Faux Shearing Fur Jacket Sherpa Lined Faux Leather Coat — 039 Black",
+          "query": "black faux leather shearling jacket women",
+          "price": 62.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$62.99 (Dec 31, 2026); 4.4 stars, 290 ratings",
+          "url": "https://www.amazon.com/dp/B0B3XM8VHP?tag=kim09f4-20"
+        },
+        "note": "At Universal Studios Japan on December 27 Jueun wore RSSC's Washed Leather Mustang Jacket in black — a washed faux-leather aviator with fur at the collar and cuffs and two metal buckles beside the diagonal zip. DIASHINY Women Faux Shearing Fur Jacket Sherpa Lined Faux Leather Coat — 039 Black is the $211.65-cheaper washed leather shearling jacket in this edit.",
+        "matchScore": "82% Style Match",
+        "compareNote": "Same: a black faux-leather aviator jacket with fluffy shearling trim at the collar and cuffs · Diff: RSSC is a washed black polyurethane mustang jacket with a diagonal zip, two metal buckles and fur at the collar and cuffs, the dupe is DIASHINY's black faux shearing sherpa-lined leather coat",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Haram (Billlie)",
+    "show": "Airport Fashion",
+    "episode": "Haram (Billlie) at Incheon Airport — December 27, 2026 · TYPESERVICE Fur Duffle Jacket Gray",
+    "shopQuery": {
+      "amazon": "grey faux fur jacket women",
+      "yesstyle": "faux fur jacket"
+    },
+    "eyebrow": "K-Idol Airport Cozy Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "billlie",
+      "haram",
+      "airport",
+      "faux-fur",
+      "duffle-jacket",
+      "grey",
+      "winter",
+      "cozy"
+    ],
+    "styles": [
+      "cozy"
+    ],
+    "mood": [
+      "cozy",
+      "elegant"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "airport",
+      "everyday"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Haram",
+    "section": "fashion",
+    "slug": "haram-billlie-typeservice-fur-duffle-jacket-gray",
+    "title": "Haram's TYPESERVICE Fur Duffle Jacket: The Grey Curly Faux Fur Airport Coat for Less",
+    "image": "assets/img/look-haram-billlie-typeservice-fur-duffle-jacket-gray.jpg",
+    "alt": "Haram of Billlie at Incheon Airport in a light grey TYPESERVICE Fur Duffle Jacket with a round collar and black toggle fastenings, December 27, 2026",
+    "credit": "READY TO FASHION — Haram's TYPESERVICE Fur Duffle Jacket (readytofashion.com) · TYPESERVICE official store (typeserviceweb.com)",
+    "blurb": "Haram passed through Incheon Airport on December 27 in TYPESERVICE's Fur Duffle Jacket (₩286,000, ≈$207.25), a light grey curly faux-fur jacket with a round collar and two black toggles down the front. The jacket comes to about $207 at list and $43 with the dupe below.",
+    "items": [
+      {
+        "role": "Grey curly fur duffle jacket",
+        "original": {
+          "brand": "TYPESERVICE",
+          "name": "Fur Duffle Jacket — Gray",
+          "query": "typeservice fur duffle jacket gray",
+          "price": 207.25,
+          "src": "readytofashion.com / TYPESERVICE, ₩286,000 (≈US$207.25 @ ₩1,380/$)",
+          "officialUrl": "https://typeserviceweb.com/product/fur-duffle-jacket-gray/1963/"
+        },
+        "dupe": {
+          "brand": "LOMON",
+          "name": "Women's Winter Cropped Faux Fur Coat — Light Gray",
+          "query": "grey faux fur jacket women",
+          "price": 42.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$42.99 (Dec 31, 2026); 4.2 stars, 113 ratings",
+          "url": "https://www.amazon.com/dp/B0H2TVHHKH?tag=kim09f4-20"
+        },
+        "note": "Haram passed through Incheon Airport on December 27 in TYPESERVICE's Fur Duffle Jacket — a light grey curly faux-fur jacket with a round collar and two black toggle fastenings down the front. LOMON Women's Winter Cropped Faux Fur Coat — Light Gray is the $164.26-cheaper grey faux fur duffle jacket in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a fluffy light-grey faux fur jacket that wraps the shoulders in soft curls · Diff: TYPESERVICE is a light grey curly fur duffle jacket with a round collar and black toggles, the dupe is LOMON's light grey cropped faux fur coat with an open front",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Miyeon ((G)I-DLE)",
+    "show": "Instagram Post",
+    "episode": "Miyeon ((G)I-DLE) Christmas Instagram post — December 25, 2026 · KLEESIER Blush Lace Off-Shoulder Knit Pink",
+    "shopQuery": {
+      "amazon": "pink off shoulder lace knit top",
+      "yesstyle": "off shoulder lace knit"
+    },
+    "eyebrow": "K-Idol Pink Lace Knit Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "gidle",
+      "miyeon",
+      "knit",
+      "off-shoulder",
+      "lace",
+      "pink",
+      "winter",
+      "cozy"
+    ],
+    "styles": [
+      "cozy",
+      "elegant"
+    ],
+    "mood": [
+      "cozy",
+      "soft"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday",
+      "date"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Miyeon",
+    "section": "fashion",
+    "slug": "miyeon-gidle-kleesier-blush-lace-off-shoulder-knit-pink",
+    "title": "Miyeon's KLEESIER Blush Lace Off-Shoulder Knit: The Pink Lace-Trim Sweater for Less",
+    "image": "assets/img/look-miyeon-gidle-kleesier-blush-lace-off-shoulder-knit-pink.jpg",
+    "alt": "Miyeon of (G)I-DLE in a pink KLEESIER Blush Lace Off-Shoulder Knit in her Christmas Instagram post, December 25, 2026",
+    "credit": "READY TO FASHION — Miyeon's KLEESIER Blush lace off-shoulder knit Pink (readytofashion.com) · KLEESIER official store (kleesier.com)",
+    "blurb": "In (G)I-DLE's Christmas Instagram photos Miyeon wore KLEESIER's Blush Lace Off-Shoulder Knit in pink (₩98,000, ≈$71.01), a brushed ivory-pink knit with a wide neckline edged in thin lace. The knit comes to about $71 at list and $39 with the dupe below.",
+    "items": [
+      {
+        "role": "Blush lace off-shoulder knit",
+        "original": {
+          "brand": "KLEESIER",
+          "name": "Blush Lace Off-Shoulder Knit — Pink",
+          "query": "kleesier blush lace off shoulder knit pink",
+          "price": 71.01,
+          "src": "readytofashion.com / KLEESIER, ₩98,000 (≈US$71.01 @ ₩1,380/$)",
+          "officialUrl": "https://kleesier.com/product/blush-lace-off-shoulder-knit-pink/1270"
+        },
+        "dupe": {
+          "brand": "Muineobuka",
+          "name": "Y2K Kawaii Off-Shoulder Lace Trim Knit Pullover — Pink",
+          "query": "pink off shoulder lace knit sweater",
+          "price": 38.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$38.99 (Dec 31, 2026); 4.0 stars, 52 ratings",
+          "url": "https://www.amazon.com/dp/B0DRSK4RNF?tag=kim09f4-20"
+        },
+        "note": "In (G)I-DLE's Christmas Instagram photos Miyeon wore KLEESIER's Blush Lace Off-Shoulder Knit in pink — a brushed, ivory-pink knit with a wide neckline edged in thin lace. Muineobuka Y2K Kawaii Off-Shoulder Lace Trim Knit Pullover — Pink is the $32.02-cheaper pink lace-trim off-shoulder knit in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a soft pink off-shoulder knit sweater with a thin lace edge at the neckline · Diff: KLEESIER is a brushed nylon pink off-shoulder knit with lace trim, the dupe is Muineobuka's pink Y2K lace-trim off-shoulder knit pullover",
+        "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Kya (KiiiKiii)",
+    "show": "Pop-up Event",
+    "episode": "Kya (KiiiKiii) at Kasina Dosan BALUN pop-up — December 26, 2026 · KIRSH Classic Pleats Mini Skirt Gray",
+    "shopQuery": {
+      "amazon": "grey pleated mini skirt",
+      "yesstyle": "pleated mini skirt"
+    },
+    "eyebrow": "K-Idol Pleated Skirt Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "kiiiikiii",
+      "kya",
+      "skirt",
+      "pleated",
+      "mini-skirt",
+      "grey",
+      "winter",
+      "preppy"
+    ],
+    "styles": [
+      "preppy",
+      "casual"
+    ],
+    "mood": [
+      "fresh"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "school"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Kya",
+    "section": "fashion",
+    "slug": "kya-kiiiikiii-kirsh-classic-pleats-mini-skirt-gray",
+    "title": "Kya's KIRSH Classic Pleats Mini Skirt: The Grey Pleated Mini Skirt for Less",
+    "image": "assets/img/look-kya-kiiiikiii-kirsh-classic-pleats-mini-skirt-gray.jpg",
+    "alt": "Kya of KiiiKiii in the grey KIRSH Classic Pleats Mini Skirt at the Kasina Dosan BALUN pop-up, December 26, 2026",
+    "credit": "READY TO FASHION — Kya's KIRSH Classic Pleats Mini Skirt Gray (readytofashion.com) · KIRSH official store (kirsh.co.kr)",
+    "blurb": "Kya wore KIRSH's Classic Pleats Mini Skirt in grey at the Kasina Dosan BALUN pop-up on December 26 (₩99,000, ≈$71.74), a grey mini with wide, even knife pleats and belt loops at the waist. The skirt comes to about $72 at list and $35 with the dupe below.",
+    "items": [
+      {
+        "role": "Grey pleated mini skirt",
+        "original": {
+          "brand": "KIRSH",
+          "name": "Classic Pleats Mini Skirt — Gray",
+          "query": "kirsh classic pleats mini skirt gray",
+          "price": 71.74,
+          "src": "readytofashion.com / KIRSH, ₩99,000 (≈US$71.74 @ ₩1,380/$)",
+          "officialUrl": "https://kirsh.co.kr/product/detail.html?product_no=10402&cate_no=157&display_group=1"
+        },
+        "dupe": {
+          "brand": "WDIRARA",
+          "name": "Women's High Waisted Pleated Skater A-Line Mini Uniform Skirt — Grey",
+          "query": "grey pleated mini skirt",
+          "price": 34.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$34.99 (Dec 31, 2026); 4.1 stars, 132 ratings",
+          "url": "https://www.amazon.com/dp/B0DNJG7H66?tag=kim09f4-20"
+        },
+        "note": "Kya wore KIRSH's Classic Pleats Mini Skirt in grey at the Kasina Dosan BALUN pop-up on December 26 — a grey pleated mini with wide, even knife pleats and belt loops at the waist. WDIRARA Women's High Waisted Pleated Skater A-Line Mini Uniform Skirt — Grey is the $36.75-cheaper grey pleated mini skirt in this edit.",
+        "matchScore": "82% Style Match",
+        "compareNote": "Same: a grey high-waisted pleated mini skirt with even knife pleats · Diff: KIRSH is a grey wide-pleat mini skirt with belt loops, the dupe is WDIRARA's grey high-waisted pleated A-line mini skater skirt",
         "checkedAt": "Checked Dec 2026"
       }
     ]
