@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20270101f";
+const ASSET_V = "20270102a";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -436,10 +436,11 @@ const LOOKS = [
         dupe: {
           brand: "YesStyle",
           name: "Oversized Wool-Blend Long Coat",
-          price: 79,
-          retailer: "yesstyle",
+          price: 55.98,
+          retailer: "amazon",
           query: "coat",
-          src: "YesStyle search, Dec 2026 range"
+          src: "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B0CG6BS5V6?tag=kim09f4-20"
         },
         note: "Look for a dropped shoulder and a hem that hits mid-calf. The blend is lighter than real wool, so size up one for the same slouch.",
         matchScore: "86% Silhouette Match",
@@ -458,14 +459,15 @@ const LOOKS = [
         dupe: {
           brand: "YesStyle",
           name: "Lambswool-Blend Long Muffler",
-          price: 19,
-          retailer: "yesstyle",
+          price: 11.99,
+          retailer: "amazon",
           query: "scarf",
-          src: "YesStyle search, Dec 2026 range"
+          src: "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B01NCERNZB?tag=kim09f4-20"
         },
         note: "A long, narrow muffler wraps twice without bulk. Anything over 200 cm gives you the looped, undone finish.",
         matchScore: "84% Silhouette Match",
-        compareNote: "Same: long narrow 200 cm+ loop, fringed ends · Diff: lambswool blend, pills sooner, slightly shorter",
+        compareNote: "Same: long 200 cm plaid shawl · Diff: acrylic, pills sooner, slightly shorter",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -706,14 +708,15 @@ const LOOKS = [
         dupe: {
           brand: "YesStyle",
           name: "Ribbed Knit Tee",
-          price: 18,
-          retailer: "yesstyle",
+          price: 21,
+          retailer: "amazon",
           query: "ribbed top",
-          src: "YesStyle search, Dec 2026 range"
+          src: "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B0D3TLT3DV?tag=kim09f4-20"
         },
-        note: "White or cream, high neck, thin strap. It should look like an afterthought.",
+        note: "White or cream, scoop neck, fine rib. It should look like an afterthought.",
         matchScore: "88% Silhouette Match",
-        compareNote: "Same: fine rib, high neck, slim fit · Diff: cotton knit instead of cotton-poly, slightly heavier",
+        compareNote: "Same: fine-rib scoop-neck tank · Diff: 2-pack cotton-modal, slightly heavier",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -728,10 +731,11 @@ const LOOKS = [
         dupe: {
           brand: "Amazon",
           name: "High-Waist Wide-Leg Jeans",
-          price: 42,
+          price: 33.5,
           retailer: "amazon",
           query: "high waist wide leg jeans women light wash",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B0FY75JBXN?tag=kim09f4-20"
         },
         note: "Light wash with a full leg. Check the inseam — you want the hem to pool on the sneaker.",
         matchScore: "80% Silhouette Match",
@@ -835,14 +839,15 @@ const LOOKS = [
         dupe: {
           brand: "YesStyle",
           name: "Oversized Cable-Knit Cardigan",
-          price: 48,
-          retailer: "yesstyle",
+          price: 44.99,
+          retailer: "amazon",
           query: "cardigan",
-          src: "YesStyle search, Dec 2026 range"
+          src: "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B0CH3J4KBP?tag=kim09f4-20"
         },
         note: "Cream, not white. The yellow undertone is what makes it feel warm on camera.",
         matchScore: "85% Silhouette Match",
-        compareNote: "Same: cream cable knit, oversized fit · Diff: acrylic blend, lighter weight, less cashmere loft",
+        compareNote: "Same: cable-knit button cardigan · Diff: mid-length acrylic blend, lighter weight, less cashmere loft",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -1502,14 +1507,15 @@ const LOOKS = [
         dupe: {
           brand: "YesStyle",
           name: "Merino-Blend Turtleneck",
-          price: 22,
-          retailer: "yesstyle",
+          price: 14.8,
+          retailer: "amazon",
           query: "knit",
-          src: "YesStyle search, Dec 2026 range"
+          src: "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B0FPNVS5Z2?tag=kim09f4-20"
         },
         note: "Cream, thin enough to layer. A chunky knit under a trench adds bulk at the collar.",
         matchScore: "86% Silhouette Match",
-        compareNote: "Same: thin cream merino turtleneck for layering · Diff: wool blend, slightly sheerer",
+        compareNote: "Same: thin cream layering turtleneck · Diff: cotton-modal knit, not merino; slightly sheerer",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -2521,7 +2527,8 @@ const LOOKS = [
           price: 15,
           retailer: "amazon",
           query: "elf halo glow liquid filter",
-          src: "elfcosmetics.com US$15"
+          src: "elfcosmetics.com US$15",
+          "url": "https://www.amazon.com/dp/B0B5MGBDHZ?tag=kim09f4-20"
         },
         note: "Mix a drop into your base instead of layering it on top — you get the sheen without the slip. The CLIO set ships with a refill, so the per-gram price is closer than the tag suggests.",
         matchScore: "74% Formula Match",
@@ -2565,10 +2572,11 @@ const LOOKS = [
         dupe: {
           brand: "Maybelline",
           name: "Master Chrome Metallic Highlighter",
-          price: 10.99,
+          price: 9.99,
           retailer: "amazon",
           query: "maybelline master chrome highlighter",
-          src: "Amazon list price, Dec 2026"
+          src: "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B06XF2YKPP?tag=kim09f4-20"
         },
         note: "Tap onto the highest point of the cheekbone only. Below that line it starts looking like stage makeup.",
         matchScore: "78% Formula Match",
@@ -2775,14 +2783,15 @@ const LOOKS = [
         dupe: {
           brand: "Amazon",
           name: "Chunky-Knit Cropped Cardigan",
-          price: 39,
+          price: 19.99,
           retailer: "amazon",
           query: "chunky knit cropped cardigan women cream",
-          src: "Amazon search, Dec 2026 range"
+          src: "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B0DCVYXC4Y?tag=kim09f4-20"
         },
         note: "Cream, slightly cropped, with a cardigan placket. Check the knit weight — too thin and it reads like a blouse.",
         matchScore: "80% Silhouette Match",
-        compareNote: "Same: cream, slightly cropped, cardigan placket · Diff: chunky acrylic blend, far less cashmere hand",
+        compareNote: "Same: cream, slightly cropped, cardigan placket · Diff: lightweight acrylic knit, far less cashmere hand",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -3023,10 +3032,11 @@ const LOOKS = [
         dupe: {
           brand: "YesStyle",
           name: "Bow-Front Mini Dress",
-          price: 39,
-          retailer: "yesstyle",
+          price: 39.99,
+          retailer: "amazon",
           query: "dress",
-          src: "YesStyle search, Dec 2026 range"
+          src: "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B0FPPY4D39?tag=kim09f4-20"
         },
         note: "Crisp white, a wide bow at the neckline, short hem. The black layer underneath is what makes it Karina rather than a summer dress.",
         matchScore: "82% Silhouette Match",
@@ -3045,14 +3055,15 @@ const LOOKS = [
         dupe: {
           brand: "YesStyle",
           name: "Merino-Blend Turtleneck",
-          price: 22,
-          retailer: "yesstyle",
+          price: 14.8,
+          retailer: "amazon",
           query: "knit",
-          src: "YesStyle search, Dec 2026 range"
+          src: "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B0FPNVS5Z2?tag=kim09f4-20"
         },
         note: "Thin, close to the neck, long sleeves pushed to the wrist. It has to be thin enough not to add bulk under the dress.",
         matchScore: "86% Silhouette Match",
-        compareNote: "Same: thin black merino turtleneck · Diff: wool blend, slightly sheerer",
+        compareNote: "Same: thin black layering turtleneck · Diff: cotton-modal knit, not merino; slightly sheerer",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -3169,10 +3180,11 @@ const LOOKS = [
         dupe: {
           brand: "YesStyle",
           name: "Ribbed Knit Tank Top",
-          price: 19,
-          retailer: "yesstyle",
+          price: 21,
+          retailer: "amazon",
           query: "ribbed top",
-          src: "YesStyle search, Dec 2026 range"
+          src: "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B0D3TLT3DV?tag=kim09f4-20"
         },
         note: "Cream, a clean scoop neck, fine rib. It should sit just at the top of the trouser waist.",
         matchScore: "86% Silhouette Match",
@@ -4147,7 +4159,7 @@ const LOOKS = [
       {
         role: "Floral midi dress",
         original: { brand: "Reformation", name: "Camira Floral-Print Crepe Midi Dress", query: "reformation floral midi dress", price: 226, src: "theoutnet.com, KRW 316,720" },
-        dupe: { brand: "YesStyle", name: "Floral Midi Dress", price: 32, retailer: "yesstyle", query: "dress", src: "YesStyle search, Dec 2026 range" },
+        dupe: { brand: "YesStyle", name: "Floral Midi Dress", price: 27.99, retailer: "amazon", query: "dress", src: "Amazon US live, Jan 2027", "url": "https://www.amazon.com/dp/B0FCYS7CP6?tag=kim09f4-20" },
         note: "A dark ground with small flowers is the quieter choice under the denim. Bias-cut crepe moves like the dress in the stage scene.",
         matchScore: "80% Silhouette Match",
         compareNote: "Same: dark ground, small floral print, bias-cut midi · Diff: polyester crepe, less fluid movement",
@@ -4156,10 +4168,10 @@ const LOOKS = [
       {
         role: "Dark turtleneck",
         original: { brand: "COS", name: "Merino Wool Turtleneck", query: "cos merino turtleneck", price: 79, src: "cos.com US$79" },
-        dupe: { brand: "YesStyle", name: "Merino-Blend Turtleneck", price: 22, retailer: "yesstyle", query: "knit", src: "YesStyle search, Dec 2026 range" },
+        dupe: { brand: "YesStyle", name: "Merino-Blend Turtleneck", price: 14.8, retailer: "amazon", query: "knit", src: "Amazon US live, Jan 2027", "url": "https://www.amazon.com/dp/B0FPNVS5Z2?tag=kim09f4-20" },
         note: "Charcoal or navy, never black-black with the denim. Tuck it in so the waist stays high under the cropped jacket.",
         matchScore: "86% Silhouette Match",
-        compareNote: "Same: thin charcoal or navy merino turtleneck · Diff: wool blend, slightly sheerer",
+        compareNote: "Same: thin dark layering turtleneck · Diff: cotton-modal knit, not merino; slightly sheerer",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -4566,10 +4578,10 @@ const LOOKS = [
       {
         role: "Fluffy-collar cardigan",
         original: { brand: "COS", name: "Brushed Pure Cashmere Crew-Neck Cardigan", query: "cos brushed cashmere cardigan", price: 299, src: "cos.com US$299" },
-        dupe: { brand: "YesStyle", name: "Cable-Knit Cropped Sweater", price: 32, retailer: "yesstyle", query: "knit", src: "YesStyle search, Dec 2026 range" },
-        note: "Cropped and roomy, with the top buttons done. The fluffy collar should be visible outside the beanie, never underneath.",
+        dupe: { brand: "YesStyle", name: "Cable-Knit Cropped Sweater", price: 23.99, retailer: "amazon", query: "knit", src: "Amazon US live, Jan 2027", "url": "https://www.amazon.com/dp/B0HFMN5YSP?tag=kim09f4-20" },
+        note: "Roomy and soft, with the top buttons done. The fluffy collar should be visible outside the beanie, never underneath.",
         matchScore: "78% Silhouette Match",
-        compareNote: "Same: cropped, roomy, top buttons done · Diff: cable knit instead of brushed cashmere, no fluffy collar",
+        compareNote: "Same: roomy cable-knit sweater, top buttons done · Diff: cable knit instead of brushed cashmere, not cropped, no fluffy collar",
         checkedAt: "Checked Dec 2026"
       },
       {
@@ -4703,7 +4715,7 @@ const LOOKS = [
       {
         role: "Shearling zip jacket",
         original: { brand: "Maje", name: "Short Shearling Coat — Beige", query: "maje short shearling coat", price: 2279, src: "ssfshop.com, KRW 3,190,000" },
-        dupe: { brand: "YesStyle", name: "Sherpa Fleece Zip Jacket", price: 45, retailer: "yesstyle", query: "fleece", src: "YesStyle search, Dec 2026 range" },
+        dupe: { brand: "YesStyle", name: "Sherpa Fleece Zip Jacket", price: 36.99, retailer: "amazon", query: "fleece", src: "Amazon US live, Jan 2027", "url": "https://www.amazon.com/dp/B0FPQKJF11?tag=kim09f4-20" },
         note: "Cream or beige, cut short so the skirt still shows. A fluffy collar over a plain shirt is the whole proportion.",
         matchScore: "80% Silhouette Match",
         compareNote: "Same: short boxy shearling cut, fluffy collar · Diff: fleece instead of shearling, lighter warmth",
@@ -4803,7 +4815,7 @@ const LOOKS = [
       {
         role: "Suede sneaker",
         original: { brand: "Alo Yoga", name: "Sunset Sneaker", query: "alo yoga sunset sneaker", price: 250, src: "wconcept.co.kr, KRW 350,000" },
-        dupe: { brand: "Amazon", name: "Suede Court Sneakers", price: 45, retailer: "amazon", query: "suede sneakers women", src: "Amazon search, Dec 2026 range" },
+        dupe: { brand: "Amazon", name: "Suede Court Sneakers", price: 38.99, retailer: "amazon", query: "suede sneakers women", src: "Amazon US live, Jan 2027", "url": "https://www.amazon.com/dp/B0CZ9B4YLX?tag=kim09f4-20" },
         note: "A low suede court shoe in sand or black. Swap it for a running shoe only if you are actually running.",
         matchScore: "82% Silhouette Match",
         compareNote: "Same: low suede court sneaker · Diff: synthetic suede, firmer insole",
@@ -6627,7 +6639,7 @@ const LOOKS = [
       {
         role: "Camel wool overcoat",
         original: { brand: "COS", name: "Wool-Blend Overcoat", query: "cos wool blend overcoat", price: 359.2, src: "cos.com US$359.20" },
-        dupe: { brand: "Amazon", name: "Wool Coat Women", price: 59.98, retailer: "amazon", query: "wool coat women", src: "Amazon US live, Dec 2026", url: "https://www.amazon.com/dp/B0CG6BS5V6?tag=kim09f4-20" },
+        dupe: { brand: "Amazon", name: "Wool Coat Women", price: 55.98, retailer: "amazon", query: "wool coat women", src: "Amazon US live, Jan 2027", url: "https://www.amazon.com/dp/B0CG6BS5V6?tag=kim09f4-20" },
         note: "The long camel coat is the piece that makes the look. COS blends wool at a mid price; the Amazon coat is mostly polyester and thinner, but the colour is right.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: long camel single-breasted overcoat · Diff: dupe fabric is thinner and pilling sooner",
@@ -6697,7 +6709,7 @@ const LOOKS = [
       {
         role: "Long wool coat",
         original: { brand: "COS", name: "Wool-Blend Overcoat", query: "cos wool blend overcoat", price: 359.2, src: "cos.com US$359.20" },
-        dupe: { brand: "Amazon", name: "Wool Coat Women", price: 59.98, retailer: "amazon", query: "wool coat women", src: "Amazon US live, Dec 2026", url: "https://www.amazon.com/dp/B0CG6BS5V6?tag=kim09f4-20" },
+        dupe: { brand: "Amazon", name: "Wool Coat Women", price: 55.98, retailer: "amazon", query: "wool coat women", src: "Amazon US live, Jan 2027", url: "https://www.amazon.com/dp/B0CG6BS5V6?tag=kim09f4-20" },
         note: "The floor-length coat that covers the whole outfit between the car and the terminal. The Amazon version is thinner and needs a lint roller.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: long single-breasted wool-look coat in a neutral tone · Diff: dupe fabric is lighter and less structured",
@@ -7958,10 +7970,10 @@ const LOOKS = [
       {
         role: "White inner top",
         original: { brand: "COS", name: "Slim Ribbed Cotton Tank Top", query: "cos slim ribbed cotton tank top", price: 25, src: "cos.com US$25.00" },
-        dupe: { brand: "Amazon Essentials", name: "Women's White Inner Top", price: 14.18, retailer: "amazon", query: "white inner top women", src: "amazon.com US$14.18 (second listing)" },
+        dupe: { brand: "Amazon Essentials", name: "Women's White Inner Top", price: 14.7, retailer: "amazon", query: "white inner top women", src: "Amazon US live, Jan 2027", "url": "https://www.amazon.com/dp/B07XJYTPFL?tag=kim09f4-20" },
         note: "The crisp white layer under the jacket. A plain white top is all the outfit needs — the collar and scarf do the rest.",
         matchScore: "84% Silhouette Match",
-        compareNote: "Same: plain white layer for under a cropped jacket · Diff: COS is a ribbed cotton tank; the dupe is a tee",
+        compareNote: "Same: plain white layer for under a cropped jacket · Diff: COS is a ribbed cotton tank; the dupe is a 2-pack ribbed tank top",
         checkedAt: "Checked Dec 2026"
       }
     ]
@@ -8082,8 +8094,8 @@ const LOOKS = [
       {
         role: "White pointelle cardigan",
         original: { brand: "leterie", name: "LR Basic Layered Cardigan", query: "white pointelle cardigan", price: 85, src: "inkistyle.com / leterie, US$85" },
-        dupe: { brand: "Amazon", name: "White Pointelle Cardigan", price: 16.99, retailer: "amazon", query: "white pointelle cardigan", src: "amazon.com US$16.99", url: "https://www.amazon.com/dp/B0DCVYXC4Y?tag=kim09f4-20" },
-        note: "The buttoned white knit under the blazer, with a fine pointelle texture. The Amazon cardigan is the same button-front shape at $17.",
+        dupe: { brand: "Amazon", name: "White Pointelle Cardigan", price: 19.99, retailer: "amazon", query: "white pointelle cardigan", src: "Amazon US live, Jan 2027", url: "https://www.amazon.com/dp/B0DCVYXC4Y?tag=kim09f4-20" },
+        note: "The buttoned white knit under the blazer, with a fine pointelle texture. The Amazon cardigan is the same button-front shape at $20.",
         matchScore: "84% Silhouette Match",
         compareNote: "Same: white button-front knit cardigan · Diff: leterie is a finer pointelle; the dupe is a plain rib",
         checkedAt: "Checked Dec 2026"
@@ -8091,8 +8103,8 @@ const LOOKS = [
       {
         role: "Silver hoop earrings",
         original: { brand: "Mejuri", name: "Sterling Silver Hoop Earrings", query: "silver hoop earrings", price: 95, src: "mejuri.com US$95" },
-        dupe: { brand: "FUNRUN JEWELRY", name: "Silver Hoop Earrings", price: 14.98, retailer: "amazon", query: "silver hoop earrings", src: "amazon.com US$14.98" },
-        note: "The only jewellery in the look — a mid-size silver hoop that catches the light. The Amazon pair is sterling-plated and $80 cheaper.",
+        dupe: { brand: "FUNRUN JEWELRY", name: "Silver Hoop Earrings", price: 12.99, retailer: "amazon", query: "silver hoop earrings", src: "Amazon US live, Jan 2027", "url": "https://www.amazon.com/dp/B0DK19K8HN?tag=kim09f4-20" },
+        note: "The only jewellery in the look — a mid-size silver hoop that catches the light. The Amazon 12-pair set is silver-plated and $82.01 cheaper.",
         matchScore: "86% Silhouette Match",
         compareNote: "Same: mid-size silver hoop earring · Diff: dupe is plated and lighter; Mejuri is solid sterling silver",
         checkedAt: "Checked Dec 2026"
@@ -11417,7 +11429,8 @@ const LOOKS = [
         "price": 23.99,
         "retailer": "amazon",
         "query": "hobo bag women",
-        "src": "amazon.com US$23.99"
+        "src": "amazon.com US$23.99",
+        "url": "https://www.amazon.com/dp/B0FFLX61GL?tag=kim09f4-20"
       },
       "note": "The slouchy ivory nylon hobo she carries through the evening exteriors. The Amazon nylon crescent hobo is the $134-cheaper puffer-style shoulder bag.",
       "matchScore": "82% Silhouette Match",
@@ -11436,12 +11449,13 @@ const LOOKS = [
       "dupe": {
         "brand": "Zeagoo",
         "name": "Plaid Shirt Women — Oversized Check",
-        "price": 22.99,
+        "price": 11.99,
         "retailer": "amazon",
         "query": "plaid shirt women",
-        "src": "amazon.com US$22.99"
+        "src": "Amazon US live, Jan 2027",
+        "url": "https://www.amazon.com/dp/B0C9Q9WG2P?tag=kim09f4-20"
       },
-      "note": "A soft ivory check shirt worn open over a plain inner top in episode 9. Zeagoo's plaid shirt is the $72-cheaper relaxed check shirt.",
+      "note": "A soft ivory check shirt worn open over a plain inner top in episode 9. Zeagoo's plaid shirt is the $82.54-cheaper relaxed check shirt.",
       "matchScore": "86% Silhouette Match",
       "compareNote": "Same: loose cream check shirt layered over a tee · Diff: ETMON is a brushed cotton, dupe is a lighter flannel check",
       "checkedAt": "Checked Dec 2026"
@@ -14751,12 +14765,13 @@ const LOOKS = [
       "dupe": {
         "brand": "Tankaneo",
         "name": "Houndstooth Tweed Jacket",
-        "price": 56.99,
+        "price": 42.99,
         "retailer": "amazon",
         "query": "houndstooth tweed jacket",
-        "src": "amazon.com US$56.99"
+        "src": "Amazon US live, Jan 2027",
+        "url": "https://www.amazon.com/dp/B0D9LMV4MQ?tag=kim09f4-20"
       },
-      "note": "The black-and-white houndstooth jacket she drapes over her shoulders even in a hospital bed. Tankaneo's houndstooth tweed is the $2,220-cheaper stand-in.",
+      "note": "The black-and-white houndstooth jacket she drapes over her shoulders even in a hospital bed. Mina Self's houndstooth plaid blazer is the $2,234.01-cheaper stand-in.",
       "matchScore": "80% Silhouette Match",
       "compareNote": "Same: cropped black-and-white houndstooth tweed jacket with a round neck · Diff: BALMAIN is a structured bouclé tweed, dupe is a softer acrylic tweed",
       "checkedAt": "Checked Dec 2026"
@@ -15244,14 +15259,15 @@ const LOOKS = [
       "dupe": {
         "brand": "Amazon",
         "name": "Men's Classic Washed Denim Trucker Jacket — Burgundy",
-        "price": 37.99,
+        "price": 30.19,
         "retailer": "amazon",
         "query": "burgundy denim jacket men",
-        "src": "amazon.com US$37.99"
+        "src": "Amazon US live, Jan 2027",
+        "url": "https://www.amazon.com/dp/B0BJDB6SW1?tag=kim09f4-20"
       },
-      "note": "The burgundy denim jacket with leather shoulder panels he wears in Episode 8. The $38 burgundy denim trucker is the $301-cheaper denim layer.",
+      "note": "The burgundy denim jacket with leather shoulder panels he wears in Episode 8. The $30 red denim trucker is the $309.25-cheaper denim layer.",
       "matchScore": "78% Silhouette Match",
-      "compareNote": "Same: washed burgundy denim trucker jacket · Diff: UNGIMMICK has smooth leather yoke panels, dupe is all-cotton denim",
+      "compareNote": "Same: red denim trucker jacket · Diff: UNGIMMICK has smooth leather yoke panels, dupe is all-cotton denim",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -15335,14 +15351,15 @@ const LOOKS = [
       "dupe": {
         "brand": "Amazon",
         "name": "Men's Vintage M65 Field Jacket",
-        "price": 69.99,
+        "price": 59.98,
         "retailer": "amazon",
         "query": "black field jacket men",
-        "src": "amazon.com US$69.99"
+        "src": "Amazon US live, Jan 2027",
+        "url": "https://www.amazon.com/dp/B07V8GH8LP?tag=kim09f4-20"
       },
-      "note": "The black technical short-sleeve field jacket he wears during the practice sessions. The $70 M65 field jacket is the $275-cheaper utility jacket.",
+      "note": "The black technical short-sleeve field jacket he wears during the practice sessions. The $60 military field jacket is the $285.02-cheaper utility jacket.",
       "matchScore": "80% Silhouette Match",
-      "compareNote": "Same: black field jacket with utility pockets · Diff: nnamamica is a technical Alphadry short-sleeve, dupe is a cotton M65 field coat",
+      "compareNote": "Same: black field jacket with utility pockets · Diff: nnamamica is a technical Alphadry short-sleeve, dupe is a lightweight cotton military field jacket",
       "checkedAt": "Checked Dec 2026"
     }
   ]
@@ -15439,12 +15456,13 @@ const LOOKS = [
       "dupe": {
         "brand": "TACVASEN",
         "name": "Burgundy Bomber Jacket",
-        "price": 42.48,
+        "price": 35.99,
         "retailer": "amazon",
         "query": "burgundy bomber jacket men",
-        "src": "amazon.com US$42.48"
+        "src": "Amazon US live, Jan 2027",
+        "url": "https://www.amazon.com/dp/B07VQFD5HS?tag=kim09f4-20"
       },
-      "note": "The dark burgundy wool-viscose oversized bomber he wears off-duty in Episode 7. The $42 burgundy bomber is the $364-cheaper relaxed bomber.",
+      "note": "The dark burgundy wool-viscose oversized bomber he wears off-duty in Episode 7. The $36 burgundy bomber is the $370.01-cheaper relaxed bomber.",
       "matchScore": "78% Silhouette Match",
       "compareNote": "Same: oversized burgundy bomber with a ribbed hem · Diff: TONYWACK is a wool-viscose designer bomber, dupe is a lightweight nylon bomber",
       "checkedAt": "Checked Dec 2026"
@@ -15464,11 +15482,12 @@ const LOOKS = [
         "price": 16.99,
         "retailer": "amazon",
         "query": "grey knit shirt men",
-        "src": "amazon.com US$16.99"
+        "src": "amazon.com US$16.99",
+        "url": "https://www.amazon.com/dp/B0FLHZNTKF?tag=kim09f4-20"
       },
       "note": "The grey washable diagonal-button knit top he wears in Episode 7. The $17 grey knit shirt is the $28-cheaper soft-knit layer.",
       "matchScore": "82% Silhouette Match",
-      "compareNote": "Same: grey knit button-front top with a soft collar · Diff: WEDNESDAY OASIS is a textured diagonal knit, dupe is a plain rib-knit shirt",
+      "compareNote": "Same: grey long-sleeve ribbed knit top · Diff: WEDNESDAY OASIS is a diagonal button knit; the dupe is a men's ribbed crewneck with no button front",
       "checkedAt": "Checked Dec 2026"
     },
     {
@@ -15806,12 +15825,13 @@ const LOOKS = [
       "dupe": {
         "brand": "Wyeysyt",
         "name": "Women's Rugby Polo Shirt",
-        "price": 39.99,
+        "price": 37.99,
         "retailer": "amazon",
         "query": "rugby polo shirt women",
-        "src": "amazon.com US$39.99"
+        "src": "Amazon US live, Jan 2027",
+        "url": "https://www.amazon.com/dp/B0FYFGD5BH?tag=kim09f4-20"
       },
-      "note": "The bold blue-and-yellow rugby polo she wears for the sporty at-home look. The $40 rugby polo is the $37-cheaper colour-block top.",
+      "note": "The bold blue-and-yellow rugby polo she wears for the sporty at-home look. The $38 rugby polo is the $39.28-cheaper colour-block top.",
       "matchScore": "80% Color Match",
       "compareNote": "Same: striped colour-block rugby polo with a collar · Diff: WACKY WILLY is a thick Korean rugby jumper, dupe is a cotton-blend polo top",
       "checkedAt": "Checked Dec 2026"
@@ -15828,12 +15848,13 @@ const LOOKS = [
       "dupe": {
         "brand": "Shawnda",
         "name": "Women's Toggle Coat",
-        "price": 49.99,
+        "price": 42.98,
         "retailer": "amazon",
         "query": "toggle coat women",
-        "src": "amazon.com US$49.99"
+        "src": "Amazon US live, Jan 2027",
+        "url": "https://www.amazon.com/dp/B0BHWQR4MD?tag=kim09f4-20"
       },
-      "note": "The dark navy toggle-hood wool coat she layers over an oatmeal turtleneck in Episode 3. Shawnda's toggle coat is the $233-cheaper duffle coat.",
+      "note": "The dark navy toggle-hood wool coat she layers over an oatmeal turtleneck in Episode 3. Gihuo's toggle coat is the $240.43-cheaper duffle coat.",
       "matchScore": "80% Silhouette Match",
       "compareNote": "Same: navy toggle-front hooded wool coat · Diff: STUDIO TOMBOY is a fitted Korean wool blend, dupe is a heavier polyester-wool duffle",
       "checkedAt": "Checked Dec 2026"
@@ -17623,7 +17644,8 @@ const LOOKS = [
           "price": 7,
           "retailer": "amazon",
           "query": "elf glossy lip stain",
-          "src": "amazon.com US$7.00"
+          "src": "amazon.com US$7.00",
+          "url": "https://www.amazon.com/dp/B0B4F8FP1V?tag=kim09f4-20"
         },
         "note": "The No.2 Sunbeam is a warm coral-peach dazzle tint that adds a juicy glow without stickiness. e.l.f.'s Glossy Lip Stain is the $2-cheaper glassy tint.",
         "matchScore": "78% Finish Match",
@@ -18671,12 +18693,13 @@ const LOOKS = [
         "dupe": {
           "brand": "Amazon",
           "name": "Womens A Line Mini Sweater Dress — Long Sleeve Knit Fall Dresses",
-          "price": 47.99,
+          "price": 24.99,
           "retailer": "amazon",
           "query": "black knit mini dress",
-          "src": "amazon.com US$47.99"
+          "src": "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B0D4DWH49G?tag=kim09f4-20"
         },
-        "note": "The black button-front knit mini dress she wears at her desk in episode 12. The $48 knit sweater dress is the $377-cheaper black mini dress.",
+        "note": "The black button-front knit mini dress she wears at her desk in episode 12. The $25 knit sweater dress is the $400.01-cheaper black mini dress.",
         "matchScore": "78% Silhouette Match",
         "compareNote": "Same: long-sleeve knit mini dress with a buttoned front · Diff: Sandro is a fitted fine-rib merino knit, the dupe is an A-line acrylic sweater dress",
         "checkedAt": "Checked Dec 2026"
@@ -18693,12 +18716,13 @@ const LOOKS = [
         "dupe": {
           "brand": "Amazon",
           "name": "Women's Homecoming Graduation Corset A-Line Mini Dress",
-          "price": 42.99,
+          "price": 38.99,
           "retailer": "amazon",
           "query": "white mini dress women",
-          "src": "amazon.com US$42.99"
+          "src": "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B0CP9BNBLV?tag=kim09f4-20"
         },
-        "note": "The ivory crepe couture short dress from the series' heartwarming final moments. The $43 white A-line mini dress is the $4,157-cheaper finale look.",
+        "note": "The ivory crepe couture short dress from the series' heartwarming final moments. The $39 white A-line mini dress is the $4,161.01-cheaper finale look.",
         "matchScore": "74% Silhouette Match",
         "compareNote": "Same: ivory short dress with a fitted bodice and A-line skirt · Diff: Valentino is a couture double-crepe dress with hand-finished seams, the dupe is a satin corset mini",
         "checkedAt": "Checked Dec 2026"
@@ -18820,14 +18844,15 @@ const LOOKS = [
         "dupe": {
           "brand": "Amazon",
           "name": "Women's Tweed Plaid Blazer — Warm Wool Jackets Business Casual Coat",
-          "price": 65.99,
+          "price": 42.99,
           "retailer": "amazon",
           "query": "double breasted wool blazer women",
-          "src": "amazon.com US$65.99"
+          "src": "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B0D9LMV4MQ?tag=kim09f4-20"
         },
-        "note": "The grey double-breasted wool blazer she pairs with the suede hobo bag for the promotion episode. The $66 tweed wool blazer is the $449-cheaper power blazer.",
+        "note": "The grey double-breasted wool blazer she pairs with the suede hobo bag for the promotion episode. The $43 plaid tweed blazer is the $472.01-cheaper power blazer.",
         "matchScore": "80% Silhouette Match",
-        "compareNote": "Same: double-breasted wool-blend blazer with structured shoulders · Diff: Weekend Max Mara is an Italian virgin-wool cut, the dupe is a plaid-pattern wool-blend jacket",
+        "compareNote": "Same: double-breasted wool-blend blazer with structured shoulders · Diff: Weekend Max Mara is an Italian virgin-wool cut, the dupe is a plaid-pattern tweed blazer",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -18842,12 +18867,13 @@ const LOOKS = [
         "dupe": {
           "brand": "Amazon",
           "name": "Women's Coat — Casual Lapel Fleece Fuzzy Faux Shearling Zipper Coats",
-          "price": 24.99,
+          "price": 29.74,
           "retailer": "amazon",
           "query": "teddy shearling coat women",
-          "src": "amazon.com US$24.99"
+          "src": "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B07H2Y3N8Q?tag=kim09f4-20"
         },
-        "note": "The beige teddy shearling duffle coat she bundles up in for the winter office commute. The $25 fuzzy fleece coat is the $197-cheaper teddy coat.",
+        "note": "The beige teddy shearling duffle coat she bundles up in for the winter office commute. The $30 fuzzy fleece coat is the $192.38-cheaper teddy coat.",
         "matchScore": "76% Silhouette Match",
         "compareNote": "Same: beige teddy fleece mid-length coat with a zip-and-toggle front · Diff: GREENBUTTER is a dense shearling duffle with a hood, the dupe is a lightweight fleece zip coat",
         "checkedAt": "Checked Dec 2026"
@@ -25772,12 +25798,13 @@ const LOOKS = [
         "dupe": {
           "brand": "Amazon",
           "name": "Women's Cross Band Fuzzy Slippers Fluffy Open Toe House Slippers",
-          "price": 7.99,
+          "price": 8.49,
           "retailer": "amazon",
           "query": "fur slippers women",
-          "src": "amazon.com US$7.99"
+          "src": "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B07X3H28S8?tag=kim09f4-20"
         },
-        "note": "The fur-trimmed UGG slippers she wears with the teddy coat, because the rich can be comfortable too. The $8 fuzzy slippers are the $158-cheaper house pair.",
+        "note": "The fur-trimmed UGG slippers she wears with the teddy coat, because the rich can be comfortable too. The $8.49 fuzzy slippers are the $157.51-cheaper house pair.",
         "matchScore": "78% Shape Match",
         "compareNote": "Same: fluffy fur-trimmed slip-on slipper · Diff: UGG is a suede slipper with genuine sheepskin trim, the dupe is a soft plush house slipper",
         "checkedAt": "Checked Dec 2026"
@@ -26116,14 +26143,15 @@ const LOOKS = [
         "dupe": {
           "brand": "Amazon",
           "name": "Womens Suede Skirt High Waist A Line Vintage Flowy Maxi Skirts",
-          "price": 37.99,
+          "price": 29.99,
           "retailer": "amazon",
           "query": "brown maxi skirt women",
-          "src": "amazon.com US$37.99"
+          "src": "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B0D9MF4M2V?tag=kim09f4-20"
         },
-        "note": "The floor-sweeping spider-knit maxi skirt that gives the look its creepy-draped silhouette. The $38 brown suede maxi skirt is the $877-cheaper long brown skirt.",
+        "note": "The floor-sweeping spider-knit maxi skirt that gives the look its creepy-draped silhouette. The $30 brown suede midi skirt is the $885.01-cheaper long brown skirt.",
         "matchScore": "74% Silhouette Match",
-        "compareNote": "Same: long brown maxi skirt with a soft drape · Diff: Rick Owens is an open-knit spider maxi skirt, the dupe is a high-waisted suede maxi skirt",
+        "compareNote": "Same: long brown suede midi skirt with a soft drape · Diff: Rick Owens is an open-knit spider maxi skirt, the dupe is a high-waisted suede midi skirt",
         "checkedAt": "Checked Dec 2026"
       },
       {
@@ -29072,7 +29100,8 @@ const LOOKS = [
           "price": 19.99,
           "retailer": "amazon",
           "query": "satin crop top women",
-          "src": "amazon.com US$19.99"
+          "src": "amazon.com US$19.99",
+          "url": "https://www.amazon.com/dp/B0G51RY6HX?tag=kim09f4-20"
         },
         "note": "The majolica-print crop top that tops the finale's head-to-toe Dolce & Gabbana look. The $20 satin crop tank is the $429-cheaper printed-top silhouette to build the look around.",
         "matchScore": "70% Silhouette Match",
@@ -29114,12 +29143,13 @@ const LOOKS = [
         "dupe": {
           "brand": "Amazon",
           "name": "Heels for Women Square Open Toe Strappy Mules Heeled Sandals",
-          "price": 19.99,
+          "price": 39.99,
           "retailer": "amazon",
           "query": "open toe heeled sandals women",
-          "src": "amazon.com US$19.99"
+          "src": "Amazon US live, Jan 2027",
+          "url": "https://www.amazon.com/dp/B0F6LNZZ5Q?tag=kim09f4-20"
         },
-        "note": "The 60mm leather sandals that set off the printed skirt. The $20 square-toe strappy heeled sandal is the $1,096-cheaper dress sandal.",
+        "note": "The 60mm leather sandals that set off the printed skirt. The $40 square-toe strappy heeled sandal is the $1,076.01-cheaper dress sandal.",
         "matchScore": "72% Style Match",
         "compareNote": "Same: open-toe leather heeled sandal for a summer evening look · Diff: D&G is a 60mm Keira leather sandal, the dupe is a square-toe block-heel mule sandal",
         "checkedAt": "Checked Dec 2026"
@@ -29139,7 +29169,8 @@ const LOOKS = [
           "price": 67.99,
           "retailer": "amazon",
           "query": "leather tote bag women",
-          "src": "amazon.com US$67.99"
+          "src": "amazon.com US$67.99",
+          "url": "https://www.amazon.com/dp/B0GWCRTKZX?tag=kim09f4-20"
         },
         "note": "The large Devotion bag with the heart clasp she carries for the final exit from Inferno. The $68 soft leather shoulder tote is the $3,177-cheaper everyday bag.",
         "matchScore": "72% Silhouette Match",
