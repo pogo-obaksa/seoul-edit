@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://unsegol.com/sitemap.xml
+Sitemap: https://seouleditmag.com/sitemap.xml

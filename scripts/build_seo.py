@@ -29,14 +29,14 @@ from collections import defaultdict
 from pathlib import Path
 from urllib.parse import quote
 
-SITE = "https://unsegol.com"
+SITE = "https://seouleditmag.com"
 GA_ID = "G-4TM4RSFZNZ"
 GA_EVENTS_FILE = "assets/ga-events.js"
 
 
 def ga_head(prefix: str, asset_v: str) -> str:
     """GA4 gtag.js snippet + shared affiliate-click listener for every generated page."""
-    return f'''<!-- Google tag (gtag.js) — GA4 SEOUL EDIT (unsegol.com) -->
+    return f'''<!-- Google tag (gtag.js) — GA4 SEOUL EDIT (seouleditmag.com) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -1206,7 +1206,7 @@ def footer_html(prefix: str) -> str:
       not live quotes, and change with sales, currencies and shipping — confirm the current price on the retailer’s page.
     </p>
     <div class="footer-bottom">
-      <span>© 2026 SEOUL EDIT · unsegol.com</span>
+      <span>© 2026 SEOUL EDIT · seouleditmag.com</span>
       <span>Seoul, Korea · English edition</span>
     </div>
   </div>
