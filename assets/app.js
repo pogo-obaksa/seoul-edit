@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20270101b";
+const ASSET_V = "20270101c";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -45999,6 +45999,1540 @@ const LOOKS = [
         "matchScore": "82% Style Match",
         "compareNote": "Same: a grey high-waisted pleated mini skirt with even knife pleats · Diff: KIRSH is a grey wide-pleat mini skirt with belt loops, the dupe is WDIRARA's grey high-waisted pleated A-line mini skater skirt",
         "checkedAt": "Checked Dec 2026"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "Minsco",
+    "show": "Creator Video",
+    "episode": "Minsco (민스코) — 2026 최애템 연말결산 (YouTube, Dec 31 2026)",
+    "shopQuery": {
+      "amazon": "korean makeup skincare",
+      "yesstyle": "korean makeup",
+      "stylevana": "korean makeup"
+    },
+    "eyebrow": "Creator Picks",
+    "cat": "creator",
+    "tags": [
+      "creator",
+      "kbeauty",
+      "makeup",
+      "skincare",
+      "2026-favorites",
+      "year-end",
+      "lip-liner",
+      "blush",
+      "mascara",
+      "korean-makeup"
+    ],
+    "styles": [
+      "clean-girl",
+      "glass-skin"
+    ],
+    "mood": [
+      "soft",
+      "elegant"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday",
+      "date"
+    ],
+    "concern": [
+      "dullness",
+      "dryness",
+      "fine-lines"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "creator",
+    "cardLabel": "Minsco",
+    "slug": "creator-minsco-2026-favorite-products-year-end",
+    "title": "Minsco's 2026 Beauty Favorites: 8 K-Beauty Picks She Rebuys (AMPLE:N, Cell Fusion C, Espoir, RISKY & Heart Percent)",
+    "image": "assets/img/look-creator-minsco-2026-favorite-products-year-end.jpg",
+    "alt": "Minsco's 2026 beauty favorites on Amazon US: AMPLE:N Hyper Shot Peptide Ampoule, Cell Fusion C Laser Rejuvenation Cream, RISKY Blur-Rush Cream Blush Stick Tinut, Espoir Blur Wear Blush 05 Dazed Mauve, ABOUT TONE Blur Powder Shading 02 Warm Mute, CORINGCO Toktok Hara lashes, ETUDE Curl Fix Waterproof Volumizing Mascara and Heart Percent Dote On Mood Lineproof Lip Pencil 10 Beige Salmon",
+    "credit": "Minsco (민스코) — 2026 최애템 연말결산 (YouTube) · product imagery via Amazon listings",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@minsco_",
+      "caption": "Minsco's 2026 year-end favorites video (Dec 31, 2026) lists every product she keeps in the description: Bioré Ouchi de Esthe Deep Clay Cleanser, COSRX The 6 Peptide Skin Booster Serum, AMPLE:N Hyper Shot Peptide Ampoule, Cell Fusion C Laser Repair Cream, HWARANG Yuja Sweet Lip Volumizer, LOEWE Aire Sutileza Elixir, KUOCA Matcha Latte Eau de Parfum, FWEE All Day Cover Black Cushion 23N, RISKY Blur-Rush Stick Tinut, Espoir Blur Wear Blush 05 Dazed Mauve, WAKEMAKE Soft Blurring Eye Palette 29 Soy Pink Blurring, TIP TOE Wish Touch Eye Palette 01 Saturn Beige By Me, ABOUT TONE Blur Powder Shading 01 Cool Mute / 02 Warm Mute, AMELI Astralite Neonlighter 436 Nude Spark, HOLIKA HOLIKA Airset Dual Comb Browcara, ETUDE Curl Fix mascara, CORINGCO Toktok Hara No-Glue Lashes Pure, PERIPERA Mood Blur Tint 07 Home Mocha, CHANEL Le Rouge Duo Twist 160 Twist, HEART PERCENT Dote On Mood Lineproof Lip Pencil 10 Beige Salmon and HOLIKA HOLIKA Detail Bridge Lip Pencil 08 Deep Shade.",
+      "embedUrl": "https://www.youtube.com/embed/st7tJkUIQ_o",
+      "postUrl": "https://www.youtube.com/watch?v=st7tJkUIQ_o"
+    },
+    "blurb": "In her December 31 year-end roundup, Minsco names the products she reached for all through 2026 and lists every one in the description. Eight of them are on Amazon US: AMPLE:N Hyper Shot Peptide Ampoule ($17.90), Cell Fusion C Laser Rejuvenation Cream ($26.00), RISKY Blur-Rush Cream Blush Stick Tinut ($20.00), Espoir Blur Wear Blush 05 Dazed Mauve ($24.99), ABOUT TONE Blur Powder Shading 02 Warm Mute ($15.90), CORINGCO Toktok Hara Light lashes ($17.90), ETUDE Curl Fix Waterproof Volumizing Mascara ($15.99) and Heart Percent Dote On Mood Lineproof Lip Pencil 10 Beige Salmon ($15.99). The eight come to about $155 at list and $71 with the dupes below.",
+    "items": [
+      {
+        "role": "Peptide firming ampoule",
+        "original": {
+          "brand": "AMPLE:N",
+          "name": "Hyper Shot Peptide Ampoule — 1.69 fl oz",
+          "query": "ample:n hyper shot peptide ampoule",
+          "price": 17.9,
+          "src": "amazon.com US$17.90 (Jan 1, 2027); 4.7 stars, 160 ratings",
+          "url": "https://www.amazon.com/dp/B0GQ7F4WPF?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Super Peptide Serum — 1 fl oz",
+          "price": 12.0,
+          "retailer": "amazon",
+          "query": "good molecules super peptide serum",
+          "src": "amazon.com US$12.00 (Jan 1, 2027); 4.6 stars, 4,644 ratings",
+          "url": "https://www.amazon.com/dp/B091MTKS35?tag=kim09f4-20"
+        },
+        "note": "Minsco's firming pick in the skincare section is AMPLE:N's Hyper Shot Peptide Ampoule, the 50ml peptide ampoule she says she keeps coming back to for elasticity. Good Molecules Super Peptide Serum — 1 fl oz is the $5.90-cheaper peptide ampoule in this edit. smaller size ($0.40/ml vs $0.36/ml).",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a peptide serum for firmness, elasticity and a plumper look · Diff: AMPLE:N is a 50ml Hyper Shot ampoule with a peptide complex, the dupe is Good Molecules' 30ml Super Peptide Serum with copper tripeptides",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Retinol night cream",
+        "original": {
+          "brand": "Cell Fusion C",
+          "name": "Laser Rejuvenation Cream — 1.69 fl oz",
+          "query": "cell fusion c laser rejuvenation cream",
+          "price": 26.0,
+          "src": "amazon.com US$26.00 (Jan 1, 2027); 4.6 stars, 59 ratings",
+          "url": "https://www.amazon.com/dp/B08YF7TD37?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "CeraVe",
+          "name": "Night Cream — 1.7 oz",
+          "price": 15.44,
+          "retailer": "amazon",
+          "query": "cerave night cream",
+          "src": "amazon.com US$15.44 (Jan 1, 2027); 4.6 stars, 58,542 ratings",
+          "url": "https://www.amazon.com/dp/B00SNPCSUY?tag=kim09f4-20"
+        },
+        "note": "Her cream of the year is Cell Fusion C's Laser Rejuvenation Cream — the 50ml 레이저 리페어 크림 with retinol, bakuchiol and five peptides, which Amazon US lists as Laser Rejuvenation Cream. CeraVe Night Cream — 1.7 oz is the $10.56-cheaper retinol night cream in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a peptide night cream for fine lines and firmness · Diff: Cell Fusion C pairs retinol and bakuchiol with five peptides in 50ml, the dupe is CeraVe's 1.7 oz Night Cream with peptides and niacinamide",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Cream blush stick",
+        "original": {
+          "brand": "RISKY",
+          "name": "Blur-Rush Cream Blush Stick — Tinut, 0.19 oz",
+          "query": "risky blur rush cream blush stick tinut",
+          "price": 20.0,
+          "src": "amazon.com US$20.00 (Jan 1, 2027); 4.5 stars, 28 ratings",
+          "url": "https://www.amazon.com/dp/B0HG99JGBD?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Monochromatic Multi Stick",
+          "price": 6.0,
+          "retailer": "amazon",
+          "query": "elf monochromatic multi stick",
+          "src": "amazon.com US$6.00 (Jan 1, 2027); 4.4 stars, 101,289 ratings",
+          "url": "https://www.amazon.com/dp/B07MWSRJ89?tag=kim09f4-20"
+        },
+        "note": "The first blush in her roundup is a cream stick in a nude beige — RISKY's Blur-Rush Cream Blush Stick in Tinut, the shade she taps on for a blurred, natural flush. e.l.f. Monochromatic Multi Stick is the $14.00-cheaper cream blush stick in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a creamy stick blush you blend straight onto the cheeks · Diff: RISKY is a 0.19 oz blur-finish cream stick in the nude-beige Tinut, the dupe is e.l.f.'s Monochromatic Multi Stick, a cream-to-powder stick for cheeks and lips",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Velvet powder blush",
+        "original": {
+          "brand": "Espoir",
+          "name": "Blur Wear Blush — 05 Dazed Mauve, 0.2 oz",
+          "query": "espoir blur wear blush dazed mauve",
+          "price": 24.99,
+          "src": "amazon.com US$24.99 (Jan 1, 2027); 4.2 stars, 60 ratings",
+          "url": "https://www.amazon.com/dp/B0GMW3CZRM?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Blush",
+          "price": 4.0,
+          "retailer": "amazon",
+          "query": "elf blush powder",
+          "src": "amazon.com US$4.00 (Jan 1, 2027); 4.1 stars, 2,481 ratings",
+          "url": "https://www.amazon.com/dp/B007NW2DLM?tag=kim09f4-20"
+        },
+        "note": "Her powder blush of the year is Espoir's Blur Wear Blush in 05 Dazed Mauve, the muted soft-mauve she shows right after the RISKY stick. e.l.f. Blush is the $20.99-cheaper powder blush in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a soft-focus powder blush for a muted, blurred flush · Diff: Espoir is a 0.2 oz pore-blurring velvet powder in 05 Dazed Mauve, the dupe is e.l.f.'s long-lasting pressed blush",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Dual-tone contour powder",
+        "original": {
+          "brand": "ABOUT TONE",
+          "name": "Blur Powder Shading — 02 Warm Mute",
+          "query": "about tone blur powder shading warm mute",
+          "price": 15.9,
+          "src": "amazon.com US$15.90 (Jan 1, 2027); 4.6 stars, 5 ratings",
+          "url": "https://www.amazon.com/dp/B0H4L6X94B?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "Contour Palette — Light/Medium, 0.56 Oz",
+          "price": 9.0,
+          "retailer": "amazon",
+          "query": "elf contour palette",
+          "src": "amazon.com US$9.00 (Jan 1, 2027); 4.6 stars, 6,416 ratings",
+          "url": "https://www.amazon.com/dp/B01D1DRCTY?tag=kim09f4-20"
+        },
+        "note": "The contour she keeps in her bag is ABOUT TONE's Blur Powder Shading in 02 Warm Mute, the soft-focus dual-tone powder she uses for nose and jaw shading. e.l.f. Contour Palette — Light/Medium, 0.56 Oz is the $6.90-cheaper contour powder in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a soft-focus matte powder for nose and jaw shading · Diff: ABOUT TONE is one dual-tone compact in 02 Warm Mute, the dupe is e.l.f.'s four-shade contour palette in Light/Medium",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "No-glue false eyelashes",
+        "original": {
+          "brand": "CORINGCO",
+          "name": "Toktok Hara Light Self Adhesive False Eyelashes — 9/10/11mm",
+          "query": "coringco toktok hara self adhesive lashes",
+          "price": 17.9,
+          "src": "amazon.com US$17.90 (Jan 1, 2027); 4.4 stars, 129 ratings",
+          "url": "https://www.amazon.com/dp/B0FL1DVRJ7?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "EMEDA",
+          "name": "Self Adhesive Eyelashes Natural Look No Glue",
+          "price": 7.99,
+          "retailer": "amazon",
+          "query": "emeda self adhesive eyelashes",
+          "src": "amazon.com US$7.99 (Jan 1, 2027); 4.2 stars, 1,342 ratings",
+          "url": "https://www.amazon.com/dp/B0H5JC38DR?tag=kim09f4-20"
+        },
+        "note": "For the lash step Minsco uses CORINGCO's Toktok Hara no-glue self-adhesive lashes in the Pure set, which Amazon US lists in the Light line as cherry coke light. EMEDA Self Adhesive Eyelashes Natural Look No Glue is the $9.91-cheaper self-adhesive false eyelashes in this edit.",
+        "matchScore": "82% Style Match",
+        "compareNote": "Same: pre-glued lash clusters you press on without lash glue · Diff: CORINGCO Toktok Hara Light comes in 9/10/11mm assorted clusters, the dupe is EMEDA's no-glue natural-look self-adhesive set",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Waterproof curl mascara",
+        "original": {
+          "brand": "ETUDE",
+          "name": "Curl Fix Waterproof Volumizing Mascara — 0.27 fl oz",
+          "query": "etude curl fix waterproof volumizing mascara",
+          "price": 15.99,
+          "src": "amazon.com US$15.99 (Jan 1, 2027); 3.9 stars, 7,586 ratings",
+          "url": "https://www.amazon.com/dp/B0DB682X9V?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Maybelline",
+          "name": "Lash Sensational Sky High Waterproof Mascara — Very Black",
+          "price": 10.82,
+          "retailer": "amazon",
+          "query": "maybelline sky high waterproof mascara",
+          "src": "amazon.com US$10.82 (Jan 1, 2027); 4.5 stars, 195,417 ratings",
+          "url": "https://www.amazon.com/dp/B08H46YXYH?tag=kim09f4-20"
+        },
+        "note": "Her mascara of 2026 is ETUDE's Curl Fix Waterproof Volumizing, the curl-holding K-beauty mascara she shows alongside the Skinny version. Maybelline Lash Sensational Sky High Waterproof Mascara — Very Black is the $5.17-cheaper waterproof mascara in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a waterproof mascara that holds a curl all day · Diff: ETUDE Curl Fix Volumizing uses a curved curl-fixing brush in 0.27 fl oz, the dupe is Maybelline's Lash Sensational Sky High Waterproof in Very Black",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Overlip liner pencil",
+        "original": {
+          "brand": "Heart Percent",
+          "name": "Dote On Mood Lineproof Lip Pencil — 10 Beige Salmon, 0.8g",
+          "query": "heart percent dote on mood lineproof lip pencil beige salmon",
+          "price": 15.99,
+          "src": "amazon.com US$15.99 (Jan 1, 2027); 4.1 stars, 88 ratings",
+          "url": "https://www.amazon.com/dp/B0G58G3H29?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "NYX Professional Makeup",
+          "name": "Slim Lip Pencil — Peakaboo Neutral",
+          "price": 5.97,
+          "retailer": "amazon",
+          "query": "nyx slim lip pencil peakaboo neutral",
+          "src": "amazon.com US$5.97 (Jan 1, 2027); 4.5 stars, 55,379 ratings",
+          "url": "https://www.amazon.com/dp/B07B16HMSM?tag=kim09f4-20"
+        },
+        "note": "The lip pencil she names in the roundup is Heart Percent's Dote On Mood Lineproof Lip Pencil in 10 Beige Salmon, the 12-hour fixing pencil she uses to overline the lip. NYX Professional Makeup Slim Lip Pencil — Peakaboo Neutral is the $10.02-cheaper lip liner pencil in this edit.",
+        "matchScore": "84% Style Match",
+        "compareNote": "Same: a creamy retractable lip liner that defines and overlines · Diff: Heart Percent is a 0.8g 12-hour fixing pencil in 10 Beige Salmon, the dupe is NYX's Slim Lip Pencil in the pinky-nude Peakaboo Neutral",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "ZEROID — MLE ceramide barrier line (January 2027)",
+    "shopQuery": {
+      "amazon": "zeroid cream",
+      "yesstyle": "zeroid",
+      "stylevana": "zeroid"
+    },
+    "eyebrow": "K-Beauty Barrier Repair",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "zeroid",
+      "ceramide",
+      "barrier",
+      "sensitive-skin",
+      "dry-skin",
+      "korean-skincare"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "calm"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "dryness",
+      "redness",
+      "sensitive"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "zeroid-mle-ceramide-barrier-edit",
+    "title": "ZEROID Barrier Edit: Intensive Cream, Soothing Cream, Richenic Urea 10%, Oint-Cream & Pimprove Red Control",
+    "image": "assets/img/look-zeroid-mle-ceramide-barrier-edit.jpg",
+    "alt": "ZEROID barrier line: Intensive Cream 80ml, Soothing Cream 80ml, Richenic Cream with Urea 10% 60ml, Intensive Oint-Cream 80ml and Pimprove Red Control Cream 80ml",
+    "credit": "ZEROID — Intensive Cream, Soothing Cream, Richenic Cream with Urea 10%, Intensive Oint-Cream & Pimprove Red Control Cream (product imagery via Amazon listings)",
+    "blurb": "ZEROID is the Korean pharmacy-style barrier line built on MLE ceramides for dry, sensitive and atopic skin: Intensive Cream 80ml ($23.74), Soothing Cream 80ml ($22.99), Richenic Cream with Urea 10% 60ml ($18.99), Intensive Oint-Cream 80ml ($28.49) and Pimprove Red Control Cream 80ml ($26.59). The five come to about $121 at list and $72 with the dupes below.",
+    "items": [
+      {
+        "role": "Barrier intensive cream",
+        "original": {
+          "brand": "ZEROID",
+          "name": "Intensive Cream — 2.7 fl oz (80ml)",
+          "query": "zeroid intensive cream",
+          "price": 23.74,
+          "src": "amazon.com US$23.74 (Jan 1, 2027); 4.5 stars, 449 ratings",
+          "url": "https://www.amazon.com/dp/B0793K5LHZ?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "CeraVe",
+          "name": "Moisturizing Cream — 8 Fl Oz",
+          "price": 13.52,
+          "retailer": "amazon",
+          "query": "cerave moisturizing cream",
+          "src": "amazon.com US$13.52 (Jan 1, 2027); 4.7 stars, 151,028 ratings",
+          "url": "https://www.amazon.com/dp/B087GNBPXT?tag=kim09f4-20"
+        },
+        "note": "ZEROID's Intensive Cream is the ceramide barrier cream Korean reviewers keep for tight, flaky skin — 80ml of MLE ceramides and hyaluronic acid. CeraVe Moisturizing Cream — 8 Fl Oz is the $10.22-cheaper ceramide barrier cream in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a ceramide-rich barrier cream for dry, sensitive skin · Diff: ZEROID is an 80ml Korean MLE ceramide cream, the dupe is CeraVe's 8 fl oz Moisturizing Cream with three ceramides and hyaluronic acid",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Soothing gel cream",
+        "original": {
+          "brand": "ZEROID",
+          "name": "Soothing Cream — 2.7 fl oz (80ml)",
+          "query": "zeroid soothing cream",
+          "price": 22.99,
+          "src": "amazon.com US$22.99 (Jan 1, 2027); 4.5 stars, 443 ratings",
+          "url": "https://www.amazon.com/dp/B06XWHLZMD?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "PURITO",
+          "name": "Oat Calming Gel Cream — 3.38 fl oz",
+          "price": 17.0,
+          "retailer": "amazon",
+          "query": "purito oat calming gel cream",
+          "src": "amazon.com US$17.00 (Jan 1, 2027); 4.5 stars, 10,381 ratings",
+          "url": "https://www.amazon.com/dp/B09C1LW874?tag=kim09f4-20"
+        },
+        "note": "The Soothing Cream is ZEROID's lighter moisturizer for red, irritated skin — an 80ml cream built on the same ceramide base. PURITO Oat Calming Gel Cream — 3.38 fl oz is the $5.99-cheaper soothing cream in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a lightweight calming cream for red, sensitive skin · Diff: ZEROID is an 80ml soothing cream with MLE ceramides, the dupe is PURITO's 100ml Oat Calming Gel Cream with oat and panthenol",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Urea 10% cream",
+        "original": {
+          "brand": "ZEROID",
+          "name": "Richenic Cream with Urea 10% — 2.0 fl oz (60ml)",
+          "query": "zeroid richenic cream urea",
+          "price": 18.99,
+          "src": "amazon.com US$18.99 (Jan 1, 2027); 4.2 stars, 382 ratings",
+          "url": "https://www.amazon.com/dp/B07BNLSWHD?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "STRATUS PHARMACEUTICAL",
+          "name": "Urea 10% Cream with Vitamin E — 3 oz",
+          "price": 10.99,
+          "retailer": "amazon",
+          "query": "urea 10 percent cream",
+          "src": "amazon.com US$10.99 (Jan 1, 2027); 4.6 stars, 259 ratings",
+          "url": "https://www.amazon.com/dp/B00501EIB6?tag=kim09f4-20"
+        },
+        "note": "The Richenic Cream pairs 10% urea with ceramides in a 60ml cream for rough, flaky skin on arms and legs. STRATUS PHARMACEUTICAL Urea 10% Cream with Vitamin E — 3 oz is the $8.00-cheaper urea cream in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a 10% urea cream for rough, flaky and bumpy skin · Diff: ZEROID Richenic adds ceramides to 10% urea in a 60ml cream, the dupe is a 3 oz 10% urea cream with vitamin E",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Occlusive oint-cream",
+        "original": {
+          "brand": "ZEROID",
+          "name": "Intensive Oint-Cream — 2.7 fl oz (80ml)",
+          "query": "zeroid intensive oint cream",
+          "price": 28.49,
+          "src": "amazon.com US$28.49 (Jan 1, 2027); 4.6 stars, 65 ratings",
+          "url": "https://www.amazon.com/dp/B0793L69G8?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "CeraVe",
+          "name": "Healing Ointment — 5 oz",
+          "price": 11.97,
+          "retailer": "amazon",
+          "query": "cerave healing ointment",
+          "src": "amazon.com US$11.97 (Jan 1, 2027); 4.7 stars, 44,486 ratings",
+          "url": "https://www.amazon.com/dp/B016F3MESG?tag=kim09f4-20"
+        },
+        "note": "The Intensive Oint-Cream is ZEROID's thickest step, an 80ml occlusive balm for cracked, very dry patches. CeraVe Healing Ointment — 5 oz is the $16.52-cheaper healing ointment in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: an occlusive ointment that seals in moisture on cracked, dry skin · Diff: ZEROID is an 80ml Korean oint-cream with ceramides, the dupe is CeraVe's 5 oz Healing Ointment with petrolatum, ceramides and hyaluronic acid",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Redness control cream",
+        "original": {
+          "brand": "ZEROID",
+          "name": "Pimprove Red Control Cream — 2.7 fl oz (80ml)",
+          "query": "zeroid pimprove red control cream",
+          "price": 26.59,
+          "src": "amazon.com US$26.59 (Jan 1, 2027); 4.4 stars, 31 ratings",
+          "url": "https://www.amazon.com/dp/B09J9XVFMB?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "La Roche-Posay",
+          "name": "Cicaplast Balm B5 — 40ml",
+          "price": 18.99,
+          "retailer": "amazon",
+          "query": "la roche posay cicaplast baume b5",
+          "src": "amazon.com US$18.99 (Jan 1, 2027); 4.7 stars, 24,864 ratings",
+          "url": "https://www.amazon.com/dp/B0060OUV5Y?tag=kim09f4-20"
+        },
+        "note": "Pimprove Red Control Cream is ZEROID's 80ml cream for redness and blemishes, with ceramides and a soothing red-control complex. La Roche-Posay Cicaplast Balm B5 — 40ml is the $7.60-cheaper redness relief balm in this edit. smaller size ($0.47/ml vs $0.33/ml).",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a cica balm that calms red, irritated and compromised skin · Diff: ZEROID Pimprove is an 80ml red-control cream with ceramides, the dupe is La Roche-Posay's 40ml Cicaplast Balm B5 with 5% panthenol",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "Papa Recipe — Real Centella Cica & Pore Fit serum line (January 2027)",
+    "shopQuery": {
+      "amazon": "papa recipe serum",
+      "yesstyle": "papa recipe",
+      "stylevana": "papa recipe"
+    },
+    "eyebrow": "K-Beauty Cica Calm",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "papa-recipe",
+      "centella",
+      "pdrn",
+      "niacinamide",
+      "collagen",
+      "korean-skincare"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "calm",
+      "dewy"
+    ],
+    "season": [
+      "winter",
+      "spring"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "redness",
+      "pores",
+      "dullness",
+      "dryness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "papa-recipe-centella-pdrn-pore-fit-edit",
+    "title": "Papa Recipe Edit: Real Centella Cica Serum, Pore Fit Serum, PDRN Collagen Serum Spray & Collagen Sheet Masks",
+    "image": "assets/img/look-papa-recipe-centella-pdrn-pore-fit-edit.jpg",
+    "alt": "Papa Recipe line-up: Real Centella Cica Calming Serum 30ml, Pore Fit Serum 30ml, Daily Serum Spray PDRN x Collagen 100ml and Collagen PDRN Radiance Firming Daily Sheet Mask 30 sheets",
+    "credit": "Papa Recipe — Real Centella Cica Calming Serum, Pore Fit Serum, Daily Serum Spray PDRN x Collagen & Collagen PDRN Radiance Firming Daily Sheet Mask (product imagery via Amazon listings)",
+    "blurb": "Papa Recipe's current line-up leans on centella and PDRN: Real Centella Cica Calming Serum 30ml ($22.00), Pore Fit Serum 30ml ($22.00), Daily Serum Spray PDRN x Collagen 100ml ($22.00) and the Collagen PDRN Radiance Firming Daily Sheet Mask 30 sheets ($25.00). The four come to about $91 at list and $60 with the dupes below.",
+    "items": [
+      {
+        "role": "Centella calming serum",
+        "original": {
+          "brand": "Papa Recipe",
+          "name": "Real Centella Cica Calming Serum — 30ml",
+          "query": "papa recipe real centella cica calming serum",
+          "price": 22.0,
+          "src": "amazon.com US$22.00 (Jan 1, 2027); 5.0 stars, 9 ratings",
+          "url": "https://www.amazon.com/dp/B0FPGBQKDD?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "PURITO",
+          "name": "Centella Unscented Serum — 2.00 fl oz",
+          "price": 16.95,
+          "retailer": "amazon",
+          "query": "purito centella unscented serum",
+          "src": "amazon.com US$16.95 (Jan 1, 2027); 4.5 stars, 3,318 ratings",
+          "url": "https://www.amazon.com/dp/B0CST174J1?tag=kim09f4-20"
+        },
+        "note": "Papa Recipe's Real Centella Cica Calming Serum is the 30ml centella-and-panthenol serum for redness and a stressed barrier. PURITO Centella Unscented Serum — 2.00 fl oz is the $5.05-cheaper centella calming serum in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a centella serum that calms redness and hydrates sensitive skin · Diff: Papa Recipe is a 30ml centella and panthenol serum, the dupe is PURITO's 60ml Centella Unscented Serum",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Niacinamide pore serum",
+        "original": {
+          "brand": "Papa Recipe",
+          "name": "Pore Fit Serum — 1.01 fl oz (30ml)",
+          "query": "papa recipe pore fit serum",
+          "price": 22.0,
+          "src": "amazon.com US$22.00 (Jan 1, 2027); 4.8 stars, 29 ratings",
+          "url": "https://www.amazon.com/dp/B0GV3XFHDD?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Niacinamide 10% + Zinc 1% — 30ml",
+          "price": 6.0,
+          "retailer": "amazon",
+          "query": "the ordinary niacinamide 10 zinc",
+          "src": "amazon.com US$6.00 (Jan 1, 2027); 4.7 stars, 74,982 ratings",
+          "url": "https://www.amazon.com/dp/B01MDTVZTZ?tag=kim09f4-20"
+        },
+        "note": "The Pore Fit Serum pairs 2% niacinamide with ten hyaluronic acids to refine large-looking pores and rebalance oil. The Ordinary Niacinamide 10% + Zinc 1% — 30ml is the $16.00-cheaper niacinamide pore serum in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a niacinamide serum for large-looking pores and oil balance · Diff: Papa Recipe pairs 2% niacinamide with ten hyaluronic acids in 30ml, the dupe is The Ordinary's 30ml Niacinamide 10% + Zinc 1%",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "PDRN collagen serum mist",
+        "original": {
+          "brand": "Papa Recipe",
+          "name": "Daily Serum Spray PDRN x Collagen — 100ml",
+          "query": "papa recipe daily serum spray pdrn collagen",
+          "price": 22.0,
+          "src": "amazon.com US$22.00 (Jan 1, 2027); 4.7 stars, 29 ratings",
+          "url": "https://www.amazon.com/dp/B0GK8JP4TR?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "medicube",
+          "name": "Jelly Mist Serum with PDRN Collagen — 2.02 fl oz",
+          "price": 14.9,
+          "retailer": "amazon",
+          "query": "medicube jelly mist serum pdrn collagen",
+          "src": "amazon.com US$14.90 (Jan 1, 2027); 4.6 stars, 4,847 ratings",
+          "url": "https://www.amazon.com/dp/B0FYN9CJKC?tag=kim09f4-20"
+        },
+        "note": "The Daily Serum Spray layers PDRN and collagen in a 100ml mist for a quick dewy glow over makeup. medicube Jelly Mist Serum with PDRN Collagen — 2.02 fl oz is the $7.10-cheaper PDRN collagen face mist in this edit. smaller size ($0.25/ml vs $0.22/ml).",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a dewy PDRN and collagen face mist for instant glow · Diff: Papa Recipe is a 100ml PDRN x Collagen spray, the dupe is medicube's 2.02 fl oz Jelly Mist Serum with PDRN collagen",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Collagen daily sheet mask",
+        "original": {
+          "brand": "Papa Recipe",
+          "name": "Collagen PDRN Radiance Firming Daily Sheet Mask — 30 Sheets",
+          "query": "papa recipe collagen pdrn daily sheet mask",
+          "price": 25.0,
+          "src": "amazon.com US$25.00 (Jan 1, 2027); 4.5 stars, 41 ratings",
+          "url": "https://www.amazon.com/dp/B0GDQLJTBK?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "VT COSMETICS",
+          "name": "CICA Collagen Daily Mask — 30 Sheet Masks",
+          "price": 22.0,
+          "retailer": "amazon",
+          "query": "vt cosmetics cica collagen daily mask",
+          "src": "amazon.com US$22.00 (Jan 1, 2027); 4.6 stars, 737 ratings",
+          "url": "https://www.amazon.com/dp/B0CW371SMM?tag=kim09f4-20"
+        },
+        "note": "The Collagen PDRN Radiance Firming Daily Sheet Mask is Papa Recipe's 30-sheet box for firmness and glow. VT COSMETICS CICA Collagen Daily Mask — 30 Sheet Masks is the $3.00-cheaper collagen daily sheet mask in this edit.",
+        "matchScore": "84% Style Match",
+        "compareNote": "Same: a 30-sheet daily collagen mask for firmness and glow · Diff: Papa Recipe is a PDRN and collagen 30-sheet daily mask, the dupe is VT COSMETICS' CICA Collagen Daily Mask in the same 30-sheet box",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "FATION — NOSCA9 Soothing line (January 2027)",
+    "shopQuery": {
+      "amazon": "fation nosca9",
+      "yesstyle": "fation",
+      "stylevana": "fation"
+    },
+    "eyebrow": "K-Beauty Sensitive Skin",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "fation",
+      "nosca9",
+      "ceramide",
+      "sensitive-skin",
+      "centella",
+      "korean-skincare"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "calm"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "sensitive",
+      "redness",
+      "dryness",
+      "pores"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "fation-nosca9-soothing-edit",
+    "title": "FATION NOSCA9 Edit: Trouble Serum S, Soothing Cream S, Deep Pore Cleansing Foam & Soothing Toner S",
+    "image": "assets/img/look-fation-nosca9-soothing-edit.jpg",
+    "alt": "FATION NOSCA9 soothing line for sensitive skin: Trouble Serum S 30ml, Soothing Cream S 45ml, Deep Pore Cleansing Foam 150ml and Soothing Toner S 200ml",
+    "credit": "FATION — NOSCA9 Trouble Serum S, Soothing Cream S, Deep Pore Cleansing Foam & Soothing Toner S (product imagery via Amazon listings)",
+    "blurb": "FATION's NOSCA9 line is the Korean sensitive-skin routine built on a five-layer ceramide complex and fresh centella: NOSCA9 Trouble Serum S 30ml ($12.99, listed on Amazon US as Soothing Serum S), Soothing Cream S 45ml ($13.99), Deep Pore Cleansing Foam 150ml ($13.99) and Soothing Toner S 200ml ($9.99). The four come to about $51 at list and $37 with the dupes below.",
+    "items": [
+      {
+        "role": "Barrier calming serum",
+        "original": {
+          "brand": "FATION",
+          "name": "NOSCA9 Trouble Serum S — 1.01 Fl Oz (30ml)",
+          "query": "fation nosca9 trouble serum s",
+          "price": 12.99,
+          "src": "amazon.com US$12.99 (Jan 1, 2027); 4.5 stars, 151 ratings",
+          "url": "https://www.amazon.com/dp/B0CP5L7QRR?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Copper Peptide Serum with PDRN — 1 fl oz",
+          "price": 11.99,
+          "retailer": "amazon",
+          "query": "good molecules copper peptide serum pdrn",
+          "src": "amazon.com US$11.99 (Jan 1, 2027); 4.7 stars, 427 ratings",
+          "url": "https://www.amazon.com/dp/B0HHGBJ65Z?tag=kim09f4-20"
+        },
+        "note": "FATION's NOSCA9 Trouble Serum S is the 30ml calming serum built on a five-layer ceramide complex and fresh centella for sensitive skin — Amazon US titles the listing Soothing Serum S. Good Molecules Copper Peptide Serum with PDRN — 1 fl oz is the $1.00-cheaper calming barrier serum in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a barrier-supporting serum for sensitive, easily irritated skin · Diff: FATION is a 30ml Trouble Serum S with a five-layer ceramide complex and centella, the dupe is Good Molecules' 1 fl oz copper peptide and PDRN serum",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Ceramide soothing cream",
+        "original": {
+          "brand": "FATION",
+          "name": "NOSCA9 Soothing Cream S — 1.52 Fl Oz (45ml)",
+          "query": "fation nosca9 soothing cream s",
+          "price": 13.99,
+          "src": "amazon.com US$13.99 (Jan 1, 2027); 4.4 stars, 81 ratings",
+          "url": "https://www.amazon.com/dp/B0CJ5H4DBP?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "SKIN Holy Hydration! Daily Hydration Moisturizer — 2.5 fl. oz",
+          "price": 8.97,
+          "retailer": "amazon",
+          "query": "elf daily hydration moisturizer",
+          "src": "amazon.com US$8.97 (Jan 1, 2027); 4.7 stars, 14,169 ratings",
+          "url": "https://www.amazon.com/dp/B01D1DQSIA?tag=kim09f4-20"
+        },
+        "note": "The NOSCA9 Soothing Cream S is the 45ml barrier cream that follows the serum, with five-layer ceramides and live cica for irritated skin. e.l.f. SKIN Holy Hydration! Daily Hydration Moisturizer — 2.5 fl. oz is the $5.02-cheaper soothing barrier cream in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a lightweight barrier moisturizer for sensitive skin · Diff: FATION is a 45ml soothing cream with five-layer ceramides and cica, the dupe is e.l.f.'s 2.5 fl oz Daily Hydration Moisturizer with hyaluronic acid",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Deep pore cleansing foam",
+        "original": {
+          "brand": "FATION",
+          "name": "NOSCA9 Deep Pore Cleansing Foam — 150ml",
+          "query": "fation nosca9 deep pore cleansing foam",
+          "price": 13.99,
+          "src": "amazon.com US$13.99 (Jan 1, 2027); 4.5 stars, 355 ratings",
+          "url": "https://www.amazon.com/dp/B0DWM89RV2?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "COSRX",
+          "name": "Low pH Good Morning Gel Face Cleanser — 5.07 fl oz",
+          "price": 12.0,
+          "retailer": "amazon",
+          "query": "cosrx low ph good morning gel cleanser",
+          "src": "amazon.com US$12.00 (Jan 1, 2027); 4.5 stars, 23,458 ratings",
+          "url": "https://www.amazon.com/dp/B016NRXO06?tag=kim09f4-20"
+        },
+        "note": "The NOSCA9 Deep Pore Cleansing Foam is the 150ml white-clay cleanser FATION makes for clogged pores on sensitive skin. COSRX Low pH Good Morning Gel Face Cleanser — 5.07 fl oz is the $1.99-cheaper gentle gel cleanser in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a gentle low-pH gel cleanser for daily use on sensitive skin · Diff: FATION is a 150ml white-clay cleansing foam for clogged pores, the dupe is COSRX's 5.07 fl oz Low pH Good Morning Gel Cleanser",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "PHA/LHA soothing toner",
+        "original": {
+          "brand": "FATION",
+          "name": "NOSCA9 Soothing Toner S — 6.76 Fl Oz (200ml)",
+          "query": "fation nosca9 soothing toner s",
+          "price": 9.99,
+          "src": "amazon.com US$9.99 (Jan 1, 2027); 4.4 stars, 38 ratings",
+          "url": "https://www.amazon.com/dp/B0CJ5DHSBM?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "THAYERS",
+          "name": "Milky Hydrating Face Toner with Snow Mushroom — 3 Fl Oz",
+          "price": 4.49,
+          "retailer": "amazon",
+          "query": "thayers milky hydrating toner",
+          "src": "amazon.com US$4.49 (Jan 1, 2027); 4.6 stars, 8,287 ratings",
+          "url": "https://www.amazon.com/dp/B0BS1RKKHW?tag=kim09f4-20"
+        },
+        "note": "The NOSCA9 Soothing Toner S is the 200ml toner that starts the routine, with 2% PHA and LHA for gentle exfoliation plus centella to calm. THAYERS Milky Hydrating Face Toner with Snow Mushroom — 3 Fl Oz is the $5.50-cheaper hydrating toner in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a milky hydrating toner for sensitive skin · Diff: FATION is a 200ml 2% PHA and LHA exfoliating toner, the dupe is THAYERS' 3 fl oz Milky Hydrating toner with snow mushroom",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "THE FACE SHOP — Rice Ceramide & Dr. Belmeur line (January 2027)",
+    "shopQuery": {
+      "amazon": "the face shop rice ceramide",
+      "yesstyle": "the face shop",
+      "stylevana": "the face shop"
+    },
+    "eyebrow": "K-Beauty Rice Barrier",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "the-face-shop",
+      "rice",
+      "ceramide",
+      "dr-belmeur",
+      "niacinamide",
+      "korean-skincare"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "calm",
+      "fresh"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "dryness",
+      "dullness",
+      "texture",
+      "dark-spots"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "the-face-shop-rice-ceramide-belmeur-edit",
+    "title": "The Face Shop Rice Ceramide Edit: Rice Toner, Emulsion, Cream & Chia Seed Lotion + Dr. Belmeur Glow Serum",
+    "image": "assets/img/look-the-face-shop-rice-ceramide-belmeur-edit.jpg",
+    "alt": "The Face Shop Rice Ceramide routine: Moisturizing Toner, Moisturizing Emulsion, Moisturizing Cream, Chia Seed Hydro Lotion, Dr. Belmeur Niacinamide/TXA Glow Serum and Dr. Belmeur AHA/PHA Exfoliating Toner",
+    "credit": "THE FACE SHOP — Rice Ceramide Moisturizing Toner, Emulsion, Cream, Chia Seed Hydro Lotion & Dr. Belmeur Niacinamide/TXA Glow Serum and AHA/PHA Exfoliating Toner (product imagery via Amazon listings)",
+    "blurb": "The Face Shop's Rice Ceramide line is the drugstore rice-and-ceramide routine that has stayed on K-beauty shelves for years: Rice Ceramide Moisturizing Toner 150ml ($14.00), Emulsion 150ml ($14.00), Cream 50ml ($16.00) and the Chia Seed Hydro Lotion 145ml ($17.00), plus two Dr. Belmeur picks — the Niacinamide/TXA Glow Serum 30ml ($14.35) and the AHA/PHA Exfoliating Toner 100ml ($13.30). The six come to about $89 at list and $61 with the dupes below.",
+    "items": [
+      {
+        "role": "Rice ceramide toner",
+        "original": {
+          "brand": "The Face Shop",
+          "name": "Rice Ceramide Moisturizing Toner — 5.0 fl. oz",
+          "query": "the face shop rice ceramide toner",
+          "price": 14.0,
+          "src": "amazon.com US$14.00 (Jan 1, 2027); 4.5 stars, 3,377 ratings",
+          "url": "https://www.amazon.com/dp/B00HV6TSP4?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "THAYERS",
+          "name": "Rose Petal Facial Toner — 12 oz",
+          "price": 10.99,
+          "retailer": "amazon",
+          "query": "thayers rose petal toner",
+          "src": "amazon.com US$10.99 (Jan 1, 2027); 4.7 stars, 153,506 ratings",
+          "url": "https://www.amazon.com/dp/B007HD570Q?tag=kim09f4-20"
+        },
+        "note": "The Face Shop's Rice Ceramide Moisturizing Toner is the milky rice-water toner that hydrates dry skin and preps it for the emulsion. THAYERS Rose Petal Facial Toner — 12 oz is the $3.01-cheaper hydrating toner in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a gentle hydrating toner that preps dry skin · Diff: The Face Shop is a 5 oz rice water and ceramide toner, the dupe is THAYERS' 12 oz Rose Petal toner with witch hazel and aloe",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Rice ceramide emulsion",
+        "original": {
+          "brand": "The Face Shop",
+          "name": "Rice Ceramide Moisturizing Emulsion — 5.0 fl. oz",
+          "query": "the face shop rice ceramide emulsion",
+          "price": 14.0,
+          "src": "amazon.com US$14.00 (Jan 1, 2027); 4.5 stars, 4,388 ratings",
+          "url": "https://www.amazon.com/dp/B007LGH1NA?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Simple",
+          "name": "Kind To Skin Hydrating Light Moisturiser — 125 ml",
+          "price": 7.41,
+          "retailer": "amazon",
+          "query": "simple hydrating light moisturiser",
+          "src": "amazon.com US$7.41 (Jan 1, 2027); 4.4 stars, 344 ratings",
+          "url": "https://www.amazon.com/dp/B01BKOG1B6?tag=kim09f4-20"
+        },
+        "note": "The Rice Ceramide Moisturizing Emulsion is the light lotion layer of the line, a 5 oz bottle of rice water and ceramide for daily moisture. Simple Kind To Skin Hydrating Light Moisturiser — 125 ml is the $6.59-cheaper hydrating emulsion in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a light hydrating lotion that softens dry skin · Diff: The Face Shop is a 5 oz rice ceramide emulsion, the dupe is Simple's 125ml Hydrating Light Moisturiser with glycerin and vitamin E",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Rice ceramide cream",
+        "original": {
+          "brand": "The Face Shop",
+          "name": "Rice Ceramide Moisturizing Cream — 1.69 fl. oz",
+          "query": "the face shop rice ceramide cream",
+          "price": 16.0,
+          "src": "amazon.com US$16.00 (Jan 1, 2027); 4.5 stars, 5,186 ratings",
+          "url": "https://www.amazon.com/dp/B077VHKVZG?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "SKIN Holy Hydration! Face Cream — 1.7 oz",
+          "price": 13.0,
+          "retailer": "amazon",
+          "query": "elf holy hydration face cream",
+          "src": "amazon.com US$13.00 (Jan 1, 2027); 4.6 stars, 23,019 ratings",
+          "url": "https://www.amazon.com/dp/B07ZQZVMRX?tag=kim09f4-20"
+        },
+        "note": "The Rice Ceramide Moisturizing Cream is the light 50ml cream that seals the rice routine for dry, rough skin. e.l.f. SKIN Holy Hydration! Face Cream — 1.7 oz is the $3.00-cheaper barrier moisturizer in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a lightweight barrier moisturizer with ceramides and peptides · Diff: The Face Shop is a 50ml rice water and ceramide cream, the dupe is e.l.f.'s 1.7 oz Holy Hydration! Face Cream with hyaluronic acid and peptides",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Chia seed hydro lotion",
+        "original": {
+          "brand": "The Face Shop",
+          "name": "Chia Seed Hydro Lotion — 4.9 Fl Oz",
+          "query": "the face shop chia seed hydro lotion",
+          "price": 17.0,
+          "src": "amazon.com US$17.00 (Jan 1, 2027); 4.6 stars, 607 ratings",
+          "url": "https://www.amazon.com/dp/B07WZT975L?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "CeraVe",
+          "name": "Daily Moisturizing Lotion — 12oz",
+          "price": 14.97,
+          "retailer": "amazon",
+          "query": "cerave daily moisturizing lotion",
+          "src": "amazon.com US$14.97 (Jan 1, 2027); 4.7 stars, 157,842 ratings",
+          "url": "https://www.amazon.com/dp/B000YJ2SLG?tag=kim09f4-20"
+        },
+        "note": "The Chia Seed Hydro Lotion is the Face Shop's lightweight daily lotion, a 4.9 oz bottle that hydrates without a sticky finish. CeraVe Daily Moisturizing Lotion — 12oz is the $2.03-cheaper daily moisturizing lotion in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a lightweight daily lotion for dry skin · Diff: The Face Shop is a 4.9 fl oz chia seed lotion, the dupe is CeraVe's 12 oz Daily Moisturizing Lotion with ceramides and hyaluronic acid",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Niacinamide TXA serum",
+        "original": {
+          "brand": "DR. BELMEUR",
+          "name": "Niacinamide/TXA Glow Serum — 1.01 fl oz",
+          "query": "dr belmeur niacinamide txa glow serum",
+          "price": 14.35,
+          "src": "amazon.com US$14.35 (Jan 1, 2027); 4.8 stars, 27 ratings",
+          "url": "https://www.amazon.com/dp/B0FPSMCC79?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Niacinamide Serum 10% — 1 fl oz",
+          "price": 5.97,
+          "retailer": "amazon",
+          "query": "good molecules niacinamide serum",
+          "src": "amazon.com US$5.97 (Jan 1, 2027); 4.6 stars, 14,691 ratings",
+          "url": "https://www.amazon.com/dp/B08R994Q1L?tag=kim09f4-20"
+        },
+        "note": "Dr. Belmeur's Niacinamide/TXA Glow Serum is the 30ml brightening serum that pairs niacinamide with tranexamic acid for uneven tone. Good Molecules Niacinamide Serum 10% — 1 fl oz is the $8.38-cheaper brightening serum in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a niacinamide serum that brightens uneven tone and dark spots · Diff: Dr. Belmeur pairs niacinamide with tranexamic acid in 30ml, the dupe is Good Molecules' 1 fl oz 10% Niacinamide Serum",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "AHA/PHA exfoliating toner",
+        "original": {
+          "brand": "DR. BELMEUR",
+          "name": "AHA/PHA Exfoliating Toner — 3.3 fl oz",
+          "query": "dr belmeur aha pha exfoliating toner",
+          "price": 13.3,
+          "src": "amazon.com US$13.30 (Jan 1, 2027); 4.5 stars, 24 ratings",
+          "url": "https://www.amazon.com/dp/B0FPSKTFSN?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Glycolic Acid 7% Exfoliating Toner — 100 ml",
+          "price": 9.0,
+          "retailer": "amazon",
+          "query": "the ordinary glycolic acid toner",
+          "src": "amazon.com US$9.00 (Jan 1, 2027); 4.7 stars, 75,803 ratings",
+          "url": "https://www.amazon.com/dp/B0DMTDN158?tag=kim09f4-20"
+        },
+        "note": "Dr. Belmeur's AHA/PHA Exfoliating Toner is the gentle acid toner that smooths rough texture for sensitive skin. The Ordinary Glycolic Acid 7% Exfoliating Toner — 100 ml is the $4.30-cheaper exfoliating toner in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: an acid toner that smooths texture and brightens · Diff: Dr. Belmeur uses a gentler AHA and PHA blend in 100ml, the dupe is The Ordinary's 100 ml Glycolic Acid 7% Exfoliating Toner",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "THE LAB by BLANC DOUX — Oligo Hyaluronic Acid line & Green Flavonoid pads (January 2027)",
+    "shopQuery": {
+      "amazon": "the lab by blanc doux",
+      "yesstyle": "the lab by blanc doux",
+      "stylevana": "the lab by blanc doux"
+    },
+    "eyebrow": "K-Beauty Hyaluronic Hydration",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "the-lab-by-blanc-doux",
+      "hyaluronic-acid",
+      "vegan",
+      "hydration",
+      "sensitive-skin",
+      "korean-skincare"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "calm",
+      "dewy"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "dryness",
+      "redness",
+      "sensitive"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "the-lab-by-blanc-doux-oligo-hyaluronic-edit",
+    "title": "THE LAB by BLANC DOUX Edit: Oligo Hyaluronic Deep Toner, Boosting Ampoule, Hydro Serum, Calming+ Cream & Toner Pads",
+    "image": "assets/img/look-the-lab-by-blanc-doux-oligo-hyaluronic-edit.jpg",
+    "alt": "THE LAB by BLANC DOUX vegan hyaluronic line: Oligo Hyaluronic Acid Deep Toner 200ml, Boosting Ampoule 30ml, Hydro Serum 50ml, Calming+ Cream 50ml, Green Flavonoid 2.5 Toner Pads 90 pads, Cleansing Foam 120ml and Watery Skin Mask 10 sheets",
+    "credit": "THE LAB by BLANC DOUX — Oligo Hyaluronic Acid Deep Toner, Boosting Ampoule, Hydro Serum, Calming+ Cream, Green Flavonoid 2.5 Toner Pads, Cleansing Foam & Watery Skin Mask (product imagery via Amazon listings)",
+    "blurb": "THE LAB by BLANC DOUX builds its vegan line on oligo hyaluronic acid: Oligo Hyaluronic Acid Deep Toner 200ml ($14.30), Boosting Ampoule 30ml ($14.40), Hydro Serum 50ml ($16.20), Calming+ Cream 50ml ($13.20), Green Flavonoid 2.5 Toner Pads 90 pads ($14.08), Cleansing Foam 120ml ($10.40) and the Watery Skin Mask 10 sheets ($17.40). The seven come to about $100 at list and $61 with the dupes below.",
+    "items": [
+      {
+        "role": "Hyaluronic acid toner",
+        "original": {
+          "brand": "THE LAB by BLANC DOUX",
+          "name": "Oligo Hyaluronic Acid Deep Toner — 6.76 fl oz",
+          "query": "the lab by blanc doux oligo hyaluronic deep toner",
+          "price": 14.3,
+          "src": "amazon.com US$14.30 (Jan 1, 2027); 4.3 stars, 146 ratings",
+          "url": "https://www.amazon.com/dp/B0CQQCRF2D?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Haruharu Wonder",
+          "name": "Black Rice Hyaluronic Toner — 5.07 fl. oz",
+          "price": 10.99,
+          "retailer": "amazon",
+          "query": "haruharu wonder black rice hyaluronic toner",
+          "src": "amazon.com US$10.99 (Jan 1, 2027); 4.7 stars, 5,054 ratings",
+          "url": "https://www.amazon.com/dp/B0971YC8W1?tag=kim09f4-20"
+        },
+        "note": "THE LAB by BLANC DOUX's Oligo Hyaluronic Acid Deep Toner is the 200ml vegan toner that layers lightweight hydration on dry skin. Haruharu Wonder Black Rice Hyaluronic Toner — 5.07 fl. oz is the $3.31-cheaper hyaluronic toner in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a hyaluronic acid toner that layers lightweight hydration · Diff: THE LAB is a 200ml vegan oligo hyaluronic toner, the dupe is Haruharu Wonder's 150ml Black Rice Hyaluronic Toner for sensitive skin",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Hyaluronic boosting ampoule",
+        "original": {
+          "brand": "THE LAB by BLANC DOUX",
+          "name": "Oligo Hyaluronic Acid Boosting Ampoule — 1.01 fl oz",
+          "query": "the lab by blanc doux boosting ampoule",
+          "price": 14.4,
+          "src": "amazon.com US$14.40 (Jan 1, 2027); 4.4 stars, 150 ratings",
+          "url": "https://www.amazon.com/dp/B07SDBX9LD?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Hyaluronic Acid 2% + B5 — 30ml",
+          "price": 9.9,
+          "retailer": "amazon",
+          "query": "the ordinary hyaluronic acid 2 b5",
+          "src": "amazon.com US$9.90 (Jan 1, 2027); 4.7 stars, 46,028 ratings",
+          "url": "https://www.amazon.com/dp/B01MYEZPC8?tag=kim09f4-20"
+        },
+        "note": "The Oligo Hyaluronic Acid Boosting Ampoule is the 30ml serum step that boosts moisture before the cream. The Ordinary Hyaluronic Acid 2% + B5 — 30ml is the $4.50-cheaper hyaluronic serum in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a hyaluronic acid serum that plumps and hydrates · Diff: THE LAB is a 30ml vegan oligo hyaluronic ampoule, the dupe is The Ordinary's 30ml Hyaluronic Acid 2% + B5",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Hyaluronic gel cream",
+        "original": {
+          "brand": "THE LAB by BLANC DOUX",
+          "name": "Oligo Hyaluronic Acid Calming+ Cream — 1.69 fl oz",
+          "query": "the lab by blanc doux calming cream",
+          "price": 13.2,
+          "src": "amazon.com US$13.20 (Jan 1, 2027); 4.4 stars, 138 ratings",
+          "url": "https://www.amazon.com/dp/B07KGP9C56?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Simple",
+          "name": "Kind To Skin Replenishing Rich Moisturizer — 125 ml",
+          "price": 7.75,
+          "retailer": "amazon",
+          "query": "simple replenishing rich moisturizer",
+          "src": "amazon.com US$7.75 (Jan 1, 2027); 4.5 stars, 2,616 ratings",
+          "url": "https://www.amazon.com/dp/B005TI7L6O?tag=kim09f4-20"
+        },
+        "note": "The Oligo Hyaluronic Acid Calming+ Cream is the 50ml gel cream that calms and seals in moisture for sensitive skin. Simple Kind To Skin Replenishing Rich Moisturizer — 125 ml is the $5.45-cheaper moisturizing cream in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a gentle moisturizer for dry, sensitive skin · Diff: THE LAB is a 50ml hyaluronic calming cream, the dupe is Simple's 125ml Replenishing Rich Moisturizer",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Soothing toner pads",
+        "original": {
+          "brand": "THE LAB by BLANC DOUX",
+          "name": "Green Flavonoid 2.5 Toner Pads — 90 Count",
+          "query": "the lab by blanc doux green flavonoid toner pads",
+          "price": 14.08,
+          "src": "amazon.com US$14.08 (Jan 1, 2027); 4.2 stars, 92 ratings",
+          "url": "https://www.amazon.com/dp/B097PBBD2P?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Stridex",
+          "name": "XL Face Body Pads — 90 Ct",
+          "price": 8.22,
+          "retailer": "amazon",
+          "query": "stridex pads 90",
+          "src": "amazon.com US$8.22 (Jan 1, 2027); 4.6 stars, 2,881 ratings",
+          "url": "https://www.amazon.com/dp/B08SS4TL4P?tag=kim09f4-20"
+        },
+        "note": "The Green Flavonoid 2.5 Toner Pads are THE LAB's 90-count soothing pad for sensitive, easily flushed skin. Stridex XL Face Body Pads — 90 Ct is the $5.86-cheaper toner pads in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a 90-pad toner pad you swipe on daily · Diff: THE LAB pads are soaked in soothing green flavonoid essence for sensitive skin, the dupe is Stridex's 90-count salicylic acid pad for exfoliating",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Hyaluronic hydro serum",
+        "original": {
+          "brand": "THE LAB by BLANC DOUX",
+          "name": "Oligo Hyaluronic Acid Hydro Serum — 1.69 fl oz",
+          "query": "the lab by blanc doux hydro serum",
+          "price": 16.2,
+          "src": "amazon.com US$16.20 (Jan 1, 2027); 4.0 stars, 2 ratings",
+          "url": "https://www.amazon.com/dp/B0GGH3R24J?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Hyaluronic Acid Serum — 1 fl oz",
+          "price": 5.97,
+          "retailer": "amazon",
+          "query": "good molecules hyaluronic acid serum",
+          "src": "amazon.com US$5.97 (Jan 1, 2027); 4.7 stars, 19,672 ratings",
+          "url": "https://www.amazon.com/dp/B08TM8DLFJ?tag=kim09f4-20"
+        },
+        "note": "The Oligo Hyaluronic Acid Hydro Serum is the 50ml watery serum with aquaxyl that hydrates without stickiness. Good Molecules Hyaluronic Acid Serum — 1 fl oz is the $10.23-cheaper hydrating serum in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a watery hyaluronic serum that hydrates without stickiness · Diff: THE LAB is a 50ml aquaxyl and oligo hyaluronic serum, the dupe is Good Molecules' 1 fl oz Hyaluronic Acid Serum",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Hyaluronic cleansing foam",
+        "original": {
+          "brand": "THE LAB by BLANC DOUX",
+          "name": "Oligo Hyaluronic Acid Cleansing Foam — 4.06 fl oz",
+          "query": "the lab by blanc doux cleansing foam",
+          "price": 10.4,
+          "src": "amazon.com US$10.40 (Jan 1, 2027); 5.0 stars, 2 ratings",
+          "url": "https://www.amazon.com/dp/B0G7XGTMDK?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Aveeno",
+          "name": "Calm + Restore Nourishing Oat Face Cleanser — 7.8 fl. oz",
+          "price": 9.19,
+          "retailer": "amazon",
+          "query": "aveeno calm restore oat cleanser",
+          "src": "amazon.com US$9.19 (Jan 1, 2027); 4.5 stars, 10,588 ratings",
+          "url": "https://www.amazon.com/dp/B08BG5Y7FL?tag=kim09f4-20"
+        },
+        "note": "The Oligo Hyaluronic Acid Cleansing Foam is the vegan 120ml face wash that cleans without stripping sensitive skin. Aveeno Calm + Restore Nourishing Oat Face Cleanser — 7.8 fl. oz is the $1.21-cheaper gentle face cleanser in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a gentle everyday cleanser for sensitive skin · Diff: THE LAB is a 120ml vegan hyaluronic cleansing foam, the dupe is Aveeno's 7.8 fl oz Calm + Restore oat cleanser",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Hyaluronic daily sheet mask",
+        "original": {
+          "brand": "THE LAB by BLANC DOUX",
+          "name": "Oligo Hyaluronic Acid Watery Skin Mask — 10 Sheets",
+          "query": "the lab by blanc doux watery skin mask",
+          "price": 17.4,
+          "src": "amazon.com US$17.40 (Jan 1, 2027); 4.6 stars, 25 ratings",
+          "url": "https://www.amazon.com/dp/B0GGQH8SRY?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "EUNYUL",
+          "name": "Natural Mask Sheet — Pack of 10",
+          "price": 8.99,
+          "retailer": "amazon",
+          "query": "eunyul natural mask sheet 10",
+          "src": "amazon.com US$8.99 (Jan 1, 2027); 4.6 stars, 1,786 ratings",
+          "url": "https://www.amazon.com/dp/B09G6JHFD5?tag=kim09f4-20"
+        },
+        "note": "The Oligo Hyaluronic Acid Watery Skin Mask is the 10-sheet box THE LAB sells for a quick hydration boost. EUNYUL Natural Mask Sheet — Pack of 10 is the $8.41-cheaper daily sheet mask in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a 10-sheet box of hydrating Korean daily masks · Diff: THE LAB masks are soaked in oligo hyaluronic acid, the dupe is EUNYUL's 10-pack of assorted natural sheet masks",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Yeji (ITZY)",
+    "show": "Instagram Post",
+    "episode": "Yeji (ITZY) snowy-day Instagram photos — December 28, 2026 · TREEMINGBIRD Essential Fur Half Coat",
+    "shopQuery": {
+      "amazon": "brown faux fur coat women",
+      "yesstyle": "faux fur coat"
+    },
+    "eyebrow": "K-Idol Fur Coat Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "itzy",
+      "yeji",
+      "faux-fur",
+      "fur-coat",
+      "half-coat",
+      "brown",
+      "winter",
+      "cozy"
+    ],
+    "styles": [
+      "cozy",
+      "elegant"
+    ],
+    "mood": [
+      "cozy",
+      "elegant"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday",
+      "date"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Yeji",
+    "section": "fashion",
+    "slug": "yeji-itzy-treemingbird-essential-fur-half-coat",
+    "title": "Yeji's TREEMINGBIRD Essential Fur Half Coat: The Taupe Faux Fur Winter Coat for Less",
+    "image": "assets/img/look-yeji-itzy-treemingbird-essential-fur-half-coat.jpg",
+    "alt": "Yeji of ITZY in the taupe-brown TREEMINGBIRD Essential Fur Half Coat in her snowy-day Instagram photos, December 28, 2026",
+    "credit": "READY TO FASHION — Yeji's TREEMINGBIRD Essential Fur Half Coat (readytofashion.com) · TREEMINGBIRD official store (treemingbird.com)",
+    "blurb": "In her December 28 snowy-day Instagram photos Yeji wore TREEMINGBIRD's Essential Fur Half Coat (₩429,000, ≈$310.87), a taupe-brown curly pile fur coat with a round collar, patch pockets and hidden hook closures. The coat comes to about $311 at list and $51 with the dupe below.",
+    "items": [
+      {
+        "role": "Taupe curly fur half coat",
+        "original": {
+          "brand": "TREEMINGBIRD",
+          "name": "Essential Fur Half Coat",
+          "query": "treemingbird essential fur half coat",
+          "price": 310.87,
+          "src": "readytofashion.com / TREEMINGBIRD, ₩429,000 (≈US$310.87 @ ₩1,380/$)",
+          "officialUrl": "https://treemingbird.com/product/detail.html?product_no=3371&cate_no=1&display_group=6"
+        },
+        "dupe": {
+          "brand": "PRETTYGARDEN",
+          "name": "Women's Winter Cropped Faux Fur Coats — Brown",
+          "query": "brown faux fur coat women",
+          "price": 50.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$50.99 (Jan 1, 2027); 4.5 stars, 867 ratings",
+          "url": "https://www.amazon.com/dp/B0FCM45V6K?tag=kim09f4-20"
+        },
+        "note": "In the snow on December 28 Yeji wore TREEMINGBIRD's Essential Fur Half Coat — a taupe-brown curly pile fur coat with a round collar, patch pockets and hidden hook closures that ends at the hip. PRETTYGARDEN Women's Winter Cropped Faux Fur Coats — Brown is the $259.88-cheaper faux fur half coat in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a brown curly pile faux fur coat with a round collar and patch pockets · Diff: TREEMINGBIRD is a hip-length half coat in taupe-brown with hidden hook closures, the dupe is PRETTYGARDEN's cropped dark-brown shaggy faux fur coat",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Carmen (Hearts2Hearts)",
+    "show": "Magazine Photoshoot",
+    "episode": "Carmen (Hearts2Hearts) News1 interview photoshoot — December 30, 2026 · SINOON Puffed Raglan Knit Pink",
+    "shopQuery": {
+      "amazon": "pink puff sleeve knit top",
+      "yesstyle": "puff sleeve knit"
+    },
+    "eyebrow": "K-Idol Pink Knit Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "hearts2hearts",
+      "carmen",
+      "knit",
+      "puff-sleeve",
+      "pink",
+      "bow",
+      "winter",
+      "valentine"
+    ],
+    "styles": [
+      "cozy",
+      "elegant",
+      "sweet"
+    ],
+    "mood": [
+      "soft",
+      "sweet"
+    ],
+    "season": [
+      "winter",
+      "spring"
+    ],
+    "occasion": [
+      "everyday",
+      "date"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Carmen",
+    "section": "fashion",
+    "slug": "carmen-hearts2hearts-sinoon-puffed-raglan-knit-pink",
+    "title": "Carmen's SINOON Puffed Raglan Knit: The Blush Pink Puff-Sleeve Top for Less",
+    "image": "assets/img/look-carmen-hearts2hearts-sinoon-puffed-raglan-knit-pink.jpg",
+    "alt": "Carmen of Hearts2Hearts in the blush pink SINOON Puffed Raglan Knit with puffed short sleeves and a ribbon bow, News1 interview photoshoot December 30, 2026",
+    "credit": "READY TO FASHION — Carmen's SINOON Puffed Raglan Knit Pink (readytofashion.com) · SINOON official store (sinoon.co.kr)",
+    "blurb": "In the News1 interview photos released on December 30 Carmen wore SINOON's Puffed Raglan Knit in pink (₩128,000, ≈$92.75), a soft blush knit with puffed short raglan sleeves and a ribbon bow at the neckline. The knit comes to about $93 at list and $27 with the dupe below.",
+    "items": [
+      {
+        "role": "Blush pink puffed-sleeve knit",
+        "original": {
+          "brand": "SINOON",
+          "name": "Puffed Raglan Knit — Pink",
+          "query": "sinoon puffed raglan knit pink",
+          "price": 92.75,
+          "src": "readytofashion.com / SINOON, ₩128,000 (≈US$92.75 @ ₩1,380/$)",
+          "officialUrl": "https://sinoon.co.kr/product/puffed-raglan-knit-pink/7376/"
+        },
+        "dupe": {
+          "brand": "PRETTYGARDEN",
+          "name": "Women's Puff Short Sleeve Sweater — Pink",
+          "query": "pink puff sleeve knit top",
+          "price": 26.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$26.99 (Jan 1, 2027); 4.5 stars, 611 ratings",
+          "url": "https://www.amazon.com/dp/B0FP4QLQ8Z?tag=kim09f4-20"
+        },
+        "note": "In the News1 interview photos released on December 30 Carmen wore SINOON's Puffed Raglan Knit in pink — a soft blush knit with puffed short raglan sleeves and a ribbon bow tied at the neckline. PRETTYGARDEN Women's Puff Short Sleeve Sweater — Pink is the $65.76-cheaper pink puffed-sleeve knit in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a soft pastel-pink knit top with puffed short sleeves · Diff: SINOON is a blush knit with puffed raglan sleeves and a small bow at the neckline, the dupe is PRETTYGARDEN's pink puff-sleeve sweater with a plain crew neck",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Kim Hye-yoon",
+    "show": "Instagram Story",
+    "episode": "Kim Hye-yoon in a Good Partner 2 team photo on Instagram Story — December 30, 2026 · KODAK APPAREL Brownie Semi-Crop Short Down Jacket Light Green",
+    "shopQuery": {
+      "amazon": "light green puffer jacket women cropped",
+      "yesstyle": "cropped puffer jacket"
+    },
+    "eyebrow": "K-Idol Puffer Edit",
+    "cat": "idol",
+    "tags": [
+      "actress",
+      "kim-hyeyoon",
+      "good-partner-2",
+      "puffer",
+      "down-jacket",
+      "light-green",
+      "olive",
+      "winter",
+      "cropped"
+    ],
+    "styles": [
+      "casual",
+      "cozy"
+    ],
+    "mood": [
+      "casual",
+      "cozy"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday",
+      "travel"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Hye-yoon",
+    "section": "fashion",
+    "slug": "kim-hyeyoon-kodak-apparel-brownie-semi-crop-short-down-jacket-light-green",
+    "title": "Kim Hye-yoon's KODAK APPAREL Short Down Jacket: The Light Green Crop Puffer for Less",
+    "image": "assets/img/look-kim-hyeyoon-kodak-apparel-brownie-semi-crop-short-down-jacket-light-green.jpg",
+    "alt": "Kim Hye-yoon in the light green KODAK APPAREL Brownie Semi-Crop Short Down Jacket in a Good Partner 2 team photo on Instagram Story, December 30, 2026",
+    "credit": "READY TO FASHION — Kim Hye-yoon's KODAK APPAREL Brownie Semi-Crop Short Down Jacket Light Green (readytofashion.com) · KODAK APPAREL official brand store (brand.naver.com/kodakapparel)",
+    "blurb": "In a December 30 Good Partner 2 team photo on Instagram Story after a theatre outing, Kim Hye-yoon wore KODAK APPAREL's Brownie Semi-Crop Short Down Jacket in light green (₩379,000, ≈$274.64), a sage-olive cropped puffer with a high stand collar and brown trim at the hem and cuffs. The jacket comes to about $275 at list and $50 with the dupe below.",
+    "items": [
+      {
+        "role": "Light green semi-crop short down jacket",
+        "original": {
+          "brand": "KODAK APPAREL",
+          "name": "Brownie Semi-Crop Short Down Jacket — Light Green",
+          "query": "kodak apparel brownie semi crop short down jacket light green",
+          "price": 274.64,
+          "src": "readytofashion.com / KODAK APPAREL, ₩379,000 (≈US$274.64 @ ₩1,380/$)",
+          "officialUrl": "https://brand.naver.com/kodakapparel/products/12422759745"
+        },
+        "dupe": {
+          "brand": "Steve Madden",
+          "name": "Cropped Puffer Jacket — Olive Green",
+          "query": "light green puffer jacket women cropped",
+          "price": 49.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$49.99 (Jan 1, 2027); 4.4 stars, 234 ratings",
+          "url": "https://www.amazon.com/dp/B0F3DYTZQN?tag=kim09f4-20"
+        },
+        "note": "In a Good Partner 2 team photo shared on Instagram Story after a theatre outing on December 30, Kim Hye-yoon wore KODAK APPAREL's Brownie Semi-Crop Short Down Jacket in light green — a sage-olive cropped puffer with a high stand collar and brown trim at the hem and cuffs. Steve Madden Cropped Puffer Jacket — Olive Green is the $224.65-cheaper cropped short down jacket in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a cropped padded down jacket with a stand collar · Diff: KODAK APPAREL is a sage light-green semi-crop down jacket with contrast brown trim, the dupe is Steve Madden's cropped puffer in olive green",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Asa (BABYMONSTER)",
+    "show": "Ad Campaign",
+    "episode": "Asa (BABYMONSTER) in the OPPO Reno17 campaign photos — December 28, 2026 · EUCT High Neck Curved Hood Zip Up Ivory",
+    "shopQuery": {
+      "amazon": "cream zip up hoodie women",
+      "yesstyle": "zip up hoodie"
+    },
+    "eyebrow": "K-Idol Cozy Hoodie Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "babymonster",
+      "asa",
+      "hoodie",
+      "zip-up",
+      "ivory",
+      "cream",
+      "winter",
+      "cozy"
+    ],
+    "styles": [
+      "cozy",
+      "casual"
+    ],
+    "mood": [
+      "cozy",
+      "casual"
+    ],
+    "season": [
+      "winter",
+      "spring"
+    ],
+    "occasion": [
+      "everyday",
+      "airport"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Asa",
+    "section": "fashion",
+    "slug": "asa-babymonster-euct-high-neck-curved-hood-zip-up-ivory",
+    "title": "Asa's EUCT High Neck Hood Zip-Up: The Ivory Hoodie Jacket for Less",
+    "image": "assets/img/look-asa-babymonster-euct-high-neck-curved-hood-zip-up-ivory.jpg",
+    "alt": "Asa of BABYMONSTER in the ivory EUCT High Neck Curved Hood Zip Up in the OPPO Reno17 campaign photos, December 28, 2026",
+    "credit": "READY TO FASHION — Asa's EUCT High Neck Curved Hood Zip Up Ivory (readytofashion.com) · EUCT official store (euct.kr)",
+    "blurb": "In the OPPO Reno17 campaign photos released on December 28 Asa of BABYMONSTER wore EUCT's High Neck Curved Hood Zip Up in ivory (₩102,400, ≈$74.20), a fitted ivory hoodie with a high neck, snap buttons and a curved zip front. The jacket comes to about $74 at list and $16 with the dupe below.",
+    "items": [
+      {
+        "role": "Ivory high-neck hood zip-up",
+        "original": {
+          "brand": "EUCT",
+          "name": "High Neck Curved Hood Zip Up — Ivory",
+          "query": "euct high neck curved hood zip up ivory",
+          "price": 74.2,
+          "src": "readytofashion.com / EUCT, ₩102,400 (≈US$74.20 @ ₩1,380/$)",
+          "officialUrl": "https://euct.kr/product/high-neck-curved-hoodie-zip-up-ivory/181/category/45/display/1/"
+        },
+        "dupe": {
+          "brand": "Amazon Essentials",
+          "name": "Women's Midweight Fleece Full-Zip Hoodie — Beige",
+          "query": "cream zip up hoodie women",
+          "price": 15.9,
+          "retailer": "amazon",
+          "src": "amazon.com US$15.90 (Jan 1, 2027); 4.4 stars, 14,370 ratings",
+          "url": "https://www.amazon.com/dp/B07BJ8GVHQ?tag=kim09f4-20"
+        },
+        "note": "In the OPPO Reno17 campaign photos released on December 28 Asa wore EUCT's High Neck Curved Hood Zip Up in ivory — a fitted ivory hoodie with a high neck, snap buttons down the front and a curved zip. Amazon Essentials Women's Midweight Fleece Full-Zip Hoodie — Beige is the $58.30-cheaper ivory hood zip-up in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a cream full-zip hoodie you can layer under a coat · Diff: EUCT is an ivory high-neck hooded zip-up with snap buttons down the front, the dupe is Amazon Essentials' beige midweight fleece full-zip hoodie",
+        "checkedAt": "Checked Jan 2027"
       }
     ]
   }
