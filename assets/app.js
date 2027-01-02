@@ -2769,7 +2769,7 @@ const LOOKS = [
       postUrl: "https://www.youtube.com/watch?v=lXWJ6xY14x0"
     },
     blurb:
-      "Jennie's off-duty formula: a cream cardigan that looks like cashmere, black wide trousers and one small bag doing the work of the whole outfit. The CHANEL 25 campaign is the original. Every piece but the bag it copies comes in under $390, and the whole dupe set is $126.",
+      "Jennie's off-duty formula: a cream cardigan that looks like cashmere, black wide trousers and one small bag doing the work of the whole outfit. The CHANEL 25 campaign is the original. Every piece but the bag it copies comes in under $390, and the whole dupe set is $96.98.",
     items: [
       {
         role: "Cashmere cardigan",
