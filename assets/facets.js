@@ -34,7 +34,7 @@ window.SEOUL_EDIT_FACETS = {
           "key": "street",
           "label": "Seoul Street",
           "url": "style/street.html",
-          "count": 45
+          "count": 46
         },
         {
           "key": "cozy",
@@ -52,19 +52,19 @@ window.SEOUL_EDIT_FACETS = {
           "key": "winter",
           "label": "Winter",
           "url": "style/winter.html",
-          "count": 222
+          "count": 232
         },
         {
           "key": "fall",
           "label": "Fall",
           "url": "style/fall.html",
-          "count": 98
+          "count": 103
         },
         {
           "key": "spring",
           "label": "Spring",
           "url": "style/spring.html",
-          "count": 21
+          "count": 24
         },
         {
           "key": "summer",
@@ -82,13 +82,13 @@ window.SEOUL_EDIT_FACETS = {
           "key": "dryness",
           "label": "Dryness & Hydration",
           "url": "beauty/concern/dryness.html",
-          "count": 124
+          "count": 130
         },
         {
           "key": "sensitive",
           "label": "Redness & Sensitivity",
           "url": "beauty/concern/sensitive.html",
-          "count": 56
+          "count": 58
         },
         {
           "key": "brightening",

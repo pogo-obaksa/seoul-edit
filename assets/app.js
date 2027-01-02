@@ -77,7 +77,7 @@
 const PRICE_CHECKED = "18 December 2026";
 
 /* cache-busting version for look photographs (bump when an image changes) */
-const ASSET_V = "20270102c";
+const ASSET_V = "20270102d";
 const lookImageUrl = (path) => `${path}?v=${ASSET_V}`;
 
 /* ----------------------------------------------------- affiliate plumbing
@@ -47563,6 +47563,1571 @@ const LOOKS = [
         "note": "In the OPPO Reno17 campaign photos released on December 28 Asa wore EUCT's High Neck Curved Hood Zip Up in ivory — a fitted ivory hoodie with a high neck, snap buttons down the front and a curved zip. Amazon Essentials Women's Midweight Fleece Full-Zip Hoodie — Beige is the $58.30-cheaper ivory hood zip-up in this edit.",
         "matchScore": "80% Style Match",
         "compareNote": "Same: a cream full-zip hoodie you can layer under a coat · Diff: EUCT is an ivory high-neck hooded zip-up with snap buttons down the front, the dupe is Amazon Essentials' beige midweight fleece full-zip hoodie",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "Director Pi",
+    "show": "Creator Video",
+    "episode": "Director Pi (디렉터파이) — 2026 연말결산 뷰티 어워드 (YouTube, Dec 28 2026)",
+    "shopQuery": {
+      "amazon": "korean skincare makeup",
+      "yesstyle": "korean skincare",
+      "stylevana": "korean skincare"
+    },
+    "eyebrow": "Creator Picks",
+    "cat": "creator",
+    "tags": [
+      "creator",
+      "kbeauty",
+      "skincare",
+      "makeup",
+      "2026-awards",
+      "year-end",
+      "korean-skincare",
+      "retinol",
+      "lip-gloss",
+      "korean-makeup"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "calm",
+      "elegant"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "dullness",
+      "dryness",
+      "fine-lines",
+      "pores"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "section": "creator",
+    "cardLabel": "Director Pi",
+    "slug": "creator-director-pi-2026-beauty-awards-winners",
+    "title": "Director Pi's 2026 Beauty Awards: 8 Winning K-Beauty Picks (COSRX, S.NATURE, By Wishtrend, Bring Green & HERA)",
+    "image": "assets/img/look-creator-director-pi-2026-beauty-awards-winners.jpg",
+    "alt": "Director Pi's 2026 Beauty Award winners on Amazon US: S.NATURE Aqua Oasis Pante-Allan Calming Pad, DERMAFIX Real Collagen Mask, COSRX The Ceramide Skin Barrier Moisturizer, BY WISHTREND Vitamin A-mazing Retinal & Bakuchiol Night Cream, BRING GREEN Tea Tree CICA Facial Sun Cushion, ETUDE Curl Fix Waterproof Mascara, CLIO Sharp So Simple Waterproof Pencil Liner 001 Black and HERA SEOULISTA Sensual Nude Lip Gloss 422 Lingerie",
+    "credit": "Director Pi (디렉터파이) — 2026 연말결산 뷰티 어워드 (YouTube) · product imagery via Amazon listings",
+    "referenceLook": {
+      "platform": "youtube",
+      "handle": "@director_pihyunjung",
+      "caption": "Director Pi tested over 1,000 cosmetics in 2026 and named one winner per category in her December 28 Beauty Awards: the S.NATURE Aqua Oasis Pante-Allan Calming Pad (hydrating toner pad), DERMAFIX Perfect Performance Real Collagen Mask (mask pack), COSRX The Ceramide Skin Barrier Moisturizer (top barrier cream), By Wishtrend Vitamin A-mazing Bakuchiol Night Cream (high-strength retinal), Bring Green Tea Tree Cica Tone-Up Sun Cushion (mineral sun cushion), Etude Curl Fix Mascara (mascara), Clio Sharp So Simple Waterproof Pencil Liner (eyeliner) and HERA Sensual Nude Gloss (lip gloss), among winners in every skincare, sun care, cleansing, hair, body and makeup category.",
+      "embedUrl": "https://www.youtube.com/embed/4U6qOXgamDw",
+      "postUrl": "https://www.youtube.com/watch?v=4U6qOXgamDw"
+    },
+    "blurb": "In her December 28 year-end Beauty Awards Director Pi picks one winner per category from the more than 1,000 products she tested in 2026. Eight of her winners are on Amazon US: S.NATURE Aqua Oasis Pante-Allan Calming Pad ($20.49), DERMAFIX Real Collagen Mask ($18.74), COSRX The Ceramide Skin Barrier Moisturizer ($23.00), By Wishtrend Vitamin A-mazing Retinal & Bakuchiol Night Cream ($29.90), Bring Green Tea Tree Cica Facial Sun Cushion ($22.99), ETUDE Curl Fix Waterproof Mascara ($15.99), CLIO Sharp So Simple Waterproof Pencil Liner ($10.90) and HERA SEOULISTA Sensual Nude Lip Gloss #422 Lingerie ($34.99). The eight come to about $177 at list and $87 with the dupes below.",
+    "items": [
+      {
+        "role": "Calming toner pad",
+        "original": {
+          "brand": "S.NATURE",
+          "name": "Aqua Oasis Pante-Allan Calming Pad — 60 pads, 190ml",
+          "query": "s nature aqua oasis panthe allan calming pad",
+          "price": 20.49,
+          "src": "amazon.com US$20.49 (Jan 2, 2027); 4.4 stars, 57 ratings",
+          "url": "https://www.amazon.com/dp/B0D45CVWXV?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Madagascar Centella Quick Calming Pad — 70 count",
+          "price": 16.61,
+          "retailer": "amazon",
+          "query": "skin1004 madagascar centella quick calming pad",
+          "src": "amazon.com US$16.61 (Jan 2, 2027); 4.5 stars, 1,252 ratings",
+          "url": "https://www.amazon.com/dp/B09NNBKF15?tag=kim09f4-20"
+        },
+        "note": "Director Pi's top pick for a hydrating, soothing toner pad is S.NATURE's Aqua Oasis Pante-Allan Calming Pad, 60 pads soaked in a hyaluronic-acid and 3% panthenol formula. SKIN1004 Madagascar Centella Quick Calming Pad — 70 count is the $3.88-cheaper toner pad in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a calming cotton toner pad with panthenol and hyaluronic acid · Diff: S.NATURE is a 60-pad jar with 3% panthenol and hyaluronic acid, the dupe is SKIN1004's 70-pad Madagascar Centella Quick Calming pad with centella asiatica",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Collagen hydrogel mask",
+        "original": {
+          "brand": "DERMAFIX",
+          "name": "Real Collagen Mask — 500DA collagen hydrogel, pack of 4",
+          "query": "dermafix real collagen mask",
+          "price": 18.74,
+          "src": "amazon.com US$18.74 (Jan 2, 2027); 4.2 stars, 34 ratings",
+          "url": "https://www.amazon.com/dp/B0HCW67JYS?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "TEAWOO",
+          "name": "Bio-Collagen Facial Mask — 8 sheets",
+          "price": 9.99,
+          "retailer": "amazon",
+          "query": "bio collagen facial mask hydrogel",
+          "src": "amazon.com US$9.99 (Jan 2, 2027); 4.6 stars, 570 ratings",
+          "url": "https://www.amazon.com/dp/B0GK1WLZBH?tag=kim09f4-20"
+        },
+        "note": "Her year-end best mask pack is DERMAFIX's Perfect Performance Real Collagen Mask, a 500-dalton collagen hydrogel sheet she leaves on for 30 minutes to an hour for elasticity and glow. TEAWOO Bio-Collagen Facial Mask — 8 sheets is the $8.75-cheaper collagen hydrogel mask in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a collagen hydrogel sheet mask for elasticity and glow · Diff: DERMAFIX is a 500DA collagen hydrogel mask sold in a 4-pack, the dupe is TEAWOO's Bio-Collagen hydrogel sheet mask in an 8-pack",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Ceramide barrier cream",
+        "original": {
+          "brand": "COSRX",
+          "name": "The Ceramide Skin Barrier Moisturizer — 2.70 fl oz (80ml)",
+          "query": "cosrx the ceramide skin barrier moisturizer",
+          "price": 23.0,
+          "src": "amazon.com US$23.00 (Jan 2, 2027); 4.7 stars, 1,854 ratings",
+          "url": "https://www.amazon.com/dp/B0DYNQ393Y?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "CeraVe",
+          "name": "Moisturizing Cream — 8 oz",
+          "price": 13.52,
+          "retailer": "amazon",
+          "query": "cerave moisturizing cream",
+          "src": "amazon.com US$13.52 (Jan 2, 2027); 4.7 stars, 151,079 ratings",
+          "url": "https://www.amazon.com/dp/B087GNBPXT?tag=kim09f4-20"
+        },
+        "note": "The top barrier cream in her awards is COSRX's The Ceramide Skin Barrier Moisturizer with 3.5% ceramide, which she recommends for dry to combination skin and for the whole family. CeraVe Moisturizing Cream — 8 oz is the $9.48-cheaper ceramide moisturizer in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a ceramide barrier moisturizer for dry, flaky skin · Diff: COSRX is a lightweight 80ml cream with 3.5% ceramide, the dupe is CeraVe's 8 oz Moisturizing Cream with three ceramides and hyaluronic acid",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Retinal night cream",
+        "original": {
+          "brand": "BY WISHTREND",
+          "name": "Vitamin A-mazing Retinal & Bakuchiol Night Cream — 1.05 oz",
+          "query": "by wishtrend vitamin a-mazing retinal bakuchiol night cream",
+          "price": 29.9,
+          "src": "amazon.com US$29.90 (Jan 2, 2027); 4.4 stars, 713 ratings",
+          "url": "https://www.amazon.com/dp/B09S9SNFN6?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Gentle Retinol Cream — 1 fl oz",
+          "price": 7.97,
+          "retailer": "amazon",
+          "query": "good molecules gentle retinol cream",
+          "src": "amazon.com US$7.97 (Jan 2, 2027); 4.6 stars, 11,283 ratings",
+          "url": "https://www.amazon.com/dp/B09BST7MMP?tag=kim09f4-20"
+        },
+        "note": "Her top pick for a high-strength retinal is By Wishtrend's Vitamin A-mazing Bakuchiol Night Cream, 0.03% retinal with 1% bakuchiol. Good Molecules Gentle Retinol Cream — 1 fl oz is the $21.93-cheaper retinal night cream in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a night cream that pairs a retinoid with bakuchiol for fine lines · Diff: By Wishtrend pairs 0.03% retinal with 1% bakuchiol in a 30ml night cream, the dupe is Good Molecules' 30ml Gentle Retinol Cream with a lower-strength retinol",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Mineral sun cushion",
+        "original": {
+          "brand": "BRING GREEN",
+          "name": "Tea Tree CICA Facial Sun Cushion SPF 50+ PA++++ — 15g",
+          "query": "bring green tea tree cica tone up sun cushion",
+          "price": 22.99,
+          "src": "amazon.com US$22.99 (Jan 2, 2027); 3.8 stars, 112 ratings",
+          "url": "https://www.amazon.com/dp/B0F1X19H5Y?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SCINIC",
+          "name": "Enjoy All Round Airy Sun Cushion EX SPF50+ PA++++ — 25g",
+          "price": 15.95,
+          "retailer": "amazon",
+          "query": "scinic enjoy all round airy sun cushion ex",
+          "src": "amazon.com US$15.95 (Jan 2, 2027); 4.1 stars, 561 ratings",
+          "url": "https://www.amazon.com/dp/B09NQR3NH2?tag=kim09f4-20"
+        },
+        "note": "For a mineral sun cushion she chose Bring Green's Tea Tree Cica Tone-Up Sun Cushion, a zinc-oxide cushion that corrects redness, cools and washes off easily. SCINIC Enjoy All Round Airy Sun Cushion EX SPF50+ PA++++ — 25g is the $7.04-cheaper sun cushion in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a mineral zinc-oxide sun cushion in a portable pact · Diff: Bring Green is a 15g tea tree cica redness-correcting cushion, the dupe is SCINIC's 25g airy sun cushion EX with SPF50+ PA++++",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Curl-holding waterproof mascara",
+        "original": {
+          "brand": "ETUDE",
+          "name": "Curl Fix Waterproof Mascara — 0.27 fl oz, Black",
+          "query": "etude curl fix waterproof mascara",
+          "price": 15.99,
+          "src": "amazon.com US$15.99 (Jan 2, 2027); 3.9 stars, 7,595 ratings",
+          "url": "https://www.amazon.com/dp/B0CPYD5CFQ?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Maybelline",
+          "name": "Lash Sensational Sky High Waterproof Mascara — Very Black",
+          "price": 10.82,
+          "retailer": "amazon",
+          "query": "maybelline lash sensational sky high waterproof mascara",
+          "src": "amazon.com US$10.82 (Jan 2, 2027); 4.5 stars, 195,546 ratings",
+          "url": "https://www.amazon.com/dp/B08H46YXYH?tag=kim09f4-20"
+        },
+        "note": "ETUDE's Curl Fix Mascara is one of her two year-end best mascara picks for length and curl hold. Maybelline Lash Sensational Sky High Waterproof Mascara — Very Black is the $5.17-cheaper waterproof mascara in this edit.",
+        "matchScore": "82% Finish Match",
+        "compareNote": "Same: a waterproof mascara that holds a lash curl all day · Diff: ETUDE Curl Fix is an 8ml Korean waterproof mascara with a curl-fixing brush, the dupe is Maybelline's Lash Sensational Sky High Waterproof in Very Black",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Waterproof pencil eyeliner",
+        "original": {
+          "brand": "CLIO",
+          "name": "Sharp So Simple Waterproof Pencil Liner — 001 Black",
+          "query": "clio sharp so simple waterproof pencil liner",
+          "price": 10.9,
+          "src": "amazon.com US$10.90 (Jan 2, 2027); 4.2 stars, 612 ratings",
+          "url": "https://www.amazon.com/dp/B0CVQJYW9D?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f.",
+          "name": "No Budge Retractable Eyeliner — Black",
+          "price": 6.0,
+          "retailer": "amazon",
+          "query": "elf no budge retractable eyeliner",
+          "src": "amazon.com US$6.00 (Jan 2, 2027); 4.4 stars, 37,211 ratings",
+          "url": "https://www.amazon.com/dp/B07MWSXPT1?tag=kim09f4-20"
+        },
+        "note": "Her year-end best eyeliner is CLIO's Sharp So Simple Waterproof Pencil Liner, the 2mm ultra-slim pencil she says glides on smoothly and lasts. e.l.f. No Budge Retractable Eyeliner — Black is the $4.90-cheaper pencil eyeliner in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: an ultra-fine waterproof pencil eyeliner in black · Diff: CLIO is a 2mm retractable pencil liner, the dupe is e.l.f.'s No Budge Retractable Eyeliner in Black",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Sheer nude lip gloss",
+        "original": {
+          "brand": "HERA",
+          "name": "SEOULISTA Sensual Nude Lip Gloss — #422 Lingerie, 5g",
+          "query": "hera sensual nude gloss 422 lingerie",
+          "price": 34.99,
+          "src": "amazon.com US$34.99 (Jan 2, 2027); 4.6 stars, 467 ratings",
+          "url": "https://www.amazon.com/dp/B0BWF2XQ4B?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "NYX Professional Makeup",
+          "name": "Butter Gloss — Praline (Deep Nude)",
+          "price": 5.97,
+          "retailer": "amazon",
+          "query": "nyx butter gloss praline",
+          "src": "amazon.com US$5.97 (Jan 2, 2027); 4.5 stars, 126,335 ratings",
+          "url": "https://www.amazon.com/dp/B00ICU1JIC?tag=kim09f4-20"
+        },
+        "note": "She names HERA's Sensual Nude Gloss as the best lip gloss of 2026 for its natural glass shine and non-sticky feel, in the shade #422 Lingerie. NYX Professional Makeup Butter Gloss — Praline (Deep Nude) is the $29.02-cheaper lip gloss in this edit.",
+        "matchScore": "80% Shade Match",
+        "compareNote": "Same: a sheer nude lip gloss with a glassy, non-sticky finish · Diff: HERA #422 Lingerie is a 5g Korean lip gloss in a warm nude rose, the dupe is NYX Butter Gloss in Praline, a deep nude",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "NEOGEN Dermalogy — Bio-Peel, Real Ferment & Real Niacinamide line (January 2027)",
+    "shopQuery": {
+      "amazon": "neogen dermalogy",
+      "yesstyle": "neogen dermalogy",
+      "stylevana": "neogen"
+    },
+    "eyebrow": "K-Beauty Glass Skin Edit",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "neogen",
+      "ferment",
+      "niacinamide",
+      "peeling-pads",
+      "cleansing-oil",
+      "glass-skin",
+      "korean-skincare"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "calm",
+      "elegant"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "dullness",
+      "pores",
+      "texture",
+      "dryness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "neogen-dermalogy-wine-ferment-glass-skin-edit",
+    "title": "NEOGEN Dermalogy Edit: Bio-Peel Wine & Green Tea Pads, Real Ferment Essence, 15% Niacinamide Serum & Cleansing Oil",
+    "image": "assets/img/look-neogen-dermalogy-wine-ferment-glass-skin-edit.jpg",
+    "alt": "NEOGEN Dermalogy glass-skin line: Bio-Peel Gauze Peeling Wine 30 Count, Bio-Peel Gauze Peeling Green Tea 30 Count, Real Ferment Micro Essence 150ml, Real Ferment Micro Serum 30ml, Real 15% Niacinamide Serum 30ml and Calming Cleansing Oil 300ml",
+    "credit": "NEOGEN Dermalogy — Bio-Peel Gauze Peeling Wine & Green Tea, Real Ferment Micro Essence, Real Ferment Micro Serum, Real 15% Niacinamide Serum & Calming Cleansing Oil (product imagery via Amazon listings)",
+    "blurb": "NEOGEN Dermalogy is the Korean lab brand behind the three-layer Bio-Peel gauze pad and the fermented Real line: Bio-Peel Gauze Peeling Wine 30 Count ($18.09), Bio-Peel Gauze Peeling Green Tea 30 Count ($19.71), Real Ferment Micro Essence 150ml ($25.46), Real Ferment Micro Serum 30ml ($27.98), Real 15% Niacinamide Serum 30ml ($25.08) and Calming Cleansing Oil 300ml ($21.46). The six come to about $138 at list and $84 with the dupes below.",
+    "items": [
+      {
+        "role": "Wine gauze peeling pads",
+        "original": {
+          "brand": "NEOGEN Dermalogy",
+          "name": "Bio-Peel Gauze Peeling Wine — 30 Count",
+          "query": "neogen dermalogy bio-peel gauze peeling wine",
+          "price": 18.09,
+          "src": "amazon.com US$18.09 (Jan 2, 2027); 4.6 stars, 6,992 ratings",
+          "url": "https://www.amazon.com/dp/B019RTEKO6?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "THAYERS",
+          "name": "Exfoliating 2% AHA Toner Pads — 60 Ct",
+          "price": 9.12,
+          "retailer": "amazon",
+          "query": "thayers exfoliating 2% aha toner pads",
+          "src": "amazon.com US$9.12 (Jan 2, 2027); 4.7 stars, 968 ratings",
+          "url": "https://www.amazon.com/dp/B0G26M3ZCK?tag=kim09f4-20"
+        },
+        "note": "NEOGEN's Bio-Peel Gauze Peeling Wine is the three-layer gauze pad soaked in red wine and AHA/PHA that wipes off dead skin in one pass — 30 pads to a jar. THAYERS Exfoliating 2% AHA Toner Pads — 60 Ct is the $8.97-cheaper exfoliating pad in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a wine-toned exfoliating treatment pad for smoother, brighter skin · Diff: NEOGEN is a 30-count three-layer gauze pad with wine extract and AHA/PHA, the dupe is THAYERS' 60-count dual-sided 2% AHA toner pad",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Green tea gauze peeling pads",
+        "original": {
+          "brand": "NEOGEN Dermalogy",
+          "name": "Bio-Peel Gauze Peeling Green Tea — 30 Count",
+          "query": "neogen dermalogy bio-peel gauze peeling green tea",
+          "price": 19.71,
+          "src": "amazon.com US$19.71 (Jan 2, 2027); 4.6 stars, 6,992 ratings",
+          "url": "https://www.amazon.com/dp/B01GZ1QXAI?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SOME BY MI",
+          "name": "AHA BHA PHA 30 Days Miracle Truecica Clear Pad — 70 Pads",
+          "price": 18.1,
+          "retailer": "amazon",
+          "query": "some by mi aha bha pha 30 days miracle truecica clear pad",
+          "src": "amazon.com US$18.10 (Jan 2, 2027); 4.6 stars, 1,484 ratings",
+          "url": "https://www.amazon.com/dp/B085T6JWF6?tag=kim09f4-20"
+        },
+        "note": "The Green Tea version of the same Bio-Peel gauze pad adds green tea extract and PHA for a gentler exfoliating swipe on sensitive skin. SOME BY MI AHA BHA PHA 30 Days Miracle Truecica Clear Pad — 70 Pads is the $1.61-cheaper exfoliating pad in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a gentle AHA/BHA/PHA exfoliating pad for clear, smooth skin · Diff: NEOGEN is a 30-count green-tea gauze peeling pad, the dupe is SOME BY MI's 70-pad AHA BHA PHA 30 Days Miracle Truecica Clear Pad with centella",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Ferment first essence",
+        "original": {
+          "brand": "NEOGEN Dermalogy",
+          "name": "Real Ferment Micro Essence — 5.07 oz (150ml)",
+          "query": "neogen dermalogy real ferment micro essence",
+          "price": 25.46,
+          "src": "amazon.com US$25.46 (Jan 2, 2027); 4.6 stars, 1,787 ratings",
+          "url": "https://www.amazon.com/dp/B07QC67KY3?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SCINIC",
+          "name": "First Treatment Essence — 5 fl oz (150ml)",
+          "price": 17.9,
+          "retailer": "amazon",
+          "query": "scinic first treatment essence",
+          "src": "amazon.com US$17.90 (Jan 2, 2027); 4.0 stars, 11 ratings",
+          "url": "https://www.amazon.com/dp/B0CKYGRCK5?tag=kim09f4-20"
+        },
+        "note": "Real Ferment Micro Essence is NEOGEN's first-step ferment essence — 150ml of fermented filtrate that preps skin for the next steps and gives it a glassy glow. SCINIC First Treatment Essence — 5 fl oz (150ml) is the $7.56-cheaper ferment essence in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a first-step fermented essence for a glassy, hydrated glow · Diff: NEOGEN is a 150ml ferment essence in the Real Ferment Micro line, the dupe is SCINIC's 150ml First Treatment Essence",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Ferment repair serum",
+        "original": {
+          "brand": "NEOGEN Dermalogy",
+          "name": "Real Ferment Micro Serum — 1.01 oz (30ml)",
+          "query": "neogen dermalogy real ferment micro serum",
+          "price": 27.98,
+          "src": "amazon.com US$27.98 (Jan 2, 2027); 4.5 stars, 440 ratings",
+          "url": "https://www.amazon.com/dp/B0857ZSMV5?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "COSRX",
+          "name": "Snail Mucin 96% Repairing Face Serum — 3.38 Fl Oz",
+          "price": 18.99,
+          "retailer": "amazon",
+          "query": "cosrx snail mucin 96 repairing serum",
+          "src": "amazon.com US$18.99 (Jan 2, 2027); 4.6 stars, 111,017 ratings",
+          "url": "https://www.amazon.com/dp/B00PBX3L7K?tag=kim09f4-20"
+        },
+        "note": "The Real Ferment Micro Serum is the serum step of the line — 30ml of fermented filtrate and humectants for a plump, lit-from-within finish. COSRX Snail Mucin 96% Repairing Face Serum — 3.38 Fl Oz is the $8.99-cheaper repair serum in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a fermented K-beauty serum that plumps and repairs the skin barrier · Diff: NEOGEN is a 30ml fermented micro serum, the dupe is COSRX's 100ml Snail Mucin 96% Repairing Face Serum with snail secretion filtrate",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "15% niacinamide serum",
+        "original": {
+          "brand": "NEOGEN Dermalogy",
+          "name": "Real 15% Niacinamide Serum — 1.01 oz (30ml)",
+          "query": "neogen dermalogy real 15% niacinamide serum",
+          "price": 25.08,
+          "src": "amazon.com US$25.08 (Jan 2, 2027); 4.5 stars, 254 ratings",
+          "url": "https://www.amazon.com/dp/B0B8MVX1PS?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Niacinamide 10% + Zinc 1% — 30ml",
+          "price": 6.0,
+          "retailer": "amazon",
+          "query": "the ordinary niacinamide 10% + zinc 1%",
+          "src": "amazon.com US$6.00 (Jan 2, 2027); 4.7 stars, 75,082 ratings",
+          "url": "https://www.amazon.com/dp/B01MDTVZTZ?tag=kim09f4-20"
+        },
+        "note": "Real 15% Niacinamide Serum is NEOGEN's brightening serum for enlarged pores and uneven tone, with 15% niacinamide in a 30ml dropper bottle. The Ordinary Niacinamide 10% + Zinc 1% — 30ml is the $19.08-cheaper niacinamide serum in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a high-strength niacinamide serum for pores, oil and uneven tone · Diff: NEOGEN is a 30ml 15% niacinamide serum, the dupe is The Ordinary's 30ml Niacinamide 10% + Zinc 1%",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Calming cleansing oil",
+        "original": {
+          "brand": "NEOGEN Dermalogy",
+          "name": "Calming Cleansing Oil — 10.14 fl oz (300ml)",
+          "query": "neogen dermalogy calming cleansing oil",
+          "price": 21.46,
+          "src": "amazon.com US$21.46 (Jan 2, 2027); 4.5 stars, 380 ratings",
+          "url": "https://www.amazon.com/dp/B08JYTDZLP?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Madagascar Centella Light Cleansing Oil — 6.76 fl oz",
+          "price": 13.99,
+          "retailer": "amazon",
+          "query": "skin1004 madagascar centella light cleansing oil",
+          "src": "amazon.com US$13.99 (Jan 2, 2027); 4.6 stars, 17,481 ratings",
+          "url": "https://www.amazon.com/dp/B07T5BN3P2?tag=kim09f4-20"
+        },
+        "note": "Calming Cleansing Oil is NEOGEN's 300ml first-cleanse oil that melts sunscreen and makeup without leaving a film, built for sensitive skin. SKIN1004 Madagascar Centella Light Cleansing Oil — 6.76 fl oz is the $7.47-cheaper cleansing oil in this edit. smaller size ($0.07/ml vs $0.07/ml).",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a light first-cleanse oil that melts makeup and sunscreen without a film · Diff: NEOGEN is a 300ml calming cleansing oil, the dupe is SKIN1004's 200ml Madagascar Centella Light Cleansing Oil",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "APLB — Glutathione, Niacinamide & Tranexamic Acid line (January 2027)",
+    "shopQuery": {
+      "amazon": "aplb serum",
+      "yesstyle": "aplb",
+      "stylevana": "aplb"
+    },
+    "eyebrow": "K-Beauty Glow Edit",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "aplb",
+      "glutathione",
+      "niacinamide",
+      "tranexamic-acid",
+      "brightening",
+      "body-lotion",
+      "korean-skincare"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "calm"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "dullness",
+      "dark-spots",
+      "uneven-tone",
+      "dryness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "aplb-glutathione-niacinamide-brightening-edit",
+    "title": "APLB Edit: Glutathione Niacinamide Serum, Tranexamic Acid Serum, Body Lotion, HA B5 Cream, Retinol Ampoule & Glow Mist",
+    "image": "assets/img/look-aplb-glutathione-niacinamide-brightening-edit.jpg",
+    "alt": "APLB glow line: Glutathione Niacinamide Ampoule Serum 40ml, Tranexamic Acid Niacinamide Ampoule Serum 40ml, Glutathione Niacinamide Body Lotion 300ml, Hyaluronic Acid Ceramide HA B5 Facial Cream 55ml, Retinol Vitamin C Vitamin E Ampoule Serum 40ml and Glutathione Niacinamide Mist Essence 105ml",
+    "credit": "APLB — Glutathione Niacinamide Ampoule Serum, Tranexamic Acid Niacinamide Ampoule Serum, Glutathione Niacinamide Body Lotion, Hyaluronic Acid Ceramide HA B5 Facial Cream, Retinol Vitamin C Vitamin E Ampoule Serum & Glutathione Niacinamide Mist Essence (product imagery via Amazon listings)",
+    "blurb": "APLB is the budget Korean skincare line built on glutathione, niacinamide and tranexamic acid: Glutathione Niacinamide Ampoule Serum 40ml ($14.00), Tranexamic Acid Niacinamide Ampoule Serum 40ml ($9.80), Glutathione Niacinamide Body Lotion 300ml ($15.00), Hyaluronic Acid Ceramide HA B5 Facial Cream 55ml ($9.98), Retinol Vitamin C Vitamin E Ampoule Serum 40ml ($14.50) and Glutathione Niacinamide Mist Essence 105ml ($15.00). The six come to about $78 at list and $54 with the dupes below.",
+    "items": [
+      {
+        "role": "Glutathione niacinamide serum",
+        "original": {
+          "brand": "APLB",
+          "name": "Glutathione Niacinamide Ampoule Serum — 1.35 fl oz (40ml)",
+          "query": "aplb glutathione niacinamide ampoule serum",
+          "price": 14.0,
+          "src": "amazon.com US$14.00 (Jan 2, 2027); 4.3 stars, 587 ratings",
+          "url": "https://www.amazon.com/dp/B0C2P4LLXX?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Discoloration Correcting Serum — 1 fl oz",
+          "price": 11.97,
+          "retailer": "amazon",
+          "query": "good molecules discoloration correcting serum",
+          "src": "amazon.com US$11.97 (Jan 2, 2027); 4.4 stars, 17,560 ratings",
+          "url": "https://www.amazon.com/dp/B08RJ4ZHXJ?tag=kim09f4-20"
+        },
+        "note": "APLB's Glutathione Niacinamide Ampoule Serum pairs glutathione with niacinamide in a 40ml brightening serum for dull, uneven tone. Good Molecules Discoloration Correcting Serum — 1 fl oz is the $2.03-cheaper brightening serum in this edit. smaller size ($0.40/ml vs $0.35/ml).",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a niacinamide brightening serum for dark spots and uneven tone · Diff: APLB is a 40ml glutathione + niacinamide serum, the dupe is Good Molecules' 30ml Discoloration Correcting Serum with tranexamic acid and niacinamide",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Tranexamic acid niacinamide serum",
+        "original": {
+          "brand": "APLB",
+          "name": "Tranexamic Acid Niacinamide Ampoule Serum — 1.35 fl oz (40ml)",
+          "query": "aplb tranexamic acid niacinamide ampoule serum",
+          "price": 9.8,
+          "src": "amazon.com US$9.80 (Jan 2, 2027); 4.5 stars, 61 ratings",
+          "url": "https://www.amazon.com/dp/B0D6Y69867?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Minimalist",
+          "name": "2% Alpha Arbutin + Hyaluronic Acid Serum — 30ml",
+          "price": 8.38,
+          "retailer": "amazon",
+          "query": "minimalist 2% alpha arbutin serum",
+          "src": "amazon.com US$8.38 (Jan 2, 2027); 4.2 stars, 17,320 ratings",
+          "url": "https://www.amazon.com/dp/B08GGDRRQ8?tag=kim09f4-20"
+        },
+        "note": "The Tranexamic Acid Niacinamide Ampoule Serum is APLB's dark-spot serum, pairing tranexamic acid with niacinamide for blemish marks and discoloration. Minimalist 2% Alpha Arbutin + Hyaluronic Acid Serum — 30ml is the $1.42-cheaper dark spot serum in this edit. smaller size ($0.28/ml vs $0.25/ml).",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a targeted serum for dark spots, acne marks and uneven tone · Diff: APLB pairs tranexamic acid with niacinamide in a 40ml serum, the dupe is Minimalist's 30ml 2% Alpha Arbutin + Hyaluronic Acid serum",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Glutathione body lotion",
+        "original": {
+          "brand": "APLB",
+          "name": "Glutathione Niacinamide Body Lotion — 10.14 fl oz (300ml)",
+          "query": "aplb glutathione niacinamide body lotion",
+          "price": 15.0,
+          "src": "amazon.com US$15.00 (Jan 2, 2027); 4.5 stars, 2,255 ratings",
+          "url": "https://www.amazon.com/dp/B0C8SPVHQY?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Aveeno",
+          "name": "Daily Moisturizing Body Lotion — Fragrance-Free, 18 fl. oz",
+          "price": 9.97,
+          "retailer": "amazon",
+          "query": "aveeno daily moisturizing body lotion",
+          "src": "amazon.com US$9.97 (Jan 2, 2027); 4.8 stars, 60,505 ratings",
+          "url": "https://www.amazon.com/dp/B001459IEE?tag=kim09f4-20"
+        },
+        "note": "The Glutathione Niacinamide Body Lotion brings the same brightening pair to a 300ml body lotion for long-lasting hydration. Aveeno Daily Moisturizing Body Lotion — Fragrance-Free, 18 fl. oz is the $5.03-cheaper body lotion in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a daily moisturizing body lotion for dry, sensitive skin · Diff: APLB is a 300ml glutathione + niacinamide body lotion, the dupe is Aveeno's 18 fl oz Daily Moisturizing Body Lotion with oat and glycerin",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Hyaluronic ceramide cream",
+        "original": {
+          "brand": "APLB",
+          "name": "Hyaluronic Acid Ceramide HA B5 Facial Cream — 1.86 fl oz (55ml)",
+          "query": "aplb hyaluronic acid ceramide ha b5 facial cream",
+          "price": 9.98,
+          "src": "amazon.com US$9.98 (Jan 2, 2027); 4.2 stars, 57 ratings",
+          "url": "https://www.amazon.com/dp/B0CMZWJDQY?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Natural Moisturizing Factors + Hyaluronic Acid — 30ml",
+          "price": 6.7,
+          "retailer": "amazon",
+          "query": "the ordinary natural moisturizing factors + ha",
+          "src": "amazon.com US$6.70 (Jan 2, 2027); 4.6 stars, 28,632 ratings",
+          "url": "https://www.amazon.com/dp/B0711DTHY2?tag=kim09f4-20"
+        },
+        "note": "The Hyaluronic Acid Ceramide HA B5 Facial Cream is APLB's 55ml hydrating cream with hyaluronic acid, ceramides and panthenol (B5). The Ordinary Natural Moisturizing Factors + Hyaluronic Acid — 30ml is the $3.28-cheaper hydrating face cream in this edit. smaller size ($0.22/ml vs $0.18/ml).",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a lightweight hyaluronic acid and ceramide face moisturizer · Diff: APLB is a 55ml hyaluronic acid + ceramide + B5 cream, the dupe is The Ordinary's 30ml Natural Moisturizing Factors + Hyaluronic Acid",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Retinol vitamin C ampoule",
+        "original": {
+          "brand": "APLB",
+          "name": "Retinol Vitamin C Vitamin E Ampoule Serum — 1.35 fl oz (40ml)",
+          "query": "aplb retinol vitamin c vitamin e ampoule serum",
+          "price": 14.5,
+          "src": "amazon.com US$14.50 (Jan 2, 2027); 4.1 stars, 91 ratings",
+          "url": "https://www.amazon.com/dp/B0CMYVHK1X?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Retinol 0.5% in Squalane — 30ml",
+          "price": 9.3,
+          "retailer": "amazon",
+          "query": "the ordinary retinol 0.5% in squalane",
+          "src": "amazon.com US$9.30 (Jan 2, 2027); 4.6 stars, 12,235 ratings",
+          "url": "https://www.amazon.com/dp/B0789NX2ZV?tag=kim09f4-20"
+        },
+        "note": "The Retinol Vitamin C Vitamin E Ampoule Serum is APLB's overnight anti-aging ampoule with a retinol, vitamin C and vitamin E trio. The Ordinary Retinol 0.5% in Squalane — 30ml is the $5.20-cheaper retinol serum in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a retinol night serum for fine lines and smoother texture · Diff: APLB combines retinol with vitamin C and E in a 40ml ampoule, the dupe is The Ordinary's 30ml Retinol 0.5% in Squalane",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Glutathione mist essence",
+        "original": {
+          "brand": "APLB",
+          "name": "Glutathione Niacinamide Mist Essence — 3.55 fl oz (105ml)",
+          "query": "aplb glutathione niacinamide mist essence",
+          "price": 15.0,
+          "src": "amazon.com US$15.00 (Jan 2, 2027); 4.2 stars, 170 ratings",
+          "url": "https://www.amazon.com/dp/B0C2PHB3X1?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Mario Badescu",
+          "name": "Facial Spray with Aloe, Herbs and Rose Water — 4 fl oz",
+          "price": 8.0,
+          "retailer": "amazon",
+          "query": "mario badescu facial spray rose water",
+          "src": "amazon.com US$8.00 (Jan 2, 2027); 4.5 stars, 72,735 ratings",
+          "url": "https://www.amazon.com/dp/B002LC9OES?tag=kim09f4-20"
+        },
+        "note": "The Glutathione Niacinamide Mist Essence is a 105ml glow mist you can spritz on before serum or over makeup for a dewy finish. Mario Badescu Facial Spray with Aloe, Herbs and Rose Water — 4 fl oz is the $7.00-cheaper face mist in this edit.",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: a hydrating glow mist you spritz on before serum or over makeup · Diff: APLB is a 105ml glutathione + niacinamide essence mist, the dupe is Mario Badescu's 4 fl oz Facial Spray with Aloe, Herbs and Rose Water",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "SKIN&LAB — Barrierderm barrier line (January 2027)",
+    "shopQuery": {
+      "amazon": "skin&lab barrierderm",
+      "yesstyle": "skin&lab",
+      "stylevana": "skin&lab"
+    },
+    "eyebrow": "K-Beauty Barrier Repair",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "skin-lab",
+      "barrierderm",
+      "ceramide",
+      "panthenol",
+      "pdrn",
+      "sensitive-skin",
+      "korean-skincare"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "calm"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "dryness",
+      "redness",
+      "sensitive",
+      "fine-lines"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "skin-lab-barrierderm-barrier-edit",
+    "title": "SKIN&LAB Barrierderm Edit: Intensive Cream, Milky Serum, Ringer Ampoule, Moisture Boosting Toner & 3D PDRN Collagen Serum",
+    "image": "assets/img/look-skin-lab-barrierderm-barrier-edit.jpg",
+    "alt": "SKIN&LAB Barrierderm line: Barrierderm Intensive Cream 100ml, Barrierderm Milky Serum 50ml, Barrierderm Ringer Ampoule 70ml, Barrierderm Moisture Boosting Toner 300ml and 3D PDRN X Collagen Ampoule Serum 30ml",
+    "credit": "SKIN&LAB — Barrierderm Intensive Cream, Barrierderm Milky Serum, Barrierderm Ringer Ampoule, Barrierderm Moisture Boosting Toner & 3D PDRN X Collagen Ampoule Serum (product imagery via Amazon listings)",
+    "blurb": "SKIN&LAB's Barrierderm line is a ceramide-panthenol barrier routine for dry, sensitive skin: Barrierderm Intensive Cream 100ml ($29.00), Barrierderm Milky Serum 50ml ($16.80), Barrierderm Ringer Ampoule 70ml ($19.19), Barrierderm Moisture Boosting Toner 300ml ($15.19) and 3D PDRN X Collagen Ampoule Serum 30ml ($21.59). The five come to about $102 at list and $74 with the dupes below.",
+    "items": [
+      {
+        "role": "Barrier intensive cream",
+        "original": {
+          "brand": "SKIN&LAB",
+          "name": "Barrierderm Intensive Cream — 100ml (3.38 fl oz)",
+          "query": "skin&lab barrierderm intensive cream",
+          "price": 29.0,
+          "src": "amazon.com US$29.00 (Jan 2, 2027); 4.6 stars, 269 ratings",
+          "url": "https://www.amazon.com/dp/B07BGTX4T5?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "PURITO",
+          "name": "Panthenol 10% Barrier Cream — 3.38 fl oz",
+          "price": 18.0,
+          "retailer": "amazon",
+          "query": "purito panthenol 10% barrier cream",
+          "src": "amazon.com US$18.00 (Jan 2, 2027); 4.4 stars, 10,414 ratings",
+          "url": "https://www.amazon.com/dp/B0D4Y6MNTF?tag=kim09f4-20"
+        },
+        "note": "SKIN&LAB's Barrierderm Intensive Cream is the 100ml barrier cream in the Barrierderm line, with panthenol and ceramide capsules for 48-hour hydration on dry, sensitive skin. PURITO Panthenol 10% Barrier Cream — 3.38 fl oz is the $11.00-cheaper barrier cream in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a panthenol and ceramide barrier cream for dry, sensitive skin · Diff: SKIN&LAB is a 100ml intensive barrier cream with ceramide capsules, the dupe is PURITO's 100ml Panthenol 10% Barrier Cream",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Milky barrier serum",
+        "original": {
+          "brand": "SKIN&LAB",
+          "name": "Barrierderm Milky Serum — 1.69 fl oz (50ml)",
+          "query": "skin&lab barrierderm milky serum",
+          "price": 16.8,
+          "src": "amazon.com US$16.80 (Jan 2, 2027); 4.1 stars, 90 ratings",
+          "url": "https://www.amazon.com/dp/B0B6DPNJHQ?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "Hyaluronic Acid 2% + B5 (with Ceramides) — 30ml",
+          "price": 9.9,
+          "retailer": "amazon",
+          "query": "the ordinary hyaluronic acid 2% + b5",
+          "src": "amazon.com US$9.90 (Jan 2, 2027); 4.7 stars, 46,095 ratings",
+          "url": "https://www.amazon.com/dp/B01MYEZPC8?tag=kim09f4-20"
+        },
+        "note": "Barrierderm Milky Serum is a 50ml milk-textured serum with a ceramide complex, squalane and panthenol to repair a weakened barrier. The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) — 30ml is the $6.90-cheaper barrier serum in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a milky ceramide serum that repairs the skin barrier and holds moisture · Diff: SKIN&LAB is a 50ml milky serum with a ceramide complex, squalane and panthenol, the dupe is The Ordinary's 30ml Hyaluronic Acid 2% + B5 with ceramides",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Ringer ampoule",
+        "original": {
+          "brand": "SKIN&LAB",
+          "name": "Barrierderm Ringer Ampoule — 2.36 fl oz (70ml)",
+          "query": "skin&lab barrierderm ringer ampoule",
+          "price": 19.19,
+          "src": "amazon.com US$19.19 (Jan 2, 2027); 4.2 stars, 45 ratings",
+          "url": "https://www.amazon.com/dp/B0D2MDBW23?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Anua",
+          "name": "Rice Ceramide 7 Hydrating Barrier Serum — 1.69 fl oz",
+          "price": 16.5,
+          "retailer": "amazon",
+          "query": "anua rice ceramide 7 hydrating barrier serum",
+          "src": "amazon.com US$16.50 (Jan 2, 2027); 4.7 stars, 3,704 ratings",
+          "url": "https://www.amazon.com/dp/B0D54G6811?tag=kim09f4-20"
+        },
+        "note": "Barrierderm Ringer Ampoule is the line's 70ml hydrating ampoule that keeps skin quenched long after application, for all skin types. Anua Rice Ceramide 7 Hydrating Barrier Serum — 1.69 fl oz is the $2.69-cheaper hydrating ampoule in this edit. smaller size ($0.33/ml vs $0.27/ml).",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a ceramide hydrating ampoule for long-lasting moisture · Diff: SKIN&LAB is a 70ml ringer ampoule for long-lasting hydration, the dupe is Anua's 50ml Rice Ceramide 7 Hydrating Barrier Serum",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Barrier boosting toner",
+        "original": {
+          "brand": "SKIN&LAB",
+          "name": "Barrierderm Moisture Boosting Toner — 10.14 fl oz (300ml)",
+          "query": "skin&lab barrierderm moisture boosting toner",
+          "price": 15.19,
+          "src": "amazon.com US$15.19 (Jan 2, 2027); 4.6 stars, 30 ratings",
+          "url": "https://www.amazon.com/dp/B0FK4RXWPN?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "CeraVe",
+          "name": "Hydrating Face Toner with Hyaluronic Acid & Niacinamide — 6.8 fl oz",
+          "price": 10.87,
+          "retailer": "amazon",
+          "query": "cerave hydrating face toner",
+          "src": "amazon.com US$10.87 (Jan 2, 2027); 4.6 stars, 13,703 ratings",
+          "url": "https://www.amazon.com/dp/B09LKXR62L?tag=kim09f4-20"
+        },
+        "note": "Barrierderm Moisture Boosting Toner is the 300ml toner step, with ceramides, hyaluronic acid and panthenol for deep hydration and soothing care. CeraVe Hydrating Face Toner with Hyaluronic Acid & Niacinamide — 6.8 fl oz is the $4.32-cheaper hydrating toner in this edit. smaller size ($0.05/ml vs $0.05/ml).",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a ceramide and hyaluronic acid toner that boosts moisture and soothes · Diff: SKIN&LAB is a 300ml ceramide + hyaluronic acid + panthenol toner, the dupe is CeraVe's 6.8 fl oz Hydrating Face Toner with hyaluronic acid and niacinamide",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "PDRN collagen ampoule",
+        "original": {
+          "brand": "SKIN&LAB",
+          "name": "3D PDRN X Collagen Ampoule Serum — 1.01 fl oz (30ml)",
+          "query": "skin&lab 3d pdrn x collagen ampoule serum",
+          "price": 21.59,
+          "src": "amazon.com US$21.59 (Jan 2, 2027); 4.1 stars, 6 ratings",
+          "url": "https://www.amazon.com/dp/B0FK4K7386?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "medicube",
+          "name": "PDRN Pink Peptide Serum — 1.01 fl oz (30ml)",
+          "price": 18.9,
+          "retailer": "amazon",
+          "query": "medicube pdrn pink peptide serum",
+          "src": "amazon.com US$18.90 (Jan 2, 2027); 4.7 stars, 31,588 ratings",
+          "url": "https://www.amazon.com/dp/B0DBF65JYY?tag=kim09f4-20"
+        },
+        "note": "3D PDRN X Collagen Ampoule Serum pairs PDRN with collagen in a 30ml firming serum for elasticity and fine lines. medicube PDRN Pink Peptide Serum — 1.01 fl oz (30ml) is the $2.69-cheaper PDRN serum in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a PDRN and collagen serum for firmness and elasticity · Diff: SKIN&LAB is a 30ml PDRN + collagen ampoule serum, the dupe is medicube's 30ml PDRN Pink Peptide Serum with salmon DNA",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "SNP — Prep Peptaronic & gold collagen eye patch line (January 2027)",
+    "shopQuery": {
+      "amazon": "snp korean skincare",
+      "yesstyle": "snp",
+      "stylevana": "snp"
+    },
+    "eyebrow": "K-Beauty Peptide & Eye Patch Edit",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "snp",
+      "peptide",
+      "eye-patch",
+      "hyaluronic-acid",
+      "sheet-mask",
+      "korean-skincare"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "calm"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "dryness",
+      "fine-lines",
+      "dark-circles",
+      "puffiness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "snp-prep-peptaronic-gold-collagen-edit",
+    "title": "SNP Edit: Prep Peptaronic Cream, 24K Gold Collagen Eye Patches, Glutathione Eye Patch, Bird's Nest Mask & Hyaluronic Serum",
+    "image": "assets/img/look-snp-prep-peptaronic-gold-collagen-edit.jpg",
+    "alt": "SNP skincare line: Prep Peptaronic Cream 55ml, 11,900mg Collagen + 24K Gold Firming Eye Patch 60 Patches, 99% Glutathione + Niacinamide B3 Eye Patch 60 Patches, 1000mg Bird's Nest + Hyaluronic Acid Ampoule Sheet Mask 10 Sheets and Real Deep Hyaluronic Acid Serum 50ml",
+    "credit": "SNP — Prep Peptaronic Cream, 11,900mg Collagen + 24K Gold Firming Eye Patch, 99% Glutathione + Niacinamide B3 Eye Patch, 1000mg Bird's Nest + Hyaluronic Acid Ampoule Sheet Mask & Real Deep Hyaluronic Acid Serum (product imagery via Amazon listings)",
+    "blurb": "SNP is the Korean mask and eye-patch brand behind the Prep Peptaronic line: Prep Peptaronic Cream 55ml ($29.55), 11,900mg Collagen + 24K Gold Firming Eye Patch 60 Patches ($21.99), 99% Glutathione + Niacinamide B3 Eye Patch 60 Patches ($23.00), 1000mg Bird's Nest + Hyaluronic Acid Ampoule Sheet Mask 10 Sheets ($19.99) and Real Deep Hyaluronic Acid Serum 50ml ($21.99). The five come to about $117 at list and $74 with the dupes below.",
+    "items": [
+      {
+        "role": "Peptaronic peptide cream",
+        "original": {
+          "brand": "SNP",
+          "name": "Prep Peptaronic Cream — 1.85 fl oz (55ml)",
+          "query": "snp prep peptaronic cream",
+          "price": 29.55,
+          "src": "amazon.com US$29.55 (Jan 2, 2027); 5.0 stars, 3 ratings",
+          "url": "https://www.amazon.com/dp/B0BYQZYCKM?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "EQQUALBERRY",
+          "name": "NAD+ Peptide Boosting Firming Cream — 1.69 fl oz",
+          "price": 22.99,
+          "retailer": "amazon",
+          "query": "eqqualberry nad+ peptide boosting firming cream",
+          "src": "amazon.com US$22.99 (Jan 2, 2027); 4.4 stars, 7,307 ratings",
+          "url": "https://www.amazon.com/dp/B0FQBL8S3K?tag=kim09f4-20"
+        },
+        "note": "SNP's Prep Peptaronic Cream is the peptide-and-hyaluronic-acid moisturizer that closes the Prep Peptaronic toner step, 55ml for a plump, moist finish. EQQUALBERRY NAD+ Peptide Boosting Firming Cream — 1.69 fl oz is the $6.56-cheaper peptide cream in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a peptide moisturizer for plumpness and a stronger moisture barrier · Diff: SNP pairs peptides with hyaluronic acid in a 55ml Prep Peptaronic cream, the dupe is EQQUALBERRY's 50ml NAD+ Peptide Boosting Firming Cream",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Gold collagen eye patch",
+        "original": {
+          "brand": "SNP",
+          "name": "11,900mg Collagen + 24K Gold Firming Eye Patch — 60 Patches",
+          "query": "snp collagen 24k gold firming eye patch",
+          "price": 21.99,
+          "src": "amazon.com US$21.99 (Jan 2, 2027); 4.5 stars, 140 ratings",
+          "url": "https://www.amazon.com/dp/B0BGNPTKTT?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Treondexir",
+          "name": "70PCS 24K Gold Hydrogel Eye Masks",
+          "price": 8.49,
+          "retailer": "amazon",
+          "query": "24k gold hydrogel eye masks",
+          "src": "amazon.com US$8.49 (Jan 2, 2027); 4.5 stars, 2,813 ratings",
+          "url": "https://www.amazon.com/dp/B0BG8GP49T?tag=kim09f4-20"
+        },
+        "note": "SNP's 11,900mg Collagen + 24K Gold Firming Eye Patch is a 60-patch jar of gold hydrogel under-eye masks for firming and hydrating. Treondexir 70PCS 24K Gold Hydrogel Eye Masks is the $13.50-cheaper gold hydrogel eye patch in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a 24K gold hydrogel under-eye patch for firming and de-puffing · Diff: SNP is a 60-patch collagen + 24K gold firming eye patch, the dupe is Treondexir's 70-piece 24K gold hydrogel eye mask set",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Glutathione niacinamide eye patch",
+        "original": {
+          "brand": "SNP",
+          "name": "99% Glutathione + Niacinamide B3 Eye Patch — 60 Patches",
+          "query": "snp glutathione niacinamide eye patch",
+          "price": 23.0,
+          "src": "amazon.com US$23.00 (Jan 2, 2027); 4.4 stars, 195 ratings",
+          "url": "https://www.amazon.com/dp/B0DJ99G786?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Abib",
+          "name": "PDRN Retinal Eye Patches — 60 Count",
+          "price": 16.1,
+          "retailer": "amazon",
+          "query": "abib pdrn retinal eye patches",
+          "src": "amazon.com US$16.10 (Jan 2, 2027); 4.6 stars, 3,138 ratings",
+          "url": "https://www.amazon.com/dp/B0F8TV2MNB?tag=kim09f4-20"
+        },
+        "note": "The 99% Glutathione + Niacinamide B3 Eye Patch is SNP's brightening version of the same 60-patch hydrogel jar, for blemishes and dark spots around the eyes. Abib PDRN Retinal Eye Patches — 60 Count is the $6.90-cheaper brightening eye patch in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a niacinamide hydrogel under-eye patch for dark circles and puffiness · Diff: SNP pairs 99% glutathione with niacinamide in a 60-patch eye jar, the dupe is Abib's 60-count PDRN Retinal Eye Patch with niacinamide",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Bird's nest ampoule sheet mask",
+        "original": {
+          "brand": "SNP",
+          "name": "1000mg Bird's Nest + Hyaluronic Acid Ampoule Sheet Mask — 10 Sheets",
+          "query": "snp bird's nest ampoule sheet mask",
+          "price": 19.99,
+          "src": "amazon.com US$19.99 (Jan 2, 2027); 4.4 stars, 374 ratings",
+          "url": "https://www.amazon.com/dp/B0777H4NDH?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "JMsolution",
+          "name": "Active Birds' Nest Moisture Mask Prime — 10 Sheets",
+          "price": 14.9,
+          "retailer": "amazon",
+          "query": "jmsolution active birds nest moisture mask",
+          "src": "amazon.com US$14.90 (Jan 2, 2027); 4.5 stars, 295 ratings",
+          "url": "https://www.amazon.com/dp/B07T7MV54T?tag=kim09f4-20"
+        },
+        "note": "SNP's 1000mg Bird's Nest + Hyaluronic Acid Ampoule Sheet Mask is a 10-sheet box of rich, ampoule-soaked masks that boosts hydration in one sitting. JMsolution Active Birds' Nest Moisture Mask Prime — 10 Sheets is the $5.09-cheaper bird's nest sheet mask in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a bird's nest extract sheet mask for deep hydration and barrier care · Diff: SNP is a 10-sheet box with 1,000mg bird's nest extract plus hyaluronic acid, the dupe is JMsolution's 10-sheet Active Birds' Nest Moisture Mask Prime",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Hyaluronic acid serum",
+        "original": {
+          "brand": "SNP",
+          "name": "Real Deep Hyaluronic Acid Serum — 1.69 Fl Oz (50ml)",
+          "query": "snp real deep hyaluronic acid serum",
+          "price": 21.99,
+          "src": "amazon.com US$21.99 (Jan 2, 2027); 4.7 stars, 28 ratings",
+          "url": "https://www.amazon.com/dp/B0FBM6BRZ2?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "Good Molecules",
+          "name": "Hyaluronic Acid Serum — 2.5 fl oz",
+          "price": 11.97,
+          "retailer": "amazon",
+          "query": "good molecules hyaluronic acid serum",
+          "src": "amazon.com US$11.97 (Jan 2, 2027); 4.7 stars, 19,706 ratings",
+          "url": "https://www.amazon.com/dp/B08RD9ZZT7?tag=kim09f4-20"
+        },
+        "note": "SNP's Real Deep Hyaluronic Acid Serum uses the brand's moisture-lock shield tech and pore-tightening complex in a 50ml hydrating serum. Good Molecules Hyaluronic Acid Serum — 2.5 fl oz is the $10.02-cheaper hyaluronic serum in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a multi-weight hyaluronic acid serum for deep, lasting hydration · Diff: SNP is a 50ml hyaluronic acid serum with hibiscus and tannin, the dupe is Good Molecules' 2.5 fl oz Hyaluronic Acid Serum",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "beauty",
+    "celebrity": "",
+    "show": "Brand Campaign",
+    "episode": "A'PIEU — Madecassoside cica & glycolic acid line (January 2027)",
+    "shopQuery": {
+      "amazon": "apieu madecassoside",
+      "yesstyle": "apieu",
+      "stylevana": "apieu"
+    },
+    "eyebrow": "K-Beauty Cica Edit",
+    "cat": "icon",
+    "tags": [
+      "kbeauty",
+      "skincare",
+      "apieu",
+      "madecassoside",
+      "cica",
+      "centella",
+      "glycolic-acid",
+      "lip-mask",
+      "korean-skincare"
+    ],
+    "styles": [
+      "glass-skin",
+      "clean-girl"
+    ],
+    "mood": [
+      "calm"
+    ],
+    "season": [
+      "winter",
+      "fall"
+    ],
+    "occasion": [
+      "everyday",
+      "night"
+    ],
+    "concern": [
+      "redness",
+      "sensitive",
+      "texture",
+      "dryness"
+    ],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "slug": "apieu-madecassoside-cica-glycolic-edit",
+    "title": "A'PIEU Edit: Madecassoside Tetrasome Cica Cream & Serum, Cica Gel, Glycolic Acid AHA BHA Cream & Honey & Milk Lip Mask",
+    "image": "assets/img/look-apieu-madecassoside-cica-glycolic-edit.jpg",
+    "alt": "A'PIEU cica line: Madecassoside Tetrasome Cica Cream 50ml, Madecassoside Cica Gel 50ml, Madecassoside Tetrasome Cica Serum 50ml, Glycolic Acid AHA BHA Cream 50ml and Honey & Milk Lip Mask",
+    "credit": "A'PIEU — Madecassoside Tetrasome Cica Cream, Madecassoside Cica Gel, Madecassoside Tetrasome Cica Serum, Glycolic Acid AHA BHA Cream & Honey & Milk Lip Mask (product imagery via Amazon listings)",
+    "blurb": "A'PIEU's madecassoside cica line is a soothing routine for red, sensitive skin: Madecassoside Tetrasome Cica Cream 50ml ($14.40), Madecassoside Cica Gel 50ml ($24.99), Madecassoside Tetrasome Cica Serum 50ml ($24.46), Glycolic Acid AHA BHA Cream 50ml ($12.30) and Honey & Milk Lip Mask ($12.00). The five come to about $88 at list and $62 with the dupes below.",
+    "items": [
+      {
+        "role": "Madecassoside cica cream",
+        "original": {
+          "brand": "A'PIEU",
+          "name": "Madecassoside Tetrasome Cica Cream — 1.69 Fl Oz (50ml)",
+          "query": "apieu madecassoside tetrasome cica cream",
+          "price": 14.4,
+          "src": "amazon.com US$14.40 (Jan 2, 2027); 4.4 stars, 885 ratings",
+          "url": "https://www.amazon.com/dp/B0CJDTJWFG?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Madagascar Centella Hyalu-Cica Cream — 2.53 fl.oz",
+          "price": 13.49,
+          "retailer": "amazon",
+          "query": "skin1004 madagascar centella hyalu-cica cream",
+          "src": "amazon.com US$13.49 (Jan 2, 2027); 4.6 stars, 12,727 ratings",
+          "url": "https://www.amazon.com/dp/B09XKFFQQX?tag=kim09f4-20"
+        },
+        "note": "A'PIEU's Madecassoside Tetrasome Cica Cream is the upgraded cica barrier cream, a 50ml tube for redness and a weakened barrier. SKIN1004 Madagascar Centella Hyalu-Cica Cream — 2.53 fl.oz is the $0.91-cheaper cica cream in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a centella cica cream for redness and a weakened skin barrier · Diff: A'PIEU is a 50ml madecassoside tetrasome cream with ceramides, the dupe is SKIN1004's 75ml Madagascar Centella Hyalu-Cica Cream",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Madecassoside cica gel",
+        "original": {
+          "brand": "A'PIEU",
+          "name": "Madecassoside Cica Gel — 1.69 fl oz (50ml)",
+          "query": "apieu madecassoside cica gel",
+          "price": 24.99,
+          "src": "amazon.com US$24.99 (Jan 2, 2027); 4.3 stars, 90 ratings",
+          "url": "https://www.amazon.com/dp/B07MNYTSPW?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "SKIN1004",
+          "name": "Centella Soothing Cream — 2.53 fl.oz",
+          "price": 13.99,
+          "retailer": "amazon",
+          "query": "skin1004 centella soothing cream",
+          "src": "amazon.com US$13.99 (Jan 2, 2027); 4.6 stars, 12,727 ratings",
+          "url": "https://www.amazon.com/dp/B09B221Q7K?tag=kim09f4-20"
+        },
+        "note": "The Madecassoside Cica Gel is the lighter, cooling version for oily and sensitive skin — 50ml of madecassoside gel for redness, heat and blemishes. SKIN1004 Centella Soothing Cream — 2.53 fl.oz is the $11.00-cheaper cica gel in this edit.",
+        "matchScore": "84% Formula Match",
+        "compareNote": "Same: a lightweight centella gel cream for oily, irritated and overheated skin · Diff: A'PIEU is a 50ml madecassoside cica gel, the dupe is SKIN1004's 75ml Centella Soothing Cream",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Madecassoside cica serum",
+        "original": {
+          "brand": "A'PIEU",
+          "name": "Madecassoside Tetrasome Cica Serum — 1.69 Fl Oz (50ml)",
+          "query": "apieu madecassoside tetrasome cica serum",
+          "price": 24.46,
+          "src": "amazon.com US$24.46 (Jan 2, 2027); 4.2 stars, 44 ratings",
+          "url": "https://www.amazon.com/dp/B0CJDWXYC1?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "PURITO",
+          "name": "Centella Unscented Serum — 2.00 fl.oz",
+          "price": 16.95,
+          "retailer": "amazon",
+          "query": "purito centella unscented serum",
+          "src": "amazon.com US$16.95 (Jan 2, 2027); 4.5 stars, 3,325 ratings",
+          "url": "https://www.amazon.com/dp/B0CST174J1?tag=kim09f4-20"
+        },
+        "note": "The Madecassoside Tetrasome Cica Serum is the 50ml treatment step of the line, a calming centella serum for barrier and redness care. PURITO Centella Unscented Serum — 2.00 fl.oz is the $7.51-cheaper cica serum in this edit.",
+        "matchScore": "82% Formula Match",
+        "compareNote": "Same: a centella serum for calming redness and strengthening the barrier · Diff: A'PIEU is a 50ml madecassoside tetrasome serum, the dupe is PURITO's 60ml Centella Unscented Serum for sensitive skin",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Glycolic acid cream",
+        "original": {
+          "brand": "A'PIEU",
+          "name": "Glycolic Acid AHA BHA Cream — 1.69 Fl Oz (50ml)",
+          "query": "apieu glycolic acid aha bha cream",
+          "price": 12.3,
+          "src": "amazon.com US$12.30 (Jan 2, 2027); 4.4 stars, 885 ratings",
+          "url": "https://www.amazon.com/dp/B0B34L47S2?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "The Ordinary",
+          "name": "AHA 30% + BHA 2% Peeling Solution — 30ml",
+          "price": 9.5,
+          "retailer": "amazon",
+          "query": "the ordinary aha 30% + bha 2% peeling solution",
+          "src": "amazon.com US$9.50 (Jan 2, 2027); 4.6 stars, 32,639 ratings",
+          "url": "https://www.amazon.com/dp/B071D4D5DT?tag=kim09f4-20"
+        },
+        "note": "A'PIEU's Glycolic Acid AHA BHA Cream is a 50ml leave-on smoothing cream that pairs glycolic acid with BHA for clearer, softer skin. The Ordinary AHA 30% + BHA 2% Peeling Solution — 30ml is the $2.80-cheaper exfoliating acid in this edit. smaller size ($0.32/ml vs $0.25/ml).",
+        "matchScore": "78% Formula Match",
+        "compareNote": "Same: an AHA/BHA exfoliating treatment for smoother, clearer skin · Diff: A'PIEU is a 50ml leave-on glycolic acid AHA BHA cream, the dupe is The Ordinary's 30ml AHA 30% + BHA 2% Peeling Solution (a 10-minute wash-off peel)",
+        "checkedAt": "Checked Jan 2027"
+      },
+      {
+        "role": "Honey & milk lip mask",
+        "original": {
+          "brand": "A'PIEU",
+          "name": "Honey & Milk Lip Mask — overnight moisture",
+          "query": "apieu honey milk lip mask",
+          "price": 12.0,
+          "src": "amazon.com US$12.00 (Jan 2, 2027); 4.3 stars, 73 ratings",
+          "url": "https://www.amazon.com/dp/B0DJGQHKZB?tag=kim09f4-20"
+        },
+        "dupe": {
+          "brand": "e.l.f. SKIN",
+          "name": "Holy Hydration! Lip Mask — 0.15 oz",
+          "price": 8.0,
+          "retailer": "amazon",
+          "query": "elf holy hydration lip mask",
+          "src": "amazon.com US$8.00 (Jan 2, 2027); 4.6 stars, 5,873 ratings",
+          "url": "https://www.amazon.com/dp/B0B5MGPXPN?tag=kim09f4-20"
+        },
+        "note": "A'PIEU's Honey & Milk Lip Mask is an overnight lip treatment with honey and milk extract that leaves lips soft by morning. e.l.f. SKIN Holy Hydration! Lip Mask — 0.15 oz is the $4.00-cheaper overnight lip mask in this edit.",
+        "matchScore": "80% Formula Match",
+        "compareNote": "Same: a hydrating overnight lip mask for soft, plump lips · Diff: A'PIEU is a honey and milk extract overnight lip mask, the dupe is e.l.f.'s Holy Hydration! Lip Mask with hyaluronic acid",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Wonyoung (IVE)",
+    "show": "Instagram Post",
+    "episode": "Wonyoung (IVE) Instagram dinner photos — December 31, 2026 · DIOR Medallion Embroidered Sweater Ecru & Gold",
+    "shopQuery": {
+      "amazon": "cream cable knit sweater women",
+      "yesstyle": "cream knit sweater"
+    },
+    "eyebrow": "K-Idol Cashmere Knit Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "ive",
+      "wonyoung",
+      "dior",
+      "cashmere",
+      "sweater",
+      "knit",
+      "ecru",
+      "gold",
+      "winter"
+    ],
+    "styles": [
+      "elegant",
+      "cozy"
+    ],
+    "mood": [
+      "elegant",
+      "luxe"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "everyday",
+      "date"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Wonyoung",
+    "section": "fashion",
+    "slug": "wonyoung-ive-dior-medallion-embroidered-sweater-ecru-gold",
+    "title": "Wonyoung's Dior Medallion Embroidered Sweater: The Ecru & Gold Cashmere Knit for Less",
+    "image": "assets/img/look-wonyoung-ive-dior-medallion-embroidered-sweater-ecru-gold.jpg",
+    "alt": "Wonyoung of IVE wearing the ecru and gold DIOR Medallion Embroidered Sweater in her Instagram dinner photos, December 31, 2026",
+    "credit": "READY TO FASHION — Wonyoung's DIOR Medallion Embroidered Sweater Ecru & Gold (readytofashion.com) · DIOR official store (dior.com)",
+    "blurb": "In her December 31 Instagram dinner photos Wonyoung wore Dior's Medallion Embroidered Sweater in ecru and gold (₩3,400,000, ≈$2,463.77), a 100% cashmere crewneck with a gold embroidered Dior medallion framed by a ribbon on the chest. The sweater comes to about $2,464 at list and $15 with the dupe below.",
+    "items": [
+      {
+        "role": "Ecru cashmere sweater with gold medallion embroidery",
+        "original": {
+          "brand": "DIOR",
+          "name": "Medallion Embroidered Sweater — Ecru & Gold",
+          "query": "dior medallion embroidered sweater ecru gold",
+          "price": 2463.77,
+          "src": "readytofashion.com / DIOR, ₩3,400,000 (≈US$2,463.77 @ ₩1,380/$)",
+          "officialUrl": "https://www.dior.com/ko_kr/fashion/products/714S55G0R82_X1990"
+        },
+        "dupe": {
+          "brand": "LILLUSORY",
+          "name": "Women's Lightweight Cable Knit Pullover Sweater — Cream",
+          "query": "cream cable knit sweater women",
+          "price": 14.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$14.99 (Jan 2, 2027); 4.3 stars, 1,094 ratings",
+          "url": "https://www.amazon.com/dp/B0D8WH3R2W?tag=kim09f4-20"
+        },
+        "note": "In her December 31 Instagram dinner photos Wonyoung wore Dior's Medallion Embroidered Sweater in ecru and gold — a 100% cashmere crewneck with a gold embroidered Dior medallion framed by a ribbon at the chest and ribbed cuffs and hem. LILLUSORY Women's Lightweight Cable Knit Pullover Sweater — Cream is the $2448.78-cheaper cashmere medallion sweater in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a cream crewneck knit sweater with a ribbed collar, cuffs and hem · Diff: Dior is a 100% cashmere sweater with a gold embroidered Dior medallion on the chest, the dupe is LILLUSORY's cream cable-knit pullover with no chest logo",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Chaeryeong (ITZY)",
+    "show": "Instagram Post",
+    "episode": "Chaeryeong (ITZY) Instagram selfie — December 31, 2026 · PLEASENOFOLLOW Suri Lace Button Long Sleeve Top White",
+    "shopQuery": {
+      "amazon": "white lace trim long sleeve top",
+      "yesstyle": "lace button top"
+    },
+    "eyebrow": "K-Idol White Lace Top Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "itzy",
+      "chaeryeong",
+      "lace",
+      "ribbed-top",
+      "long-sleeve",
+      "white",
+      "winter",
+      "cozy"
+    ],
+    "styles": [
+      "cozy",
+      "feminine"
+    ],
+    "mood": [
+      "soft",
+      "sweet"
+    ],
+    "season": [
+      "winter",
+      "spring"
+    ],
+    "occasion": [
+      "everyday",
+      "date"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Chaeryeong",
+    "section": "fashion",
+    "slug": "chaeryeong-itzy-pleasenofollow-suri-lace-button-long-sleeve-top-white",
+    "title": "Chaeryeong's PLEASENOFOLLOW Suri Lace Button Top: The White Ribbed Long Sleeve for Less",
+    "image": "assets/img/look-chaeryeong-itzy-pleasenofollow-suri-lace-button-long-sleeve-top-white.jpg",
+    "alt": "Chaeryeong of ITZY in the white PLEASENOFOLLOW Suri Lace Button Long Sleeve Top in her December 31, 2026 Instagram selfie",
+    "credit": "READY TO FASHION — Chaeryeong's PLEASENOFOLLOW Suri Lace Button Long Sleeve Top White (readytofashion.com) · PLEASENOFOLLOW official store (pleasenofollow.kr)",
+    "blurb": "In her December 31 Instagram selfie Chaeryeong wore PLEASENOFOLLOW's Suri Lace Button Long Sleeve Top in white (₩88,000, ≈$63.77), a fitted ribbed white long-sleeve top that buttons down the front with lace trim along the neckline. The top comes to about $64 at list and $20 with the dupe below.",
+    "items": [
+      {
+        "role": "White ribbed lace-trim button top",
+        "original": {
+          "brand": "PLEASENOFOLLOW",
+          "name": "Suri Lace Button Long Sleeve Top — White",
+          "query": "pleasenofollow suri lace button long sleeve top white",
+          "price": 63.77,
+          "src": "readytofashion.com / PLEASENOFOLLOW, ₩88,000 (≈US$63.77 @ ₩1,380/$)",
+          "officialUrl": "https://pleasenofollow.kr/product/detail.html?product_no=966&cate_no=79&display_group=1"
+        },
+        "dupe": {
+          "brand": "PRETTYGARDEN",
+          "name": "Women's Lace Trim Ribbed Knit Henley Long Sleeve Shirt — White",
+          "query": "white lace trim ribbed long sleeve henley top",
+          "price": 19.98,
+          "retailer": "amazon",
+          "src": "amazon.com US$19.98 (Jan 2, 2027); 4.1 stars, 156 ratings",
+          "url": "https://www.amazon.com/dp/B0H6ZVGNGT?tag=kim09f4-20"
+        },
+        "note": "In her December 31 Instagram selfie Chaeryeong wore PLEASENOFOLLOW's Suri Lace Button Long Sleeve Top in white — a fitted ribbed white long-sleeve top that buttons down the front with lace trim along the neckline. PRETTYGARDEN Women's Lace Trim Ribbed Knit Henley Long Sleeve Shirt — White is the $43.79-cheaper white lace button top in this edit.",
+        "matchScore": "84% Style Match",
+        "compareNote": "Same: a white ribbed long-sleeve top with front buttons and lace trim · Diff: PLEASENOFOLLOW is a white polyester-rayon rib top with lace trim and a button front, the dupe is PRETTYGARDEN's white lace-trim ribbed knit henley long sleeve shirt",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Choi Yena",
+    "show": "Concert Rehearsal",
+    "episode": "Choi Yena at the Taipei New Year countdown concert rehearsal — December 31, 2026 · THUG CLUB Armor Hoodie White",
+    "shopQuery": {
+      "amazon": "white studded hoodie women",
+      "yesstyle": "white hoodie"
+    },
+    "eyebrow": "K-Idol Streetwear Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "choi-yena",
+      "thug-club",
+      "hoodie",
+      "white",
+      "streetwear",
+      "studded",
+      "winter",
+      "concert"
+    ],
+    "styles": [
+      "streetwear",
+      "casual"
+    ],
+    "mood": [
+      "cool",
+      "street"
+    ],
+    "season": [
+      "winter",
+      "spring"
+    ],
+    "occasion": [
+      "everyday",
+      "concert"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Yena",
+    "section": "fashion",
+    "slug": "choi-yena-thug-club-armor-hoodie-white",
+    "title": "Choi Yena's THUG CLUB Armor Hoodie: The White Studded Hoodie for Less",
+    "image": "assets/img/look-choi-yena-thug-club-armor-hoodie-white.jpg",
+    "alt": "Choi Yena in the white THUG CLUB Armor Hoodie at the Taipei New Year countdown concert rehearsal, December 31, 2026",
+    "credit": "READY TO FASHION — Choi Yena's THUG CLUB Armor Hoodie (readytofashion.com) · THUG CLUB official store (thugclub.store)",
+    "blurb": "At the December 31 Taipei New Year countdown concert rehearsal Choi Yena wore THUG CLUB's Armor Hoodie in white (₩178,000, ≈$128.99), a heavyweight cotton pullover hoodie with silver studs at the corners of the front pocket and a small silver chest ornament. The hoodie comes to about $129 at list and $27 with the dupe below.",
+    "items": [
+      {
+        "role": "White studded pullover hoodie",
+        "original": {
+          "brand": "THUG CLUB",
+          "name": "Armor Hoodie — White",
+          "query": "thug club armor hoodie white",
+          "price": 128.99,
+          "src": "readytofashion.com / THUG CLUB, ₩178,000 (≈US$128.99 @ ₩1,380/$)",
+          "officialUrl": "https://thugclub.store/products/armor-hoodie"
+        },
+        "dupe": {
+          "brand": "Heevina",
+          "name": "Women Studded Hooded Sweatshirt — White",
+          "query": "white studded hoodie women",
+          "price": 26.99,
+          "retailer": "amazon",
+          "src": "amazon.com US$26.99 (Jan 2, 2027)",
+          "url": "https://www.amazon.com/dp/B0HKN9P1Z5?tag=kim09f4-20"
+        },
+        "note": "At the December 31 Taipei New Year countdown concert rehearsal Choi Yena wore THUG CLUB's Armor Hoodie in white — a heavyweight cotton pullover hoodie with a small silver ornament on the chest and silver studs at the corners of the front pocket. Heevina Women Studded Hooded Sweatshirt — White is the $102.00-cheaper studded white hoodie in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a white pullover hoodie with silver stud details and a front pocket · Diff: THUG CLUB is a heavyweight cotton hoodie with silver studs at the pocket corners and a chest ornament, the dupe is Heevina's white studded hooded sweatshirt with a front pocket",
+        "checkedAt": "Checked Jan 2027"
+      }
+    ]
+  },
+  {
+    "vertical": "fashion",
+    "celebrity": "Nahyun (ATHEART)",
+    "show": "X Selfie",
+    "episode": "Nahyun (ATHEART) official X selfie — December 30, 2026 · CIDER Knit Gingham Peter Pan Collar Lace Trim 2-in-1 Long Sleeve Top",
+    "shopQuery": {
+      "amazon": "navy knit collared sweater women",
+      "yesstyle": "collared knit top"
+    },
+    "eyebrow": "K-Idol Preppy Knit Edit",
+    "cat": "idol",
+    "tags": [
+      "idol",
+      "atheart",
+      "nahyun",
+      "cider",
+      "gingham",
+      "peter-pan-collar",
+      "knit",
+      "navy",
+      "preppy",
+      "winter"
+    ],
+    "styles": [
+      "preppy",
+      "cozy"
+    ],
+    "mood": [
+      "soft",
+      "preppy"
+    ],
+    "season": [
+      "winter",
+      "spring"
+    ],
+    "occasion": [
+      "everyday",
+      "school"
+    ],
+    "concern": [],
+    "skinTypes": [
+      "dry",
+      "oily",
+      "sensitive"
+    ],
+    "undertones": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "cardLabel": "Nahyun",
+    "section": "fashion",
+    "slug": "nahyun-atheart-cider-knit-gingham-peter-pan-collar-2in1-top",
+    "title": "Nahyun's CIDER Gingham Collar 2-in-1 Knit: The Navy Collared Sweater for Less",
+    "image": "assets/img/look-nahyun-atheart-cider-knit-gingham-peter-pan-collar-2in1-top.jpg",
+    "alt": "Nahyun of ATHEART in the CIDER Knit Gingham Peter Pan Collar 2-in-1 Long Sleeve Top in the ATHEART official X selfie, December 30, 2026",
+    "credit": "READY TO FASHION — Nahyun's CIDER Knit Gingham Peter Pan Collar Lace Trim 2-in-1 Top (readytofashion.com) · CIDER official store (shopcider.com)",
+    "blurb": "In the ATHEART official X selfie posted on December 30 Nahyun wore CIDER's Knit Gingham Peter Pan Collar 2-in-1 Long Sleeve Top (₩89,900, ≈$65.14), a navy knit pullover layered over a gingham Peter Pan collar and matching cuffs in one piece. The top comes to about $65 at list and $39 with the dupe below.",
+    "items": [
+      {
+        "role": "Navy knit 2-in-1 with gingham Peter Pan collar",
+        "original": {
+          "brand": "CIDER",
+          "name": "Knit Gingham Peter Pan Collar Lace Trim 2-in-1 Long Sleeve Top",
+          "query": "cider knit gingham peter pan collar 2-in-1 long sleeve top",
+          "price": 65.14,
+          "src": "readytofashion.com / CIDER, ₩89,900 (≈US$65.14 @ ₩1,380/$)",
+          "officialUrl": "https://kr.shopcider.com/goods/knit-gingham-peter-pan-collar-lace-trim-2-in-1-long-sleeve-top-115847719?style_id=2358393"
+        },
+        "dupe": {
+          "brand": "ETCYY",
+          "name": "Women's Ruffle Knit Collared Pullover Sweater — Navy",
+          "query": "navy knit collared pullover sweater",
+          "price": 38.98,
+          "retailer": "amazon",
+          "src": "amazon.com US$38.98 (Jan 2, 2027); 4.2 stars, 84 ratings",
+          "url": "https://www.amazon.com/dp/B0HCNZ4X5V?tag=kim09f4-20"
+        },
+        "note": "In the ATHEART official X selfie posted on December 30 Nahyun wore CIDER's Knit Gingham Peter Pan Collar 2-in-1 Long Sleeve Top — a navy knit pullover layered over a gingham Peter Pan collar and matching cuffs in one piece. ETCYY Women's Ruffle Knit Collared Pullover Sweater — Navy is the $26.16-cheaper collared 2-in-1 knit top in this edit.",
+        "matchScore": "80% Style Match",
+        "compareNote": "Same: a navy knit pullover with a contrast Peter Pan collar and matching cuffs · Diff: CIDER is a navy knit 2-in-1 with a gingham Peter Pan collar, lace trim and gingham cuffs, the dupe is ETCYY's navy knit pullover with a striped shirt collar",
         "checkedAt": "Checked Jan 2027"
       }
     ]
